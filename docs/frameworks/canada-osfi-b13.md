@@ -20,6 +20,8 @@ Follow the [agent runbook](../agent-runbook.md). Create a bounded work item nami
 
 ## Ordered workflow
 
+**Technology and cyber risk review.** Start from a critical technology service, its risk tolerance and governance owner. Compare a disruption or change record with monitoring, recovery evidence and executive follow-up.
+
 | Step | Action and owner | Output and exit check |
 | --- | --- | --- |
 | 1. Establish coverage | Risk and service owners reconcile applicable expectations across all three domains with services, assets and owners. | Complete coverage register and scope decisions; cyber tooling alone cannot cover technology operations. |
@@ -33,6 +35,8 @@ Follow the [agent runbook](../agent-runbook.md). Create a bounded work item nami
 
 ## Evidence and test plan
 
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
 Use the complete approved coverage register; these original examples do not replace it. Preserve the full evidence corpus and never trim evidence sent to a scorer.
 
 | Package and owner | Verification task | Limitation |
@@ -44,6 +48,26 @@ Use the complete approved coverage register; these original examples do not repl
 | Exceptions/assurance — risk and independent reviewer | Link each material observation to evidence, decision authority, mitigation, review date and retest. | Accepted residual risk does not mean the failed control works. |
 
 Record source, collector, date, period, environment, expected/actual observation, evidence pointer, limitation, reviewer and next action. State test populations and untested coverage. Use authorized QA exercises or retained evidence; live intrusive testing and production changes require separate approval.
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### Technology governance, asset, and risk-context record
+
+- **Request and owner:** Approved technology/cyber governance records, asset and business-service inventory, critical dependencies, architecture/context diagrams, risk assessments, ownership assignments, and management review records from technology, security, risk, and business-service owners.
+- **Validate and limit:** Trace a selected critical service to asset/service ownership, dependency context, risk source, management decision, and review date. This can support a bounded view of evidence linkage; it cannot prove inventory completeness, determine materiality, or decide whether a risk is acceptable.
+
+### Secure-operation, resilience, and incident evidence
+
+- **Request and owner:** Authorized change and configuration records, security-monitoring and test outputs, vulnerability/remediation evidence, backup/recovery or resilience exercises, incident records, and service/provider performance evidence from technology, security, resilience, and service owners.
+- **Validate and limit:** Follow a human-selected operational change, test, or incident from source evidence through owner response, decision, corrective action, and retest/review. This can demonstrate traceability for the selected activity; it cannot prove continuous control effectiveness, establish recoverability, or determine reporting duties.
+
+### Independent assurance, exception, and management-decision workpaper
+
+- **Request and owner:** Assurance plan/results, open-risk and exception register, remediation plans, management decisions, resource approvals, closure/retest evidence, and independent-review observations from risk, internal-audit, technology, security, and management owners.
+- **Validate and limit:** Trace a selected observation or exception to its evidence, accountable decision-maker, mitigation, due date, and independent retest or challenge. This can support accountable improvement; it cannot close remediation, accept residual risk, or replace independent assurance.
+
+</details>
 
 ## Failure branches and decisions
 

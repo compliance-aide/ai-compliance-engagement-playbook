@@ -3,6 +3,12 @@
 > Author draft. Original operational guidance, not legal advice, entity designation,
 > notification approval or a declaration of NIS2 compliance.
 
+## Engagement decisions for December 2026 and early 2027
+
+1. Build one row per legal entity and service. Record establishment, sector, size and group, essential/important basis, national transposition citation, supervisor/CSIRT, and any registration or sector-equivalence decision. Obtain local confirmation for unresolved rows before assigning regulatory deadlines. [NIS2 and national transposition](https://digital-strategy.ec.europa.eu/en/policies/nis2-directive)
+2. Pair management approval and training records with operational evidence. For a critical supplier, trace contract security terms through an actual service dependency, continuity exercise and remediation. Check whether the entity falls within the digital providers covered by Implementing Regulation 2024/2690. [Risk management and significant incidents for specified providers](https://eur-lex.europa.eu/eli/reg_impl/2024/2690/oj/eng)
+3. Rehearse an incident scoped to the applicable national threshold. Timestamp awareness, early warning (24 hours), incident notification (generally 72 hours, 24 for a trust service provider), and the final report one month after notification. If still ongoing, route a progress report and the final report within one month after handling. Record approved sender, destination, acknowledgement and any overlapping reporting duty. [Directive, Arts. 4, 20–23](https://eur-lex.europa.eu/eli/dir/2022/2555/oj/eng)
+
 ## Source and applicability
 
 Use the [official directive](https://eur-lex.europa.eu/eli/dir/2022/2555/oj/eng),
@@ -125,8 +131,9 @@ applicable significance criteria, clock interpretation and authorized routing.
 
 ## Evidence and test plan
 
-Retain the three PR #340 packages below with full in-scope coverage. Their source
-snapshot does not establish review of this revised workflow.
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
+Cover the full in-scope population in these workpapers.
 
 ### 1. Jurisdiction, entity, and critical-service applicability evidence
 

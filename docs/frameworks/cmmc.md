@@ -4,6 +4,14 @@
 > Before each milestone, check the active solicitation, contract, and current
 > [DoD CMMC materials](https://dodcio.defense.gov/CMMC/Resources-Documentation/).
 
+## Engagement work order
+
+1. Contracts supplies the solicitation, award, modifications, flowdowns and proposed performance systems. Record the information entering each system, the named level and route, the due milestone and the contractual source. Resolve FCI versus CUI with the data owner.
+2. Route FCI-only protection to [Level 1](cmmc-level-1-program.md). For CUI, distinguish a [Level 2 self-assessment or C3PAO certification assessment](cmmc-level-2-program.md) from [government-led Level 3](cmmc-level-3-program.md). Keep the underlying [DoD assessment](dod-nist-800-171-assessment.md) and its result separate.
+3. Produce a boundary diagram, asset and provider register, objective-level evidence matrix, open findings, and affirmation calendar. Trace a real information flow through people, storage and external services before approving the scope. A supplier letter alone cannot establish inherited implementation.
+
+The program route below comes from [32 CFR part 170, §§ 170.14–170.24](https://www.govinfo.gov/content/pkg/CFR-2025-title32-vol1/pdf/CFR-2025-title32-vol1-part170.pdf). The Department suspended the planned November 10, 2026 Phase II rollout and subsequent implementation milestones while maintaining Phase I self-assessments. Check the solicitation, modifications, and any newer implementation notice before scheduling formal work in 2027. [the Department’s July 13, 2026 implementation notice](https://business.defense.gov/Engage/News/Article/4542563/forging-the-arsenal-of-freedom-department-of-war-suspends-cmmc-phase-ii-require/).
+
 ## Engagement focus
 
 Start with the actual contractual requirement, data type, required level, and
@@ -66,6 +74,10 @@ Create a decision record for each contract/system combination. Separate facts, i
 - **Submission uncertain:** preserve exact error or missing receipt. Verify existing state before retrying a potentially duplicate action.
 
 ## Evidence and test plan
+
+**Retain the assessment evidence.** Calendar six years from the CMMC Status Date for Level 1 and Level 2 self-assessment artifacts. For Level 2 (C3PAO) and Level 3 (DIBCAC), retain the hashed artifacts for the same period. Use a NIST-approved hash and give the assessor the artifact filenames, digest values and algorithm for the CMMC eMASS record. [32 CFR §§ 170.15(c)(2), 170.16(c)(4), 170.17(c)(4), and 170.18(c)(4)](https://www.govinfo.gov/content/pkg/CFR-2025-title32-vol1/pdf/CFR-2025-title32-vol1-part170.pdf)
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 **Source and rights snapshot.** Use the active solicitation/contract, current [DoD CMMC materials](https://dodcio.defense.gov/CMMC/Resources-Documentation/), the applicable 32 CFR Part 170 program rule, and any controlling 48 CFR/DFARS contract clause; prior snapshot dated 2026-07-31; revalidate current direction before use. This plan uses original readiness language and does not create a DoD representation, assessment result, SPRS entry, or certification claim. Contract, legal, and accountable security owners confirm the actual requirement and program status.
 

@@ -22,6 +22,8 @@ Follow the [agent runbook](../agent-runbook.md). Open a bounded work item with t
 
 ## Ordered workflow
 
+**Defence system authorization.** Follow one mission dependency from approved security categorization through control assessment, unresolved risk and the delegated authorization decision. Record restrictions attached to that decision.
+
 | Step | Action and owner | Output and exit check |
 | --- | --- | --- |
 | 1. Establish the decision | Coordinator and delegated authorities identify the lifecycle gate, system version, mission use, required decision and decision owner. Verify authority evidence and information-handling constraints. | Scope/authority record; missing delegation blocks the decision, not unrelated document organization. |
@@ -35,6 +37,8 @@ Follow the [agent runbook](../agent-runbook.md). Open a bounded work item with t
 
 ## Evidence and test plan
 
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
 The assessment lead determines coverage and safe methods under the actual profile. These original workpaper examples do not replace departmental assessment procedures or establish their required depth. Preserve the complete evidence corpus; do not trim evidence supplied to a scorer.
 
 | Package and owner | Verification task | Limitation to record |
@@ -46,6 +50,26 @@ The assessment lead determines coverage and safe methods under the actual profil
 | Decision and ongoing review — coordinator/authorities | Trace a condition from its signed decision to monitoring evidence, any breach, escalation and subsequent decision. Check the registry record against the approved version. | Registry entry verifies recording, not authority validity or operational effectiveness; those require separate evidence. |
 
 Each workpaper records the requirement reference, source system, collector, date, covered period, evidence pointer, expected/actual observation, missing coverage, reviewer and next action. Keep sensitive artifacts in their approved repository and only permitted metadata in coordination records.
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### Mission context, asset, and delegated-authority package
+
+- **Request and owner:** The operational sponsor, system owner, and designated security authority provide the approved mission/service description, system and asset inventory, boundary/dependency record, information-handling constraints, delegated-role record, and lifecycle or material-change log.
+- **Validate and limit:** Independently trace one material asset or dependency to its mission use, accountable owner, current boundary entry, handling designation, and cited delegation. This tests the evidence trail only; it cannot determine classification, security requirements, or authority delegation.
+
+### Safeguard-operation and risk-treatment package
+
+- **Request and owner:** System, security, and operational teams provide original implementation narratives, approved evidence pointers, assessment/test records, known-risk register, remediation actions, exceptions, and evidence-period details.
+- **Validate and limit:** Sample one documented risk through the implementation evidence, assessment observation, accountable action owner, target date, and current condition. A sample cannot establish effectiveness across the environment or decide whether risk treatment is adequate.
+
+### Assessment, decision, and ongoing-review package
+
+- **Request and owner:** The assessment coordinator and designated authorities provide independent review records, decision/condition register, approvals, monitoring outputs, incident/change records, reassessment dates, and source-change watch.
+- **Validate and limit:** Trace one condition or change from detection to assessment, accountable human decision, required follow-up, and next review date. This demonstrates a decision record; it cannot issue an authorization, accept mission risk, or declare operational suitability.
+
+</details>
 
 ## Failure branches and decisions
 

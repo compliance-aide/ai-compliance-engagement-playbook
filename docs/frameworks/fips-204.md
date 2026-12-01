@@ -2,6 +2,12 @@
 
 > Original operational guidance, not implementation instructions, certification, legal advice or authorization to sign. Draft: independent source, skeptical and rights review remain pending.
 
+## Engagement work order
+
+**ML-DSA signature-chain workpaper.** Identify the ML-DSA parameter set and actual signing and verification components. Trace a signed release to its signer approval, public-key distribution and relying-party verification evidence.
+
+Publisher record checked December 1, 2026. [FIPS 204](https://csrc.nist.gov/pubs/fips/204/final), published August 13, 2024. Read the publisher’s planning note and record the disposition of any draft or errata affecting the implementation.
+
 ## Source and applicability
 
 Use the [NIST publication record](https://csrc.nist.gov/pubs/fips/204/final) and [FIPS 204](https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.204.pdf). The record identifies the August 13, 2024 standard and a July 31, 2026 potential-update notice. Check the linked errata before specifying tests; a future-correction notice is not itself a replacement edition.
@@ -37,6 +43,8 @@ Inventory every in-scope signing and verification route, including external cons
 7. **Classify and hand off.** Split compound assertions. Use supported, not_supported, inconclusive, not_applicable or not_tested with the evidence and criterion for each. Preserve known failures when another subclaim is uncertain. Output: reviewer packet and an explicit decision request to the authorized owner.
 
 ## Evidence and test plan
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 ### Package A — complete signature-use population
 

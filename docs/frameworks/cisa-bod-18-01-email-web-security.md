@@ -2,6 +2,12 @@
 
 > Original operational guidance, not directive text, an applicability determination, a configuration command, or a federal compliance claim.
 
+## Engagement work order
+
+**Domain coverage and exception register.** Join the agency’s internet domain inventory to mail-sending and web-hosting owners. Review approved TLS and email-authentication reports for each domain, including parked domains, and reconcile exceptions to expiration and owner.
+
+Use the [CISA directive 18-01](https://www.cisa.gov/sites/default/files/bod-18-01.pdf) and confirm the instrument adopted by the customer.
+
 ## Source and applicability
 
 Start with [CISA's directive index](https://www.cisa.gov/news-events/directives), the [original BOD 18-01](https://www.cisa.gov/sites/default/files/bod-18-01.pdf), its [published exception](https://www.cisa.gov/sites/default/files/18-01-exception.pdf), and current agency direction. The original directive was issued October 16, 2017 and addresses federal email and publicly accessible web services. Its implementation clocks ran from issuance or specified events; starting this engagement does not restart them. Agency authority must resolve applicability, amendments, exceptions and current reporting channels. Do not assume a private provider is directly subject merely because it hosts a federal service; record its contractual responsibilities separately.
@@ -35,6 +41,8 @@ Use the [agent runbook](../agent-runbook.md). Obtain current directive/exception
 
 ## Evidence and test plan
 
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
 Maintain three linked packages:
 
 - **Domain and service boundary:** inventories, registration/provider relationships, ownership, hosting and routing dependencies, purpose and disposition. Reconcile the full declared population before tracing individual services. Preserve unexplained inventory differences.
@@ -42,6 +50,26 @@ Maintain three linked packages:
 - **Monitoring, exceptions and challenge:** alert records, assigned actions, authority decisions, expiry, independent objections and retests. Follow each failure to disposition without hiding it in an aggregate score. Reconcile provider and agency closure when responsibilities cross boundaries.
 
 Preserve all evidence intended for an assessment scorer without trimming, sampling or capping. Any approved inspection selection must identify population and limits; it cannot prove every endpoint conforms. Record collection errors and untested endpoints explicitly. Do not publish mail content, personal data, credentials or confidential service details in this repository.
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### Domain, service, and accountable-boundary package
+
+- **Request and owner:** Domain, web, email, and DNS owners provide approved domain and service inventories, registrant/provider relationships, accountable-owner records, service purpose, routing or hosting dependencies, and documented scope assumptions.
+- **Validate and limit:** Independently trace a selected public domain or service from its inventory record to accountable owner, dependency record, review date, and a documented scope decision. This cannot prove all domains are known, determine directive applicability, or authorize a domain or service change.
+
+### Email, DNS, and web-protection operating-evidence package
+
+- **Request and owner:** Email, DNS, web, security, and platform operators provide approved baseline references, authorized configuration exports or validation records, certificate/service-protection records, monitoring results, change tickets, rollback evidence, and supplier attestations where applicable.
+- **Validate and limit:** Sample one owned email or web service from approved baseline through configuration evidence, validation date, responsible owner, change record, and any recorded exception. This does not independently test every endpoint, establish effective protection, or alter production settings.
+
+### Exception, monitoring, and independent-challenge package
+
+- **Request and owner:** Security governance, service owners, and supplier managers provide exception requests, compensating-action records, monitoring/escalation evidence, expiry dates, approval records, independent review workpapers, and remediation follow-up.
+- **Validate and limit:** Trace a selected exception or monitoring alert from observation through owner assignment, human decision, compensating action, review date, and current status. This supports a bounded evidence observation; it cannot accept risk, certify continuous monitoring, or submit an authoritative report.
+
+</details>
 
 ## Failure branches and decisions
 

@@ -2,6 +2,12 @@
 
 > Original operational guidance, not FIPS text or a federal categorization decision. Confirm current status at the [NIST publication record](https://csrc.nist.gov/pubs/fips/199/final).
 
+## Engagement work order
+
+**Signed system categorization and rationale.** List information types and the mission consequences of confidentiality, integrity and availability loss. Resolve provisional impact, aggregation and boundary assumptions before the accountable official approves the category.
+
+Publisher record checked December 1, 2026. [FIPS 199](https://csrc.nist.gov/pubs/fips/199/final), published February 2004.
+
 ## Engagement focus
 
 Maintain system boundary, information types, impact rationale, mission dependencies, categorization decisions, accountable approvals, inherited-service assumptions, changes, and review evidence.
@@ -30,6 +36,8 @@ Record agency, system, mission, approved boundary, information sources, recipien
 
 ## Evidence and test plan
 
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
 ### Information types and system boundary
 
 Information, mission and system owners provide the complete information-type inventory, boundary version, data flows, supporting services and accountable agency roles. Reconcile processing, storage and transmission locations against the actual system description. Preserve unknown types and disputed boundaries as explicit gaps; a small data volume is not grounds to omit a consequential information type.
@@ -47,6 +55,26 @@ Check that the matrix and narrative refer to the same boundary and information p
 System governance owners provide new information/use requests, interface changes, reassessment triggers, decisions and downstream security-planning references. Reconcile all material in-scope changes with a documented categorization review or owner-approved explanation. Preserve open reassessments; do not silently reuse an older decision for a changed boundary.
 
 For each approved change, identify every downstream consumer and obtain evidence of the version received or incorporated. A sent notification is not proof that a security plan was updated. Keep categorization, control selection, implementation and authorization as distinct outcomes, with unresolved work assigned to the appropriate process owner.
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### Information-type and system-boundary package
+
+- **Request and owner:** Information and system owners provide the approved boundary, inventory of information types and supporting services, mission/process context, data-flow references, inherited services, and records identifying accountable federal roles.
+- **Validate and limit:** Independently trace one material information type to its documented process, storage/processing location, system boundary, owner, and current inventory reference. This cannot classify the information, infer omitted types, or decide the authoritative boundary.
+
+### Impact-rationale and decision package
+
+- **Request and owner:** Owners provide documented impact rationale, assumptions, dependencies, aggregation considerations, stakeholder review input, categorization proposal, and dated approval/decision record under applicable agency process.
+- **Validate and limit:** Trace a selected impact rationale to identified mission effect, source assumption, responsible owner, reviewer challenge, and final human decision. This can evaluate traceability; it cannot set impact values, resolve aggregation, approve categorization, or accept risk.
+
+### Change-control and downstream-use package
+
+- **Request and owner:** System governance owners provide change tickets, reassessment triggers, links to dependent risk/security planning records, exception records, approval history, and evidence that downstream consumers received the current decision.
+- **Validate and limit:** Sample one material change from intake through impact review, categorization reconsideration, human approval, downstream notification, and next review date. This does not validate every downstream artifact or authorize a changed system.
+
+</details>
 
 ## Failure branches and decisions
 

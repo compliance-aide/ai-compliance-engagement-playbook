@@ -8,6 +8,8 @@ Maintain a jurisdiction-aware data-security record for in-scope activities: data
 
 ## Source and applicability
 
+Publisher’s English text checked. Use current Chinese text and implementing measures for a local decision. [National People’s Congress, Data Security Law](https://en.npc.gov.cn.cdurl.cn/2021-06/10/c_689311.htm)
+
 Source check: 2026-09-04. Use the NPC English reference above alongside the [authoritative Chinese publication](https://www.npc.gov.cn/npc/c2/c30834/202106/t20210610_311888.html) and current implementing measures. The law addresses data processing, not only personal information. Its classification, important-data, outbound-data and foreign-authority request provisions require distinct applicability decisions. Do not equate internal business sensitivity with a legally determined data category, or a commercial sharing approval with authority to answer a foreign judicial request. Current sector catalogues and implementing rules require qualified local review; the statute alone does not settle every route.
 
 ## Roles
@@ -19,6 +21,8 @@ Data owners provide purposes, lineage and proposed classifications. China-qualif
 Follow the [agent runbook](../agent-runbook.md). Record the entity, data activity, systems, locations, period, owner, inputs, expected output and exit check. Obtain approved scope, classification criteria, legal obligation register and handling permissions. Missing determinations stay explicit. Use authorized metadata rather than exposing sensitive datasets in chat or this repository.
 
 ## Ordered workflow
+
+**Data classification and lifecycle review.** Map a dataset to classification, handler and transfer destination. Seek a competent decision on important-data status and record the safeguards and evidence for each downstream handling step.
 
 | Step | Action and owner | Output and exit check |
 | --- | --- | --- |
@@ -33,6 +37,8 @@ Follow the [agent runbook](../agent-runbook.md). Record the entity, data activit
 
 ## Evidence and test plan
 
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
 Use the complete approved obligation register. These original examples are not a statutory catalogue. Preserve the full evidence corpus without trimming material supplied to a scorer.
 
 | Package and owner | Verification | Limitation |
@@ -44,6 +50,26 @@ Use the complete approved obligation register. These original examples are not a
 | Retention/disposal — records | Compare approved treatment with system/provider readbacks and unresolved copies or holds. | A completed deletion job does not prove all relevant data disposed. |
 
 Record source, collector, date, period, data activity, requirement reference, expected/actual result, evidence pointer, limitation, reviewer and next action. State selected test populations and untested scope. No live intrusive testing, transfer or destructive operation is authorized here.
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### Data activity, lifecycle, and accountable-owner map
+
+- **Request and owner:** Approved inventory of China-connected data activities; business purpose; categories and lineage inputs; collection, storage, use, sharing, retention, deletion, and system/location records; supplier/recipient context; and named data, product, security, privacy, and legal owners.
+- **Validate and limit:** Trace a selected activity from collection or receipt to purpose, system, lifecycle record, location, owner, and disclosed supplier or recipient context. This supports a factual data-activity record; it cannot determine data classification, importance, legal purpose, local-storage duty, or whether an activity is permitted.
+
+### Security, risk, and incident-response evidence
+
+- **Request and owner:** Security design/operation references; access-review and monitoring records; data-protection test and exercise references; vulnerability and remediation tickets; selected incident timelines; recovery/retest evidence; and human approvals from security, engineering, operations, and data owners.
+- **Validate and limit:** Follow a selected material vulnerability, control issue, or incident from affected data activity through evidence provenance, assigned owner, decision, remediation, recovery/retest, and retained limitation. Exclude personal data and sensitive security details. This can evidence a reviewable response trail; it cannot prove security effectiveness, determine incident severity, or decide reporting/notification obligations.
+
+### Sharing, supplier, and government-interaction decision trail
+
+- **Request and owner:** Human-approved sharing/entrusted-processing and cross-border review inputs; supplier instructions and change notices; due-diligence records; government-request escalation records where applicable; exception/risk decisions; management review; and regulatory-change monitoring owned by privacy, procurement, legal, security, and leadership.
+- **Validate and limit:** Trace a selected supplier, sharing, outbound-flow, or government-interaction case to factual inputs, authorized decision-maker, conditions, expiry, action owner, and later review. This supports accountable governance; it cannot approve a transfer, determine disclosure legality, direct a response to government, submit a filing, or accept risk.
+
+</details>
 
 ## Failure branches and decisions
 

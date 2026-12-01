@@ -24,6 +24,8 @@ Maintain one work item per requirement and applicable system or population: sour
 
 ## Ordered workflow
 
+**CSA-directed CJIS audit preparation.** Ask the responsible CSA which edition it will audit and on what date. Inventory CJI flows and access agreements; keep implementation for a future edition on a separate work list.
+
 | Step | Action and accountable owner | Output and exit condition |
 | --- | --- | --- |
 | 1. Confirm authority and versions | Agency security lead obtains current CSA instructions, audit basis, transition dates and applicable agreements. | Version register with decision references; unresolved conflicts block the affected conclusion, not unrelated evidence collection. |
@@ -44,6 +46,8 @@ Maintain one work item per requirement and applicable system or population: sour
 - **Collection permission fails:** report the affected evidence gap and request an authorized custodian output. Do not attempt alternate protected-system access or record a pass.
 
 ## Evidence and test plan
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 **Source and rights snapshot.** Use the current [FBI CJIS Security Policy resource center](https://le.fbi.gov/cjis-division/cjis-security-policy-resource-center/requirement-companion-document-pdf), applicable CJIS Systems Agency direction, executed agreements, and authorized handling environments; prior evidence-plan snapshot dated 2026-07-31; revalidate policy and agency direction before use. This plan is original evidence-planning guidance, not reproduced CJIS policy, a dissemination decision, an audit finding, or a compliance conclusion. The CJIS Systems Agency and designated authorities confirm applicability, handling, and release boundaries.
 

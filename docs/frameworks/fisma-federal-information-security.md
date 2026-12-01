@@ -2,13 +2,19 @@
 
 > Original operational guidance, not an authorization, statutory compliance assertion or permission to submit a government report. Draft pending independent review.
 
+## Engagement work order
+
+**Agency program evaluation and remediation register.** Reconcile the agency inventory, contractor-operated systems and major dependencies with security plans and annual reporting. Trace an independent evaluation finding through remediation, evidence and executive reporting.
+
+Use the [44 U.S.C. §§ 3554–3555, GPO edition](https://www.govinfo.gov/content/pkg/USCODE-2024-title44/html/USCODE-2024-title44-chap35.htm) and confirm the instrument adopted by the customer.
+
 ## Source and applicability
 
-Start with the [current statutory collection](https://uscode.house.gov/view.xhtml?edition=prelim&num=0&req=granuleid%3AUSC-prelim-title44-section3551), current OMB/CISA direction and agency policy. The [NIST FISMA overview](https://csrc.nist.gov/topics/laws-and-regulations/laws/fisma) distinguishes the 2014 modernization act from the original 2002 act.
+Start with the [current statutory collection](https://www.govinfo.gov/content/pkg/USCODE-2024-title44/html/USCODE-2024-title44-chap35.htm), current OMB/CISA direction and agency policy. The [NIST FISMA overview](https://csrc.nist.gov/topics/laws-and-regulations/laws/fisma) distinguishes the 2014 modernization act from the original 2002 act.
 
 The [2024 edition of 44 USC 3554](https://www.govinfo.gov/content/pkg/USCODE-2024-title44/html/USCODE-2024-title44-chap35-subchapII-sec3554.htm) covers agency security responsibilities, including information and systems operated on its behalf. Subsection (b)(5) specifies risk-based testing no less than annually, including management, operational and technical controls of every inventoried system. This does not mean a quarterly schedule is universally required.
 
-Source limitation: current preliminary-code requests failed during this draft. The 2024 section 3554 text was read; current amendments, section 3555 independent-evaluation requirements, reporting-year instructions and agency-specific rules remain to be verified. Do not use this draft alone to determine a legal deadline, reporting population or evaluation method.
+Section 3555 directs an annual independent evaluation. Identify the inspector general or designated independent evaluator and obtain the reporting year’s instructions, system population and agency-specific requirements. [44 U.S.C. § 3555](https://www.govinfo.gov/content/pkg/USCODE-2024-title44/html/USCODE-2024-title44-chap35-subchapII-sec3555.htm).
 
 ## Engagement focus
 
@@ -36,9 +42,11 @@ Follow the [agent runbook](../agent-runbook.md). Record agency/component, report
 
 ## Evidence and test plan
 
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
 ### Inventory, ownership and boundary package
 
-Restore the prior PR340 inventory package with full-population reconciliation. Agency/component and system owners supply systems, services, assets, interfaces, responsible officials and change history. Record missing rows, conflicting boundaries and unverified exclusions explicitly. Trace every reported system to its accountable owner and evidence status; completeness of inventory is separate from depth of testing.
+Reconcile the complete agency and system inventory. Agency/component and system owners supply systems, services, assets, interfaces, responsible officials and change history. Record missing rows, conflicting boundaries and unverified exclusions explicitly. Trace every reported system to its accountable owner and evidence status; completeness of inventory is separate from depth of testing.
 
 ### Operational security, incidents and remediation package
 
@@ -47,6 +55,26 @@ Security operations, incident and control owners supply assessment outputs, conf
 ### Independent review and reporting package
 
 Leadership supplies the reporting definitions, complete source populations, calculations, evidence dates, evaluation workpapers, unresolved disagreements and approval records. Recompute each submitted measure's inputs and reconcile corrections through all affected tables and narrative. Preserve version history. A selected successful measure does not validate the full report; disclose exactly what was and was not verified.
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### Inventory, ownership, and boundary-accountability package
+
+- **Request and owner:** Agency/component security, program, and system owners provide current system/service/asset inventories, information and interface records, responsible officials, interconnection/dependency references, and material boundary-change history.
+- **Validate and limit:** Independently trace a selected system or shared service to accountable owner, current inventory, documented boundary/dependency, and review date. This cannot establish inventory completeness, decide system impact, or approve an authority boundary.
+
+### Operational-security, incident, and remediation package
+
+- **Request and owner:** Security operations, system, and incident owners provide monitoring outputs, vulnerability/remediation records, incident records, configuration/change references, exception approvals, and retest or current-state evidence.
+- **Validate and limit:** Sample a documented vulnerability, incident, or configuration deviation from source record through owner assignment, action, exception/decision, and retest or open status. A sample does not demonstrate continuous coverage or close a finding.
+
+### Independent-review, reporting-readiness, and decision package
+
+- **Request and owner:** Program leadership supplies independent-review workpapers, evidence limitations, corrective-action status, reporting inputs, approvals, and an accountable official’s decision or escalation record.
+- **Validate and limit:** Trace one reported measure or corrective action to source population, method/date, reviewer challenge, limitation, accountable human approval, and follow-up date. This cannot validate all reporting data, submit a report, or assert statutory compliance.
+
+</details>
 
 ## Failure branches and decisions
 

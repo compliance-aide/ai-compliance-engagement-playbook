@@ -3,6 +3,12 @@
 > Author draft. Original operational guidance, not legal advice, a rights decision,
 > or a finding that an organization complies with GDPR.
 
+## Engagement decisions for December 2026 and early 2027
+
+1. Map one processing activity from intake to erasure. Record controller or processor, data subjects, purpose and lawful basis, recipients, transfers and retention in the processing record. Have the DPO or privacy lead screen likely high risk before go-live. If a DPIA leaves high residual risk, route prior consultation to the controller. Link each decision to the actual notice, processor terms, deletion job or other operating evidence. [GDPR, Arts. 13–14, 28, 30, 35–36 and Chapter V](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng)
+2. Run a rights case and a breach case separately. For a rights request, reconcile the one-month response clock, any justified extension notice, all system searches and the delivered response. For a breach, record when the controller became aware and the risk rationale. If reportable, notify the authority without undue delay and within 72 hours where feasible. Route high-risk individual communications through Art. 34. A processor alerts its controller without undue delay. [GDPR, Arts. 12, 33–34](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng)
+3. Give cross-border complaints a jurisdiction and case history. Regulation 2025/2518 adds enforcement procedures from **2 April 2027**, subject to transition by case and stage. Counsel owns the regulator response. Keep ordinary request and incident deadlines on their own calendars. [Enforcement regulation, Arts. 36–37](https://eur-lex.europa.eu/eli/reg/2025/2518/oj/eng)
+
 ## Source and applicability
 
 Start with the [official regulation](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng),
@@ -140,10 +146,9 @@ must supply the current legal criteria, deadline computation and outcome rules.
 
 ## Evidence and test plan
 
-The three packages below retain useful PR #340 content with full in-scope
-coverage. Its earlier review does not confer independent review on this revision.
-Every artifact needs owner, period, source/version, scope and authorized location.
-Complete metadata reconciliation can identify gaps without publishing personal data.
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
+Cover the full in-scope population in these workpapers. Every artifact needs owner, period, source/version, scope and authorized location. Complete metadata reconciliation can identify gaps without publishing personal data.
 
 ### 1. Processing, purpose, and recipient inventory
 

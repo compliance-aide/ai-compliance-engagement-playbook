@@ -22,6 +22,8 @@ Follow the [agent runbook](../agent-runbook.md). Assign Costa Rican legal, priva
 
 ## Ordered workflow
 
+**Database and rights review.** Follow a person’s data from source and consent through database use and transfer. Reconstruct a correction case, including how the change reached downstream records.
+
 | Step | Action and accountable owner | Output and exit condition |
 | --- | --- | --- |
 | 1. Resolve sources and scope | Counsel reviews current law, regulation and authority guidance against actual activities. | Dated source register and approved applicability decisions; missing texts remain explicit dependencies. |
@@ -43,6 +45,8 @@ Follow the [agent runbook](../agent-runbook.md). Assign Costa Rican legal, priva
 - **Deletion incomplete or contested:** identify remaining copies and legal retention questions; record a human decision and tested execution rather than marking a successful job as complete erasure.
 
 ## Evidence and test plan
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 **Source and rights snapshot.** Use [Prodhab’s legislation page](https://www.prodhab.go.cr/acercade/normativa/) as the official authority source. Source status: official authority page linked; current controlling text, implementing guidance, applicability, and republication rights are **unknown** pending qualified Costa Rican legal review. This guide is original operational planning, not statutory text, legal advice, a database-registration determination, or a compliance claim.
 

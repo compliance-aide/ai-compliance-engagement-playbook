@@ -2,6 +2,11 @@
 
 > Original operational guidance, not Data Privacy Framework program text, legal advice, a self-certification, or a participation claim. Confirm current program status through the [U.S. Department of Commerce Data Privacy Framework information](https://www.trade.gov/country-commercial-guides/eu-digital-economy), the [program website](https://dataprivacyframework.gov/), and qualified privacy counsel.
 
+## Engagement decisions for December 2026 and early 2027
+
+1. For each EEA-to-US transfer, match the US legal entity, covered affiliates, data category, transfer date and purpose to an active Commerce list entry. Save a dated reference and the applicable privacy policy. Check additional HR-data conditions when processing in the employment context. Have counsel resolve entity or purpose mismatches before approving reliance. [European Commission adequacy basis](https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/eu-us-data-transfers_en) · [Commerce authoritative list](https://www.dataprivacyframework.gov/list)
+2. For a participating importer, reconcile public commitments, redress mechanism, onward transfers and actual data-handling operations. Trace an individual complaint through escalation and disposition. Independently check annual recertification, covered entities and any removal or withdrawal. Record handling of data previously received and a decision for future transfers. [Commerce program administration](https://www.dataprivacyframework.gov/program-articles/Administration-of-the-Data-Privacy-Framework-%28DPF%29-Program)
+
 ## Source and applicability
 
 Source checkpoint, 2026-09-04: search identified the official EDPB
@@ -94,9 +99,9 @@ Qualified privacy and legal owners determine eligibility, program obligations, a
 
 ## Evidence and test plan
 
-Restore the three PR #340 packages below with full in-scope coverage. Prior review
-of an older artifact does not approve this revised guide. Preserve all evidence
-bound for a scorer; use non-sensitive references in public workpapers.
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
+Cover the full in-scope population in these workpapers. Preserve all evidence bound for a scorer; use non-sensitive references in public workpapers.
 
 ### 1. Entity, service, and transfer-scope record
 

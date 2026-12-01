@@ -27,6 +27,8 @@ Record institution, funding/applicability decision, programs, systems, custodian
 
 ## Ordered workflow
 
+**Education-record disclosure or access review.** Trace a specific disclosure to the school’s consent or exception basis, recipient and records. For an access request, document the responsible party, search scope, response and applicable exceptions.
+
 1. **Map the record population.** Reconcile every in-scope system and custodian, including vendor-held records and departmental stores. Output a record/source inventory with unresolved classifications. A missing search result does not prove a record does not exist.
 2. **Identify the decision holder.** Route requester identity, rights-holder status and any conflicting authority evidence to the authorized institution owner. Record the decision reference without copying sensitive identity documents. A parent's presence in a contact list does not settle access rights.
 3. **Register requests and preserve the clock.** Keep original receipt time, request type, applicable deadline and owner. Separate inspection, amendment, hearing and disclosure workflows. Internal reassignment or delayed data collection must not silently reset the receipt time. Escalate threatened deadlines; do not invent an extension.
@@ -36,6 +38,8 @@ Record institution, funding/applicability decision, programs, systems, custodian
 7. **Verify action and closure separately.** Distinguish a prepared response, approved response, actual authorized delivery and unresolved follow-up. Retest corrections against the failed behavior. Preserve amendment/hearing follow-up as a separate tracked outcome instead of closing it when an access request completes.
 
 ## Evidence and test plan
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 ### Institutional scope, records and authority package
 
@@ -56,6 +60,26 @@ Reconcile the full in-scope request population across intake channels, including
 Privacy and institutional owners provide event timelines, approved decisions, notice distribution evidence, complaints, corrective actions and source-change reviews. Match each incident or exception decision to its contemporaneous facts and authorized owner, without inventing a legal outcome from a generic incident label. Keep suspected exposure, confirmed disclosure and notification decisions separate.
 
 Verify the actual notice version and audience process rather than only its approval date. Track failed delivery or inaccessible formats for owner resolution. For corrections, define the observable closure criterion, test after the change and keep residual gaps open. Course completion is evidence of training participation, not proof that staff make correct disclosure decisions.
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### Institutional scope, record, and authority map
+
+- **Request and owner:** Institution/program/school-official scope record, education-record and system inventory, record custodian register, role/access map, annual-notice version, directory-information decision record where applicable, and applicable policy references from registrar, privacy, and technology owners.
+- **Validate and limit:** Trace a selected record workflow to the system, custodian, authorized role, policy/version, and applicable scope record while using redacted metadata. This supports factual traceability; it cannot decide whether a record or party fits a regulatory definition.
+
+### Access, request, disclosure, and provider evidence
+
+- **Request and owner:** Redacted access and disclosure logs, request-intake/escalation record, identity-handling procedure, consent/authority artifacts where used, school-official/provider due-diligence and contract records, training evidence, and retention/disposal records from registrar, privacy, procurement, and security owners.
+- **Validate and limit:** Trace a selected access or disclosure route to the requesting role, documented authorization path, source system, reviewer, recipient, and closure. This supports evidence of a process; it cannot authenticate a requester, decide an exception, or approve a disclosure.
+
+### Incident, exception, and annual notice review
+
+- **Request and owner:** Incident/escalation timeline, human disclosure/exception decision log, approved communications, complaint/remediation records, access-review results, annual-notice/policy review, source-change watch, and management decisions.
+- **Validate and limit:** Trace a selected exception, incident, or notice decision to facts, authorized approver, dated evidence, remediation, and retest. This supports accountable governance; it cannot determine notice duty, accept risk, or make a submission.
+
+</details>
 
 ## Failure branches and decisions
 

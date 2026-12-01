@@ -2,6 +2,12 @@
 
 > Original operational guidance, not FIPS AES content, a cryptographic design, an approval, or a compliance claim. Confirm current material through [FIPS 197](https://csrc.nist.gov/pubs/fips/197/final) and the organization’s approved cryptography, security, architecture, legal, and operational decisions.
 
+## Engagement work order
+
+**AES deployment workpaper.** Trace the AES implementation to its key length, mode, actual workload and key-management boundary. Verify where confidentiality or authenticity is asserted and require separate evidence for each property.
+
+Publisher record checked December 1, 2026. [FIPS 197](https://csrc.nist.gov/pubs/fips/197/final), published November 26, 2001; Updated May 9, 2023.
+
 ## Engagement focus
 
 Operate a governed lifecycle for in-scope implementations of the Advanced Encryption Standard. Connect each use case to an approved purpose and scope, protected data and system context, implementation and configuration decisions, key-management dependencies, mode and protocol interfaces, access, logging, validation, supplier dependencies, changes, incidents, transition planning, and retirement. A configuration extract, implementation record, vendor statement, test result, or audit log is evidence to assess; none alone proves suitable algorithm use, correct implementation, protected keying material, approved use, secure operation, or compliance.
@@ -30,6 +36,8 @@ Record system, purpose, data boundaries, actual implementation version, approved
 
 ## Evidence and test plan
 
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
 ### Encryption use and protection boundary
 
 Data, application and infrastructure owners provide the complete use inventory, approved protection boundaries, data classifications and component associations. Reconcile every scoped data path with its actual implementation and owner. Include temporary files, exports, backups and recovery copies where they are in scope. An encrypted primary store does not establish that these other copies are protected.
@@ -47,6 +55,26 @@ Reconcile key rotation with both new writes and historical recovery requirements
 Engineering, quality, security and risk owners provide the complete scoped change population, test evidence, supplier notices, incidents and exception decisions. Match observations to the build, environment and affected data path. Preserve failed tests and unperformed combinations; successful round trips do not replace appropriate independent expected results.
 
 For each gap, define the acceptance criterion before retesting. Record implementation, rollout and observed behavior separately. Check that exceptions have an authorized owner, exact scope, conditions and review trigger; a pending exception cannot justify a supported result. Keep algorithm testing, module-validation evidence where required, key protection and application security as separate claims.
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### Encryption-use and protection-boundary package
+
+- **Request and owner:** Data, application, infrastructure, and cryptography owners provide an in-scope encryption-use inventory, protected-data classification reference, declared boundary, service or component association, approved purpose, and responsible owner.
+- **Validate and limit:** Trace a selected inventory item to its system/data context, declared boundary, and approved use record without collecting keys or plaintext. This can support inventory and ownership traceability; it cannot prove all data is protected, correct implementation, or appropriate cryptographic architecture.
+
+### Key-management dependency and configuration package
+
+- **Request and owner:** Key-management, platform, engineering, and supplier owners provide approved integration references, protected configuration/baseline identifiers, access-governance records, rotation/lifecycle references, and supplier service documentation.
+- **Validate and limit:** Inspect a selected deployed service’s recorded configuration baseline and key-management dependency through authorized metadata only. This can show a documented dependency and review path; it cannot expose or test secret material, validate a configuration, or establish key security.
+
+### Change, assurance, and exception package
+
+- **Request and owner:** Change management, quality, security, risk, and records owners provide release/change approvals, permitted test observations, supplier notices, exceptions, incidents, and annual management-review evidence.
+- **Validate and limit:** Trace a selected change or exception from stated impact through approval, implementation record, review, and follow-up. This can support a controlled governance trail; it cannot make a conformance conclusion, approve risk, or prove operation across the population.
+
+</details>
 
 ## Failure branches and decisions
 

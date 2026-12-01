@@ -20,6 +20,8 @@ Record whether this is vendor certification preparation or buyer/deployer verifi
 
 ## Ordered workflow
 
+**Product certification intake.** Identify the exact program, product configuration and target certification. Reconcile the version under test, test results, decision and public listing before marketing claims a certified product.
+
 1. **Select the exact route.** Map product function to the applicable current program and requirements. Output a source/scope record. Resolve uncertain program applicability before scheduling dependent certification activity.
 2. **Freeze the evidence baseline.** Link product identifiers, build, hardware/configuration where relevant, test tooling versions and intended deployment. Output a baseline manifest. A later build is not automatically covered by results from an earlier build.
 3. **Verify claimed status.** For a buyer, reconcile the exact product with authoritative directory/certificate evidence and lookup date. For a vendor, distinguish planned, tested, submitted and granted states. Output a claim register; passing a test tool does not grant certification.
@@ -29,6 +31,8 @@ Record whether this is vendor certification preparation or buyer/deployer verifi
 7. **Review the exact claim.** Match proposed wording to the product, program, level if applicable and current evidence. Verify trademark permission separately. Output an approved claim only through the named human process; an evidence index or submitted application is not a certificate.
 
 ## Evidence and test plan
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 ### Product, version and claim package
 
@@ -47,6 +51,26 @@ Trace the recovered account, newly bound credential and previous credential stat
 Engineering, endpoint and supplier owners provide relying-party/application inventories, supported platform combinations, release manifests, integration results, advisories and retirement decisions. Connect each observation to the actual product and policy baseline. When a release changes a relevant component, identify which prior results remain applicable and which require fresh evidence; do not copy an earlier passing row solely because the product name stayed the same.
 
 Reconcile advisories and support changes with deployed inventory and assigned remediation. A vendor release announcement does not prove rollout. A successful installation does not prove the relying party accepts the intended authentication behavior. Preserve separate installation, interoperability and policy-enforcement assertions, including observed failures and provider evidence gaps.
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### Product, version, and claim-governance package
+
+- **Request and owner:** Product, procurement, security, legal, and marketing owners provide the in-scope authenticator or server product inventory, manufacturer/model and firmware/software-version records, intended deployment context, purchase/support references, proposed claim text, directory lookup capture, and named owner.
+- **Validate and limit:** Trace one proposed internal or external claim to the exact product/version, manufacturer, directory lookup date and result record, deployment boundary, owner, and approval. This can reveal unsupported or stale evidence; it cannot establish certification, applicability to a different version/configuration, interoperability, or permission to use a logo.
+
+### Enrollment, recovery, and phishing-resistance operations package
+
+- **Request and owner:** Identity, security, help-desk, product, and privacy owners provide approved enrollment and binding procedures, recovery/loss workflows, authenticator inventory references, administrative-access controls, training records, support-event categories, exception records, and relevant data-handling decisions.
+- **Validate and limit:** Sample an approved enrollment, recovery drill, or lost-device case from procedure and owner to authorization record, support outcome, access-control reference, and follow-up. This cannot authenticate a person, prove phishing resistance, prove recovery security, or establish that an individual account was properly handled.
+
+### Deployment, supplier, and release-change package
+
+- **Request and owner:** Engineering, endpoint, procurement, supplier-management, and security owners provide integration and deployment references, relying-party/application inventory, supported platform/version records, vendor advisories, patch/release decisions, test references, supplier contacts, and retirement plans.
+- **Validate and limit:** Link one deployed integration to its product/version baseline, approved change, platform/application boundary, test reference, owner, vendor notice, and next review. This cannot test the authenticator, certify conformance, establish secure configuration, or guarantee interoperability.
+
+</details>
 
 ## Failure branches and decisions
 

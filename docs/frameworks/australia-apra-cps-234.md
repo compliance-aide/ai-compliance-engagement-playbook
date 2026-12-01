@@ -42,6 +42,8 @@ information owner; do not silently assign low impact. Use the
 
 ## Ordered workflow
 
+**Information-security assurance.** Trace one material information asset through classification, a control test and the weakness register. Compare the incident and weakness reporting clocks separately. Identify who informs APRA and who challenges testing independence.
+
 | Step | Action and owner | Output and exit check |
 | --- | --- | --- |
 | 1. Reconcile assets and responsibility | Information/technology owners match assets to systems, providers, business purpose and approved classification. | Scope register with owner and evidence custodian; unmanaged or unclassified assets remain gaps. |
@@ -56,12 +58,34 @@ This is an original evidence-work sequence, not a substituted prudential method.
 
 ## Evidence and test plan
 
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
 | Request and custodian | Check | Expected observation | Failure or limit |
 | --- | --- | --- | --- |
 | Asset/provider register from information owners | Trace a selected asset to classification decision, custodian and relevant safeguards. | Same asset and scope appear throughout. | An outsourced asset is not automatically outside the boundary. |
 | Safeguard evidence from security/technology | Compare approved expectations with actual time-bounded observations and raw references. | Observation supports the narrow assertion under the approved method. | A scanner pass cannot establish all control effectiveness. |
 | External assurance from provider owner/internal audit | Compare report period, service, exclusions and intended reliance with the in-scope asset. | Reliance rationale and gaps are explicit. | A report for another service or old period leaves coverage inconclusive. |
 | Incident/weakness trail from security and counsel | Trace awareness time, impact inputs, decision, prompt escalation and action/retest. | The relevant route and clock are recorded with authority. | An open remediation ticket does not remove a reporting question. |
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### Information-asset accountability package
+
+- **Request and owner:** Asset/information register, business purpose, sensitivity/criticality inputs, accountable owner, system and provider relationships, and lifecycle/change records from information, technology, and procurement owners.
+- **Validate and limit:** Trace a selected information asset from inventory to accountable owner, supporting system/provider, and current review record; record unresolved boundary questions. This supports asset-evidence traceability, not an asset classification or completeness conclusion.
+
+### Control, assurance, and incident-operation package
+
+- **Request and owner:** Approved safeguard descriptions, configuration/test evidence, vulnerability and assurance records, incident exercise/timeline, escalation decisions, and remediation/retest records from security and operations owners.
+- **Validate and limit:** Trace a selected safeguard from its asset context through time-bounded test or observation evidence to an issue/remediation record. This can support a factual observation for the sampled period; it cannot establish control effectiveness, materiality, or notification duty.
+
+### Security governance and assurance package
+
+- **Request and owner:** Management/board review inputs, security-risk decisions, exceptions, independent assurance results, remediation status, and regulatory/source-change log from accountable management and risk owners.
+- **Validate and limit:** Trace a selected exception or assurance observation to authority, limitation, due date, and retest. This supports governance traceability; it cannot accept risk or substitute for independent assurance.
+
+</details>
 
 ## Failure branches and decisions
 

@@ -40,6 +40,8 @@ mark dependent decisions pending. Use the [agent runbook](../agent-runbook.md).
 
 ## Ordered workflow
 
+**ISMS governance review.** Compare management’s security objectives with a funded decision and an operating measure. Escalate an unassigned objective or an overdue management decision to the ISMS lead.
+
 | Step | Action and owner | Output and exit check |
 | --- | --- | --- |
 | 1. Set management context | Leadership confirms boundaries, objectives and applicable commitments. | Dated scope and objective decisions with unresolved assumptions. |
@@ -52,12 +54,34 @@ mark dependent decisions pending. Use the [agent runbook](../agent-runbook.md).
 
 ## Evidence and test plan
 
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
 | Evidence and custodian | Check | Expected observation | Failure or limit |
 | --- | --- | --- | --- |
 | Scope/objectives, leadership | Trace a material service to its boundary, owner and objective. | Intent and accountable scope agree. | A signed policy alone does not establish full coverage. |
 | Treatment/operation records, service owner | Follow a risk decision to approved action and actual operating evidence. | Planned and implemented states are distinguishable. | A purchase or change request is not evidence of effectiveness. |
 | Review packet, security | Compare reported measures with underlying evidence and missing populations. | Denominators, adverse results and limitations are explicit. | A favourable average cannot conceal an untested service. |
 | Improvement register, management/reviewer | Trace a finding to decision, owner, correction and retest. | Closure addresses the original condition. | A closed ticket without retest leaves effectiveness unproven. |
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### Management scope, accountability, and objective record
+
+- **Request and owner:** Security leadership and business owners provide approved management scope, organization/service boundary, accountable-role assignments, information-asset and dependency inventory references, security objectives, and material-change decisions for the covered period.
+- **Validate and limit:** Trace a selected material service from boundary statement to named owner, objective, dependency record, and approval date. This can support that management intent and accountability are recorded; it cannot prove a complete asset population, suitable objectives, or certification readiness.
+
+### Risk-treatment and operating-evidence package
+
+- **Request and owner:** Risk, security, and service owners provide risk decision references, selected treatment/work records, operational procedures, implementation or monitoring artifacts, exceptions, and corrective-action records with their applicable period.
+- **Validate and limit:** Inspect a human-selected risk trail from identified condition through accountable decision, operation evidence, exception, and follow-up. This can support traceability of a selected management action; it cannot determine acceptable risk, prove continuous operation, or validate every safeguard.
+
+### Leadership review and improvement package
+
+- **Request and owner:** Management and security leaders provide review agendas/minutes, measure and issue summaries, audit or review inputs, resource decisions, improvement backlog, action owners, and retest/follow-up evidence.
+- **Validate and limit:** Trace a selected improvement decision to input evidence, named decision authority, due date, and documented follow-up. This can support accountable improvement governance; it cannot substitute for management judgment, attest effectiveness, or issue a BSI conclusion.
+
+</details>
 
 ## Failure branches and decisions
 

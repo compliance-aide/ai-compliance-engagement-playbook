@@ -2,6 +2,12 @@
 
 > Original operational guidance, not legal advice. Treat the current framework as prospective and verify the [Colorado Attorney General AI page](https://coag.gov/ai/) before use.
 
+## Engagement decisions for December 2026 and early 2027
+
+1. Before 1 January 2027, inventory consequential decisions in covered domains. Record whether the technology materially influences each decision, statutory exclusions, the developer, deployer, decision owner and Colorado consumer. Use the enacted SB26-189 version for this inventory. [Signed act and legislative summary](https://leg.colorado.gov/bills/sb26-189)
+2. For a covered product, request the developer's technical documentation and update history. The deployer should test its interaction notice, adverse-outcome instructions, personal-data access/correction and any applicable human-review path on a fictional case. Retain the inputs used, final decision, date and delivery evidence in the restricted case system. Assign the statutory record-retention period of at least three years to the owner. [Colorado legislative record](https://leg.colorado.gov/bills/sb26-189)
+3. The Department adopted ADMT and chatbot rules on 19 November 2026. Its notice describes further opinion, filing and publication steps before final effectiveness. Confirm the official publication and effective date before applying rule-specific requirements. The separate chatbot act calls for its own applicability determination. [Attorney General rulemaking record](https://coag.gov/ai/)
+
 ## Engagement focus
 
 Identify consequential-decision workflows and organizational role; maintain decision-data lineage, outcome review, notices, correction/human-review, vendor, complaint, and remediation evidence; refresh after material changes.
@@ -12,7 +18,7 @@ Operators track workflow evidence; independent reviewers sample outcomes and rem
 
 ## Source and applicability
 
-The [Attorney General page](https://coag.gov/ai/), checked September 4, 2026, identifies SB26-189 as replacing the 2024 provisions with an automated decision-making technology (ADMT) law effective January 1, 2027. It identifies developer/deployer requirements and personal-data request/correction rights. Proposed rules filed August 11, 2026 remain drafts on that page. Do not treat proposed text as final law or reuse an old high-risk-AI checklist without reviewing the replacement.
+The [Attorney General page](https://coag.gov/ai/), checked September 4, 2026, identifies SB26-189 as replacing the 2024 provisions with an automated decision-making technology (ADMT) law effective January 1, 2027. It identifies developer/deployer requirements and personal-data request/correction rights. The August 2026 proposal was followed by adoption on 19 November 2026. Check the adopted text and effective-date record. Do not treat proposed text as final law or reuse an old high-risk-AI checklist without reviewing the replacement.
 
 Use the [SB26-189 official legislative record](https://www.leg.colorado.gov/bills/SB26-189), enacted text and current rulemaking together. This guide focuses on consequential-decision workflows. Screen conversational-service features separately for the Chatbot Safety Act identified by the Attorney General; do not assume this guide covers that separate regime. Preserve distinct effective dates, source versions and applicability decisions.
 
@@ -56,6 +62,8 @@ Keep developer and deployer obligations on separate rows even when one organizat
 - **Fairness metric looks good but complaints persist:** preserve both signals and investigate scope and subgroup limitations; do not infer absence of discrimination from a single aggregate.
 
 ## Evidence and test plan
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 **Source and rights snapshot.** Use the official [Colorado Attorney General AI page](https://coag.gov/ai/), current Colorado statutes/rules identified from that source, and qualified Colorado legal counsel; prior snapshot dated 2026-07-31; revalidate the amended law and rule status before use. This original plan is prospective operational preparation, not legal advice, a determination of covered developer/deployer status, a high-risk-system classification, an impact-assessment conclusion, or a compliance representation.
 

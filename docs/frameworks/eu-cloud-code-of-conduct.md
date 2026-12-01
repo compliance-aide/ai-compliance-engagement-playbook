@@ -4,6 +4,8 @@
 
 ## Source and applicability
 
+The code addresses a cloud service’s processor commitments and has its own monitoring and service register. Verify the specific service entry, scope and evidence level before using it in a controller’s supplier assessment. [EDPB code record](https://www.edpb.europa.eu/system/files/2024-02/eucloudcoc.pdf)
+
 Retrieve the approved code, controls catalogue, monitoring procedures and current service entry. The [EDPB register](https://www.edpb.europa.eu/our-work-tools/accountability-tools/register-code-of-conduct/2021/eu-cloud-code-conduct_pl) concerns the code; the [program public register](https://eucoc.cloud/en/public-register/list-of-adherent-services) concerns particular services. Record both kinds of source separately. A provider name or membership logo does not identify the customer's covered service configuration.
 
 The program's [levels explanation](https://eucoc.cloud/en/public-register/levels-of-compliance) distinguishes evidence substantiation, not different sets of substantive controls. Level 1 uses provider-originating evidence verified by the monitoring body; Levels 2 and 3 add partial and full independent third-party support respectively. The monitoring body decides the level. Do not describe Level 1 as unverified self-declaration or Level 3 as a blanket GDPR certification.
@@ -27,6 +29,8 @@ Follow the [agent runbook](../agent-runbook.md). Identify whether the task is pr
 A text-only agent requests exact records and describes expected observations. A tool-capable agent records authorized collection/test steps and outputs. Neither invents monitoring-body decisions or operates a real customer deletion workflow for testing.
 
 ## Ordered workflow
+
+**Cloud processor code adherence.** Pin the named cloud service, processor role and level of adherence. Trace each claimed technical or organizational measure through the provider evidence and the monitoring body’s scope. Record customer responsibilities and any separate transfer mechanism.
 
 | Step | Action and owner | Output and exit condition |
 | --- | --- | --- |
@@ -55,6 +59,8 @@ A text-only agent requests exact records and describes expected observations. A 
 Fictional provider “North Cloud” has a current verification record for “Archive Standard.” The customer is evaluating “Archive Analytics,” absent from the supplied report. The assertion that the supplied report covers Analytics is `not_supported` by its explicit scope; whether Analytics is separately verified remains `inconclusive` pending current evidence. Procurement requests the exact service record from the service owner. The agent does not claim the provider is noncompliant and does not approve a purchase from the Standard listing alone.
 
 ## Evidence and test plan
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 
 **Source and rights snapshot.** Use the [EDPB EU Cloud Code of Conduct register entry](https://www.edpb.europa.eu/our-work-tools/accountability-tools/register-code-of-conduct/2021/eu-cloud-code-conduct_pl), the current approved code materials, participation terms, and qualified privacy/legal review; prior snapshot 2026-07-31; verify current approved materials. Confirm source status, version, participant role, monitoring-body route, and reuse conditions before use. This original plan does not reproduce code text, decide adherence, or create a monitoring-body, certification, or customer assurance conclusion.

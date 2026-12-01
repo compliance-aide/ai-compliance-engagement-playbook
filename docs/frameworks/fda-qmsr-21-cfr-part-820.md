@@ -31,6 +31,8 @@ guide-development task. Record missing sources and unobservable processes explic
 
 ## Ordered workflow
 
+**Device quality-system inspection preparation.** Pin the manufacturing site, product and applicable QMSR period. Trace a complaint or supplier nonconformance through the quality system, corrective action, effectiveness evidence and management review.
+
 
 1. Record manufacturer role, sites, devices, activities and applicable regulatory
    scope. Quality/regulatory owners approve inclusions, exclusions and source
@@ -85,9 +87,9 @@ Humans approve quality and product decisions; independent reviewers maintain sep
 
 ## Evidence and test plan
 
-Retain the three PR #340 packages below with full in-scope coverage. Transition
-records explain historical changes; current operation requires current evidence.
-Earlier review does not approve this revision.
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
+Cover the full in-scope population in these workpapers. Transition records explain historical changes; current operation requires current evidence.
 
 ### 1. Device, establishment, and QMS transition record
 

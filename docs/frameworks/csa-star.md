@@ -2,6 +2,12 @@
 
 > Original operational guidance, not CSA content or an assurance statement. Check the [CSA STAR program](https://cloudsecurityalliance.org/star).
 
+## Field guide for the engagement
+
+**Choose a service and scheme.** Cloud STAR Level 1 is a provider self-assessment. For Level 2, select STAR Certification with the ISO/IEC 27001 route, or STAR Attestation with the SOC 2 route, and obtain an eligible independent assessor. Verify the service name, geography, subservices, edition and intended registry claim. Reconcile each publishable answer to an approved evidence record. A private evidence index lets the reviewer challenge the answer without exposing customer material. [STAR programme](https://cloudsecurityalliance.org/star)
+
+**Version and renewal.** Check the published transition window for v4.0/v4.1 and plan new submissions and renewals against the actual registry dates. If the subject is an AI service, use STAR for AI. CSA identifies an AI-specific Level 1 listing and evaluation through Valid-AI-ted as prerequisites for Level 2. Choose the certification or attestation route with an eligible assessor and document the exact service/system boundary. Have the provider authorize public content and retain registry confirmation, scope and renewal date. [Cloud transition](https://cloudsecurityalliance.org/blog/2026/02/19/ccm-v4-1-transition-timeline) · [STAR for AI decision routes](https://cloudsecurityalliance.org/blog/2026/11/17/csa-star-for-ai-certifications-what-are-they)
+
 ## Engagement focus
 
 Confirm service scope and target assurance route; maintain service inventory, system description, evidence, customer statement, change, and remediation records.
@@ -43,6 +49,8 @@ Follow the [agent runbook](../agent-runbook.md). Name the service owner, evidenc
 - **Confidential evidence appears in a public attachment:** prepare a permitted public version without hiding assessment gaps; retain complete protected evidence for authorized reviewers.
 
 ## Evidence and test plan
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 **Source and rights snapshot.** Use the [CSA STAR program](https://cloudsecurityalliance.org/star) and the organization’s applicable STAR route materials; prior snapshot 2026-07-31; verify current route requirements. Program materials, questionnaires, and assessment routes have their own conditions. This plan is original evidence-planning guidance, not CSA content, a completed questionnaire, a STAR submission, or an assurance statement.
 

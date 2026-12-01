@@ -22,6 +22,8 @@ Record product, process, site, lifecycle stage, patient-related concern, decisio
 
 ## Ordered workflow
 
+**Quality risk management.** Define the quality question and potential effect on patients or product quality. Trace hazard identification, risk decision and control to its effectiveness review when assumptions change.
+
 1. **Define the decision.** State what must be decided and why, including the affected product, process and availability scenario. Record assumptions, boundaries, mandatory constraints and accountable decision-maker. Return an ambiguous question for clarification before assigning risk values.
 2. **Assemble the full evidence population.** Reconcile relevant deviations, complaints, process data, supplier information, changes and prior assessments. Preserve provenance, dates and conflicting findings. Record unavailable sources and the uncertainty they introduce; absence of incidents is not proof of zero probability.
 3. **Approve the approach.** Qualified owners select the method, scales, criteria and degree of formality with rationale for uncertainty, importance and complexity. Record participant expertise and disagreements. Do not default every problem to a numerical matrix or choose scales after seeing the desired outcome.
@@ -31,6 +33,8 @@ Record product, process, site, lifecycle stage, patient-related concern, decisio
 7. **Communicate and review.** Provide the approved decision and its limits to responsible functions. Record receipt where an operational handoff is necessary. Reassess after new evidence, changes or failed controls, and at the approved review interval. Preserve earlier decisions and explain why conclusions changed.
 
 ## Evidence and test plan
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 The following packages restore the tailored plan with complete scoped accounting. Retain every relevant record supplied for assessment without silent trimming or sampling. Inventory completeness and scientific adequacy are separate questions; record what was actually examined and what remains untested.
 

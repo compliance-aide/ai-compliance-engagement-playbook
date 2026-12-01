@@ -2,6 +2,12 @@
 
 > Original operational guidance, not CSA framework content or an assurance conclusion. Confirm the applicable source through the [CSA IoT Security Controls Framework v2 record](https://cloudsecurityalliance.org/artifacts/csa-iot-security-controls-framework-v2).
 
+## Field guide for the engagement
+
+**Decide the edition and device boundary.** Locate the procurement or programme basis for v2. For a new evaluation inspect CSA's v3 release, then record the device, gateway, backend, companion app, deployment and support period. Ask the owner to approve any legacy edition. [CSA v3 release](https://cloudsecurityalliance.org/artifacts/iot-security-controls-framework-v3)
+
+Have the operator draft the onboarding, firmware-change and device-retirement procedures. Trace one device from claim and identity assignment through an update, monitoring and retirement. Compare each component's evidence with the party that actually operates it. A successful device update does not establish cloud-side identity revocation. Record that as a separate test and reopen evidence when firmware, owner or backend changes.
+
 ## Engagement focus
 
 Maintain current IoT system boundaries, device and service ownership, data and network dependencies, lifecycle evidence, supplier records, material changes, testing evidence, exceptions, and remediation.
@@ -43,6 +49,8 @@ Follow the [agent runbook](../agent-runbook.md). Identify device models, firmwar
 - **Retirement leaves access active:** trace device identity, credentials, cloud records and retained data; require verified revocation/disposal before closure.
 
 ## Evidence and test plan
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 **Source and rights snapshot.** Use the [CSA IoT Security Controls Framework v2 record](https://cloudsecurityalliance.org/artifacts/csa-iot-security-controls-framework-v2) and current CSA terms; prior snapshot 2026-07-31; revalidate edition and terms. This plan is original device-lifecycle evidence planning, not CSA framework text, a device-security evaluation, a safety determination, or a conformance claim. Authorized humans confirm source rights, scope, product context, and release authority.
 

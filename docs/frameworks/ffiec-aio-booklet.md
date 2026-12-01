@@ -20,6 +20,8 @@ Record legal entity, regulator, services, locations, review period, production a
 
 ## Ordered workflow
 
+**Supervisory examination preparation.** Select a critical business service and trace architecture, operational dependencies, patch/change ownership and recovery evidence. Link prior exam findings to independently tested corrective action.
+
 1. **Establish the review boundary.** Map approved business services to accountable owners and source requirements. Separate requirements, supervisory guidance and internal targets. Output a scope/source register; unresolved applicability goes to the designated risk owner.
 2. **Reconcile intended and actual architecture.** Compare diagrams with authorized inventories and configuration observations. Include identity, network, storage, processing, logging, backup and external dependencies. Output a discrepancy register; a diagram approval is not evidence that the deployed service matches it.
 3. **Assign responsibility at each interface.** Record what the institution operates, what each provider operates and what evidence demonstrates each responsibility. Output a responsibility/evidence matrix. A provider assurance report covering another service or period cannot close the gap.
@@ -30,6 +32,8 @@ Record legal entity, regulator, services, locations, review period, production a
 8. **Prepare the management handoff.** Link each narrative claim to current evidence for the same service, environment and period. Carry unresolved dependencies, provider limitations and untested scenarios into the packet. Output a draft for authorized management and independent review, not an examiner acceptance claim.
 
 ## Evidence and test plan
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 ### Architecture and critical-service accountability package
 
@@ -50,6 +54,16 @@ For capacity checks, compare the observed workload and constraints with the appr
 Vendor, risk and executive owners provide due diligence, responsibility records, scoped assurance reports, contractual service descriptions, adverse findings, decisions and committee reporting. Verify the provider entity, covered service, location, period, exclusions and institution-side responsibilities before connecting a report to an assertion. Separate the provider's control result from evidence that the institution fulfilled its own dependencies.
 
 Trace each finding through escalation, decision, corrective action and closure evidence. Committee acknowledgement is not automatically risk acceptance; record the actual decision and authorized owner. Keep draft examiner responses distinct from approved and transmitted responses. Do not describe a report's presence as supervisory acceptance or certification.
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### Operations, change, and resilience package
+
+- **Request and owner:** Operations and continuity owners provide time-bounded change approvals, monitoring and capacity records, backup/recovery exercise evidence, incident records, problem management, and service-level exception logs.
+- **Validate and limit:** Inspect source access and dates, then trace selected production changes or recovery exercises to approvals, outcomes, issues, and follow-up. This supports evidence of selected practices; it cannot prove uninterrupted operation or recovery under every scenario.
+
+</details>
 
 ## Failure branches and decisions
 

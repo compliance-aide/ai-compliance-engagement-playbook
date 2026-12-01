@@ -22,6 +22,8 @@ Follow the [agent runbook](../agent-runbook.md). Assign national sponsor, coordi
 
 ## Ordered workflow
 
+**National capabilities assessment.** Establish the national mandate and participating institutions. Trace a claimed capability through policy authority, operational records, limitations and the accountable national improvement owner.
+
 | Step | Action and accountable owner | Output and exit condition |
 | --- | --- | --- |
 | 1. Establish mandate | Sponsor approves the strategy boundary, period, participants and intended use. | Written authority and scope; partial institutional coverage is explicitly identified. |
@@ -57,6 +59,8 @@ For a question supported in one scope but not another, preserve both inputs and 
 A fictional capability owner supplies an approved national incident plan but no exercise or operating records. The assertion that the plan was approved may be `supported`; the separate assertion that coordination works nationally remains `inconclusive`. Request authorized exercise/operation evidence from the coordinator and participating agencies. Neither result assigns a maturity level, and neither permits publishing the national capability as proven.
 
 ## Evidence and test plan
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 **Source and rights snapshot.** Consult the official [ENISA NCAF 2.0 page](https://www.enisa.europa.eu/topics/national-cyber-security-strategies/ncaf); prior snapshot 2026-07-31; verify current methodology and terms. This is original policy-level engagement guidance, not a reproduction of NCAF content, a national assessment, or a maturity determination. A named national authority or authorized program sponsor confirms source terms, scope, and any publication permissions.
 

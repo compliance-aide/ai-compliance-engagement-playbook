@@ -2,6 +2,12 @@
 
 > Original operational guidance, not CSA control content or a STAR declaration. Consult the [CSA AICM artifact](https://cloudsecurityalliance.org/artifacts/ai-controls-matrix-v1-1).
 
+## Field guide for the engagement
+
+**Select the assurance question.** Identify the AI service, supply-chain role, models, datasets and operational dependencies. Use the licensed AICM v1.1 for a control review, the AI-CAIQ for a self-assessment, and the applicable independent process for a STAR for AI Level 2 outcome. Record the version and scope of each. [AICM v1.1](https://cloudsecurityalliance.org/artifacts/ai-controls-matrix-v1-1) · [CSA assurance routes](https://cloudsecurityalliance.org/blog/2026/11/17/csa-star-for-ai-certifications-what-are-they)
+
+Have the system owner draft the policy for model changes, evaluation, human oversight and incident escalation. Trace one model or retrieval change from approval to pre-release evaluation, live configuration and monitoring. Mark untested behavior, vendor-only assertions and customer responsibilities in the private workpaper. Hand material limitations to the provider and assessor before registry submission and renew at the applicable route's milestone.
+
 ## Engagement focus
 
 Maintain AI use-case, model, vendor, dataset, integration, autonomy, human-oversight, evaluation, red-team, incident, and retirement records.
@@ -43,6 +49,8 @@ Follow the [agent runbook](../agent-runbook.md). Freeze the evaluated system con
 - **Retired model leaves data or credentials:** inventory remaining copies, endpoints and secrets; require disposal/revocation evidence before lifecycle closure.
 
 ## Evidence and test plan
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 **Source and rights snapshot.** Use the official [CSA AI Controls Matrix artifact](https://cloudsecurityalliance.org/artifacts/ai-controls-matrix-v1-1) and current CSA terms; prior snapshot 2026-07-31; revalidate version and terms. CSA artifacts may carry use conditions. This is original AI-governance evidence planning, not reproduced matrix content, a control score, a STAR declaration, or a claim of conformance. Authorized humans confirm source rights, applicable version, scope, and external-use decisions.
 

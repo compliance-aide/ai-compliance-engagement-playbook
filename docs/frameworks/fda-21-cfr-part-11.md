@@ -35,6 +35,8 @@ for a different configuration.
 
 ## Ordered workflow
 
+**Electronic record and signature review.** Identify the predicate rule and which electronic records replace required records. Trace a signed entry, its audit trail, readable copy and retention to the validated system version.
+
 
 1. Inventory each record category, required purpose, predicate source, owner,
    retention decision and actual electronic/paper reliance. Quality/legal approves
@@ -87,8 +89,9 @@ Quality/legal humans decide scope and submissions; independent reviewers use rea
 
 ## Evidence and test plan
 
-These three packages retain PR #340's useful requests with full in-scope coverage.
-Prior review does not approve this revision. Preserve all scoped scoring evidence.
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
+Cover the full in-scope population in these workpapers. Preserve all scoped scoring evidence.
 
 ### 1. Predicate-record, system, and intended-use evidence
 

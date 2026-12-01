@@ -8,6 +8,8 @@ Maintain a jurisdiction-aware cybersecurity operating record for in-scope networ
 
 ## Source and applicability
 
+The October 2025 amendment took effect January 1, 2026. Reference current article numbering and enforcement provisions. Preserve the historical legal basis for earlier periods. [NPC amending decision published by CAC](https://www.cac.gov.cn/2025-10/29/c_1763461514768457.htm)
+
 Source check: 2026-09-04. The [NPC amendment decision](https://www.npc.gov.cn/npc/c1773/c1848/c21114/wlaqfxz/wlaqfxz002/202511/t20251103_449242.html) identifies amendments effective January 1, 2026. Record the current consolidated law and applicable implementing measures, not only the original 2016 text. Detailed current statutory and sector-rule review remains an engagement input requiring qualified China counsel. Do not reuse old article numbers without verifying them.
 
 Legal owners decide operator status, jurisdiction, critical-infrastructure questions, applicable protection requirements and interaction with data/privacy rules. A foreign-facing service, hosting location or supplier contract alone is not a legal classification. Record the authority and evidence for each determination.
@@ -22,6 +24,8 @@ Follow the [agent runbook](../agent-runbook.md). Name the entity, network/servic
 
 ## Ordered workflow
 
+**Network-operator obligations review.** Establish the network-operator role and any official critical-infrastructure designation. Match the applicable legal edition and graded-protection obligations to the systems actually operated.
+
 | Step | Action and owner | Output and exit check |
 | --- | --- | --- |
 | 1. Confirm governing scope | Legal/business owners record entity and operator context, source versions, implementing measures and unresolved determinations. | Approved applicability register; unresolved classifications are not assumed negative. |
@@ -35,6 +39,8 @@ Follow the [agent runbook](../agent-runbook.md). Name the entity, network/servic
 
 ## Evidence and test plan
 
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
 Use the complete approved coverage register. These original examples do not reproduce the law or substitute for applicable assessment procedures. Preserve all evidence supplied to a scorer without trimming.
 
 | Package and owner | Verification | Limitation |
@@ -46,6 +52,26 @@ Use the complete approved coverage register. These original examples do not repr
 | Governance — reviewer | Reconcile findings, due dates, decisions and retests with the exact proposed claim. | A closed ticket or accepted risk is not a compliance determination. |
 
 Record source, collector, date, covered period, environment, obligation reference, evidence pointer, expected/observed result, limitation, reviewer and next action. Record selected test populations and untested scope separately.
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### China network-service boundary and accountability packet
+
+- **Request and owner:** Approved jurisdiction and service-boundary inputs; network, system, service, connectivity, hosting-location, user/population, and supplier inventory; data-flow context; accountable operator, business, security, privacy, and legal owners; and a record of assumptions and unresolved questions.
+- **Validate and limit:** Trace a selected in-scope service to its system owner, deployment/location record, network/dependency context, supplier, change history, and counsel-reviewed applicability question. This supports an accountable fact packet; it cannot determine operator status, legal scope, criticality, localization, or regulatory jurisdiction.
+
+### Security-operation, incident, and change trace
+
+- **Request and owner:** Human-approved security-operation procedures; access and administration review references; monitoring and alert case metadata; vulnerability/patch/change records; incident exercise and selected incident timelines; recovery/retest records; and material-release approval evidence from security, engineering, operations, and service owners.
+- **Validate and limit:** Follow a selected material change, alert, or incident through affected service, assigned owner, decision record, action, escalation, recovery or retest, and retained limitation. Use sanitized metadata and referenced evidence rather than customer or sensitive security data. This can support traceability of the stated operating process; it cannot prove continuous security, timeliness, incident classification, reportability, or effectiveness.
+
+### Supplier, resilience, and regulatory-change governance
+
+- **Request and owner:** Supplier/service dependency register; due-diligence and responsibility records; approved security/service-change notices; business-continuity or recovery exercise references; exception and remediation log; management review evidence; and a legal/regulatory-change watch owned by procurement, service, security, legal, and leadership.
+- **Validate and limit:** Trace a selected supplier or resilience issue to the impacted service boundary, owner, human decision, remediation or contingency action, due date, and follow-up review. This supports supplier and resilience governance traceability; it cannot establish contract sufficiency, supplier performance, legal notification duty, or accept risk.
+
+</details>
 
 ## Failure branches and decisions
 

@@ -2,16 +2,15 @@
 
 > Original operational guidance, not EU or member-state legal advice. Track current law at [EUR-Lex PSD2](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32015L2366) and verify replacement-act publication.
 
+## Engagement decisions for December 2026 and early 2027
+
+1. Identify the payment or e-money institution, services, authorization and member state. Map current national PSD2 obligations and applicable technical standards to authentication, customer communication, unauthorized payment, refund, safeguarding and complaint processes. Trace one payment dispute to the decision and communication. [PSD2](https://eur-lex.europa.eu/eli/dir/2015/2366/oj/eng)
+2. Keep PSD3 licensing/transposition and the directly applicable PSR in separate transition columns. As of **1 December 2026**, both Parliament procedure files show the Council position on 5 November, referral for second reading on 12 November and the second reading pending. An indicative vote date does not start a compliance clock. [PSD3 procedure](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2023%2F0209%28COD%29) · [PSR procedure](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2023%2F0210%28COD%29)
+3. For each proposed change, list the affected service, policy, customer terms, system owner, test and implementation lead time. Have counsel release the dated cutover plan after Official Journal publication, article-specific commencement and applicable national implementation. Track overlapping DORA incidents independently.
+
 ## Source and applicability
 
-**Source checkpoint, 2026-09-04:** the [Council state-of-play note dated
-9 June 2026](https://data.consilium.europa.eu/doc/document/ST-9814-2026-INIT/en/pdf),
-page 3, records provisional agreement on PSD3 and PSR on 27 November 2025 and
-COREPER confirmation on 22 April 2026. These are verified historical milestones,
-not proof of final publication or present applicability. Current adoption,
-Official Journal publication, entry into force, application and national
-transposition dates remain unverified in this pass. Do not calculate a binding
-cutover date from this note or describe its June status as confirmed September status.
+The Council and Parliament procedure files above describe the legislative stage. Track adoption, Official Journal publication, entry into force, application and national transposition as separate events.
 
 
 Confirm the current PSD2/national-law baseline, applicable technical standards,
@@ -105,8 +104,9 @@ resolves the observed duplicate. No real payment or legal decision is represente
 
 ## Evidence and test plan
 
-The following packages retain PR #340's useful requests with full in-scope
-coverage. Previous review of an earlier artifact does not approve this revision.
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
+Cover the full in-scope population in these workpapers.
 
 ### 1. Service, entity, country, and transition assumption record
 

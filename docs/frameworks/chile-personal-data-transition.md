@@ -2,13 +2,19 @@
 
 > Original operational guidance, not legal advice, a transition determination, or a compliance claim. Confirm current and effective-date materials through [Chile Law 21.719](https://www.bcn.cl/leychile/navegar?i=1209272) and the then-current Chilean personal-data law.
 
+## Engagement decisions for December 2026 and early 2027
+
+1. **Current engagement.** Assess processing during December 2026 and early 2027 against the applicable version of Law 19.628. For each business process, record the purpose, legal authority, recipients, retention, rights contact and supporting evidence. Trace a request from its receipt through the response actually delivered. [BCN Law 19.628, date-selectable text](https://www.bcn.cl/leychile/navegar?idNorma=141599)
+2. **Transition project.** Law 21.855 changed the first transitional article of Law 21.719. The general reform date is **15 October 2027**. Retire milestones that assumed a 1 December 2026 start. Keep separate dates for institutional appointments or other transitional measures. [Law 21.855, sole article, no. 2 and transitional articles](https://www.bcn.cl/leychile/navegar?idNorma=1230520)
+3. Map future rights, processor contracts, transfers, security and incident procedures to affected systems and owners. Exercise with synthetic data, label readiness evidence with the future obligation and preserve the applicable current-law record for real requests. Counsel signs the cutover decision after checking the instrument in force. [Law 21.719, amended reform](https://www.bcn.cl/leychile/navegar?idNorma=1209272)
+
 ## Engagement focus
 
 Maintain distinct current-operation and transition-readiness records that connect processing activities, personal-data and supplier dependencies, accountable privacy and business owners, dated implementation decisions, rights and incident workflows, remediation, and independently reviewable evidence. Preserve a clear boundary between gathering transition evidence and making legal, regulatory, notification, or data-use decisions.
 
 ## Source and applicability
 
-Source check: 2026-09-04. The official BCN record identifies December 1, 2026 for the deferred effectiveness of Law 21.719's reform. Maintain the [Law 19.628 record](https://www.bcn.cl/leychile/Navegar?dt=open&idLey=19628) for the applicable current text and the reform record for transition planning. Verify the version selected in the source viewer: a future consolidated text is not the law governing every current action. Qualified Chilean counsel identifies provision-specific transitional rules, implementing direction, scope and applicable duties. Do not assume every institutional transitional action waits until the general date.
+Source check on 1 December 2026. Law 21.855 amended the general commencement of the Law 21.719 reform to 15 October 2027. Maintain the [Law 19.628 record](https://www.bcn.cl/leychile/Navegar?dt=open&idLey=19628) for the applicable current text and the reform record for transition planning. Verify the version selected in the source viewer: a future consolidated text is not the law governing every current action. Qualified Chilean counsel identifies provision-specific transitional rules, implementing direction, scope and applicable duties. Do not assume every institutional transitional action waits until the general date.
 
 ## Roles
 
@@ -33,6 +39,8 @@ Follow the [agent runbook](../agent-runbook.md). Record the entity, processing a
 
 ## Evidence and test plan
 
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
 These original examples support the complete approved obligation register. Preserve the full evidence corpus; do not trim evidence sent to a scorer.
 
 | Package and owner | Verification | Limitation |
@@ -44,6 +52,26 @@ These original examples support the complete approved obligation register. Prese
 | Incidents/improvement — security/reviewer | Trace an exercise observation through escalation, corrective action and retest. | Simulation does not establish actual breach reporting compliance. |
 
 Record source, date, covered period, legal-version reference, expected/observed result, evidence pointer, limitation, reviewer and next action. Document test populations and untested scope. Do not perform destructive disposal or production changes under this guide.
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### Current-state, transition, and owner record
+
+- **Request and owner:** Privacy, legal, product, records, and system owners provide a dated processing and data-flow inventory; stated purposes; data categories; systems and locations; recipients, processors, and cross-border dependencies; current policy/notice versions; named accountable owners; and an approved transition-assumption log.
+- **Validate and limit:** Trace a selected processing route to its source system, purpose record, owner, recipient/dependency, current evidence, and transition assumption with date and reviewer. This supports a factual readiness record; it cannot determine current or future legal scope, effective date, lawful processing, transfer conditions, or sufficiency.
+
+### Rights, transparency, and incident workflow evidence
+
+- **Request and owner:** Privacy and customer-operations owners provide notice/version history, request-intake and escalation procedures, de-identified workflow logs, identity-verification design, retention/disposal records, incident/exercise timeline, communications approvals, and remediation tracking.
+- **Validate and limit:** Independently trace a de-identified request, disposal event, or exercise from intake or trigger through assigned human owner, recorded action, escalation, and follow-up. This can demonstrate bounded process traceability; it cannot determine an individual's entitlement, a deadline, a notification duty, or whether a response is legally correct.
+
+### Supplier, change, and accountable readiness review
+
+- **Request and owner:** Vendor/procurement, security, privacy, and legal owners provide supplier/data-recipient register, contract and instruction references, change notices, security-assurance inputs, exception records, legal-review questions, remediation/retest evidence, and management decision records.
+- **Validate and limit:** Trace a selected supplier or material change to the processing record, accountable review, documented limitation, human decision, action owner, and next review date. This supports governance traceability; it cannot establish contract adequacy, supplier conformity, risk acceptance, regulatory posture, or compliance.
+
+</details>
 
 ## Failure branches and decisions
 

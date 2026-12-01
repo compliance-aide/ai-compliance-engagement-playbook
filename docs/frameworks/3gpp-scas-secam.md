@@ -47,6 +47,8 @@ requirements. Execute work items with the [agent runbook](../agent-runbook.md).
 
 ## Ordered workflow
 
+**Network-equipment evaluation.** Bind the network function, release and build to the applicable SCAS. Reconcile the laboratory report scope with the supplied configuration and any excluded interfaces before procurement relies on it.
+
 | Step | Action and owner | Output and exit check |
 | --- | --- | --- |
 | 1. Identify the evaluation subject | Engineering supplies model, build, enabled functions, hardware/virtualization context and dependency versions. AI compares these with the proposed handoff. | Frozen subject manifest; inconsistent build IDs block evaluation claims. |
@@ -62,12 +64,34 @@ actual testing and any scheme-specific decisions.
 
 ## Evidence and test plan
 
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
 | Request and custodian | Check | Expected observation | Failure or limit |
 | --- | --- | --- | --- |
 | Subject/build manifest from engineering | Compare manifest, test environment and report identifiers. | Exact build and configuration are reconciled. | A matching marketing name does not establish identity. |
 | Source and scope decision from assurance lead | Trace every requested evaluation area to the selected document/version and authorized method. | Scope references are complete and approved. | An inaccessible source leaves method verification unresolved. |
 | Finding/change/retest records from engineering and evaluator | Follow an adverse observation through correction and observed retest. | All three records reference the relevant builds and test conditions. | A patch commit does not prove remediation or evaluation success. |
 | Handoff and acceptance records from assurance/customer owners | Read back the delivered packet manifest and resulting decision. | Recipient, version and disposition are explicit. | Delivery, technical evaluation and acceptance are separate outcomes. |
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### Product and evaluation-scope record
+
+- **Request and owner:** Product, engineering, and security owners provide the selected product class, product/model identity, release and build identifiers, enabled functions and interfaces, deployment assumptions, supplier/component context, and the dated human decision explaining which assurance path is being explored.
+- **Validate and limit:** Trace a human-selected release from catalogue entry through version/build evidence, owned functions, applicable test or assurance request, and approval record. This supports release traceability; it cannot determine whether a product is in scope, establish conformance, or replace a scheme decision.
+
+### Security-test, vulnerability, and change package
+
+- **Request and owner:** Security and engineering owners provide authorized test plans/results, defect and vulnerability records, remediation/change records, component provenance, release approvals, and evidence of security-relevant regression or retest activity.
+- **Validate and limit:** Follow a selected reported weakness or test observation to accountable triage, decision, implemented change, retest reference, and release disposition. This supports a bounded corrective-action trail; it cannot prove complete coverage, sustained security, or evaluation success.
+
+### Independent evidence handoff and claim-control workpaper
+
+- **Request and owner:** Product, assurance, legal, and communications owners provide evidence-request lists, authorized handoff records, independent lab or scheme correspondence where shareable, external-claim drafts, exception decisions, and management approvals.
+- **Validate and limit:** Trace a selected external statement or handoff package to source version, accountable reviewer, retained support, and approval date. This supports disciplined claim control; it cannot certify a product, interpret scheme rules, or substitute for an independent laboratory.
+
+</details>
 
 ## Failure branches and decisions
 

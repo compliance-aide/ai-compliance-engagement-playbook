@@ -3,11 +3,17 @@
 > Original operational guidance, not ASD control text, a classification decision,
 > an assessment opinion or an authorisation to operate.
 
+## Select the source, assessor and decision owner
+
+ASD's published September 7, 2026 release provides the ISM, an edition-specific change record and system-security-plan annex template. Pin the file and applicable identifiers for the actual assessment date. The separate ASD Essentials for enterprise IT guidance can help prioritize outcomes. An Essentials rating cannot authorize a system against its ISM control scope. [Dated ISM release](https://www.cyber.gov.au/ism/2026-09) · [ASD Essentials transition](https://www.cyber.gov.au/publication/transitioning-from-the-essential-eight)
+
+Determine whether the commissioning authority requires an IRAP assessment. If so, have the endorsed assessor use the current IRAP Common Assessment Framework, conflict-of-interest requirements, November 2026 policy and applicable reporting template. The system owner supplies the approved plan, control selection and implementation evidence. The assessor reports test results and residual gaps. The authorising officer records the decision, conditions, expiry and monitoring triggers. Before early-2027 work inspect the ISM release register for newer changes. [ASD IRAP resources](https://www.cyber.gov.au/irap/irap-resources)
+
 ## Source and applicability
 
 Use [ASD's ISM](https://www.cyber.gov.au/ism) and
 [using the framework](https://www.cyber.gov.au/business-government/asds-cyber-security-frameworks/ism/using-the-cyber-security-framework).
-Checked 2026-09-04: ASD links the September 2026 edition and change record.
+ASD published the September 2026 edition and change record on September 7.
 Its guidance distinguishes system definition, approved control selection,
 implementation, assessment, authorisation and monitoring. ISM advice is not
 universally mandatory by itself; record the legal, policy or contractual authority
@@ -45,6 +51,8 @@ claims; permitted metadata preparation may continue. Use the
 
 ## Ordered workflow
 
+**System risk and authorization support.** Pin the ISM release and system boundary. Trace the selected controls through the system security plan, observed implementation, assessment and the authorizing officer’s risk decision.
+
 | Step | Action and owner | Output and exit check |
 | --- | --- | --- |
 | 1. Define the system | Owners reconcile boundaries, interfaces, dependencies, criticality and information handling. | Approved system description and unresolved flows, with actual environment/version. |
@@ -59,12 +67,34 @@ method and authorised decisions determine assessment detail.
 
 ## Evidence and test plan
 
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
 | Request and custodian | Check | Expected observation | Failure or limit |
 | --- | --- | --- | --- |
 | System/flow plan from owners | Compare authorised scope and handling with observed metadata/interfaces. | System identity and boundaries reconcile. | A missing interface leaves scope incomplete. |
 | Approved annex and implementation from security/operators | Trace a selected safeguard from decision to actual configuration and operation. | Planned and observed states are distinguishable and linked. | A policy or deployment request is not implementation evidence. |
 | Inherited assurance from provider/assessor | Compare service, period, exclusions and responsibilities to the system claim. | Reliance rationale and gaps are explicit. | Provider approval does not automatically authorise the customer's system. |
 | Assessment and decision packet from assessor/officer | Follow adverse findings through milestones, retest and authorisation conditions. | Decisions match current evidence and remain within conditions. | A completed assessment does not itself grant operation. |
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### System, information, and authority-boundary package
+
+- **Request and owner:** System/application and information-flow inventory, authorized classification and handling decisions, system owner, authorization context, interfaces/dependencies, and boundary diagrams from system, information, and security owners.
+- **Validate and limit:** Trace a selected system or information flow to its approved authority record, owner, boundary, and handling constraints while retaining only permitted metadata. This supports an evidence boundary; it cannot classify information, authorize a system, or prove that every flow is known.
+
+### Safeguard implementation, change, and assurance package
+
+- **Request and owner:** Approved safeguard plans, implementation/configuration evidence, change approvals, assurance/test observations, vulnerability or incident records, exceptions, and remediation/retest records from security, technology, and operations owners.
+- **Validate and limit:** Trace a human-approved sample from scoped system context through implementation and time-bounded assurance evidence to change/exception follow-up. This supports a factual observation for the sample; it cannot establish safeguard effectiveness or authorize operational changes.
+
+### Risk, authorization, and annual-governance package
+
+- **Request and owner:** Authorized risk inputs, residual-risk and authorization decisions, management review, exceptions, independent-review observations, remediation status, and source-change log from authorized authorities and risk/security owners.
+- **Validate and limit:** Trace a selected risk or exception to decision authority, scope, limitation, expiry, and retest. This supports accountable governance; it cannot accept risk, grant authorization, or make an ISM compliance statement.
+
+</details>
 
 ## Failure branches and decisions
 

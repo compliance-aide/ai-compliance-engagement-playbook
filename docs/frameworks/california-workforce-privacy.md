@@ -2,6 +2,12 @@
 
 > Original operational guidance, not a standalone law or employment-law advice.
 
+## Engagement decisions for December 2026 and early 2027
+
+1. HR and privacy owners identify applicant, employee, contractor and dependent data by source, purpose, recipients and retention. Verify notices actually displayed at recruiting, monitoring and benefits enrollment. Separate retention required by employment law from discretionary retention. [CPPA rights and applicability](https://cppa.ca.gov/faq.html)
+2. Inventory tools used for hiring, compensation, promotions and other covered significant decisions. For covered ADMT, prepare worker-facing pre-use information, rights routes and justified exceptions for **1 January 2027**. For risk assessment, document whether a narrowly specified sensitive-information HR use qualifies for an exception. A payroll exception does not extend to every HR activity. [Approved regulations, Arts. 10–11](https://cppa.ca.gov/regulations/pdf/ccpa_updates_cyber_risk_admt_appr_text.pdf) · [CPPA phased dates](https://cppa.ca.gov/announcements/2025/20250923.html)
+3. Trace a fictional applicant request through the recruitment system, HR information system, assessment provider and authorized response. Retain evidence of protected third-party information redaction and corrected/deleted copies at processors. Escalate contested decisions to HR and counsel.
+
 ## Source and applicability
 
 Use the [CPPA FAQs](https://cppa.ca.gov/faq) and linked current law/regulations,
@@ -40,6 +46,8 @@ Use fictional QA records and the [agent runbook](../agent-runbook.md).
 
 ## Ordered workflow
 
+**Employee and applicant data review.** Trace a monitoring or recruiting use through the workforce notice, HR system, vendors and retention schedule. Test a workforce request across HR and processor records.
+
 | Step | Action and owner | Output and exit check |
 | --- | --- | --- |
 | 1. Resolve scope | Legal/privacy identify covered entity, workforce relationships and data-specific issues. | Dated applicability record with unresolved questions. |
@@ -52,12 +60,34 @@ Use fictional QA records and the [agent runbook](../agent-runbook.md).
 
 ## Evidence and test plan
 
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
 | Evidence and custodian | Check | Expected observation | Failure or limit |
 | --- | --- | --- | --- |
 | Workforce flow map, HR/privacy | Trace recruiting and payroll routes to notice, purpose and provider. | Lifecycle stages and owners reconcile. | One HR database cannot establish all workforce processing. |
 | Fictional request, privacy | Exercise current and former-worker routes under approved rules. | Request reaches an owner without relying solely on active employee login. | A disabled account must not silently discard a request. |
 | Retention/hold case, records/legal | Compare eligible disposal with a legally held fictional record. | Actions follow the specific approved decision and are read back. | A generic deletion command cannot resolve retention duties. |
 | Provider/access evidence, IT/vendor owner | Trace permitted action and provider instruction to observed completion. | Scope and receipt match the intended record. | A sent instruction is not proof of provider completion. |
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### Workforce data, purpose, and notice package
+
+- **Request and owner:** Human-approved scope inputs; applicant, employee, contractor, and former-workforce data inventory; collection sources; purposes; systems; recipients/providers; retention; sensitive-data flags; and notice/version records owned by HR, privacy, security, IT, and vendor-management owners.
+- **Validate and limit:** Trace a selected workforce data flow from collection channel to stated purpose, system, recipient/provider, notice version, retention record, and accountable owner. This supports a factual inventory; it cannot determine employment-law treatment, legal scope, a data classification, or whether a notice is sufficient.
+
+### Rights, verification, and internal-exception operation package
+
+- **Request and owner:** Request-intake and routing procedure; redacted request, verification, response, and escalation records; access and correction/deletion workflow evidence where used; internal exception/review log; employee-support training; and remediation evidence from privacy, HR, legal, IT, and support owners.
+- **Validate and limit:** Independently trace a de-identified case from intake through assigned owner, verification step, system search, human decision, response, and closure. This can evidence workflow traceability; it cannot authenticate a requester, decide an exception, determine a deadline, or establish a legally sufficient outcome.
+
+### Provider, retention, security, and change-governance package
+
+- **Request and owner:** HR/payroll/recruiting/provider register; contractual/instruction and due-diligence records; role-based access reviews; retention/deletion outputs; incident/exercise records; material-change and management approvals; and remediation/retest evidence.
+- **Validate and limit:** Trace a selected provider, access-review, deletion, or incident item to evidence provenance, authority, stated limitation, corrective action, and retest. This supports governance traceability; it cannot prove contract sufficiency, security effectiveness, breach duties, or legal compliance.
+
+</details>
 
 ## Failure branches and decisions
 

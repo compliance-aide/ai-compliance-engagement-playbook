@@ -28,3 +28,7 @@ The [refresh ledger](docs/refresh-reviews/README.md) accounts for every guide an
 links author source checks as they are completed. `pending` means the refresh
 check has not occurred; `drafted` does not imply independent or human approval.
 The existing source URL in a guide is a locator, not proof of current accuracy.
+
+## December 2026 source snapshot
+
+Each [catalog row](docs/refresh-reviews/catalog.json) gives the primary sources consulted, the scope of the check and the hash of the matching packet. The [author record](docs/refresh-reviews/2026-12-01-catalog-refresh.md) explains the difference between validating a publication record and checking selected legal or assessment rules. For a licensed standard, use the customer’s authorized edition in the private engagement.

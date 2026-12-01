@@ -2,6 +2,12 @@
 
 > Original operational guidance, not CISA pledge text, a pledge determination, a public representation, or a compliance claim. Confirm current scope and participation conditions through the [CISA Secure by Design Pledge](https://www.cisa.gov/sites/default/files/2024-05/CISA%20Secure%20by%20Design%20Pledge_508c.pdf).
 
+## Engagement work order
+
+**Product-specific pledge progress record.** Match each voluntary public commitment to the product population, baseline, metric and reporting period. Recalculate a claimed improvement from release or adoption records and escalate missing coverage before publication.
+
+Use the [Publisher reference](https://www.cisa.gov/sites/default/files/2024-05/CISA%20Secure%20by%20Design%20Pledge_508c.pdf) and confirm the instrument adopted by the customer.
+
 ## Engagement focus
 
 Maintain a product-security progress record that connects the organization’s chosen in-scope products and services, accountable leaders, approved goals, baseline evidence, product roadmaps, engineering and operational changes, customer-impact evidence, public-representation decisions, limitations, and review dates. Separate a planned action, measured change, management assertion, and externally published statement. Treat voluntary participation as a transparent progress process, not as certification or a substitute for applicable law, contracts, or independent assurance.
@@ -34,6 +40,8 @@ Apply the [agent runbook](../agent-runbook.md). Obtain participation evidence, a
 | 8. Review and publish if authorized | Independent reviewer challenges claims; named approvers authorize external representation. | Actual published readback if publication occurs, otherwise a clearly labeled draft and next action. |
 
 ## Evidence and test plan
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 **Source and rights snapshot.** Use the official [CISA Secure by Design Pledge](https://www.cisa.gov/sites/default/files/2024-05/CISA%20Secure%20by%20Design%20Pledge_508c.pdf), its current participation instructions, and organization-approved legal and communications direction; prior locator snapshot 2026-07-31; current detailed-goal review pending. This is original progress-evidence planning, not pledge text, a participation determination, CISA endorsement, or an authorized public representation. Human owners confirm source currency, permitted use, pledge scope, and publication authority.
 

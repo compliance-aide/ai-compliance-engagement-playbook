@@ -2,6 +2,12 @@
 
 > Original operational guidance, not a breach determination, legal advice or a notification. Draft pending independent source, skeptical and rights review.
 
+## Engagement decisions for December 2026 and early 2027
+
+1. Open a restricted case at discovery with the covered entity or business associate, affected information, discovery date, encryption evidence, recipients and mitigations. Counsel reviews any exception or four-factor finding of low probability of compromise. Record the signed rationale and separate state or contractual duties. [HHS breach decision and notification guide](https://www.hhs.gov/hipaa/for-professionals/breach-notification/index.html)
+2. Prepare individual notices without unreasonable delay and no later than 60 days after discovery. The business associate alerts the covered entity without unreasonable delay and within 60 days of discovery, subject to any shorter contract requirement. Route HHS notice for **500 or more individuals** promptly and within 60 days of discovery. Separately test media notice for **more than 500 residents of one state or jurisdiction**. This distinction changes the result at exactly 500. [HHS notification routes](https://www.hhs.gov/hipaa/for-professionals/breach-notification/index.html)
+3. For fewer than 500 individuals, reconcile the calendar-year discovery log to Secretary submissions within 60 days after year end. Keep delivery failures, approved substitute notice, receipts and contact updates tied to the affected cohort. [OCR submission and timing](https://www.hhs.gov/hipaa/for-professionals/breach-notification/breach-reporting/index.html)
+
 ## Source and applicability
 
 Use [HHS OCR breach resources](https://www.hhs.gov/hipaa/for-professionals/breach-notification/index.html) and current 45 CFR 164.400–414 with qualified counsel. The HHS overview read 2026-09-04 has a 2013 review date; full current regulation, amendments, applicable state law, contracts and encryption/destruction guidance remain unverified.
@@ -36,9 +42,11 @@ Use the [agent runbook](../agent-runbook.md). Record event/exercise identity, en
 
 ## Evidence and test plan
 
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
 ### Regulated-data, entity and associate boundary package
 
-Restore PR340's package with full event population reconciliation. Privacy, security and vendor owners provide role decisions, affected services, associate contacts and evidence references. Track upstream/downstream reporting responsibilities separately. A vendor's assurance that it notified someone does not establish which covered entity, individuals or authority received what.
+Reconcile the full population of in-scope events. Privacy, security and vendor owners provide role decisions, affected services, associate contacts and evidence references. Track upstream/downstream reporting responsibilities separately. A vendor's assurance that it notified someone does not establish which covered entity, individuals or authority received what.
 
 ### Risk and notification-decision package
 
@@ -49,6 +57,26 @@ Legal, privacy and incident owners provide fact versions, authorized analysis, r
 Vendor, communications and governance owners supply contacts, contracts, authorized drills, delivery-failure procedures, action owners and retests. Cover the full associate and communication-channel population in scope. Record missing contact information and substitute-route decisions explicitly. A tabletop demonstrates decision discussion; it does not prove delivery capacity or live provider response.
 
 Each case records criterion/source, population, approved expected outcome, evidence date, actual outcome, limitation and owner. Keep PHI, individual contact details and restricted legal advice outside this public repository. Do not trim, sample or cap evidence used to establish affected-person counts or notification coverage.
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### Regulated-data, entity, and associate event boundary
+
+- **Request and owner:** Request the approved data/service inventory, covered-entity and business-associate relationship references, incident intake taxonomy, affected-system/service boundary, and named privacy, security, legal, and business-associate owners. For an event, record the established reporting period and approved facts without placing PHI in the repository.
+- **Validate and limit:** Trace a selected incident record to its affected service/data classification inputs, accountable entities, vendor/associate notification path, preservation decision, and fact-collection owner. Inspect references rather than sensitive records. This can support an accountable event boundary; it cannot determine whether data were compromised, whether an entity is regulated, or whether a notice duty exists.
+
+### Risk-analysis and notification-decision trail
+
+- **Request and owner:** Request the counsel-approved decision record, fact timeline, risk-analysis inputs, review/approval metadata, notification drafting/approval references, recipient/category calculation support, and documented rationale from privacy, legal, incident response, and communications owners. Use the particular event or rehearsal population.
+- **Validate and limit:** Reperform the chronology for a selected event or tabletop from intake through fact freeze, authorized decision makers, approved notice path, and retained rationale; check that decision dates and source records are attributable. This can support traceability of the decision process; it cannot decide breach status, prove statutory timing, validate every affected individual count, or approve a notification.
+
+### Associate readiness, exercise, and corrective-action evidence
+
+- **Request and owner:** Request business-associate contact/escalation records, contract/assurance references, incident reporting exercise artifacts, communications runbook approvals, corrective-action register, retest evidence, and governance review minutes from vendor-management, privacy, security, and legal owners.
+- **Validate and limit:** Trace a selected associate or drill scenario to current contact ownership, reporting path, decision handoff, corrective action, retest/rehearsal outcome, and management review. This can support preparedness and follow-up evidence; it cannot prove third-party performance, legal adequacy, readiness in an actual event, or notification compliance.
+
+</details>
 
 ## Failure branches and decisions
 

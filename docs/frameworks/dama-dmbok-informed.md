@@ -22,6 +22,8 @@ Follow the [agent runbook](../agent-runbook.md). Identify business data owners, 
 
 ## Ordered workflow
 
+**Data governance capability review.** Select a data domain and authoritative business definition. Trace a quality rule through lineage, stewardship assignment, correction and observed improvement in the consuming report.
+
 | Step | Action and accountable owner | Output and exit condition |
 | --- | --- | --- |
 | 1. Define business outcomes | Data owners identify decisions, processes and affected consumers. | Approved problem statement, scope and success measures; no tool-first catalog project without a use case. |
@@ -43,6 +45,8 @@ Follow the [agent runbook](../agent-runbook.md). Identify business data owners, 
 - **Retention and business-use requirements conflict:** preserve the decision and request privacy/legal/records review; AI cannot authorize indefinite storage or deletion.
 
 ## Evidence and test plan
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 **Source and rights snapshot.** Consult DAMA's [DMBOK revision information](https://www.damadmbok.org/dmbok2-revisions) and use any DMBOK material only through authorized access; prior snapshot 2026-07-31; revalidate edition and rights. This is original, DMBOK-informed operational guidance and does not reproduce protected framework text, taxonomy, or certification criteria. A named data-governance owner confirms source rights and engagement scope.
 

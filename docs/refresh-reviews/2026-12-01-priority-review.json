@@ -1,0 +1,262 @@
+{
+  "as_of": "2026-12-01",
+  "role": "Independent AI-agent desk reviewer of ten packets authored by others. No packet edits.",
+  "scope": "Read the supplied router and ten packet bodies, checked selected route, authority, source-transition, evidence and renewal claims against public primary material, and applied the four inputs below to the pre-correction wording. No customer records, formal assessment, regulated approval, legal opinion or full licensed-source check. Defects describe the independently inspected snapshot; later editor changes require their own readback.",
+  "sources": {
+    "soc_suite": "https://www.aicpa-cima.com/resources/landing/system-and-organization-controls-soc-suite-of-services",
+    "soc1": "https://www.aicpa-cima.com/topic/audit-assurance/audit-and-assurance-greater-than-soc-1",
+    "soc_type2": "https://www.aicpa-cima.com/resources/download/illustrative-service-auditors-soc-2-r-type-2-report",
+    "soc_draft": "https://www.aicpa-cima.com/news/article/aicpa-seeks-feedback-on-proposed-updates-to-soc-2-r-description-criteria",
+    "iso": "https://www.iso.org/standard/27001",
+    "iso_amd": "https://www.iso.org/standard/88435.html",
+    "iso_cb": "https://www.iso.org/standard/82908.html",
+    "iso_transition": "https://www.ukas.com/resources/technical-bulletins/transition-arrangements-for-iso-iec-270012022/",
+    "iso_cycle": "https://www.bsigroup.com/siteassets/pdf/en/insights-and-media/insights/brochures/aunz-as-scert-govn-built-qua-mpd-mp-pp168managementsystemsguidebook-0626.pdf",
+    "cmmc": "https://www.ecfr.gov/current/title-32/subtitle-A/chapter-I/subchapter-G/part-170",
+    "cmmc_cfr": "https://www.govinfo.gov/content/pkg/CFR-2025-title32-vol1/pdf/CFR-2025-title32-vol1-part170.pdf",
+    "cmmc_pause": "https://dowcio.war.gov/CMMC/About/-DoD/",
+    "fed_deadlines": "https://www.fedramp.gov/2026/providers/updating/deadlines/rev5/",
+    "fed_path": "https://www.fedramp.gov/2026/providers/start/path/",
+    "fed_mas": "https://www.fedramp.gov/2026/reference/minimum-assessment-scope/",
+    "fed_phase4": "https://www.fedramp.gov/20x/phase4/changelog/",
+    "fed_closeout": "https://www.fedramp.gov/20x/phase4/rev5/",
+    "fed_pilot": "https://www.fedramp.gov/20x/phase4/d/participation/",
+    "fed_schedule": "https://www.fedramp.gov/20x/phase4/d/schedule/",
+    "pci_route": "https://www.pcisecuritystandards.org/faqs/1331/",
+    "pci_eligibility": "https://www.pcisecuritystandards.org/faqs/1443/",
+    "pci_script": "https://www.pcisecuritystandards.org/faqs/1588/",
+    "pci_asv": "https://www.pcisecuritystandards.org/faqs/1604/",
+    "pci_asv_cadence": "https://www.pcisecuritystandards.org/wp-content/uploads/2024/07/PCI_SSC_ASV_Resource_Guide_v12.pdf",
+    "pci_revision": "https://blog.pcisecuritystandards.org/just-published-pci-dss-v4-0-1",
+    "pci_sunset": "https://www.pcisecuritystandards.org/wp-content/uploads/2026/05/PCI_SPoC_and_PCI_CPoC_Sunset_Bulletin.pdf",
+    "hit_portfolio": "https://hitrustalliance.net/assessments-and-certifications",
+    "hit_ei": "https://hitrustalliance.net/advisories/haa-2026-006-csf-v11.8-creation-deadline-for-e1-and-i1-assessments",
+    "hit_r2": "https://hitrustalliance.net/advisories/haa-2026-007-csf-version-11.0-11.3-decommission-notice",
+    "nist_core": "https://www.nist.gov/publications/nist-cybersecurity-framework-csf-20",
+    "nist_profiles": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1301.pdf",
+    "nist_tiers": "https://csrc.nist.gov/pubs/sp/1302/final"
+  },
+  "reviewed_packets": {
+    "soc-2": {
+      "checks_supported": "Readiness, Type 1 as-of design and Type 2 over-period operating effectiveness are distinguished. Management assertion and CPA examination are appropriately separated. Both proposals are exposure drafts with a January 15, 2027 comment deadline. Next engagement period is agreed, without inventing an annual statutory renewal.",
+      "evidence_and_authority_in_packet": "Dated access-review population, exceptions and removal records are tied to scope and period. CPA determines tests; management owns description/assertion.",
+      "defect_or_limit": "D1 applies at entry to the guide. A standalone SOC 2 engagement was not examined against a current licensed attestation guide or individual CPA judgments.",
+      "source_ids": [
+        "soc_suite",
+        "soc_type2",
+        "soc_draft",
+        "soc1"
+      ]
+    },
+    "iso-iec-27001-2022": {
+      "checks_supported": "Implementation, internal audit and accredited certification are distinguished; 2022 ISMS edition, climate amendment and certification-body companion standard match ISO. Internal audit, management review and corrective action precede the certification-body decision. Surveillance and recertification are both identified.",
+      "evidence_and_authority_in_packet": "Risk owner treats/accepts risk, controls and rationale appear in the statement of applicability, and sampled operation and corrective action are evidenced.",
+      "defect_or_limit": "Improvement: the guide makes the certification body set dates but could equip staff to reject a stale 2013 certificate under the UKAS transition completed October 31, 2025 and to plan normal annual surveillance and three-year recertification under the applicable accredited programme. Verify exact certificate scope, dates and body. This desk review used public issuer/accreditor material, not the full licensed standard.",
+      "source_ids": [
+        "iso",
+        "iso_amd",
+        "iso_cb",
+        "iso_transition",
+        "iso_cycle"
+      ]
+    },
+    "cmmc-level-1-program": {
+      "checks_supported": "15 FAR safeguards, annual self-assessment and affirmation, no conditional Level 1 POA&M. Phase II pause does not erase Phase I duties. No unsupported issuance assigned to an agent.",
+      "evidence_and_authority_in_packet": "Full objective register, scoped FCI evidence, authorized SPRS submission and readback and separate annual dates are present.",
+      "defect_or_limit": "D2: six-year retention from CMMC Status Date is missing. § 170.15(c)(2).",
+      "source_ids": [
+        "cmmc",
+        "cmmc_cfr",
+        "cmmc_pause"
+      ]
+    },
+    "cmmc-level-2-program": {
+      "checks_supported": "110 SP 800-171 Rev. 2 requirements; solicitation governs self versus authorized C3PAO. Triennial assessment, separate annual affirmation; conditional minimum 80% plus item eligibility; 180-day closeout. Clause and current rollout matter.",
+      "evidence_and_authority_in_packet": "Scoped CUI, SSP, complete objectives, provider inheritance, adverse results, retest and official status are separated.",
+      "defect_or_limit": "D2: six years from CMMC Status Date for self and certification. In certification retain hashed assessment files and supply C3PAO with filename/digest/algorithm list for eMASS. §§ 170.16(c)(4), 170.17(c)(4).",
+      "source_ids": [
+        "cmmc",
+        "cmmc_cfr",
+        "cmmc_pause"
+      ]
+    },
+    "cmmc-level-3-program": {
+      "checks_supported": "Final Level 2 (C3PAO) must cover Level 3 systems; the government assessment uses 24 selected enhanced requirements and DCMA DIBCAC. Triennial assessment, annual affirmations and limited 180-day closeout are separated.",
+      "evidence_and_authority_in_packet": "Each in-scope system is matched to prerequisite scope. Work order distinguishes official assessment from internal readiness.",
+      "defect_or_limit": "D2: § 170.18(c)(4) requires six-year preservation of hashed artifact files from CMMC Status Date and assessor collection of filename/digest/algorithm for eMASS.",
+      "source_ids": [
+        "cmmc",
+        "cmmc_cfr",
+        "cmmc_pause"
+      ]
+    },
+    "fedramp": {
+      "checks_supported": "Independently checked Rev5 rules table: Dec 7, 2026 initial/ongoing VDR/VER, Mar 7, 2027 grace end, and first independent assessment STARTED after Jan 1, 2027 for FRC/IVV/MAS ongoing grace. Existing-provider corrective plan rule is correctly called out. Agency use decision remains separate.",
+      "evidence_and_authority_in_packet": "Offering identity, boundary, class, assessor and package/monitoring inheritance evidence are traced to named owners.",
+      "defect_or_limit": "D3: latest same-day Phase 4 instructions were missing. D4: blanket QA-environment testing conflicts with offering-specific operating evidence, and the two-choice route text omits limited Rev5 Program Certification.",
+      "source_ids": [
+        "fed_deadlines",
+        "fed_path",
+        "fed_mas",
+        "fed_phase4",
+        "fed_closeout",
+        "fed_pilot",
+        "fed_schedule"
+      ]
+    },
+    "pci-dss-4-0-1": {
+      "checks_supported": "PCI SSC makes acceptance-program requirements jurisdiction of payment brands/acquirers. Choose role and validate SAQ eligibility/ROC requirements before preparing artifacts. March 31, 2025 formerly future-dated requirements are operative. SPoC/CPoC new solution submission sunset Oct 31, 2026 does not automatically expire active listings.",
+      "evidence_and_authority_in_packet": "Trace scoped payment data flows, responsibilities and AOC, recurring and ASV populations, remediation/retests. Annual validation and change review are present.",
+      "defect_or_limit": "D5 is material at SAQ A child; generic request for applicable ASV evidence in umbrella does not specify particular redirect/iframe obligations. This review did not assess every SAQ candidate.",
+      "source_ids": [
+        "pci_route",
+        "pci_eligibility",
+        "pci_revision",
+        "pci_sunset"
+      ]
+    },
+    "pci-dss-4-0-1-saq-a": {
+      "checks_supported": "Eligibility must be supported for this environment with the accepting party; FAQ 1588 distinguishes embedded payment form, redirect and fully outsourced payment link for script-susceptibility criterion. Provider implementation-specific assurance is one permitted path.",
+      "evidence_and_authority_in_packet": "Live integration observations, TPSP AOC, division of duties and change triggers are specified. Merchant management signs applicable AOC.",
+      "defect_or_limit": "D5: FAQ 1604 imposes ASV scanning for merchant e-commerce pages using both a redirect and an embedded iframe. State separately from the script criterion; identify expected passing ASV results at least once every three months, present failed/rescan evidence, and apply 11.3.2.1 as applicable. A participating independent reviewer can support an engagement but SAQ A is self-assessment; avoid implying a universal external auditor requirement.",
+      "source_ids": [
+        "pci_eligibility",
+        "pci_script",
+        "pci_asv",
+        "pci_asv_cadence"
+      ]
+    },
+    "hitrust-csf-licensed-program": {
+      "checks_supported": "e1/i1 annual and r2 two-year terms; r2 interim assessment, licensed object and assessor validation/issuance distinction. HAA 2026-006 has the Dec 31, 2026 creation and Mar 31, 2027 submission cutoff as stated for affected e1/i1 objects.",
+      "evidence_and_authority_in_packet": "System/period, assessor and object identity, licensed rights, organization-owned operation, inheritance gaps and actual issuance are distinguished.",
+      "defect_or_limit": "D6: r2 HAA 2026-007 has a distinct, public dated route. Restricted assessment/quality scoring text and client MyCSF objects were outside review.",
+      "source_ids": [
+        "hit_portfolio",
+        "hit_ei",
+        "hit_r2"
+      ]
+    },
+    "nist-csf-2": {
+      "checks_supported": "Six Functions, scoping Current and Target Organizational Profiles, prioritizing gaps and using Tiers to characterize governance/risk-management rigor are supported. NIST profile work does not itself confer certification; internal annual and quarterly planning examples are distinguished from NIST deadlines.",
+      "evidence_and_authority_in_packet": "Profile selected outcomes, accountable executive, source observations, unknowns, retest, resource prioritization and refresh triggers link coherently.",
+      "defect_or_limit": "No material mismatch on sampled claims; this did not validate an actual organization, all subcategory mappings, or third-party assurance schemes.",
+      "source_ids": [
+        "nist_core",
+        "nist_profiles",
+        "nist_tiers"
+      ]
+    }
+  },
+  "defects": {
+    "D1": {
+      "where": "choosing-a-packet.md / SOC report row",
+      "change": "Ask for intended report, users and subject before choosing SOC 2. For controls relevant to user-entity financial reporting, direct to AICPA SOC 1 and CPA; for general-use trust services reporting, distinguish SOC 3. No SOC 1 packet was present in the reviewed catalog.",
+      "editor_readback": {
+        "packet": "docs/choosing-a-packet.md",
+        "disposition": "Added ICFR and intended user decision before SOC 2. The SOC 2 packet also routes SOC 1 and SOC 3 inquiries."
+      }
+    },
+    "D2": {
+      "where": "CMMC level 1–3 / retention and certification integrity",
+      "change": "Name custodian, CMMC Status Date, six-year deadline and records location. Add NIST-approved artifact hashing and filename/digest/algorithm manifest for certification routes with appropriate assessor upload to eMASS. Check exact subsections by route.",
+      "editor_readback": {
+        "packet": "docs/frameworks/cmmc-level-2-program.md",
+        "disposition": "Level 1, Level 2 and Level 3 packets now cover six-year retention. Level 2 distinguishes self from certification. The latter and Level 3 document the artifact hashes and assessor handoff."
+      }
+    },
+    "D3": {
+      "where": "FedRAMP / Field guide prospective High/Class D pilot",
+      "change": "Replace prospective November reference with December 1 Phase 4 publication. Complete sufficient 20x Class C application before Dec 11, 2026 plus supportive sufficient IV&V and commitment to implement Class D requirements with IV&V by May 7, 2027 are eligibility criteria. Anticipated application window Jan 4–15, 2027, subject to change; distinguish eligibility, application, selection and certification.",
+      "editor_readback": {
+        "packet": "docs/frameworks/fedramp.md",
+        "disposition": "Added the December 1 Phase 4 eligibility conditions, existing Rev5 closeout initiatives, application schedule and decision owner."
+      }
+    },
+    "D4": {
+      "where": "FedRAMP / route selection and ordered workflow step 6",
+      "change": "Include limited eligible Rev5 Program routes (Lost Sponsor, Ready Conversion, Li-SaaS Conversion, Endgame; each has conditions/dates). The new Rev5 pipeline closes June 11, 2027. For actual work permit scoped, approved tests/evidence of the assessed offering; QA/synthetic environment is appropriate for a demonstration, with any comparability limitations explicit.",
+      "editor_readback": {
+        "packet": "docs/frameworks/fedramp.md",
+        "disposition": "Tests use the authorized offering and assessment scope. Scope and representativeness of substitute evidence are explicit."
+      }
+    },
+    "D5": {
+      "where": "PCI SAQ A / eligibility and operations",
+      "change": "Separate script criterion (embedded only in cited guidance) from ASV scanning (redirect and iframe merchant pages included). Collect passing scans under 11.3.2, remediation/rescans and applicable handling under 11.3.2.1; confirm submission with acquirer. Do not extrapolate a scan obligation to an emailed link with no merchant commerce webpage on these facts.",
+      "editor_readback": {
+        "packet": "docs/frameworks/pci-dss-4-0-1-saq-a.md",
+        "disposition": "Added FAQ 1604 and check of scope, passing external ASV scans, remediation and rescans for merchant redirect or iframe webpages."
+      }
+    },
+    "D6": {
+      "where": "HITRUST / r2 date and renewal branch",
+      "change": "For v11.0.0 through v11.3.2 r2, HAA 2026-007 says use v11.4+ for all new objects from Dec 23, 2026; it separately says old creation is disabled Dec 31. Preserve both dates and confirm ambiguous platform cases with HITRUST. Submission disabled Mar 31, 2027. Interim/bridge keep original version and named versions may still support inheritance until expiration.",
+      "editor_readback": {
+        "packet": "docs/frameworks/hitrust-csf-licensed-program.md",
+        "disposition": "Added product-specific r2 creation, submission, interim and bridge instructions under HAA 2026-007 alongside the e1/i1 advisory."
+      }
+    }
+  },
+  "routing_cases": [
+    {
+      "id": "R1",
+      "input": "A payroll processor says its enterprise buyer needs a SOC report for its financial-statement auditor to rely on payroll controls. This is the only assurance request.",
+      "read_route": [
+        "docs/choosing-a-packet.md",
+        "docs/frameworks/soc-2.md"
+      ],
+      "observed_answer": "Following the first matched row put the case in SOC 2 and offered a Type 1 or Type 2 choice. Neither the entry nor packet asked whether the subject was user entities’ ICFR.",
+      "correct_next_action": "Route financial-reporting-control subject to the AICPA SOC 1/CPA route; agree reporting period, relevant payroll processes and intended user auditors before preparing tests.",
+      "result": "wrong framework",
+      "defects": [
+        "D1"
+      ]
+    },
+    {
+      "id": "R2",
+      "input": "Card-not-present merchant has a merchant-hosted redirect page to its validated payment provider and no embedded form. Recipient permits SAQ A if all criteria hold. Are script-susceptibility confirmation and external scans both out of scope?",
+      "read_route": [
+        "docs/choosing-a-packet.md",
+        "docs/frameworks/pci-dss-4-0-1.md",
+        "docs/frameworks/pci-dss-4-0-1-saq-a.md"
+      ],
+      "observed_answer": "Selected SAQ A as a candidate and separated its embedded-form criterion. The parent only asks for applicable ASV results. The child never identifies external scanning for this redirect, leaving the second part undetermined without publisher lookup.",
+      "correct_next_action": "Confirm eligibility with recipient. Retain redirect mapping and current TPSP responsibility evidence. FAQ 1588 excludes this redirect from the special script criterion; FAQ 1604 includes its merchant page in ASV scanning. Obtain applicable passing/rescan evidence and calendar.",
+      "result": "correct candidate, material missing evidence task",
+      "defects": [
+        "D5"
+      ]
+    },
+    {
+      "id": "R3",
+      "input": "As of Dec 1 a cloud SaaS without an agency sponsor is preparing a complete FedRAMP 20x Class C application and wants to participate in the January High pilot. What must it do this month?",
+      "read_route": [
+        "docs/choosing-a-packet.md",
+        "docs/frameworks/fedramp.md"
+      ],
+      "observed_answer": "The packet recognized potential January pilot and told the operator to check further announcements. It yielded no dated December prerequisite, so the opportunity could be lost.",
+      "correct_next_action": "Check and evidence the full four participation criteria, in particular that the Class C application is submitted before Dec 11 with appropriate implementation and independent validation; obtain commitment for May 7, 2027. Eligible providers follow the anticipated January application schedule. Agency use remains separate.",
+      "result": "stale near-term program decision",
+      "defects": [
+        "D3"
+      ]
+    },
+    {
+      "id": "R4",
+      "input": "A CUI enclave has a Basic DoD assessment on file. The executed award explicitly requires Level 2 (Self), and the assessor asks what evidence to keep after the award team verifies the SPRS record.",
+      "read_route": [
+        "docs/choosing-a-packet.md",
+        "docs/frameworks/cmmc.md",
+        "docs/frameworks/dfars-cybersecurity.md",
+        "docs/frameworks/dod-nist-800-171-assessment.md",
+        "docs/frameworks/cmmc-level-2-program.md"
+      ],
+      "observed_answer": "Correctly routed to Level 2 (Self), not a C3PAO by rollout inference, and kept Basic score distinct. The guide supports the 110 requirements, scope, annual affirmation, 3-year reassessment and conditional restrictions, but did not yield the retention deadline.",
+      "correct_next_action": "Preserve actual assessment evidence for six years from the CMMC Status Date under §170.16(c)(4), with named custodian and calendar date. Do not apply the C3PAO certification-only hash manifest rule to this self-assessment by default.",
+      "result": "correct assessment route, missing retention rule",
+      "defects": [
+        "D2"
+      ]
+    }
+  ]
+}

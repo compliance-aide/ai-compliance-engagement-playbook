@@ -2,6 +2,12 @@
 
 > Original operational guidance, not an identity-assurance or trust-status claim. Confirm role-specific requirements under the [European Digital Identity Framework](https://eur-lex.europa.eu/legal-content/en/LSU/?uri=CELEX%3A32024R1183).
 
+## Engagement decisions for December 2026 and early 2027
+
+1. Record whether the organization is a Member State wallet provider, issuer of attributes, relying party, or trust service provider. The Commission sets end-2026 wallet availability as the Member State rollout horizon. Acceptance duties for private relying parties have their own triggers, exclusions and clock under Art. 5f. Use the cited implementing-act dates and role for the calendar. [EU wallet rollout](https://digital-strategy.ec.europa.eu/en/news/commission-adopts-technical-standards-cross-border-european-digital-identity-wallets) · [Amended eIDAS, Arts. 5a and 5f](https://eur-lex.europa.eu/eli/reg/2024/1183/oj/eng)
+2. For a relying party, compare registered purpose and requested attributes with the identity data actually delivered and retained. Test user choice, selective disclosure, declined requests, revoked credentials and alternatives for people using another permitted route. For a provider, inspect certification scope, wallet version, incident handling and lifecycle changes.
+3. Link findings to the registration record, current interoperability profile, release ticket and observed retest. Keep wallet acceptance, wallet certification and qualified status of any trust service as different decisions with different evidence.
+
 ## Engagement focus
 
 Determine declared organizational role, identity and data flows, accountable owners, onboarding, authentication, consent, interoperability, incident, and service-change evidence.
@@ -35,6 +41,8 @@ Follow the [agent runbook](../agent-runbook.md). Obtain the actor inventory, app
 | 8. Maintain and hand off | Service owners track incidents, dependencies and source changes. | Exact next checks, status evidence and remediation owners. |
 
 ## Evidence and test plan
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 ### Role, trust and configuration
 

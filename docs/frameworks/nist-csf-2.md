@@ -3,6 +3,12 @@
 > Original operational guidance for cybersecurity risk management. This guide
 > does not provide a certification or establish conformance.
 
+## Engagement work order
+
+1. Commission an Organizational Profile for a defined mission, service or supplier relationship. Agree on business objectives, risk appetite, stakeholders and scope. Select relevant outcomes across Govern, Identify, Protect, Detect, Respond and Recover and retain the reason for each selection.
+2. Build a Current Profile claim by claim from scoped evidence. Trace a backup-recovery claim to a restore result with representative data, dependencies, measured time and owner acceptance. If only a policy exists, record the design evidence and request the operating result.
+3. Define a Target Profile with management, compare the two, assign actions and success measures, draft missing policies, and retest. Use Tiers to describe the rigor of governance/risk practices when useful. The owner approves the profile and investment priorities. [NIST profile guidance](https://www.nist.gov/cyberframework/profiles) and [SP 1302 on Tiers](https://csrc.nist.gov/pubs/sp/1302/final).
+
 ## Source and applicability
 
 Use [NIST's CSF resource center](https://www.nist.gov/cyberframework) and
@@ -60,12 +66,34 @@ NIST audit sequence.
 
 ## Evidence and test plan
 
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
 | Request and custodian | Check | Expected observation | Failure or limit |
 | --- | --- | --- | --- |
 | Service/dependency inventory from service owners | Trace each scoped service to an owner and linked profile rows; reconcile omitted services. | No unexplained scope omission or owner gap. | A missing inventory leaves completeness inconclusive. |
 | Current Profile and operational records from control owners | For reviewer-selected assertions, compare the asserted practice with dated configuration, event, access or exercise evidence. | Evidence addresses the same service, assertion and period. | A stale screenshot or future procedure cannot support current operation. |
 | Target Profile and risk decisions from the risk owner | Trace each prioritized gap to a business objective and approved decision. | Priorities and dependencies have an accountable rationale. | AI-generated rankings remain recommendations. |
 | Remediation/measurement records from the program owner | Reperform the approved measure and follow a corrected gap through retest. | Calculations reconcile and closure has observed evidence. | Metrics do not prove all outcomes or continuous effectiveness. |
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### Organizational profile and risk-decision record
+
+- **Request and owner:** Approved current and target profiles, business objectives, material services, risk appetite, dependencies, and open risk decisions from the enterprise-risk and security owners.
+- **Validate and limit:** Trace selected profile assertions to an approved business objective, risk record, accountable owner, and dated decision. This can support that cybersecurity work is connected to business risk; it cannot prove every CSF outcome is achieved or that risk is acceptable.
+
+### Service and operational-practice evidence index
+
+- **Request and owner:** An authorized index of material services/assets, operating procedures, configuration or monitoring outputs, access/change records, incident/recovery exercises, and supplier responsibilities, from service and security owners.
+- **Validate and limit:** Independently trace a human-approved service selection from the profile to its owners and time-bounded evidence; note population coverage, access limits, and contradictory records. This can support a reasoned current-state narrative, not continuous operating effectiveness or a technical certification.
+
+### Measurement, remediation, and challenge workpaper
+
+- **Request and owner:** Approved measures, test methods, results and limitations, corrective-action register, due dates, and management-review records from the program owner and independent reviewer.
+- **Validate and limit:** Reperform the approved calculation or trace a selected metric to its source records, then test that an exception has a human decision and retest criterion. This can support transparent improvement tracking; it cannot establish conformance or replace independent assessment.
+
+</details>
 
 ## Failure branches and decisions
 

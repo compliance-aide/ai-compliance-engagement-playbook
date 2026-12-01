@@ -22,6 +22,8 @@ Follow the [agent runbook](../agent-runbook.md). Create bounded work items with 
 
 ## Ordered workflow
 
+**Cloud risk-management decision.** Model the cloud service, protected information and deployment responsibilities. Trace a proposed authorization condition to tenant configuration evidence and the ongoing-monitoring owner.
+
 | Step | Action and owner | Output and exit check |
 | --- | --- | --- |
 | 1. Fix the boundary | Service owner and architect reconcile the actual offering, tenant, region, data paths, interfaces and underlying provider services with the intended assessment. | Approved boundary and discrepancy list; preview or newly added services are explicitly identified. |
@@ -35,6 +37,8 @@ Follow the [agent runbook](../agent-runbook.md). Create bounded work items with 
 
 ## Evidence and test plan
 
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
 The complete approved assessment plan governs coverage. These original examples do not replace its procedures. Preserve the full evidence corpus; do not trim evidence supplied to a scorer.
 
 | Package and owner | Verification | Limitation |
@@ -46,6 +50,26 @@ The complete approved assessment plan governs coverage. These original examples 
 | Conditions/monitoring — service owner | Follow a changed condition from detection through impact assessment, escalation and recorded decision. | Acknowledgment or administrative closure does not extend authorization. |
 
 Record objective, source, collector, date, covered period, environment, evidence pointer, expected and observed result, limitation, reviewer and next action. State test populations and untested coverage. Technical exercises require an approved safe plan; use authorized QA or retained records and do not test provider infrastructure without permission.
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### Cloud service, data, and responsibility-boundary package
+
+- **Request and owner:** Service, system, cloud architecture, privacy, and procurement owners provide the approved cloud-service description, data/service boundary, deployment/tenant and interface inventory, shared-responsibility assignment, provider/subprocessor register, and material-change history.
+- **Validate and limit:** Trace one data path, interface, or shared service to its boundary record, accountable provider/customer owner, operating assumption, and evidence location. This validates a documented trail; it cannot determine data suitability, service applicability, or the correct authorization scope.
+
+### Assessment-evidence and operating-condition package
+
+- **Request and owner:** Cloud providers, customer operators, and assessment owners provide authorized provider artifacts or evidence references, customer implementation/process records, assessment plans/results, evidence coverage dates, limitations, conditions, and remediation/retest records.
+- **Validate and limit:** Sample one assessment area or operating condition to its provider/customer evidence reference, period covered, limitation, accountable owner, remediation action, and retest/open status. This does not validate provider attestations, establish complete assessment coverage, or prove operating effectiveness.
+
+### Authorization-input, change, and monitoring package
+
+- **Request and owner:** Designated decision authorities and service owners provide authorization-input records, human approvals, risk/exception decisions, monitoring outputs, incident/change assessments, deployment decisions, reassessment dates, and source-change log.
+- **Validate and limit:** Trace one material change, incident, or open condition from detection through impact review, accountable human decision, required follow-up, and next monitoring/reassessment date. This supports an auditable decision input; it cannot authorize cloud use, accept risk, or declare authorization current.
+
+</details>
 
 ## Failure branches and decisions
 

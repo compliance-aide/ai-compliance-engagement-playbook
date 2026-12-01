@@ -12,6 +12,8 @@ Operators maintain evidence; independent reviewers test claimed operation. AI fl
 
 ## Source and applicability
 
+Publisher’s program description checked. Confirm participant-specific requirements for the chosen entity type. [US Customs and Border Protection CTPAT FAQ](https://cbpcomplaints.cbp.gov/s/article/Article-1869?language=en_US)
+
 Start with the [CBP CTPAT program](https://www.cbp.gov/border-security/ports-entry/cargo-security/CTPAT), current Minimum Security Criteria for the entity category and authorized member guidance. CBP describes eligibility review, application and a security profile explaining actual implementation; risk assessment precedes that profile. Certification and subsequent CBP validation are different milestones. Do not interpret a completed internal review or portal receipt as either milestone.
 
 Record entity category, legal entity, facilities, international supply-chain roles and participation status. Retrieve the complete applicable criteria and current portal instructions before defining obligations or deadlines. Do not apply importer criteria indiscriminately to a carrier, broker or other participant category. Keep CTPAT security-program work distinct from separate trade-compliance commitments.
@@ -21,6 +23,8 @@ Record entity category, legal entity, facilities, international supply-chain rol
 Follow the [agent runbook](../agent-runbook.md). Assign trade compliance, logistics, facility security, procurement, IT security and management owners. Use authorized business records and safe walkthroughs; do not expose routes, access arrangements or security weaknesses in public artifacts. Create work items per applicable criterion, facility/route and accountable party. AI prepares factual records and questions; authorized humans approve profile answers, program representations and government submissions.
 
 ## Ordered workflow
+
+**Trade partnership and supply-chain validation.** Document entity type and applicable criteria, map the shipping chain and trace one shipment handoff to partner vetting, exception handling and retained evidence.
 
 | Step | Action and accountable owner | Output and exit condition |
 | --- | --- | --- |
@@ -43,6 +47,8 @@ Follow the [agent runbook](../agent-runbook.md). Assign trade compliance, logist
 - **Unexpected security incident during review:** follow the site's response authority and preserve evidence; do not continue a walkthrough that interferes with operations or investigation.
 
 ## Evidence and test plan
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 **Source and rights snapshot.** Use the official [CBP CTPAT program page](https://www.cbp.gov/border-security/ports-entry/cargo-security/CTPAT) and the organization’s authorized program materials; prior snapshot 2026-07-31; verify current category-specific criteria. Program criteria and validation materials may have use conditions. This is original evidence-planning guidance, not reproduced CBP criteria, a validation, a program application, or a participation claim. Accountable human leaders determine entity category, scope, and any communication with CBP.
 

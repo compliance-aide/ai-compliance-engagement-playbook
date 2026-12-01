@@ -2,6 +2,12 @@
 
 > Original operational guidance, not CISA program material, a dashboard conclusion, a risk score, an authorization decision, or a compliance claim. Confirm current material through the [CISA Continuous Diagnostics and Mitigation program overview](https://www.cisa.gov/sites/default/files/publications/cdm-program-overview-fact-sheet-012022-508.pdf) and applicable participation, agency, component, and authority direction.
 
+## Engagement work order
+
+**Coverage and data-quality reconciliation.** Reconcile agency assets, identity records and sensor feeds to the reporting dashboard. For a zero count, verify source freshness and the population that actually reported.
+
+Use the [Publisher reference](https://www.cisa.gov/sites/default/files/publications/cdm-program-overview-fact-sheet-012022-508.pdf) and confirm the instrument adopted by the customer.
+
 ## Engagement focus
 
 For participating or aligned government environments, operate continuous diagnostics and mitigation as an evidence-driven capability that connects asset, identity, network, and data-protection visibility to accountable risk treatment. Maintain records for data sources, quality controls, dashboard assumptions, prioritization, remediation handoffs, exceptions, and improvements. Treat a sensor, dashboard, or score as decision support—not as proof of complete coverage, a vulnerability finding, or an authorization to change a system.
@@ -34,6 +40,8 @@ Use the [agent runbook](../agent-runbook.md). Obtain capability scope, authorita
 | 8. Handoff and sustain | Program/reporting owners reconcile the full register and required delivery receipts. | Open gaps, owners, review schedule and evidence-backed metrics; no unsupported coverage claim. |
 
 ## Evidence and test plan
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 **Source and rights snapshot.** Use the official [CISA CDM program overview](https://www.cisa.gov/sites/default/files/publications/cdm-program-overview-fact-sheet-012022-508.pdf), current participation direction, and component policy at engagement start; prior locator snapshot 2026-07-31; current implementation review pending. This plan is original guidance and does not reproduce program materials, define a government score, or certify coverage.
 

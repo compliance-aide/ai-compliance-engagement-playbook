@@ -2,6 +2,14 @@
 
 > Original operational guidance, not CMMC assessment content, a DoD determination, or a certification claim. Confirm contract applicability and current program rules through the [DoD CMMC program page](https://dodcio.defense.gov/CMMC/).
 
+## Engagement work order
+
+1. Confirm the award covers FCI and identify systems, personnel and subcontractors handling it. Reconcile the FCI flow to the asset inventory, including ordinary collaboration and physical media. Escalate any CUI to the contracts and data owners for a level decision.
+2. For the Level 1 annual self-assessment, map all 15 FAR safeguarding requirements to their assessment objectives, evidence locators, observations and responsible owners. For example, compare an approved access procedure with provisioning records and a removed worker’s actual access status. Record missing or failed objectives and retest after repair.
+3. A Level 1 POA&M cannot yield a conditional status. Prepare a dated assessment and affirmation package for the affirming official and preserve the authorized SPRS receipt and next annual date.
+
+The program route below comes from [32 CFR part 170, §§ 170.14–170.24](https://www.govinfo.gov/content/pkg/CFR-2025-title32-vol1/pdf/CFR-2025-title32-vol1-part170.pdf). The Department suspended the planned November 10, 2026 Phase II rollout and subsequent implementation milestones while maintaining Phase I self-assessments. Check the solicitation, modifications, and any newer implementation notice before scheduling formal work in 2027. [the Department’s July 13, 2026 implementation notice](https://business.defense.gov/Engage/News/Article/4542563/forging-the-arsenal-of-freedom-department-of-war-suspends-cmmc-phase-ii-require/).
+
 ## Engagement focus
 
 Maintain a contract-aware record of in-scope services, responsible personnel, operational evidence, supplier dependencies, material changes, findings, remediation, and customer or assessor communications.
@@ -53,6 +61,10 @@ The guide separately recognizes qualifying enduring exceptions and temporary def
 - **Missed renewal or material change:** notify the program owner and reassess affected status and obligations; do not backdate evidence or reuse a prior affirmation as current.
 
 ## Evidence and test plan
+
+**Retain the self-assessment evidence.** The organization must retain artifacts used as evidence for six years from the CMMC Status Date. Assign a custodian and confirm that the retained items can be retrieved against the self-assessment and affirmation record. [32 CFR § 170.15(c)(2)](https://www.govinfo.gov/content/pkg/CFR-2025-title32-vol1/pdf/CFR-2025-title32-vol1-part170.pdf)
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 **Source and rights snapshot.** Use the current official [DoD CMMC program information](https://dodcio.defense.gov/CMMC/); prior snapshot dated 2026-07-31; verify current program and contract direction before use. This original operational plan does not reproduce assessment materials, determine contract scope, make a certification claim, or make a government submission.
 

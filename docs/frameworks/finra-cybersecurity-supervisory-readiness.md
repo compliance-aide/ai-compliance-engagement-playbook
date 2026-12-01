@@ -20,6 +20,8 @@ Record legal entity, business activities, branches, systems, providers, review p
 
 ## Ordered workflow
 
+**Broker-dealer supervision.** Map the applicable rule and written supervisory procedure to a named principal and evidence of supervision. Inspect a cybersecurity exception through escalation and documented supervisory action.
+
 1. **Map obligations to actual activities.** Link each applicable requirement or approved practice to a business process, responsible supervisor and source. Output an obligation/process map; unresolved legal interpretation goes to compliance without inventing a deadline or blanket exemption.
 2. **Reconcile the operating boundary.** Compare branch, user, system, data and provider inventories with the processes in scope. Include remote and outsourced routes. Output a coverage register with omissions; head-office evidence alone cannot establish branch-wide operation.
 3. **Trace supervision into execution.** Link written procedures to assigned roles, access configurations, reviews, exception handling and retained results. Output a procedure-to-operation chain. A signed procedure or completed training record does not prove effective supervision.
@@ -30,6 +32,8 @@ Record legal entity, business activities, branches, systems, providers, review p
 8. **Prepare supervisory review.** Reconcile all in-scope checks and open actions, including untested branches and unavailable records. Link each narrative claim to its evidence and limitation. Output a draft for compliance and independent review; do not describe the packet as FINRA approval.
 
 ## Evidence and test plan
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 ### Firm scope and supervisory procedures
 
@@ -50,6 +54,26 @@ For access reviews, compare the approved population with actual accounts and pri
 Compliance and executive owners provide issue registers, remediation evidence, management reports, risk decisions and approved customer/public statements. Trace each representation to evidence for the same entity, business scope and period. An assurance statement covering headquarters must not silently expand to unreviewed branches or providers.
 
 Reconcile all open findings through disposition and retesting. Keep repeated symptoms linked to the earlier action so reviewers can distinguish a failed correction from an unrelated event. Management acknowledgement does not itself establish risk acceptance; preserve the actual decision, owner and conditions. For any regulatory communication, separate prepared text, approval, submission and receipt without inferring one from another.
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### Firm scope and supervisory-procedure package
+
+- **Request and owner:** Compliance, legal, and supervisory owners provide the approved firm/business scope, applicable-process analysis, written supervisory procedure references, role assignments, branch or affiliate boundaries, and recorded policy exceptions.
+- **Validate and limit:** Trace a selected business activity to its designated supervisor, procedure reference, implementation owner, and exception/escalation route. This supports accountability evidence; it cannot establish rule applicability, procedure adequacy, or supervisory compliance.
+
+### Cybersecurity operation and escalation package
+
+- **Request and owner:** Technology, security, and operations owners provide access/privilege review evidence, material change records, vendor-risk inputs, security-event tickets, training completion populations, and escalation/decision records for the selected period.
+- **Validate and limit:** Inspect integrity and time coverage, then trace a selected event, change, or access review to responsible owner and documented follow-up. This supports selected-record traceability; it cannot prove continuous effectiveness or decide whether an event is reportable.
+
+### Representation, issue, and annual oversight package
+
+- **Request and owner:** Compliance and executive owners provide issue logs, remediation status, risk acceptances, management reporting, public/customer representation approvals, and annual supervisory review records.
+- **Validate and limit:** Trace a selected issue or representation to source evidence, accountable authority, approval, remediation, and recheck record. This supports defensible governance; it cannot approve a representation, accept risk, or make an examination conclusion.
+
+</details>
 
 ## Failure branches and decisions
 

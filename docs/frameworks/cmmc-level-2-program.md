@@ -2,6 +2,14 @@
 
 > Original operational guidance, not CMMC certification or a government submission. Check current [DFARS CMMC rules](https://www.acq.osd.mil/dpap/dars/dfars/html/current/204_75.htm).
 
+## Engagement work order
+
+1. Contracts identifies the required Level 2 route and relevant CAGE codes, CMMC UIDs and systems. Define the CUI assessment boundary with the system owner, including security protection assets and external service providers. Match each shared responsibility to the party implementing it and to evidence available for assessment.
+2. For the program baseline, map the 110 SP 800-171 Rev. 2 requirements to their objectives and the approved SSP, procedures and observed operation. For example, trace an external administrator’s unique identity from approval through authentication, access review and revocation. Record contradictory evidence and missing objectives.
+3. Assemble the organization's self-assessment or the evidence package for an authorized C3PAO, as the award directs. Test any proposed conditional result against § 170.21, including eligible items, the 80% minimum and the 180-day closeout window. Track the three-year assessment cycle and annual affirmation separately. The affirming official owns the statement.
+
+The program route below comes from [32 CFR part 170, §§ 170.14–170.24](https://www.govinfo.gov/content/pkg/CFR-2025-title32-vol1/pdf/CFR-2025-title32-vol1-part170.pdf). The Department suspended the planned November 10, 2026 Phase II rollout and subsequent implementation milestones while maintaining Phase I self-assessments. Check the solicitation, modifications, and any newer implementation notice before scheduling formal work in 2027. [the Department’s July 13, 2026 implementation notice](https://business.defense.gov/Engage/News/Article/4542563/forging-the-arsenal-of-freedom-department-of-war-suspends-cmmc-phase-ii-require/).
+
 ## Engagement focus
 
 Maintain solicitation, contract, CUI, subcontract, assessment-type, system-scope, evidence, remediation, status, and annual-affirmation records.
@@ -43,6 +51,10 @@ Use the [agent runbook](../agent-runbook.md). Name contracts, security, control,
 - **Evidence collection failure:** record an inconclusive workpaper and authorized collection action; do not bypass access controls or suppress the gap from the assessor package.
 
 ## Evidence and test plan
+
+**Retain evidence by route.** For Level 2 self-assessment, the organization must retain the evidence artifacts for six years from the CMMC Status Date. For Level 2 certification, the organization must retain the hashed evidence artifacts for that period. Hash each file with a NIST-approved algorithm and provide the C3PAO a manifest of artifact filenames, hash values and the algorithm for upload to CMMC eMASS. Verify the retained files against the manifest in the controlled repository. [32 CFR §§ 170.16(c)(4) and 170.17(c)(4)](https://www.govinfo.gov/content/pkg/CFR-2025-title32-vol1/pdf/CFR-2025-title32-vol1-part170.pdf)
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 **Source and rights snapshot.** Use the current official [DFARS CMMC rule text](https://www.acq.osd.mil/dpap/dars/dfars/html/current/204_75.htm); prior snapshot dated 2026-07-31; revalidate before use. This original operational plan does not reproduce restricted assessment content, determine assessment scope, make a certification claim, submit to SPRS, or make an annual affirmation.
 

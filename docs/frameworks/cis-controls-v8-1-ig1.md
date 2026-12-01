@@ -2,6 +2,12 @@
 
 > Original operational guidance, not CIS Controls text, a safeguard selection, a security decision, or a compliance claim. Confirm current material through CIS’s [Implementation Group 1 resource](https://www.cisecurity.org/controls/implementation-groups/ig1).
 
+## Field guide for the engagement
+
+**Set coverage.** Begin with the approved IG1 foundation of 56 safeguards. Inventory managed and unmanaged endpoints, cloud accounts and known service owners. Record the selected group and applicable safeguards against a named owner, policy or procedure, asset population and evidence period. [CIS IG1](https://www.cisecurity.org/controls/implementation-groups/ig1)
+
+**Verify and prioritize.** Reconcile one new device and one retired account against inventory and access records. Give the small team a short, owned backlog for unobservable or missing protections. Have the programme sponsor agree action priority and revisit the group selection when operational complexity or exposure changes.
+
 ## Engagement focus
 
 Maintain a right-sized foundational-security engagement record that connects enterprise scope, accountable business and technology owners, asset and service evidence, prioritized improvement decisions, exceptions, remediation, operating evidence, and independent review. Center the annual rhythm on practical evidence of operating security while preventing a generated summary from being mistaken for a control assessment or implementation approval.
@@ -32,6 +38,8 @@ Follow the [agent runbook](../agent-runbook.md). Name the organization, services
 
 ## Evidence and test plan
 
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
 These original examples support the complete coverage register; they are not a substitute safeguard list. Preserve the full evidence corpus and never trim evidence supplied to a scorer.
 
 | Package and owner | Verification | Limitation |
@@ -44,6 +52,26 @@ These original examples support the complete coverage register; they are not a s
 | Improvements — reviewer | Trace deferred work to its decision, owner, due date and later verification. | Exception approval is not implementation evidence. |
 
 Record source, collector, date, period, population, expected/observed result, evidence pointer, limitation, reviewer and next action. State selected test populations and untested coverage. Use authorized QA or retained evidence; this guide does not authorize production changes or live scans.
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### Foundational-scope and accountable-service record
+
+- **Request and owner:** A right-sized organization/service inventory, accountable business and technology owners, asset/service criticality inputs, user/workforce boundary, and documented rationale for the engagement boundary from IT and business owners. Cover active in-scope services and additions since the prior review.
+- **Validate and limit:** Trace a selected service to an owner, current inventory record, boundary rationale, and date of human review. This can support a transparent foundational scope; it cannot prove every asset is captured, select an implementation group, or determine that the scope is sufficient.
+
+### Practical-operating-evidence trace
+
+- **Request and owner:** Original operational records appropriate to the approved scope—such as asset-accountability, identity-administration, update/change, backup/recovery, security-event follow-up, or workforce-awareness records—plus period, population, custodian, and integrity metadata from operational owners.
+- **Validate and limit:** Inspect a human-approved sample across the declared period, tracing it from the service and responsible owner to dated source evidence and any follow-up. Use least-privilege, redacted access. This can support that the stated practices leave observable evidence; it cannot prove uninterrupted effectiveness, all safeguards, or a compliance result.
+
+### Improvement-decision and exception record
+
+- **Request and owner:** Prioritized improvement backlog, decision rationale, named owner, due date, exception/risk record, management approval, and retest or closure evidence from security, IT, and business leaders.
+- **Validate and limit:** Trace a selected deferred item or exception to its human decision, time limit, stated boundary, mitigation, and follow-up outcome. This can support accountable follow-through; it cannot accept risk, establish adequacy, or replace independent review.
+
+</details>
 
 ## Failure branches and decisions
 

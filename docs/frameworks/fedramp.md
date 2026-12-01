@@ -4,15 +4,17 @@
 > current [FedRAMP rules](https://www.fedramp.gov/2026/providers/rev5/controls/assessment-authorization-and-monitoring/)
 > at engagement start and before every significant milestone.
 
+## Engagement work order
+
+1. Identify the cloud service offering, class, boundary, government use and current Marketplace entry. Select the applicable 20x certification, Rev5 agency route or eligible Phase 4 Rev5 closeout initiative using the official rules. Record the agency’s own use and authorization decision separately. [FedRAMP route selection](https://www.fedramp.gov/2026/providers/start/path/).
+2. For Rev5, assign each applicable control, parameter, provider/customer responsibility, policy, operating record and independent assessment item to an owner. For 20x, use the class-specific Key Security Indicators, validations and certification package. Test one claimed inheritance or indicator end to end against the deployed offering, including a missing feed or uncovered region. [2026 provider rules](https://www.fedramp.gov/2026/providers/).
+3. In the Rev5 rules table, vulnerability detection/response and evaluation/reporting list December 7, 2026 for initial and ongoing adoption, with March 7, 2027 as the grace-period end for existing certifications. Several other rules list January 1, 2027. For certification, independent verification and minimum assessment scope, the existing-provider grace period ends at the first independent assessment **started** after January 1. Enter each applicable row on the calendar and require a corrective plan when its ongoing target is missed. [Rev5 deadline definitions and table](https://www.fedramp.gov/2026/providers/updating/deadlines/rev5/).
+4. Give the independent assessor the frozen evidence package. Track remediation, changes, significant incidents and continuous monitoring through the applicable ruleset. For a new Rev5 Program Certification, document the offering’s government-wide use, eligible closeout initiative and CR26 package readiness. Lost Sponsor and Ready Conversion have March 26, 2027 deadlines, Li-SaaS Conversion April 26, and Endgame Certification May 26. The new Rev5 certification pipeline closes June 11, 2027. Verify any pre-application steps and the precise initiative deadline. [Phase 4 Rev5 closeout](https://www.fedramp.gov/20x/phase4/rev5/).
+5. **20x Class D pilot.** Confirm that the same offering applied for Class C before December 11, 2026, that its package is complete and sufficient, and that the independent verification and validation is complete, sufficient and broadly supportive. Obtain executive agreement to implement all Class D pilot requirements with independent verification and validation by May 7, 2027. The tentative application window runs January 4–15, 2027. Retain the proposal, decision and actual admission status separately from eligibility. [Participation rules](https://www.fedramp.gov/20x/phase4/d/participation/) and [pilot schedule](https://www.fedramp.gov/20x/phase4/d/schedule/).
+
 ## Source and applicability
 
-Use the [agent runbook](../agent-runbook.md). Original execution recommendations
-below require the current program rules for the selected path. Search on
-2026-09-04 surfaced current, legacy, preview and demo documentation together;
-no full current rule set or actual offering status was verified in this pass.
-Do not promote an RFC, preview page or legacy process into current authority
-because its search snippet sounds applicable. Resolve the canonical rule/version
-and any transition conditions before setting deliverables or deadlines.
+Follow the [agent runbook](../agent-runbook.md). Use the consolidated rules for the selected certification and preserve a separate decision for each agency use. Record whether the offering seeks initial certification, holds an existing certification or has a legacy status before selecting mandatory dates.
 
 
 ## Engagement focus
@@ -41,8 +43,7 @@ approved repositories; public workpapers contain non-sensitive references only.
 
 Identify the evidence sources that cover the complete scoped asset/component
 population. Record freshness criteria, reviewer roles and known blind spots before
-reviewing results. Use QA-named environments and synthetic data for demonstrations;
-this guide-development task does not authorize live assessment or submissions.
+reviewing results. For a demonstration, label synthetic or QA-only evidence with its environment. The assessment plan identifies the offering, access, permitted tests and conditions for using representative evidence.
 
 ## Ordered workflow
 
@@ -66,8 +67,9 @@ this guide-development task does not authorize live assessment or submissions.
    Separate provider-operated, inherited and agency/customer-operated assertions.
    Link inheritance to the exact service and evidence supporting it; no unverified
    blanket inheritance claim. Preserve all scoped scoring evidence.
-6. Execute authorized checks against defined criteria in QA-named environments.
-   Record build/configuration, coverage, failures and limitations. An assessment
+6. Execute the approved assessment plan against the authorized offering and scope.
+   Record the build, configuration, coverage and failures. If a check used QA only,
+   document which properties match the assessed deployment and what remains unverified. An assessment
    artifact's existence does not establish a passing result or accepted risk.
 7. Reconcile monitoring, vulnerability and remediation records to the current
    boundary and observation period. Match source identifiers and preserve absent
@@ -84,7 +86,7 @@ this guide-development task does not authorize live assessment or submissions.
 
 ## Failure branches and decisions
 
- a missing canonical current-rule source leaves path-specific
+A missing canonical current-rule source leaves path-specific
 requirements `inconclusive`. An inaccessible evidence source is `not_tested`.
 A known configured dependency omitted from the approved boundary makes that
 boundary-completeness assertion `not_supported`; do not hide it behind a listing.
@@ -105,8 +107,9 @@ rules rather than relying on legacy workflow descriptions.
 
 ## Evidence and test plan
 
-Restore the three PR #340 packages below with full in-scope coverage. Their older
-source snapshot does not establish current path verification or approve this draft.
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
+Use the three evidence packages below for the applicable offering and path.
 
 ### 1. Authorization path, boundary, and package-integrity evidence
 

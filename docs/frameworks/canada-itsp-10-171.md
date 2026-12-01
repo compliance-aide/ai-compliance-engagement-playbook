@@ -22,6 +22,8 @@ Follow the [agent runbook](../agent-runbook.md). Create a bounded work item with
 
 ## Ordered workflow
 
+**Protection of sensitive government information.** Use the contract to locate the information category and required baseline. Reconcile a transfer to a subcontractor with the system boundary, contractual flow-down and receiving party evidence.
+
 | Step | Action and owner | Output and exit check |
 | --- | --- | --- |
 | 1. Establish applicability | Contract owner identifies governing clauses, information categories, source versions, deadlines and required representations. Resolve ambiguous direction with the designated authority. | Applicability record with exact references and unresolved questions; no inferred eligibility. |
@@ -35,6 +37,8 @@ Follow the [agent runbook](../agent-runbook.md). Create a bounded work item with
 
 ## Evidence and test plan
 
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
 Use these original workpaper examples alongside the complete approved assessment plan. Preserve the full evidence corpus; do not trim evidence bound for a scorer. Record test selection and untested coverage separately.
 
 | Package and owner | Verification task | Limitation |
@@ -46,6 +50,26 @@ Use these original workpaper examples alongside the complete approved assessment
 | Representations and renewal — signatory/coordinator | Compare each proposed claim with reviewed scope/results; check any approved submission against its retained destination receipt. | Submission acknowledgment does not establish buyer acceptance, certification or broader compliance. |
 
 Each workpaper records objective, source, collector, date, covered period, environment, expected/actual observation, evidence pointer, limitation, reviewer and next action. Use retained records or explicitly authorized QA exercises for technical verification; this guide does not authorize intrusive tests or production changes.
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### Contractual information and non-government system-scope package
+
+- **Request and owner:** Contract, data, and system owners provide applicable clauses/directions, specified-information inventory and handling assumptions, non-government system boundary, data-flow and location records, external-party register, and unresolved-scope log.
+- **Validate and limit:** Trace one documented information flow from receipt through storage, processing, transmission, and return/disposal point to its system, location, external party, and accountable owner. This cannot decide whether information is specified, interpret a contract, or establish complete scope coverage.
+
+### Protection-operation and supplier-handling package
+
+- **Request and owner:** System/security operators and supplier managers provide original protection narratives, permitted configuration/process evidence references, account/asset populations, supplier handling commitments, operating-review records, exception register, and evidence-period details.
+- **Validate and limit:** Sample one in-scope system, account, or supplier handoff from population definition through evidence reference, owner explanation, exception/limitation, and corrective action. A sample does not prove complete implementation or determine that a security requirement is met.
+
+### Assessment, remediation, and representation-governance package
+
+- **Request and owner:** The assessment owner provides authorized test methods/results, limitations, findings, remediation milestones, risk/exception decisions, retest evidence, source-change watch, and any contract-governed representation draft with named human signer.
+- **Validate and limit:** Trace one finding or proposed representation to source evidence, reviewer challenge, accountable decision, target date, retest/open status, and residual limitation. This cannot score an assessment, accept risk, approve a plan, or authorize an external representation.
+
+</details>
 
 ## Failure branches and decisions
 

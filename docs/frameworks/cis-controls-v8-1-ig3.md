@@ -2,6 +2,12 @@
 
 > Original operational guidance, not CIS Controls text, certification, a safeguard catalog, or authorization to test systems.
 
+## Field guide for the engagement
+
+**Set coverage.** Build on IG1 and IG2 with the 23 additional IG3 safeguards. Identify material services and the consequences of targeted compromise with business leadership. Record the selected group and applicable safeguards against a named owner, policy or procedure, asset population and evidence period. [CIS IG3](https://www.cisecurity.org/controls/implementation-groups/ig3)
+
+**Verify and prioritize.** Use an approved defensive exercise or independent assessment record to check detection, response and recovery for a critical service. Record observed behavior, dependencies, unresolved weaknesses and accountable retest dates. Have the programme sponsor agree action priority and revisit the group selection when operational complexity or exposure changes.
+
 ## Source and applicability
 
 The official [CIS IG3 resource](https://www.cisecurity.org/controls/implementation-groups/ig3) identifies 23 additional safeguards, building on IG1 and IG2 to cover all 153 safeguards in v8.1. IG3 therefore does not mean examining only the final 23. CIS describes organizations with specialist security expertise and sensitive or consequential services, including risks from sophisticated attackers. These are group-selection inputs, not an assurance guarantee.
@@ -35,6 +41,8 @@ Apply the [agent runbook](../agent-runbook.md). Record the approved systems, ten
 
 ## Evidence and test plan
 
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
 Maintain three linked packages:
 
 - **Critical-service, threat and escalation boundary:** inventories, business-impact inputs, threat context, dependencies, supplier responsibilities and escalation thresholds. Trace each critical service to its owner and approved rationale. Check the full declared population for missing relationships before inspecting individual traces.
@@ -42,6 +50,26 @@ Maintain three linked packages:
 - **Executive exceptions and independent challenge:** decision authority, mitigation and contingency records, expiry, supplier escalations, reviewer objections and retest results. Trace an exception through its affected scope and dependencies; record who can decide unresolved disagreement and when that decision is needed.
 
 Preserve full evidence coverage and every collection gap. An approved inspection selection must identify its population, rationale and limits; it cannot support claims about unexamined systems. Never trim, sample or cap evidence sent to an assessment scorer. Keep confidential raw evidence in authorized storage and reference it from workpapers; do not publish credentials, exploit artifacts or customer records in this repository.
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### Critical-service, threat, and escalation boundary
+
+- **Request and owner:** A critical-service/system inventory, material business-impact and threat inputs, dependency and supplier context, accountable executive/risk/service owners, and documented escalation thresholds from security architecture, risk, and service leadership. Cover the approved high-impact population and additions or changes since the last review.
+- **Validate and limit:** Trace a selected critical service to the human-approved criticality rationale, threat/context input, accountable owner, dependency record, and escalation path. This can support a documented high-assurance planning boundary; it cannot prove threat coverage, establish priority correctness, or select an implementation group.
+
+### High-impact operational-assurance trace
+
+- **Request and owner:** Protected references to approved operating evidence for critical services—such as privileged-operation review, technical validation metadata, detection/response follow-up, change/recovery exercise records, and relevant third-party assurance inputs—with declared population, period, custodian, integrity data, and access restrictions.
+- **Validate and limit:** Use a human-approved, least-privilege trace from selected critical-service evidence to its source record, reviewer, time window, exception, and follow-up. This can support observable assurance activity in the declared conditions; it cannot prove resilience against all threats, uninterrupted operation, or external conformance.
+
+### Executive exception and independent-challenge record
+
+- **Request and owner:** High-impact exception/risk decisions, mitigation and contingency context, named authority, expiry, supplier escalation records, independent challenge notes, management review materials, and retest/renewal results from executives, legal/risk, security, and procurement owners.
+- **Validate and limit:** Inspect a selected exception from evidence boundary through independent challenge, decision authority, mitigation, expiry, and retest. This can support accountable governance and challenge; it cannot accept risk, create a legal conclusion, bind a supplier, or substitute for an independent assessment.
+
+</details>
 
 ## Failure branches and decisions
 

@@ -31,6 +31,8 @@ method can observe, including unavailable feeds and unreviewed local sources.
 
 ## Ordered workflow
 
+**Local AML program scoping.** Identify the domestic implementing obligation and entity role before assigning work. Trace a risk-based control to a real decision and local legal authority; leave mutual evaluation ratings at jurisdiction level.
+
 
 1. Record each legal entity, jurisdiction, license/registration, activity, product
    and customer/channel population. Legal/compliance determines which local AML,
@@ -88,8 +90,9 @@ Humans decide customer classification and suspicious-activity outcomes; independ
 
 ## Evidence and test plan
 
-Retain these three PR #340 packages with full in-scope coverage. Earlier review
-does not approve the revised guide. Preserve complete evidence bound for scoring.
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
+Cover the full in-scope population in these workpapers. Preserve complete evidence bound for scoring.
 
 ### 1. Jurisdiction, product, and risk-model package
 

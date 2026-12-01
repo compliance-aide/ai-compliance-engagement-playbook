@@ -2,11 +2,17 @@
 
 > Original operational guidance, not legal advice, an assurance opinion or authorization to publish a sustainability statement.
 
+## Engagement decisions for December 2026 and early 2027
+
+1. Confirm reporting entity, group perimeter, turnover, employees, country of transposition, financial year and any exemption for the applicable wave. Directive 2026/470 changes CSRD scope and includes transition provisions. Finance and legal sign the scope workpaper before opening the disclosure inventory. [Amending Directive 2026/470](https://eur-lex.europa.eu/eli/dir/2026/470/oj/eng)
+2. Select the exact standards version. Delegated Regulation 2026/1563 entered into force on **10 November 2026** and applies for financial years starting on or after **1 January 2027**. For financial years starting during 2026, Article 2 permits a choice of versions and specified reliefs. Disclose the choice and bind every reported metric to that basis. [Revised ESRS, Arts. 2–3](https://eur-lex.europa.eu/eli/reg_del/2026/1563/oj/eng)
+3. Trace a material impact, risk or opportunity to the double-materiality assessment, affected stakeholder or value chain, reporting owner and approved narrative. Reperform a material metric from its underlying population, including estimates and adjustments. Turn unexplained differences into evidence requests for the reporting owner and independent assurance provider.
+
 ## Source and applicability
 
 Use the [Commission's implementing/delegated acts register](https://finance.ec.europa.eu/regulation-and-supervision/financial-services-legislation/implementing-and-delegated-acts/corporate-sustainability-reporting-directive_en), applicable Official Journal acts, national law and qualified legal review. Record reporting entity/group, financial year, applicable scope and transition provisions, reporting basis and assurance route before requesting disclosures.
 
-The Commission [announced revised ESRS adoption on 3 July 2026](https://finance.ec.europa.eu/news/commission-adopts-revised-sustainability-reporting-standards-2026-07-03_en), alongside a voluntary standard. Its announcement identifies a two-month scrutiny period that may be extended by two months. Adoption alone therefore does not establish the applicable reporting basis for a particular year. Verify scrutiny outcome, publication and application provisions before replacing the prior standards or deleting datapoints. Source check: 2026-09-04; current scrutiny outcome remains unverified in this draft.
+The July adoption is now followed by Official Journal publication. Record the year-specific reporting basis under Delegated Regulation 2026/1563.
 
 Keep CSRD legal scope, the applicable ESRS disclosure basis, voluntary reporting and separate sustainability due-diligence obligations distinct. A customer questionnaire does not establish statutory scope; a reduced statutory perimeter does not erase an existing contractual commitment without review.
 
@@ -36,6 +42,8 @@ Follow the [agent runbook](../agent-runbook.md). Obtain entity/group structure, 
 | 8. Freeze and hand off | Authorized owner approves the exact package and publication route. | Immutable version, supporting evidence, approvals and next-period changes; no inferred filing. |
 
 ## Evidence and test plan
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 ### 1. Perimeter and materiality
 

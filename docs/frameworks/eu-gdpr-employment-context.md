@@ -13,6 +13,8 @@ Counsel and employment owners decide legal basis and monitoring; independent rev
 
 ## Source and applicability
 
+GDPR Article 88 permits more specific Member State and collective-agreement rules for employment processing. Branch by workplace, actual decision and monitoring activity before relying on a group-wide template. [GDPR Article 88](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng)
+
 Record each employment jurisdiction, worker category, processing purpose and applicable national/collective-agreement context. Use the current GDPR and qualified employment/privacy review alongside the [general GDPR guide](eu-gdpr.md). Do not treat one country's employment interpretation, one group policy or a generic employee consent form as a uniform EU conclusion.
 
 Assign legal decisions by purpose and data category, including additional conditions where relevant. Keep legal basis, transparency, necessity, access, retention and international transfers as separate decisions. A signed notice does not decide all of them.
@@ -22,6 +24,8 @@ Assign legal decisions by purpose and data category, including additional condit
 Follow the [agent runbook](../agent-runbook.md). Obtain the worker/applicant/contractor perimeter, systems and vendors, approved processing records, notices, retention rules, rights process and decision owners. Use synthetic or approved redacted records for QA; restrict health, biometric, disciplinary and assessment information to authorized custodians. Never copy a personnel file into public workpapers.
 
 ## Ordered workflow
+
+**Member State employment privacy assessment.** Identify each employment jurisdiction, processing purpose and applicable collective agreements. Trace a monitoring decision through lawful basis, consultation where required, necessity and the actual configuration employees experience.
 
 | Step | Action and owner | Output and exit condition |
 | --- | --- | --- |
@@ -35,6 +39,8 @@ Follow the [agent runbook](../agent-runbook.md). Obtain the worker/applicant/con
 | 8. Reopen on change | Owners track jurisdiction, vendor, purpose, model and employment-status changes. | Updated decisions and exact next checks. |
 
 ## Evidence and test plan
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 ### Purpose, notice and access
 

@@ -24,6 +24,8 @@ Apply the [agent runbook](../agent-runbook.md). Obtain the level decision, gover
 
 ## Ordered workflow
 
+**Low-impact cloud package.** Tie the customer’s data and impact decision to the specific cloud boundary. Check responsibility assignments and assessment evidence before requesting the program status shown on the engagement charter.
+
 1. **Bind the level decision.** Match the government requirement and approved categorization to the actual offering, data and service consequences. Output: dated decision record and unresolved boundary questions.
 2. **Freeze the baseline.** Record the exact Low package, revision, selected program route, required artifacts and any government additions. Output: complete requirement register; do not equate Ready evidence with the full Authorized route.
 3. **Reconcile the boundary.** Inventory every included component, interface, administrative path, shared service and region. Map provider and customer responsibilities. Output: full dependency matrix with gaps and exclusions retained.
@@ -33,6 +35,8 @@ Apply the [agent runbook](../agent-runbook.md). Obtain the level decision, gover
 7. **Review and hand off.** Provide full evidence, source gaps and disagreements to the reviewer and designated program authorities. Output: decision packet with separate assessment, submission, status and buyer-acceptance records.
 
 ## Evidence and test plan
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 ### Level and boundary package
 

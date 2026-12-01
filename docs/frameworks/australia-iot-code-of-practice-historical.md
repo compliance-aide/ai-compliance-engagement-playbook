@@ -42,6 +42,8 @@ work may continue but source-alignment conclusions remain pending. Follow the
 
 ## Ordered workflow
 
+**Historical design review.** Freeze the product and sale period. Retain voluntary-code evidence, then route current products to the smart-device rules for a distinct scope and compliance decision.
+
 | Step | Action and owner | Output and exit check |
 | --- | --- | --- |
 | 1. Pin the reference | Product/legal resolve the historical request and current obligations separately. | Dated source and scope decision; unresolved edition is explicit. |
@@ -54,12 +56,34 @@ work may continue but source-alignment conclusions remain pending. Follow the
 
 ## Evidence and test plan
 
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
 | Evidence and custodian | Check | Expected observation | Failure or limit |
 | --- | --- | --- | --- |
 | Product/source register, product owner | Match each work item to hardware, firmware and source edition. | Reproducible context. | Unknown edition prevents source-alignment judgment. |
 | QA update receipts, engineering | Compare installed version before/after an approved update and its verification result. | Observed state matches the intended artifact. | A release note alone does not prove installation. |
 | Vulnerability/support records, support | Follow a fictional case and reconcile published support date with internal ownership. | Case reaches an accountable owner; commitments agree. | A mailbox address alone does not prove handling. |
 | Proposed claim, legal/product | Trace wording to evidence and exclusions. | Wording stays within tested product/version and source. | Historical evidence cannot support a new legal claim. |
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### Historical-reference and product-lifecycle register
+
+- **Request and owner:** Product, legal, and security owners provide the specific historical reference, product/model and version catalogue, interfaces and service dependencies, target-market context, ownership assignments, and dated decision distinguishing voluntary historical work from current requirements.
+- **Validate and limit:** Trace a selected device version to its historical-reference notation, accountable owner, dependency record, and current support status. This supports honest provenance; it cannot determine legal applicability or establish product security.
+
+### Secure-development, update, and vulnerability evidence
+
+- **Request and owner:** Engineering, security, support, and supplier owners provide approved design/review records, release and update history, vulnerability intake and disposition records, security-test references, supplier commitments, and end-of-support communications.
+- **Validate and limit:** Trace a selected vulnerability or update from intake through accountable assessment, customer-impact decision, release/update artifact, and support communication. This supports a bounded lifecycle trail; it cannot prove absence of defects, compel an update, or establish compliance with any current rule.
+
+### Historical-claim review and improvement workpaper
+
+- **Request and owner:** Product, legal, communications, and assurance owners provide approved customer materials, historical-program claims, exception rationale, review findings, remediation actions, and independent challenge notes.
+- **Validate and limit:** Compare a selected historical claim to its approved source reference, product/version scope, owner approval, and supporting evidence. This supports claim discipline; it cannot certify a product, make a legal conclusion, or replace independent review.
+
+</details>
 
 ## Failure branches and decisions
 

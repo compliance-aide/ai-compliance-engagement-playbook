@@ -38,6 +38,15 @@ repository. Use one record per check or action. All examples must be fictional.
 - Contrary observations and linked unresolved/untested units:
 - Saved artifact and readback result:
 
+## When an LLM extracts evidence and then assesses the objective
+
+- Independent source reading and decisive supporting/adverse page or row references:
+- Pass 1 input/response IDs, chunk coverage, omitted qualifier or stronger passage, discrepancy cause and corrected extraction:
+- Pass 2 input/response IDs, source-bound finding, conflicting facts, unsupported claims and corrected finding:
+- Retested units, unchanged comparison case, reviewer disposition and remaining limitations:
+
+Use the [two-pass evidence review](../docs/two-pass-evidence-review.md) for the side-by-side comparison.
+
 ## Review, follow-up and handoff
 
 - Reviewer identity, independence, date and decision:

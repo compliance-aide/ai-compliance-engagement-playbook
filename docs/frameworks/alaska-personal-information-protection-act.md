@@ -49,6 +49,8 @@ invent a notice clock or declare legal coverage. Follow the
 
 ## Ordered workflow
 
+**Incident and records review.** Build the resident, data-element and custodian matrix. Reconstruct discovery, escalation and notices from the incident log. Have counsel document triggers, exceptions and the disposal rule for the same records.
+
 | Step | Action and owner | Output and exit check |
 | --- | --- | --- |
 | 1. Confirm role and duties | Privacy/counsel identify the entity, information-handling roles and applicable statutory provisions. AI indexes decisions and unresolved questions. | Source-backed scope and obligation register; unresolved legal interpretation stays pending. |
@@ -64,12 +66,34 @@ complete reproduction of the Act's procedures.
 
 ## Evidence and test plan
 
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
 | Request and custodian | Check | Expected observation | Failure or limit |
 | --- | --- | --- | --- |
 | Custody and supplier map from records/system owners | Trace reviewer-selected data routes through collection, access, vendor custody and retention. | Owners and locations reconcile with operating records. | Unmapped copies leave completeness inconclusive. |
 | Disposal and hold records from records/legal owners | Exercise a fictional eligible record and a record subject to an approved hold. | Disposal follows authorization; held data is preserved. | A schedule alone does not prove deletion or justify destroying evidence. |
 | Incident timeline from security | Follow alert, preservation, investigation and escalation references with timestamps. | Facts remain distinguishable from hypotheses and legal decisions. | A tool alert alone does not determine compromise or notice duty. |
 | Legal/communication records from counsel | Trace a decision to its facts, source, authorized approver and any permitted delivery receipt. | Decision scope and actual delivery state are explicit. | A draft notice or vendor email is not a completed notification. |
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### Alaska personal-information and custody inventory
+
+- **Request and owner:** Data inventory identifying Alaska-resident personal-information routes, systems, owners, vendors, access groups, storage locations, retention schedules, and disposal controls, maintained by privacy, system, and records owners.
+- **Validate and limit:** Trace a selected collection-to-disposal route to system ownership, access evidence, vendor relationship, and destruction or retention record. This supports factual custody traceability; it cannot decide whether information is legally covered or whether safeguards are reasonable.
+
+### Safeguard and incident-investigation evidence
+
+- **Request and owner:** Access-review results, security-control operation evidence, incident tickets/timeline, forensic preservation record, affected-data analysis inputs, containment/remediation evidence, and exercise results owned by security and incident leads.
+- **Validate and limit:** Trace a selected incident or exercise to detection, preservation, investigation authority, systems considered, containment, and corrective-action retest. This supports a documented investigation; it cannot establish compromise, harm, or legal notification duty.
+
+### Notification decision and supplier oversight record
+
+- **Request and owner:** Counsel-owned notification decision log, approved communication templates/version history, supplier security/incident terms, vendor escalation records, management approvals, and post-incident lessons learned.
+- **Validate and limit:** Trace a selected supplier event or decision to facts, counsel review, authorized approver, recipient list basis, communication approval, and remediation. This supports accountability; it cannot decide notice content, audience, deadline, or legal sufficiency.
+
+</details>
 
 ## Failure branches and decisions
 

@@ -2,6 +2,12 @@
 
 > Original operational guidance, not CIS Benchmark content, a product configuration instruction, a license interpretation, or a compliance claim. Confirm current versions, permissions, and authorized source material through [CIS Benchmarks](https://portal.cisecurity.org/benchmarks); do not copy licensed benchmark text into this repository or an AI prompt.
 
+## Field guide for the engagement
+
+**Choose the configuration baseline.** Identify the exact product, OS release, role, benchmark version and profile. Document organization-approved tailoring and whether each check depends on manual observation or an authorized tool. Benchmark configuration profiles and CIS Controls Implementation Groups answer different questions. [CIS Benchmarks FAQ](https://www.cisecurity.org/cis-benchmarks/cis-benchmarks-faq)
+
+Have the platform owner version the intended baseline, exceptions, deployment process and rollback procedure. Match a dated assessment output to an actual instance, compare selected results with read-only configuration and identify settings omitted from automation. Open a change for confirmed deviations, re-assess after the approved rollout and preserve observed failures. Review after operating-system, role, image or benchmark updates.
+
 ## Engagement focus
 
 Operate a controlled baseline program for products and services covered by CIS Benchmarks. Connect each authorized benchmark version to applicable technology, environment, owner, tailoring decision, implementation evidence, validation results, exceptions, remediation, and version-refresh record. Treat a benchmark result as assessment input rather than proof that a system is secure, suitable for its business use, or authorized for production.
@@ -35,6 +41,8 @@ Follow the [agent runbook](../agent-runbook.md). Record product/release, asset p
 
 ## Evidence and test plan
 
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
 These original examples do not reproduce benchmark content. Use the complete approved coverage register; preserve all authorized evidence supplied to an assessment scorer without trimming.
 
 | Package and owner | Verification | Limitation |
@@ -46,6 +54,26 @@ These original examples do not reproduce benchmark content. Use the complete app
 | Version change — baseline owner | Reconcile revised baseline coverage with affected assets and validation methods using authorized source references. | A newer tool does not necessarily assess the selected benchmark edition fully. |
 
 Workpapers retain permitted identifiers, source location, date, period, target, tool/version, expected/observed status, limitation, reviewer and next action. Keep protected results at their authorized location. State selected test populations and untested coverage separately.
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### Authorized baseline applicability and tailoring record
+
+- **Request and owner:** A product/service inventory, deployment-environment boundary, authorized benchmark-version register, applicability rationale, tailoring decisions, approver, and exception references from platform, security, and configuration-management owners. Cover each in-scope technology at the cycle date and each newly introduced technology.
+- **Validate and limit:** Trace a selected in-scope asset to its accountable owner, recorded authorized version, environment, and human-approved applicability/tailoring decision. Inspect decision timestamps and immutable change references; do not ingest licensed benchmark content. This can support that a governed selection record exists; it cannot establish correct benchmark interpretation, configuration security, or complete asset coverage.
+
+### Configuration-validation and remediation trace
+
+- **Request and owner:** Authorized validation-job metadata, environment/asset identifiers, run dates, tool/version records, summarized result references, evidence integrity information, change tickets, remediation plans, and retest records from platform and security operations. Use the defined population for the approved baseline cycle, with separate records for unavailable or excluded assets.
+- **Validate and limit:** Reperform a human-approved trace from one validation result reference to the asset/environment, authorized run, change or exception, and retest evidence, using least-privilege access and redacted outputs where needed. This can support traceability of the declared validation process; it cannot prove every setting is secure, a tool is accurate, or remediation is effective outside the tested condition.
+
+### Exception, source-change, and governance record
+
+- **Request and owner:** Time-bounded exceptions, compensating-context narratives in original language, risk decisions, approval and expiry records, supplier/product notices, source-version change monitoring, quarterly review minutes, and annual independent-review inputs from risk, procurement, security, and executive owners.
+- **Validate and limit:** Inspect a selected exception through accountable approval, stated boundary, mitigation, expiry, source-change check, and retest or renewal outcome. This can support accountable exception handling; it cannot accept risk, decide license terms, establish supplier conformance, or replace independent review.
+
+</details>
 
 ## Failure branches and decisions
 

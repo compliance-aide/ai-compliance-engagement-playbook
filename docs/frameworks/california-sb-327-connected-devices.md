@@ -4,6 +4,8 @@
 
 ## Source and applicability
 
+Historical enactment corroborated. Confirm the current codified section before a legal decision. [California Senate Judiciary legislative history](https://sjud.senate.ca.gov/sites/sjud.senate.ca.gov/files/2017-18_legislative_bill_summaries_pdf.pdf#page=66)
+
 Use [Civil Code 1798.91.04](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1798.91.04.),
 checked 2026-09-04. The retrieved section includes the AB 2392 amendment effective
 January 2023 and references a similar parallel section. Counsel must resolve the
@@ -40,6 +42,8 @@ records and QA devices. Define test authority and abort conditions. Use the
 
 ## Ordered workflow
 
+**Connected-device design review.** Identify product models and how devices authenticate outside the local network. Match the documented first-use behavior to a representative approved product record and release decision.
+
 | Step | Action and owner | Output and exit check |
 | --- | --- | --- |
 | 1. Resolve scope | Product/legal identify role, product and applicable statutory route. | Dated decision with unresolved definitions/exclusions. |
@@ -52,12 +56,34 @@ records and QA devices. Define test authority and abort conditions. Use the
 
 ## Evidence and test plan
 
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
 | Evidence and custodian | Check | Expected observation | Failure or limit |
 | --- | --- | --- | --- |
 | Product/scope record, legal/product | Match manufacturer role and device version to the decision. | Factual scope is traceable. | A reseller label alone cannot settle statutory role. |
 | Design/QA evidence, engineering | Compare intended function and data protection with actual behavior. | Results identify tested states and interfaces. | Password testing alone cannot prove broad security sufficiency. |
 | Claimed conformity route, legal/assurance | Trace all applicable conditions to current authorised evidence. | Each claimed condition has support. | A logo alone proves no qualifying route. |
 | Vulnerability/update trail, security | Match affected version to approved correction and observed retest. | Original issue is addressed in the tested version. | Published release notes do not prove every device updated. |
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### Connected-device product and California-offer boundary
+
+- **Request and owner:** Product/device model and firmware/service inventory, intended-function description, connectivity and account/authentication design summary, California offer/distribution inputs, data/service dependency record, and named product, engineering, privacy, and legal owners. Cover each device or materially distinct release proposed for the approved boundary.
+- **Validate and limit:** Trace a selected device/release to its product owner, intended-function record, connectivity/dependency context, release identifier, and counsel-reviewed applicability question. Use design metadata rather than customer data. This can support an accountable scope record; it cannot decide statutory coverage, consumer status, or legal sufficiency.
+
+### Security-design and release-decision trace
+
+- **Request and owner:** Human-approved security-design decisions in original language, architecture/release review records, authentication/credential-handling decision evidence, threat/vulnerability inputs, test references, release approval, and change/rollback records from engineering, security, and product owners. Cover the defined release population and material patches.
+- **Validate and limit:** Inspect a selected release from its intended function and design decision through approved test reference, reviewer, release authorization, and subsequent change record. Preserve confidential engineering details and do not convert test output into a legal conclusion. This can support traceability of the stated release process; it cannot prove device security, defect absence, or compliance.
+
+### Vulnerability, supplier, and post-release response record
+
+- **Request and owner:** Vulnerability intake and triage records, remediation and customer/support decision references, supplier component/service responsibility records, update availability evidence, incident/change communications approvals, and closure/retest records from security response, engineering, supplier-management, legal, and product owners.
+- **Validate and limit:** Trace a selected material vulnerability or supplier change to the affected release boundary, accountable owners, triage decision, remediation/update path, communications approval, and retest or documented rationale. This can support an accountable post-release response trail; it cannot establish timeliness, product safety, legal notification duties, supplier conformance, or effectiveness for every device.
+
+</details>
 
 ## Failure branches and decisions
 

@@ -2,6 +2,12 @@
 
 > Original operational guidance, not CISA assessment content, a personnel action, a threat determination, a legal interpretation, or a compliance claim. Confirm current material through the [CISA Insider Risk Mitigation Program Evaluation](https://www.cisa.gov/insider-risk-self-assessment-tool) and the organization’s approved legal, privacy, human-resources, security, and ethics direction.
 
+## Engagement work order
+
+**Privacy-preserving program evaluation.** Obtain program charter, referral procedure and privacy/HR authorizations. Walk a synthetic referral through triage, limited access, support and disposition, recording who had decision authority.
+
+Use the [Publisher reference](https://www.cisa.gov/insider-risk-self-assessment-tool) and confirm the instrument adopted by the customer.
+
 ## Engagement focus
 
 Operate a privacy-aware insider-risk readiness program that connects governance, workforce processes, data handling, reporting channels, security operations, case-management boundaries, training, and improvement work. Use a maturity evaluation as a structured self-assessment rather than as a score that identifies a person, proves misconduct, or authorizes monitoring, investigation, discipline, or disclosure.
@@ -34,6 +40,8 @@ Apply the [agent runbook](../agent-runbook.md). Sponsor confirms program boundar
 | 8. Approve handoff | Sponsor reviews limitations and independent challenge. | Program-level findings and next actions; no person-level threat or misconduct conclusion. |
 
 ## Evidence and test plan
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 **Source and rights snapshot.** Use the official [CISA Insider Risk Mitigation Program Evaluation](https://www.cisa.gov/insider-risk-self-assessment-tool) and approved organizational legal, privacy, human-resources, security, and ethics direction at engagement start; prior locator snapshot 2026-07-31; detailed instrument review pending. This is original readiness guidance, not CISA assessment content, legal advice, a person-level assessment, or a personnel decision.
 

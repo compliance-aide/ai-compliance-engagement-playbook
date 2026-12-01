@@ -2,6 +2,12 @@
 
 > Original operational guidance, not CISA endorsement or certification. See [CISA Secure by Design](https://www.cisa.gov/securebydesign/blogs).
 
+## Engagement work order
+
+**Secure-default design review.** Review a secure-default design decision in the shipped product. Compare the documented customer setup with a clean authorized installation record and track any downstream support burden.
+
+Use the [CISA and partner principles](https://content.govdelivery.com/accounts/USDHSCISA/bulletins/3761d70) and confirm the instrument adopted by the customer.
+
 ## Engagement focus
 
 Maintain a product-security evidence program connecting product portfolio and supported versions, secure-design decisions, development and release practice, vulnerability intake and treatment, customer-impact decisions, and substantiation for public claims. Treat a Secure by Design reference as a product-security improvement lens, not an endorsement, certification, proof that vulnerabilities are absent, or authority to ship.
@@ -32,6 +38,8 @@ Apply the [agent runbook](../agent-runbook.md). Obtain product/version inventory
 | 8. Learn and renew | Independent reviewer challenges outcomes and leadership reviews systemic failures. | Owned follow-up, measured progress and next review triggers. |
 
 ## Evidence and test plan
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 **Source and rights snapshot.** Use the official [CISA Secure by Design resource](https://www.cisa.gov/securebydesign/blogs) and product-specific legal, privacy, security, and release direction at engagement start; prior locator snapshot 2026-07-31; detailed current-guidance review pending. This plan is original product-security evidence guidance, not an adoption of CISA text, endorsement, certification, or customer-facing security claim.
 

@@ -4,6 +4,8 @@
 
 ## Source and applicability
 
+Act 843 retrieved. Check the current gazette for amendments or commencement before deciding the law in force. [Ghana government, Data Protection Act 2012](https://cybersecurity.gov.gh/documents/Data_Protection_Act_2012.pdf)
+
 Use the [Commission document collection](https://dataprotection.org.gh/documents/), its [Act 843 PDF](https://dataprotection.org.gh/wp-content/uploads/2025/05/Data-Protection-Act-2012-Act-843.pdf), and current [registration guidance](https://dataprotection.org.gh/registration/). The document collection separately lists a draft bill; do not treat a draft as enacted law.
 
 Selected Act passages read for this draft include sections 29–33. They address processor authority/confidentiality, written processor contracts and security, security-compromise notification, access and correction. Section 31 uses a reasonably-practicable notification standard after discovery; do not import GDPR's numerical deadline. Have Ghanaian counsel verify the complete trigger, recipients, exceptions, current amendments and applicable guidance.
@@ -26,6 +28,8 @@ Use the [agent runbook](../agent-runbook.md). Record entity, relevant Ghana conn
 
 ## Ordered workflow
 
+**Controller registration and processing review.** Inventory controller operations and registration details. Tie one stated purpose and recipient to a real collection interface, retention decision and rights-handling record.
+
 1. **Establish scope and sources.** Counsel identifies applicable obligations, exemptions and current source versions; owners enumerate all relevant systems, channels and providers. Output: scoped obligation register with unresolved questions assigned.
 2. **Trace processing.** Map each route from collection through use, disclosure, retention and disposal. Record purpose, categories, notices, permissions/other approved justification, recipients and actual system behavior. Output: complete processing register with unknown routes retained.
 3. **Reconcile registration.** Match entity identity and declared activities to official records, certificate/status evidence and any applicable update or renewal decision. Output: registration evidence packet distinguishing prepared, submitted, acknowledged and confirmed states. A payment or application receipt is not confirmation of registration.
@@ -35,6 +39,8 @@ Use the [agent runbook](../agent-runbook.md). Record entity, relevant Ghana conn
 7. **Review and hand off.** Reconcile changes and remediation against every affected route. Give the independent reviewer full evidence and disagreements. Output: bounded conclusions, open actions, owners and approval requests; no blanket compliance claim.
 
 ## Evidence and test plan
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 ### Processing, purpose and registration package
 
@@ -49,6 +55,26 @@ Privacy, records and customer operations supply approved procedures, de-identifi
 Procurement, security and leadership supply provider instructions/contracts, access and safeguard records, incident timelines, management decisions and remediation/retest evidence. Trace every known scoped provider and event to an owner. Distinguish restoration, containment, notification and prevention of recurrence. A closed ticket does not prove each outcome; record untested parts explicitly.
 
 Each test identifies its criterion, approved expected result, authorized method, evidence source/date, affected population and limitation. Full inventory coverage does not imply every technical case was tested. Preserve all known gaps without silent sampling or caps.
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### Processing, purpose, and registration-question package
+
+- **Request and owner:** Privacy, business, product, and records owners provide a dated processing register, purpose and collection-channel records, data categories, accountable roles, systems, recipients, retention context, notices, and a registration/applicability question log.
+- **Validate and limit:** Trace one declared processing route from collection to the accountable owner, system, documented purpose, notice, recipient, and review date. This supports an evidence trail; it cannot determine lawful processing, registration, notice sufficiency, or compliance.
+
+### Individual-rights, retention, and direct-contact package
+
+- **Request and owner:** Privacy and customer-operations owners provide approved request and identity-check procedures, de-identified case indexes, communication/marketing preference records, correction or deletion workflow evidence, retention/disposal records, training, and escalation logs.
+- **Validate and limit:** Trace one redacted request, preference, or disposal event through intake, human authority, source record, system action, response approval, and closure. This supports workflow traceability; it cannot identify a requester, decide an outcome, or establish statutory timing.
+
+### Processor, security-event, and governance package
+
+- **Request and owner:** Procurement, security, privacy, and leadership owners provide supplier registers, instruction/assurance references, access and incident-exercise records, change reviews, exception/remediation logs, and management decisions.
+- **Validate and limit:** Trace a selected supplier change, incident exercise, or remediation to factual inputs, decision authority, action owner, and retest. This supports governed oversight; it cannot prove safeguards effective, decide notification, accept risk, or assess supplier compliance.
+
+</details>
 
 ## Failure branches and decisions
 

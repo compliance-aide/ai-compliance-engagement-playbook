@@ -34,6 +34,23 @@ class RefreshCoverageTests(unittest.TestCase):
         self.assertEqual(self.check(), [])
         self.assertTrue(any("incomplete" in e for e in self.check(True)))
 
+    def test_current_packet_needs_source_scope_and_evidence_review_route(self):
+        self.catalog["source_snapshot"] = "2026-12-01"
+        errors = self.check()
+        self.assertTrue(any("source-check depth" in e for e in errors))
+        self.assertTrue(any("two-pass evidence review link" in e for e in errors))
+
+        self.row["source_check"] = dict(depth="publication_metadata", scope="", sources=[])
+        errors = self.check()
+        self.assertTrue(any("authority links" in e for e in errors))
+        self.assertTrue(any("source-check scope" in e for e in errors))
+
+        self.row["source_check"].update(scope="Edition only", sources=["https://www.nist.gov/"])
+        self.guide.write_text(self.guide.read_text() + "[Evidence review](../two-pass-evidence-review.md)\n")
+        self.row["reviewed_sha256"] = hashlib.sha256(self.guide.read_bytes()).hexdigest()
+        self.assertEqual(self.check(), [])
+        self.assertTrue(any("incomplete" in e for e in self.check(True)))
+
     def test_deleted_guide_is_not_completion(self):
         self.guide.unlink()
         self.assertTrue(any("absent from disk" in e for e in self.check()))

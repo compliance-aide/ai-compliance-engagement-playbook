@@ -2,6 +2,12 @@
 
 > Original operational guidance, not Binding Operational Directive text, a scope determination, a federal compliance conclusion, or a compliance claim. Confirm current material through [CISA BOD 23-01](https://www.cisa.gov/news-events/directives/bod-23-01-improving-asset-visibility-and-vulnerability-detection-federal-networks) and applicable agency, component, system-owner, and authority direction.
 
+## Engagement work order
+
+**Completeness and cadence worksheet.** Compare scoped networks and cloud assets with actual discovery and vulnerability-enumeration coverage. Check timestamps and visibility gaps in the agency’s existing telemetry, then assign owners for missing segments.
+
+Use the [Publisher reference](https://www.cisa.gov/news-events/directives/bod-23-01-improving-asset-visibility-and-vulnerability-detection-federal-networks) and confirm the instrument adopted by the customer.
+
 ## Engagement focus
 
 For applicable Federal Civilian Executive Branch environments, maintain evidence that IP-addressable asset discovery and vulnerability detection are scoped, operated, measured, and improved with accountable ownership. Connect reportable asset populations to discovery coverage, vulnerability-enumeration evidence, data quality, performance measures, gaps, remediation handoffs, and reporting records. Preserve the directive’s applicable scope and exclusions; do not treat a scanner output, dashboard, or AI-generated inventory reconciliation as proof that every asset is in scope, reachable, identified, or compliant.
@@ -34,6 +40,8 @@ Apply the [agent runbook](../agent-runbook.md). Obtain approved network/cloud bo
 | 8. Handoff and report | Reporting owner prepares the approved packet; authorized officials handle submission. | Evidence index, remaining gaps, recurring owners and actual submission/readback receipts where available. |
 
 ## Evidence and test plan
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 **Source and rights snapshot.** Use the official [CISA BOD 23-01 page](https://www.cisa.gov/news-events/directives/bod-23-01-improving-asset-visibility-and-vulnerability-detection-federal-networks) and applicable agency/component direction at engagement start; prior locator snapshot 2026-07-31; detailed current-source review pending. This original plan does not reproduce directive text, determine reportable scope, direct scanning, or make a federal compliance conclusion.
 

@@ -14,6 +14,7 @@ HEADINGS = (
     "Cadence and renewal", "Completion and handoff", "Universal engagement contract",
 )
 STATES = {"pending", "drafted", "reviewed", "approved"}
+SOURCE_DEPTHS = {"selected_rules", "publication_metadata", "authority_overview", "locator_only"}
 
 
 def validate(root, require_complete=False):
@@ -76,6 +77,21 @@ def validate(root, require_complete=False):
                 errors.append(f"{name}: missing workflow section {heading}")
         if "../agent-runbook.md" not in body:
             errors.append(f"{name}: missing agent runbook link")
+        if "source_snapshot" in catalog:
+            check = row.get("source_check")
+            if not isinstance(check, dict) or check.get("depth") not in SOURCE_DEPTHS:
+                errors.append(f"{name}: missing or invalid source-check depth")
+            else:
+                urls = check.get("sources")
+                if not isinstance(urls, list) or not urls or not all(
+                    isinstance(url, str) and re.fullmatch(r"https://[a-zA-Z0-9.-]+(?::[0-9]+)?(?:[/?#][^\s]*)?", url)
+                    for url in urls
+                ):
+                    errors.append(f"{name}: missing or invalid authority links in source check")
+                if not isinstance(check.get("scope"), str) or not check["scope"].strip():
+                    errors.append(f"{name}: missing source-check scope")
+            if "../two-pass-evidence-review.md" not in body:
+                errors.append(f"{name}: missing two-pass evidence review link")
         ref = row.get("review_record", "")
         review = (root / ref).resolve()
         review_dir = (root / "docs/refresh-reviews").resolve()

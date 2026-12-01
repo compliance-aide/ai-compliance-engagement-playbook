@@ -2,6 +2,12 @@
 
 > Original operational guidance, not FIPS content, HMAC implementation instructions, a cryptographic approval, a validation claim, or a compliance claim. Confirm current status and successor guidance through [FIPS 198-1](https://csrc.nist.gov/pubs/fips/198-1/final) and the organization’s approved security, cryptography, architecture, legal, and operational decisions.
 
+## Engagement work order
+
+**HMAC use and publication-transition register.** Separate HMAC-based authentication from unkeyed hashing. Reconcile key purpose, rotation policy and actual message verification records, and monitor the proposed migration of this publication to SP 800-224.
+
+Publisher record checked December 1, 2026. [FIPS 198-1](https://csrc.nist.gov/pubs/fips/198-1/final), published July 2008. NIST’s published notice describes a proposed withdrawal and transfer of material to SP 800-224. Confirm final disposition before treating the change as effective.
+
 ## Engagement focus
 
 Manage the approved use of keyed-hash message authentication across in-scope applications, interfaces, APIs, services, devices, and suppliers. Maintain traceability from business purpose and protected message flow to owner, implementation or module, key lifecycle reference, verification behavior, deployment environment, change history, exceptions, and current standards-status review. A passing test, successful verification, or provider statement is evidence to assess; it does not prove secure implementation, correct key handling, complete coverage, validation, or compliance.
@@ -29,6 +35,8 @@ Record each message flow, producer, verifier, purpose, approved hash/tag paramet
 7. **Review changes and hand off.** Reconcile updated serialization, keys, parameters or libraries with every affected peer. Preserve failures and assign retests. Output bounded conclusions separating computation, content coverage, freshness, key governance and authorization.
 
 ## Evidence and test plan
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 ### Message flow and authenticated content
 

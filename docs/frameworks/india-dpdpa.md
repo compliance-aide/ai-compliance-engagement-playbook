@@ -2,6 +2,12 @@
 
 > Original operational guidance, not legal advice, an applicability decision or an approved regulatory submission.
 
+## Engagement decisions for December 2026 and early 2027
+
+1. The November 2025 commencement notification divides the Act into cohorts. The Consent Manager registration framework began **13 November 2026**. Identify an actual Consent Manager applicant separately from a Data Fiduciary that uses consent in its own service. For an applicant, map Rule 4 and the First Schedule to corporate eligibility, independence, security, interoperability and the registration evidence. Record the Board's actual registration decision and identifier. [Gazette G.S.R. 843(E)](https://www.meity.gov.in/static/uploads/2025/11/c56ceae6c383460ca69577428d36828b.pdf) · [MeitY registration update](https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2336151)
+2. Key Data Principal rights, Data Fiduciary duties and Board enforcement provisions are scheduled for **13 May 2027**. Before cutover, map notice, consent or applicable legitimate use, withdrawal, processors, grievance, retention and breach handling to each processing purpose. Walk a synthetic withdrawal through collection, downstream instructions and closure. Route children's data and any significant-fiduciary designation separately. [Published Rules and schedules](https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf)
+3. Give counsel a dated provision-level commencement table, current-law dependencies, untested workflows and accountable owners. Confirm corrigenda and later notifications before activating statutory notices, filings or deadlines. [MeitY rules and corrigendum](https://www.meity.gov.in/documents/act-and-policies/digital-personal-data-protection-rules-2025-gDOxUjMtQWa)
+
 ## Source and applicability
 
 Start with the [MeitY rules, corrigendum and commencement resources](https://www.meity.gov.in/documents/act-and-policies/digital-personal-data-protection-rules-2025-gDOxUjMtQWa) and the [published 2025 Rules](https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf). English rule 1 and portions covering notice, security, breach and retention were checked on 2026-09-04. The complete Act, all Rules and schedules, corrigendum, commencement notification and later notifications have not been reconciled in this draft. Qualified legal review must resolve them before obligation-level conclusions.
@@ -32,6 +38,8 @@ Identify entities, services, processing purposes, data subjects, territorial fac
 
 ## Evidence and test plan
 
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
 The three packages below preserve the prior tailored plan and replace single-route sampling with full known population accounting. Technical test coverage remains separately stated.
 
 | Package | Minimum records | Reviewer challenge |
@@ -43,6 +51,21 @@ The three packages below preserve the prior tailored plan and replace single-rou
 Follow the [agent runbook](../agent-runbook.md): use `supported`, `not_supported`, `inconclusive`, `not_applicable` and `not_tested` for individual assertions. Split compound claims. A future effective date does not make an observed implementation failure disappear; label it as a readiness gap rather than an established present statutory violation.
 
 Fictional author desk case: a withdrawal action updates the application, but an identified processor continues the consent-dependent activity. The application-only success cannot support end-to-end completion. Record the processor gap, preserve the withdrawal timestamp and obtain the responsible owner's correction and verification. Counsel determines the applicable duties and timing.
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### Consent, individual, child-data, and vendor workflow record
+
+- **Request and owner:** Consent/withdrawal and request workflow designs and logs, identity/authorization procedures, child-data escalation inputs, grievance/complaint route, processor/vendor register, and contractual oversight from privacy, legal, product, procurement, and customer-operations owners.
+- **Validate and limit:** Trace a redacted request, withdrawal, vendor change, or child-data escalation through facts, human authority, action, communication, and follow-up. This provides workflow traceability; it cannot decide consent validity, a request outcome, or a child's status.
+
+### Security, breach, retention, and accountability readiness
+
+- **Request and owner:** Security-operation evidence, breach exercise/event timeline, escalation and notification decision inputs, retention/deletion evidence, risk exceptions, remediation/retest, and management-readiness review from security, incident, records, privacy, and executive owners.
+- **Validate and limit:** Sample an exercise or remediation item through detection, facts, authority, action, retest, and recorded legal-change assumption. This does not prove security effectiveness or determine reporting duty.
+
+</details>
 
 ## Failure branches and decisions
 

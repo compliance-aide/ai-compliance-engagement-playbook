@@ -4,6 +4,12 @@
 > the current [CISA CPG source](https://www.cisa.gov/cybersecurity-performance-goals)
 > and record the version retrieved at engagement start.
 
+## Engagement work order
+
+**Voluntary improvement plan and evidence ledger.** Choose the current CPG edition and relevant sector. For a prioritized goal, compare an approved safeguard with operating evidence and affected sites. Record the remaining gap, owner and next check.
+
+Use the [Publisher reference](https://www.cisa.gov/cybersecurity-performance-goals) and confirm the instrument adopted by the customer. Use the edition CISA identifies as CPG 2.0 when refreshing a current profile. Retain the original goal/version on historical findings. [CISA CPG 2.0 bulletin](https://content.govdelivery.com/accounts/USDHSCISA/bulletins/3ff7850).
+
 ## Engagement focus
 
 Define business and operational scope, executive ownership, risk appetite, and
@@ -41,6 +47,8 @@ Apply the [agent runbook](../agent-runbook.md). Obtain source version, approved 
 | 8. Renew roadmap | Independent reviewer challenges progress; sponsor reviews priorities. | Handoff with source versions, evidence, open work and next triggers. No CISA certification implied. |
 
 ## Evidence and test plan
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 **Source and rights snapshot.** Use the official [CISA Cybersecurity Performance Goals page](https://www.cisa.gov/cybersecurity-performance-goals), record the version retrieved, and preserve its applicable terms; prior locator snapshot 2026-07-31; detailed current-goal review pending. This plan is original operational guidance for voluntary improvement, not an endorsement, certification, or reproduction of CISA material.
 

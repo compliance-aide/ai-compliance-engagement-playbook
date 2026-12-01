@@ -2,6 +2,11 @@
 
 > Original operational guidance, not Regulation (EU) 2024/2847 text, legal advice, a conformity assessment, or a compliance claim. Confirm current requirements through the [EU Cyber Resilience Act regulation](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32024R2847).
 
+## Engagement decisions for December 2026 and early 2027
+
+- **Reporting now.** Identify the manufacturer, affected product versions, markets, awareness time and known users. Since 11 September 2026, Art. 14 covers actively exploited vulnerabilities and severe incidents impacting product security. Calendar the 24-hour early warning and 72-hour notification from awareness, with authorized submission through the single reporting platform. For active exploitation, the final report is due within 14 days after a corrective or mitigating measure is available. For a severe incident it is due within one month after the incident notification. Trace notices to impacted users, updates and delivery evidence. [Commission reporting guide](https://digital-strategy.ec.europa.eu/en/policies/cra-reporting)
+- **Conformity preparation.** For the main requirements applying 11 December 2027, the product owner and counsel select the product category and assessment route. Build a release dossier using intended use, security risk assessment, component inventory, vulnerability handling, support-period decision and tested update evidence. Document which parts need independent conformity assessment. Assign the declaration and CE-marking decision to the responsible economic operator. [CRA, Arts. 13, 28–32, 69 and 71](https://eur-lex.europa.eu/eli/reg/2024/2847/oj/eng)
+
 ## Engagement focus
 
 Maintain a product-cybersecurity engagement record that connects products with digital elements, accountable manufacturer and economic-operator roles, product and software lifecycle evidence, vulnerability handling, supplier dependencies, security events, remediation, required decision records, and independent assurance. Preserve a clear boundary between AI-supported evidence coordination and accountable legal, product-safety, market-access, and disclosure decisions.
@@ -43,6 +48,8 @@ Follow the [agent runbook](../agent-runbook.md). Obtain the full product/version
 - A report is drafted but no receipt exists: preserve its pending state and resolve submission outcome before any retry.
 
 ## Evidence and test plan
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 
 **Source and rights snapshot.** Use the official [EU Cyber Resilience Act regulation](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32024R2847), applicable Commission guidance, market/supervisory direction, and qualified legal/product-safety review; prior snapshot 2026-07-31; verify current source status. This is original lifecycle-evidence planning, not Regulation text, a product classification, conformity assessment, CE-marking basis, vulnerability-reporting conclusion, or market-access claim. Authorized humans confirm applicable role, product scope, timing, source rights, and permitted evidence use.

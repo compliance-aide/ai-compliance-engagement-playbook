@@ -4,6 +4,14 @@
 > Check the current [CSA CCM source](https://cloudsecurityalliance.org/research/cloud-controls-matrix)
 > and its intellectual-property terms.
 
+## Field guide for the engagement
+
+**Choose the work product.** For a provider control review, scope a named cloud service, deployment model, locations and subservice dependencies. For customer due diligence, request evidence for that exact service. For a STAR submission, select the scheme-specific questionnaire. The reference CAIQ bundled with CCM v4.1 and the Level 1 submission form are distinct. [CSA v4.1 package](https://cloudsecurityalliance.org/artifacts/cloud-controls-matrix-v4-1)
+
+For each licensed matrix entry in scope, have the control owner record the responsibility split, implementation statement, exceptions and evidence locator. For a provider-managed encryption claim, inspect a scoped configuration or independent assurance report, then verify what the customer must configure. Track unsupported claims to an owner, due date and retest.
+
+**Transition.** For early-2027 planning CSA's timetable allows v4.0 and v4.1 during the STAR transition and sets the v4.1-only submission milestone in December 2027. Record the service's registry history and obtain the current rule for its actual submission or renewal date. [CSA transition timetable](https://cloudsecurityalliance.org/blog/2026/02/19/ccm-v4-1-transition-timeline)
+
 ## Engagement focus
 
 Map in-scope cloud services, data flows, responsibility decisions, contacts, and
@@ -53,6 +61,8 @@ Follow the [agent runbook](../agent-runbook.md). Name service, security, procure
 - **Reference questionnaire selected for submission:** prepare the correct current STAR questionnaire and record the mismatch; completing a reference workbook is not submission readiness.
 
 ## Evidence and test plan
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 **Source and rights snapshot.** Use the current [CSA Cloud Controls Matrix source](https://cloudsecurityalliance.org/research/cloud-controls-matrix) and applicable CSA intellectual-property terms; prior snapshot 2026-07-31; verify current release and terms. This plan is original cloud-assurance evidence guidance, not a reproduction of CCM content, a completed assessment, a provider assurance statement, or a conformance claim. Human owners approve source use, service scope, responsibility decisions, and external representations.
 

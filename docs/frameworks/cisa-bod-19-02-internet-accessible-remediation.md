@@ -2,6 +2,14 @@
 
 > Original operational guidance, not a remediation order, production-change authorization or compliance conclusion.
 
+## Engagement work order
+
+**Legacy-to-current deadline decision.** Preserve the historical finding’s clock and directive version. For a present-day case, classify affected assets under the successor directive and compare actual remediation timestamps with its risk-based schedule.
+
+Use the [CISA directive 26-04](https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk) and confirm the instrument adopted by the customer. CISA labels BOD 19-02 revoked. Use 26-04 and its implementation guidance for current obligations where applicable.
+
+For an in-scope agency, BOD 26-04 Phase III is due within 180 days of June 10, 2026 (December 7). Use the directive’s Table 1 to verify applicable remediation deadlines and reconcile exposure tags to the asset population. Where CDM reporting is not fully automated, check that the prescribed reports were delivered every seven days. [CISA BOD 26-04](https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk)
+
 ## Source and applicability
 
 Read the [original directive](https://www.cisa.gov/sites/default/files/bod-19-02.pdf), [directive page](https://www.cisa.gov/news-events/directives/bod-19-02-vulnerability-remediation-requirements-internet-accessible-systems) and current agency direction. **Historical directive:** [BOD 26-04, issued June 10, 2026](https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk), explicitly revoked BOD 19-02 and BOD 22-01. Use this guide to reconcile historical records and migrate ongoing work to current authority, not to apply BOD 19-02 as a current mandate. Verify BOD 26-04 phase applicability, implementation guidance and agency instructions before assigning current deadlines. Preserve historical records under their original source version.
@@ -40,6 +48,8 @@ Apply the [agent runbook](../agent-runbook.md). Obtain current direction, scan a
 | 8. Renew coverage | Independent reviewer challenges inventory gaps, aging findings and closure evidence. | Handoff with remaining actions, owners and next verification events. |
 
 ## Evidence and test plan
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 **Source and rights snapshot.** Use the official [CISA BOD 19-02 page](https://www.cisa.gov/news-events/directives/bod-19-02-vulnerability-remediation-requirements-internet-accessible-systems) and applicable agency/component direction at engagement start; prior locator snapshot 2026-07-31; revoked status confirmed; current work follows BOD 26-04 as described above. This original plan does not reproduce directive requirements, determine an internet-exposed scope, order remediation, or make a compliance conclusion.
 

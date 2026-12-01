@@ -3,6 +3,12 @@
 > Original operational guidance. This guide does not declare an AI system safe,
 > fair, lawful, trustworthy or fit for deployment.
 
+## Engagement work order
+
+1. For each use case, name the accountable system owner, intended use, affected groups, model/version, deployment context and harm scenarios. Select an organizational profile and authorized evaluation data.
+2. Use Govern and Map to define responsibility, operating boundaries, impact assumptions and intervention procedures. Use Measure to compare observed outcomes, including disaggregated results and failure cases, with documented acceptance criteria. Use Manage to decide mitigation, monitoring, restricted use or retirement.
+3. Deliver a traceable risk register and evaluation record for the release owner. Repeat affected evaluations when the model, intended use, population or operating environment changes. NIST identifies AI RMF 1.0 as under revision. Treat a successor or sector profile as a distinct version until adopted. [NIST AI RMF program](https://www.nist.gov/itl/ai-risk-management-framework).
+
 ## Source and applicability
 
 Use the [NIST AI RMF program page](https://www.nist.gov/itl/ai-risk-management-framework)
@@ -61,12 +67,34 @@ risk. The table is an original execution sequence, not a certification method.
 
 ## Evidence and test plan
 
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
 | Request and custodian | Check | Expected observation | Failure or limit |
 | --- | --- | --- | --- |
 | Use-case/configuration inventory from product and engineering | Compare the evaluated model, data, prompts, tools and intended use with the target configuration. | Evidence names the same configuration and context. | A provider upgrade or unrecorded prompt/tool change makes affected results stale. |
 | Evaluation protocol/results from technical and domain owners | Reperform approved calculations and inspect adverse cases, coverage and uncertainty. | Results reconcile to retained observations under the declared method. | Missing cases, tool failures or unapproved thresholds are not a pass. |
 | Human oversight procedure from operations | Exercise a fictional exception in an approved QA setting and trace escalation to the designated decision maker. | The declared handoff works and its timing is observed. | A written procedure alone does not prove usable oversight. |
 | Monitoring/change records from operations | Trace a selected signal or complaint through triage, decision and corrective action. | Ownership and disposition are evidenced; pending items stay open. | No reported incidents does not establish absence of harm. |
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### AI use-case, role, and impact inventory
+
+- **Request and owner:** A versioned inventory of each use case, intended purpose, deployment context, model/data/provider dependencies, organization role, affected parties, and lifecycle state, owned by the product and AI-governance leads.
+- **Validate and limit:** Trace a selected inventory record to approved product documentation, deployed configuration, and responsible owner. This can support a bounded governance view; it cannot establish the correct classification, anticipated impact, or legal role.
+
+### Risk, evaluation, and limitation record
+
+- **Request and owner:** Risk-register entries, evaluation protocol, authorized results, data-quality/provenance inputs, stated performance and limitation records, and response decisions from product, risk, and technical owners.
+- **Validate and limit:** Reperform an approved result calculation or trace a selected claim to its evaluation source, measurement boundary, and human decision; preserve known blind spots. This can support transparent evaluation evidence, not a conclusion that all harms are controlled or results generalize.
+
+### Oversight, monitoring, and event-response evidence
+
+- **Request and owner:** Human-oversight design and test artifacts, monitoring thresholds, change/release approvals, feedback or complaint handling, incident records, and post-event actions from operations and governance owners.
+- **Validate and limit:** Trace a selected release or event to the oversight path, monitoring source, escalation, and corrective action. This can support that the declared process has records; it cannot prove human oversight is sufficient or that future behavior will remain acceptable.
+
+</details>
 
 ## Failure branches and decisions
 

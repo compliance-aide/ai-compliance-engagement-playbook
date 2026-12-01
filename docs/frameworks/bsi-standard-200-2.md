@@ -40,6 +40,8 @@ while keeping requirement conclusions pending. Follow the [agent runbook](../age
 
 ## Ordered workflow
 
+**IT-Grundschutz methodology.** Have the security lead select the methodology and model the information domain. Trace one target object to the applicable building block, implementation check and residual action.
+
 | Step | Action and owner | Output and exit check |
 | --- | --- | --- |
 | 1. Pin approach and scope | Management/security record the intended approach, information domain and exclusions. | Approved scope and source editions; no implied organisation-wide conclusion. |
@@ -56,12 +58,34 @@ sequence does not replace approach-specific instructions or a certification audi
 
 ## Evidence and test plan
 
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
 | Evidence and custodian | Check | Expected observation | Failure or limit |
 | --- | --- | --- | --- |
 | Structure map, architecture | Reconcile a process with supporting objects and dependencies. | Objects have stable IDs and owners. | An incomplete inventory cannot support complete modelling. |
 | Protection/grouping decisions, security | Compare group membership with approved protection needs and relevant properties. | Grouping has a substantive rationale. | Grouping solely to reduce record count conceals differences. |
 | Mapping/check records, reviewer | Trace an object to source reference and actual observation. | Edition, applicability and observed state are explicit. | A copied checklist is not implementation evidence. |
 | Risk/treatment/retest trail, risk/operators | Follow a gap through decision, change and verification. | Retest addresses the original condition. | A completed change ticket cannot establish effectiveness. |
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### Method-selection, scope, and structure package
+
+- **Request and owner:** Security leadership, architecture, and business owners provide approved methodology/approach decision, organizational and service boundary, structure/asset/dependency records, protection needs or objectives, accountable owners, and changes affecting scope.
+- **Validate and limit:** Trace a selected service or asset grouping from stated scope to structure record, protection decision, named owner, and source date. This can support a transparent application boundary; it cannot determine the correct approach, prove complete modeling, or establish sufficiency.
+
+### Implementation, gap, and risk-decision package
+
+- **Request and owner:** Service, security, and risk owners provide implementation references, documented gap or deviation records, risk analysis/decision references, treatment actions, target dates, owners, and completion or retest evidence.
+- **Validate and limit:** Inspect a selected gap from discovery through its affected boundary, evidence, human decision, treatment, and validation record. This can support visible handling of one identified gap; it cannot prove all gaps are known, authorize exceptions, or make a conformance conclusion.
+
+### Review, maintenance, and renewal package
+
+- **Request and owner:** Program and service owners provide review schedules, change-impact assessments, operating evidence samples, internal-review results, improvement actions, and management review decisions for the period.
+- **Validate and limit:** Trace a selected material change through impact review, owner decision, updated evidence, independent challenge, and follow-up action. This can support disciplined maintenance; it cannot establish ongoing effectiveness or replace an external assessment.
+
+</details>
 
 ## Failure branches and decisions
 

@@ -24,6 +24,8 @@ Use the [agent runbook](../agent-runbook.md). Record the exact source using Low+
 
 ## Ordered workflow
 
+**Low-plus impact qualification.** Obtain the agency’s rationale for Low+ and the applicable program baseline. Trace an added obligation into provider or customer evidence and keep unresolved ownership visible.
+
 1. **Preserve the original requirement.** Capture its exact identifier, context, dates and authority without reproducing restricted content publicly. Output: requirement provenance record.
 2. **Resolve the route.** Ask the responsible program/partner owners to identify the accepted level, baseline version, additions and decision path in the authorized engagement channel. Output: dated clarification or an explicit unresolved status. No external contact is authorized merely by this guide.
 3. **Build the obligation register.** Separate the confirmed base requirements, individually identified additions and government-specific conditions. Record source, owner and acceptance criteria for each. Output: complete register; do not infer extra controls by choosing arbitrary Moderate controls.
@@ -33,6 +35,8 @@ Use the [agent runbook](../agent-runbook.md). Record the exact source using Low+
 7. **Verify final representations.** Compare the actual program decision and buyer acceptance with the proposal and service catalog. Preserve the official status/level wording and describe contractual additions separately when appropriate. Output: approved claim record backed by authoritative evidence, not a fabricated Low+ badge.
 
 ## Evidence and test plan
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 ### Terminology and authority package
 

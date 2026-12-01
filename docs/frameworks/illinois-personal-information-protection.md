@@ -22,6 +22,8 @@ Record entities, systems, Illinois-resident datasets, owner/licensee/maintainer 
 
 ## Ordered workflow
 
+**Incident and safeguard review.** Identify owner versus maintainer, affected records and residents. Reconstruct notice decisions and escalation timestamps from the incident evidence and verify delivery where required.
+
 1. **Reconcile the population.** Account for all known scoped datasets, systems, physical materials, vendors and flows against authoritative inventories. Preserve unknowns. Record data elements, residency basis, encryption/redaction state and key access as separate facts. Do not presume that encryption excludes an event when keys may also be affected.
 2. **Establish preventive evidence.** Map safeguards, disclosure-contract security provisions and disposal arrangements to owners and current artifacts. Check actual operation, supplier responsibilities and remaining copies against approved expectations. A contract can support an obligation record; it does not prove supplier performance. Assign failures and unavailable evidence separately.
 3. **Open and preserve an incident record.** Record discovery, receipt of third-party notice, suspected acquisition, affected systems and initial scope with timestamps and timezones. Preserve authorized originals, provenance and access history. Incident leaders authorize containment; avoid destructive evidence changes. Escalate immediately to the designated team while facts are incomplete; do not wait for an AI-generated final report.
@@ -47,6 +49,8 @@ Counsel must record written law-enforcement delay authority where required and m
 
 ## Evidence and test plan
 
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
 Preserve the three tailored packages from the earlier draft, expanded to the complete known scoped population rather than selected paths.
 
 | Package | Minimum evidence | Challenge |
@@ -58,6 +62,26 @@ Preserve the three tailored packages from the earlier draft, expanded to the com
 Follow the [agent runbook](../agent-runbook.md): use `supported`, `not_supported`, `inconclusive`, `not_applicable` and `not_tested` for individual assertions. Do not erase a known failure with an aggregate uncertainty label. Preserve all available scoped evidence without silent sampling or caps; inventory completeness does not prove every technical combination was tested.
 
 Fictional author case: a general section 10 incident initially has 480 Illinois residents requiring notice, then the reconciled count becomes 520 before consumer notices are sent. Reopen the Attorney General route using the original timeline; do not restart the clock or keep the earlier below-threshold decision unchanged. Counsel approves the route; AI neither sends notices nor declares a violation.
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### Personal-information boundary and safeguard package
+
+- **Request and owner:** A human-approved data and system inventory, data-flow diagrams, information-owner assignments, access and encryption configuration references, vulnerability/remediation records, retention/deletion records, and relevant service-provider inventory from privacy, security, engineering, and procurement owners. State the in-scope business units, environments, data stores, and review period.
+- **Validate and limit:** Trace a selected data flow from collection or receipt through storage, access roles, transfer, service provider, and disposal evidence; inspect whether dated artifacts are attributable and access-controlled. This supports a factual safeguard and ownership record; it cannot classify information legally, prove every safeguard operated effectively, or establish statutory applicability.
+
+### Security-event investigation and preservation package
+
+- **Request and owner:** Event intake records, triage criteria, incident timeline, preserved log/export references, access to forensic chain-of-custody records, investigation assignments, scope hypotheses, containment/recovery work records, and counsel-directed decision records from incident-response, security, records, and legal owners. Use de-identified indexes in the public workpaper.
+- **Validate and limit:** Reperform a tabletop or trace a closed, de-identified event from intake to evidence preservation, scope updates, human decisions, recovery, and lessons learned; verify that access to sensitive evidence was limited. This supports readiness and traceability, not a conclusion that an event is or is not a breach, that investigation scope is complete, or that a duty was triggered.
+
+### Human notification-decision and recovery-assurance package
+
+- **Request and owner:** Counsel-approved decision log, contact and communication-owner roster, notice-template governance references, regulator/consumer communication approval records where applicable, recovery validation, corrective-action register, and post-event management review from legal, communications, executive, and security owners.
+- **Validate and limit:** Inspect a sampled exercise or incident file for source facts, authority, decision date, communication approval, recovery evidence, corrective action, and retest. This supports accountable decision documentation; it cannot approve a notice, prove timing or recipient sufficiency, substitute for counsel, or establish compliance.
+
+</details>
 
 ## Failure branches and decisions
 

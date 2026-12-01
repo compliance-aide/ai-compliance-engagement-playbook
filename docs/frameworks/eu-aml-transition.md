@@ -2,6 +2,12 @@
 
 > Original operational guidance, not legal advice, a suspicious-activity determination or an assessment of program adequacy.
 
+## Engagement decisions for December 2026 and early 2027
+
+- **Operate the current program.** The money-laundering reporting officer identifies the obliged entity, licensing jurisdiction, FIU, national customer due-diligence, beneficial ownership, monitoring, reporting and retention rules. Test a customer relationship through identity/ownership checks, risk classification, enhanced review where triggered, alert disposition and restricted escalation.
+- **Prepare the July transition.** AMLR generally applies **10 July 2027**, with the football agents and professional football clubs identified in Art. 3(3)(n)–(o) entering on **10 July 2029**. Check activity and exemptions, jurisdiction and national transposition for the separate directive. Assign policy, onboarding, monitoring and training changes by legal entity and date. [AMLR, Arts. 3 and 90](https://eur-lex.europa.eu/eli/reg/2024/1624/oj/eng) · [AMLD6](https://eur-lex.europa.eu/eli/dir/2024/1640/oj/eng)
+- **Close.** Retain a redacted test case, decisions about missing ownership evidence and remediation due dates. Suspicion, reporting and tipping-off decisions stay with the authorized officer. Keep actual STR records in the restricted case system.
+
 ## Source and applicability
 
 Keep three source tracks: the current national operating baseline, the future directly applicable EU requirements, and national implementation/supervisory measures. Record instrument, version, jurisdiction, entity, activity, source paragraph, application date and approving legal owner for each obligation.
@@ -67,6 +73,8 @@ A text-only agent supplies exact requests and expected observations. A tool-capa
 A fictional QA migration contains 12 open cases. The destination contains 11; the omitted case remains open in the source. The assertion “all open cases migrated” is `not_supported`. Engineering traces the missing identifier and tests the correction, while operations checks ownership and deadlines across all 12 cases. The agent neither closes the missing case nor determines whether it should be reported. If the source export instead failed before population reconciliation, that test would be `not_tested` and require a new authorized export.
 
 ## Evidence and test plan
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 
 **Source and rights snapshot.** Use [Regulation (EU) 2024/1624](https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A32024R1624), the related EU AML package material, applicable national law and supervisory direction, and qualified AML/legal review; prior snapshot 2026-07-31; verify current source status. This original transition-planning aid does not reproduce legal requirements, decide obliged-entity scope, customer due diligence, beneficial ownership, suspicious activity, filing duty, account restriction, or program adequacy. Legal/MLRO and accountable business owners confirm the transition approach and controlled handling of sensitive data.

@@ -2,6 +2,12 @@
 
 > Original operational guidance, not FIPS SHA-3 content, an algorithm-selection decision, an approval, or a compliance claim. Confirm current material through [FIPS 202](https://csrc.nist.gov/pubs/fips/202/final) and the organization’s approved cryptography, security, architecture, legal, and operational decisions.
 
+## Engagement work order
+
+**SHA-3/SHAKE usage profile.** Classify each SHA-3 or SHAKE use by application, construction and requested output length. Compare the deployed setting and version with its specification and relevant validation evidence.
+
+Publisher record checked December 1, 2026. [FIPS 202](https://csrc.nist.gov/pubs/fips/202/final), published August 2015.
+
 ## Engagement focus
 
 Operate a governed lifecycle for in-scope SHA-3 and extendable-output-function uses. Connect each use case to an approved purpose and scope, protected data and system context, implementation and configuration decisions, protocol, signature, derivation, or randomness dependencies where relevant, interfaces, access, logging, validation, supplier dependencies, changes, incidents, transition planning, and retirement. A configuration extract, implementation record, supplier statement, test result, or audit log is evidence to assess; none alone proves suitable function use, correct implementation, protected data, approved use, secure operation, or compliance.
@@ -29,6 +35,8 @@ Record use case, exact function, required output length and units, input encodin
 7. **Review bounded conclusions.** Separate computation, input/output contract, reference trust and approved purpose. Assign unresolved design questions to qualified owners. Output a draft evidence packet without claiming whole-system security from a successful digest comparison.
 
 ## Evidence and test plan
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 ### Function use and input/output contract
 

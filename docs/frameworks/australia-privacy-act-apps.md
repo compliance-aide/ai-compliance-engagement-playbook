@@ -3,6 +3,11 @@
 > Original operational guidance, not Australian legal advice, an individual
 > rights decision or an authorisation to disclose personal information.
 
+## Engagement decisions for December 2026 and early 2027
+
+- **Privacy policy by 10 December 2026.** The APP 1 transparency obligation covers an APP entity that has arranged use of a computer program to make a decision, or do something substantially and directly related to it, using personal information when the decision could reasonably be expected to significantly affect the person's rights or interests. Inventory relevant decisions and information, including outsourced workflows. Trace the decision path, legally approved policy wording and published version to the affected service. [OAIC automated-decision transparency guidance](https://www.oaic.gov.au/news/media-centre/new-resources-on-transparency-for-use-of-ai-and-automated-decision-making)
+- **Separate operational tests.** Use a fictional access/correction request and disposal decision to check the APP owner, lawful retention and supplier follow-through. For a suspected eligible breach, log awareness of reasonable grounds, containment, serious-harm and remedial-action analysis. Take all reasonable steps to complete the assessment within 30 calendar days. Once there are reasonable grounds to believe an eligible breach occurred, route required notifications as soon as practicable. [OAIC breach response guide](https://www.oaic.gov.au/privacy/notifiable-data-breaches/quick-reference-guide-for-responding-to-data-breaches)
+
 ## Source and applicability
 
 Use the [OAIC APP guidelines](https://www.oaic.gov.au/privacy/australian-privacy-principles/australian-privacy-principles-guidelines).
@@ -46,6 +51,8 @@ status and the applicable clock before configuring response tasks. Use the
 
 ## Ordered workflow
 
+**Privacy lifecycle and rights handling.** Trace collection through a notice, actual use and disclosure. Walk an access or correction case through its response and review the handling of downstream copies.
+
 | Step | Action and owner | Output and exit check |
 | --- | --- | --- |
 | 1. Confirm scope and duties | Privacy/counsel identify entity role, data/process scope and legal exceptions. | Source-backed applicability register; no exemption inferred solely from company size. |
@@ -61,12 +68,34 @@ assessment method.
 
 ## Evidence and test plan
 
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
 | Request and custodian | Check | Expected observation | Failure or limit |
 | --- | --- | --- | --- |
 | Collection/flow map from business/privacy | Trace a selected collection through notice, purpose, storage and recipient. | Actual activity and approved records agree. | An unmapped overseas route remains a gap. |
 | Rights procedures/cases from privacy | Exercise access and correction separately with approved timing and identity cases. | Correct role-specific route, decision and output are observed. | A generic timer or excessive identity request may fail the approved method. |
 | Retention/security records from operations | Trace a fictional eligible disposal and a held record, plus approved access checks. | Actions match authority and actual state can be read back. | A policy does not prove deletion, protection or lawful retention. |
 | Supplier/event decisions from privacy/security | Follow an event through evidence, legal review, corrective action and retest. | Facts and decisions remain separate and accountable. | Incident detection alone does not decide notifiability. |
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### Personal-information flow, purpose, and sharing record
+
+- **Request and owner:** Entity/applicability inputs, personal-information collection/purpose inventory, notice/policy versions, systems, recipient/vendor and overseas-disclosure record, from privacy, product, and vendor owners.
+- **Validate and limit:** Trace a selected collection to the notice, system, purpose, owner, recipient, and cross-border record. This can support a traceable fact base; it cannot determine whether an APP applies, an exception, or a disclosure's legal status.
+
+### Access, correction, retention, and security-operation evidence
+
+- **Request and owner:** Access/correction intake and response records, retention/disposal schedule/execution evidence, security and access-control records, complaint register, and staff guidance from privacy, records, security, and operations owners.
+- **Validate and limit:** Trace an approved request or disposal selection to source record, timing, owner, and escalation while minimizing personal information. This can support observable process operation; it cannot decide the appropriate response or prove safeguards effective in every case.
+
+### Vendor, incident, and governance-review record
+
+- **Request and owner:** Vendor oversight/change records, incident or exercise timeline, remediation/retest, exception approvals, and quarterly/annual governance decisions from accountable owners.
+- **Validate and limit:** Trace a selected vendor or incident to source evidence, authority, limitation, and corrective action. This can support accountable follow-through; it cannot determine notification/reportability or approve risk acceptance.
+
+</details>
 
 ## Failure branches and decisions
 

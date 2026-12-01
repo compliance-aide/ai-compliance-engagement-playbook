@@ -1,6 +1,12 @@
 # DoD Zero Trust Reference Architecture v2 — engagement guide
 
-> Original operational guidance, not DoD content or a Department of Defense authorization decision. Confirm source status through the [DoD reference architecture](https://dodcio.defense.gov/Portals/0/Documents/Library/(U)ZT_RA_v2.0(U)_Sep22.pdf).
+> Original operational guidance, not DoD content or a Department of Defense authorization decision. Confirm source status through the [DoD reference architecture](https://dodcio.defense.gov/Portals/0/Documents/Library/%28U%29ZT_RA_v2.0%28U%29_Sep22.pdf).
+
+## Engagement work order
+
+**Component execution roadmap and dependency record.** Trace a component’s chosen zero-trust activity to its enterprise dependency, accountable owner and observable access decision. Reconcile roadmap milestones against component delivery and incomplete dependencies.
+
+Use the [DoD Zero Trust Reference Architecture v2.0](https://dodcio.defense.gov/Portals/0/Documents/Library/%28U%29ZT_RA_v2.0%28U%29_Sep22.pdf) and confirm the instrument adopted by the customer.
 
 ## Engagement focus
 
@@ -44,7 +50,9 @@ Follow the [agent runbook](../agent-runbook.md). Identify mission services, user
 
 ## Evidence and test plan
 
-**Source and rights snapshot.** Use the official [DoD Zero Trust Reference Architecture v2](https://dodcio.defense.gov/Portals/0/Documents/Library/(U)ZT_RA_v2.0(U)_Sep22.pdf), current DoD/component mission and authorization direction, and authorized source access; prior snapshot 2026-07-31; verify current architecture and implementation direction. This original plan does not reproduce architecture content, select a target state, set a maturity result, authorize a system, approve access, or make a Department of Defense compliance claim. Authorized DoD/component officials decide architecture, mission scope, risk, funding, deployment, and representation.
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
+**Source and rights snapshot.** Use the official [DoD Zero Trust Reference Architecture v2](https://dodcio.defense.gov/Portals/0/Documents/Library/%28U%29ZT_RA_v2.0%28U%29_Sep22.pdf), current DoD/component mission and authorization direction, and authorized source access; prior snapshot 2026-07-31; verify current architecture and implementation direction. This original plan does not reproduce architecture content, select a target state, set a maturity result, authorize a system, approve access, or make a Department of Defense compliance claim. Authorized DoD/component officials decide architecture, mission scope, risk, funding, deployment, and representation.
 
 ### 1. Mission, architecture, and transformation-governance package
 

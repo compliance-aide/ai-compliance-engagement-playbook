@@ -2,6 +2,12 @@
 
 > Original operational guidance, not legal advice or a compliance assertion. Draft pending independent source, skeptical and rights review.
 
+## Engagement decisions for December 2026 and early 2027
+
+1. The security official and business owners identify covered-entity and business-associate activities. Trace ePHI through users, devices, vendors, backup and disposal. For each risk-analysis finding record the threat, vulnerability, potential impact, proposed safeguard and owner. For addressable specifications document the reasoned decision and any equivalent alternative. [HHS Security Rule](https://www.hhs.gov/hipaa/for-professionals/security/index.html)
+2. Map the access policy to a terminated user's access revocation and the contingency plan to a restoration record with a usability check. Keep implementation date, failed results, remediation and retest alongside the approved policies. Distinguish ongoing risk management and periodic evaluation from a certification engagement. Link suspected unauthorized use or disclosure to the [breach packet](hitech-breach-readiness.md).
+3. Keep proposed Security Rule changes in a planning register. The November 2026 final **Privacy Rule** has a **19 January 2027** effective date and **19 July 2027** compliance date. Assign the privacy lead the access procedures, app delivery, workforce training and evidence of delivery affected by that change. [HHS regulatory initiatives](https://www.hhs.gov/hipaa/for-professionals/regulatory-initiatives/index.html) · [Published Privacy Rule and dates](https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23429.htm)
+
 ## Source and applicability
 
 Use the [Security Rule](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164/subpart-C) and [HHS overview](https://www.hhs.gov/hipaa/for-professionals/security/laws-regulations/index.html). The overview read 2026-09-04 explicitly distinguishes the rule currently in effect from proposed modifications. Do not silently turn a proposal into a current obligation.
@@ -34,7 +40,9 @@ Follow the [agent runbook](../agent-runbook.md). Record entity/role decisions, s
 
 ## Evidence and test plan
 
-These packages retain the earlier PR340 domains, with complete population reconciliation. Each test needs criterion/source, scope, expectation, method, actual outcome, date, owner and limitation. Selection of technical cases must remain explicit; no silent trimming, sampling or capping of assessment evidence is allowed. Previous review status does not transfer to this rewritten draft.
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
+Reconcile all in-scope systems, records and business associates. Each test needs criterion/source, scope, expectation, method, actual outcome, date, owner and limitation. Selection of technical cases must remain explicit; no silent trimming, sampling or capping of assessment evidence is allowed.
 
 ### 1. ePHI boundary, role, and supplier record
 

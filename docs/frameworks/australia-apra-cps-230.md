@@ -43,6 +43,8 @@ Follow the [agent runbook](../agent-runbook.md).
 
 ## Ordered workflow
 
+**Critical operations and service-provider review.** Link each critical operation to its board-approved tolerance and material providers. Compare a disruption exercise with the tolerance, reconcile actual recovery time and give the board the breaches and provider dependencies.
+
 | Step | Action and owner | Output and exit check |
 | --- | --- | --- |
 | 1. Reconcile operation scope | Operations and risk owners compare service inventory with the approved critical-operation register. | Each inclusion/exclusion has a decision and owner; unexplained omissions remain open. |
@@ -58,12 +60,34 @@ plan for actual obligations and decisions.
 
 ## Evidence and test plan
 
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
 | Request and custodian | Check | Expected observation | Failure or limit |
 | --- | --- | --- | --- |
 | Operation/tolerance register from operations and risk | Trace a selected operation to customer impact rationale, decision and dependencies. | Scope and approved expectations are consistent. | An arbitrary recovery target is not a management tolerance. |
 | Provider/fallback records from procurement and continuity | Follow one dependency failure into the approved alternative and its demonstrated capacity. | Plan and observed resources reconcile. | A contractual promise does not prove usable fallback capacity. |
 | Exercise evidence from continuity | Compare actual timing, data and service observations with predeclared criteria. | Results and limitations are reproducible. | A tabletop discussion cannot prove live recovery timing. |
 | Findings and oversight records from risk/internal audit | Trace adverse results through ownership, remediation, retest and reporting decision. | Closure has observed support and retained history. | A closed ticket does not establish resilience. |
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### Critical-operation and tolerance decision record
+
+- **Request and owner:** Service/process inventory, critical-operation analysis inputs, disruption-tolerance proposals, dependency map, accountable-owner assignments, and approval records from operations, risk, and accountable management.
+- **Validate and limit:** Trace a selected operation from business rationale through dependency and tolerance inputs to the human decision record. This supports evidence of a governed decision path; it cannot determine criticality, adequacy of a tolerance, or resilience.
+
+### Provider, continuity, and disruption-evidence package
+
+- **Request and owner:** Material-provider/service records, due-diligence and performance records, continuity plans, exercise designs/results, incident timelines, communications, and remediation records from procurement, provider, continuity, and operations owners.
+- **Validate and limit:** Trace a sampled critical operation through its provider/dependency record to a relevant exercise or disruption record, then to issue ownership and retest. This can show retained evidence for the sampled path; it cannot establish provider performance or preparedness in an untested event.
+
+### Governance, exception, and annual-review package
+
+- **Request and owner:** Board/management reporting inputs, exceptions, risk and resourcing decisions, remediation/retest evidence, independent-review workpapers, and source-change log from risk and management owners.
+- **Validate and limit:** Trace a selected exception to authority, rationale, expiry, mitigation, and retest status. This supports accountable oversight; it cannot accept risk, close remediation, or make a prudential conclusion.
+
+</details>
 
 ## Failure branches and decisions
 

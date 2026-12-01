@@ -3,6 +3,12 @@
 > Original operational guidance, not legal advice, a patient decision or an
 > authorization to disclose substance use disorder records.
 
+## Engagement decisions for December 2026 and early 2027
+
+1. Identify a federally assisted Part 2 program and each lawful holder. Mark where Part 2 records enter EHR, payer and vendor workflows. Trace a treatment/payment/operations consent through permitted disclosures, revocation and redisclosure. Maintain a separate decision path for SUD counseling notes and uses in proceedings against a patient. Route compulsory process to counsel before any disclosure. [HHS Part 2 overview](https://www.hhs.gov/hipaa/part-2/index.html)
+2. Treat **16 February 2026** as a compliance milestone already reached. Inspect the notice actually provided to patients, training records, complaint intake, disclosure controls and incident handoff. For a HIPAA entity receiving or maintaining Part 2 records, check its HIPAA notice against applicable Part 2 content. Have the privacy officer own corrected notices, distribution and a retraced test case. [OCR enforcement notice](https://www.hhs.gov/press-room/hhs-announce-civil-enforcement-program-sud-patient-records.html) · [HHS model notices](https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/model-notices-privacy-practices/index.html)
+3. For a suspected breach of unsecured records, open the [breach workflow](hitech-breach-readiness.md) and identify the responsible Part 2 program. Keep accounting-of-disclosure commencement under separate legal review. [HHS final-rule fact sheet](https://www.hhs.gov/hipaa/for-professionals/regulatory-initiatives/fact-sheet-42-cfr-part-2-final-rule/index.html)
+
 ## Source and applicability
 
 Use [current eCFR Part 2](https://www.ecfr.gov/current/title-42/chapter-I/subchapter-A/part-2)
@@ -59,12 +65,34 @@ or a complete legal decision tree.
 
 ## Evidence and test plan
 
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
 | Request and custodian | Check | Expected observation | Failure or limit |
 | --- | --- | --- | --- |
 | Approved program/flow map from program and privacy owners | Trace reviewer-selected routes across originating program, storage and recipient. | Each route has a coverage decision and accountable owner. | Metadata traceability alone cannot settle legal coverage. |
 | Consent/form/notice versions from privacy | Match a fictional case to the approved version and purpose-specific route. | Correct version and decision path are observable. | A broad consent must not be assumed sufficient for every record or purpose. |
 | QA outputs and access records from technology | Exercise authorized, missing-authority and escalation cases under approved expectations. | Permitted output is bounded; blocked cases expose no record. | A denial message with leaked data is an adverse result. |
 | Event/legal-request records from incident and counsel owners | Trace preservation, escalation, decision and approved communication references. | Facts and authority are distinguishable and timestamps retained. | A subpoena or apparent urgency is not AI authority to disclose. |
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### Program scope and Part 2 record boundary
+
+- **Request and owner:** Program inventory, service/location and legal-entity map, system/data-flow diagram, record classifications, and accountable program/privacy owner attestations.
+- **Validate and limit:** Trace a selected record route from program intake through systems and recipients, preserving only approved metadata. This supports a factual scope trail; it cannot determine Part 2 applicability or whether a record is covered.
+
+### Consent, disclosure, and recipient-control evidence
+
+- **Request and owner:** Consent/authorization workflow and version history, disclosure/accounting log, recipient identity and purpose fields, minimum-necessary access configuration, and workforce procedure/training records owned by privacy, records, and operations.
+- **Validate and limit:** Independently trace a redacted sample from request and identity checks to human authorization, disclosure outcome, recipient record, and any documented refusal or escalation. This evidences workflow traceability; it cannot authorize disclosure or decide consent validity, redisclosure limits, or exceptions.
+
+### Incident, legal request, and assurance record
+
+- **Request and owner:** Security-event timeline, legal/subpoena request escalation records, complaint records, training completion, access-review evidence, exercise results, and remediation register.
+- **Validate and limit:** Trace a selected event or request to preservation, counsel review, decision authority, communications approval, corrective action, and retest. This supports accountable handling; it cannot determine breach/reporting duties, respond to legal process, or make an audit conclusion.
+
+</details>
 
 ## Failure branches and decisions
 

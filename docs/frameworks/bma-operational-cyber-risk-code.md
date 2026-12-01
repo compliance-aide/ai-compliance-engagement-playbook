@@ -42,6 +42,8 @@ while permitted inventory work continues. Use the [agent runbook](../agent-runbo
 
 ## Ordered workflow
 
+**Regulated-entity supervisory review.** Confirm the BMA code applicable to the licensed entity. Map material outsourced services to board risk decisions and inspect the latest failed recovery objective and corrective action.
+
 | Step | Action and owner | Output and exit check |
 | --- | --- | --- |
 | 1. Resolve entity scope | Compliance maps each licence to the governing code and related obligations. | Versioned applicability record and unresolved source gaps. |
@@ -54,12 +56,34 @@ while permitted inventory work continues. Use the [agent runbook](../agent-runbo
 
 ## Evidence and test plan
 
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
 | Evidence and custodian | Check | Expected observation | Failure or limit |
 | --- | --- | --- | --- |
 | Licence/source register, compliance | Trace service/entity to applicable instrument and version. | Scope decision is supported. | Insurance or digital-asset duties cannot be copied indiscriminately. |
 | Risk/asset/provider map, security | Follow a material service across dependencies to safeguards and owners. | Gaps and shared responsibilities are explicit. | Provider outsourcing is not evidence that risk disappeared. |
 | Monitoring/recovery results, operations | Compare approved expected behavior with observed QA results. | Failed paths and coverage limits remain recorded. | A tabletop cannot prove live recovery performance. |
 | Exception/retest records, risk/audit | Follow finding through authorised treatment, expiry and independent challenge. | Closure evidence addresses the original issue. | An expired exception or completed ticket cannot prove remediation. |
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### Entity scope, governance, and cyber-risk record
+
+- **Request and owner:** Licensed-entity/service inventory, board and management accountability records, information and technology asset context, risk-assessment method/results, material-provider context, and dated governance decisions from compliance, risk, security, technology, and business owners.
+- **Validate and limit:** Trace a selected material service or asset to its owner, risk context, provider/dependency record, and management or board review. This can support transparent planning evidence; it cannot determine regulated scope, establish proportionality, or prove all operational-cyber risks are known.
+
+### Safeguard operation, monitoring, and response evidence
+
+- **Request and owner:** Approved safeguard standards and implementation records, privileged-access/change evidence, monitoring and test outputs, vulnerability/remediation records, incident-response evidence, continuity/recovery exercises, and provider-security evidence from security, technology, operations, and service owners.
+- **Validate and limit:** Trace a human-selected observation, test, or incident through source evidence, accountable response, escalation, corrective action, and retest. This can support a limited evidence trail; it cannot prove sustained operating effectiveness, authorize a safeguard, or decide incident notification.
+
+### Independent challenge, exception, and remediation workpaper
+
+- **Request and owner:** Assurance/test plans and results, exception register, management risk decisions, remediation plans, audit observations, and closure/retest records from risk, internal audit, security, and management owners.
+- **Validate and limit:** Trace a selected exception or finding to rationale, accountable approver, mitigation, expiry, supporting evidence, and independent retest/challenge. This can support accountable oversight; it cannot accept risk, close remediation, or replace independent assurance.
+
+</details>
 
 ## Failure branches and decisions
 

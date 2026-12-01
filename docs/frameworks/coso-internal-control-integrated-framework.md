@@ -22,6 +22,8 @@ Follow the [agent runbook](../agent-runbook.md). Create a scope record and one w
 
 ## Ordered workflow
 
+**Internal-control evaluation.** Start with a specified objective, risk and owner. Follow one control from design through execution, identify contradictory data, and route deficiencies to management and oversight.
+
 | Step | Action and accountable owner | Output and exit condition |
 | --- | --- | --- |
 | 1. Fix the evaluation boundary | Management identifies objectives, entities, processes, time period and governing assessment criteria. | Approved scope, source versions and intended reporting audience; unresolved boundaries have owners. |
@@ -43,6 +45,8 @@ Follow the [agent runbook](../agent-runbook.md). Create a scope record and one w
 - **Severity or applicability disputed:** preserve both rationales with sources and route to the accountable reviewer. Neither majority vote nor AI confidence resolves the framework judgment.
 
 ## Evidence and test plan
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 **Source and rights snapshot.** Consult the current [COSO internal-control guidance page](https://www.coso.org/internal-control); prior snapshot 2026-07-31; revalidate edition, supplements and rights. Underlying framework material may be licensed. This is original operational guidance, not reproduced COSO content, a controls evaluation, or an effectiveness conclusion; a named control owner confirms permitted source use.
 

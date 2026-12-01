@@ -1,15 +1,46 @@
 # NIST SP 800-40 Revision 4 — patch-management engagement guide
 
+## Source and applicability
+
 > Original operational guidance, not NIST content or an approval to deploy. Confirm status at the [NIST publication record](https://csrc.nist.gov/pubs/sp/800/40/r4/final).
+
+Publisher record checked December 1, 2026. [NIST SP 800-40 Rev. 4](https://csrc.nist.gov/pubs/sp/800/40/r4/final), published April 2022.
+
+## Ordered workflow
+
+### Engagement work order
+
+**Patch coverage and exception ledger.** Reconcile software inventory, update applicability, business maintenance windows and actual installation verification. Treat excluded, unavailable and failed assets as separate work items.
 
 ## Engagement focus
 
 Maintain technology inventory, update sources, prioritization criteria, test evidence, deployment approvals, exceptions, rollout status, verification records, recovery plans, and risk decisions.
 
-## Roles and annual rhythm
+## Roles
 
-System owners approve change windows and exceptions; independent reviewers sample the evidence chain. AI correlates inventory, advisories, tickets, and results, but cannot deploy changes or waive risk. Track continuously, test quarterly, and review annually.
+System owners approve change windows and exceptions; independent reviewers sample the evidence chain. AI correlates inventory, advisories, tickets, and results, but cannot deploy changes or waive risk.
 
+## Before starting
+
+Request the asset inventory, patch deployment, exception and verification records. Record their owners, scope and period in the [agent runbook](../agent-runbook.md).
+
+## Evidence and test plan
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
+Reconcile an installation report with observed versions and identify nonreporting assets separately.
+
+## Failure branches and decisions
+
+If the source records disagree with the patch coverage and exception ledger, retain the conflicting versions. Ask the endpoint security lead to resolve the discrepancy or record the affected conclusion as inconclusive.
+
+## Cadence and renewal
+
+Track continuously, test quarterly, and review annually. Confirm which dates the governing source or agreement makes binding.
+
+## Completion and handoff
+
+Deliver the patch coverage and exception ledger to the endpoint security lead with evidence locators, actual coverage, exceptions and any open retest. Record the reviewer’s finding and the accountable decision separately.
 
 ## Universal engagement contract
 

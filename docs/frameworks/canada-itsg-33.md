@@ -1,10 +1,18 @@
-# Canada ITSG-33 security-risk management engagement guide
+# Canada cyber security and privacy risk management / ITSG-33 transition
 
 > Original operational guidance, not Canadian government direction, a control catalogue, risk acceptance or an authorization decision.
 
+## Route by document and assessment decision
+
+The Cyber Centre’s **Cyber security and privacy risk management** series replaces the ITSG-33 lifecycle framework. ITSP.10.035 superseded the overview on October 29, 2026. ITSP.10.036 superseded Annex 1 for organizational work on September 14, 2026. ITSP.10.033 superseded the Annex 3A catalogue on March 31, 2026. [Overview](https://www.cyber.gc.ca/en/guidance/cyber-security-privacy-risk-management/cyber-security-privacy-risk-management-lifecycle-approach-overview-itsp10035) · [Organizational activities](https://www.cyber.gc.ca/en/guidance/cyber-security-privacy-risk-management/organizational-cyber-security-privacy-risk-management-activities-itsp10036) · [Catalogue foreword](https://www.cyber.gc.ca/en/guidance/cyber-security-privacy-risk-management/itsp10033/foreword-overview-introduction)
+
+For a new engagement, name the programme sponsor, privacy lead, system owner, assessor and delegated authorizing official. Confirm the approved profile, catalogue version and assessment activities. The series describes ITSP.10.037 for system lifecycle work. At this review the series index did not link an issued copy of .037. Obtain the department's adopted system-level method before treating a prospective document as operative. Trace an information flow through security and privacy risk, selected treatment, verification result and authorization condition; schedule monitoring and reassessment. [Series index](https://www.cyber.gc.ca/en/guidance/cyber-security-privacy-risk-management)
+
+For an older authorization, record each cited annex and preserve the assessment and decision it supported. Build an edition-change and evidence-gap register before seeking a fresh authorization.
+
 ## Source and applicability
 
-Start with the [ITSG-33 overview](https://www.cyber.gc.ca/en/guidance/it-security-risk-management-lifecycle-approach-itsg-33), [departmental activities](https://www.cyber.gc.ca/en/guidance/annex-1-departmental-it-security-risk-management-activities-itsg-33) and [system activities](https://www.cyber.gc.ca/en/guidance/annex-2-information-system-security-risk-management-activities-itsg-33). Source check: 2026-09-04. The November 2012 lifecycle guidance distinguishes departmental risk management from work throughout a system's implementation, operation and disposal.
+For a legacy engagement consult the [ITSG-33 overview](https://www.cyber.gc.ca/en/guidance/it-security-risk-management-lifecycle-approach-itsg-33), [departmental activities](https://www.cyber.gc.ca/en/guidance/annex-1-departmental-it-security-risk-management-activities-itsg-33) and [system activities](https://www.cyber.gc.ca/en/guidance/annex-2-information-system-security-risk-management-activities-itsg-33). The November 2012 lifecycle guidance distinguishes departmental risk management from work throughout a system's implementation, operation and disposal.
 
 **Catalogue transition:** the [ITSP.10.033 foreword](https://www.cyber.gc.ca/en/guidance/cyber-security-privacy-risk-management/itsp10033/foreword-overview-introduction) explicitly supersedes ITSG-33 Annex 3A, effective March 31, 2026. It also identifies newer organizational and system lifecycle publications. Do not infer that every older annex or every existing authorization has the same replacement or transition status. Record the exact documents and versions mandated by the organization, obtain current transition direction, and preserve historical references when reviewing older evidence. This guide does not supply a control crosswalk or decide equivalence.
 
@@ -22,6 +30,8 @@ Follow the [agent runbook](../agent-runbook.md). Identify whether the work conce
 
 ## Ordered workflow
 
+**Departmental system security assessment.** Pin the selected profile, tailoring rationale and system lifecycle stage. Trace one inherited and one local safeguard through assessment evidence to the authority’s residual-risk record.
+
 | Step | Action and owner | Output and exit check |
 | --- | --- | --- |
 | 1. Set organizational context | Business/security owners identify the governing direction, business needs, domain assumptions and common services. Coordinator records the applicable catalogue and any transition question. | Versioned context and decision-owner register. Unresolved source applicability blocks dependent conclusions. |
@@ -36,6 +46,8 @@ Follow the [agent runbook](../agent-runbook.md). Identify whether the work conce
 
 ## Evidence and test plan
 
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
 Use the complete approved requirement register to define coverage. These original examples are working aids, not the official assessment procedure or control set. Keep the entire evidence corpus available; never trim evidence sent to a scorer.
 
 | Package and owner | Verification task | Limitation |
@@ -47,6 +59,26 @@ Use the complete approved requirement register to define coverage. These origina
 | Authorization and monitoring — system owner | Compare the actual decision with its recorded conditions, monitoring evidence, escalations and subsequent changes. | Administrative readback proves recording, not delegated authority or effective security by itself. |
 
 Workpapers record source, collector, date, period, requirement, environment, expected/actual observation, evidence pointer, limitation, reviewer and follow-up. If testing uses a selected population, state its rationale and untested coverage. Intrusive tests and production changes need separately approved plans; use authorized QA exercises or retained records where appropriate.
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### Organization, system, and risk-context package
+
+- **Request and owner:** Business/system authorities provide approved service purpose, organizational and system boundaries, dependencies, accountable roles, risk assumptions, information/asset context, and material-change history.
+- **Validate and limit:** Trace one significant system dependency or risk assumption to a current context record, accountable owner, evidence date, and stated impact. This is a traceability test, not a determination of applicability, completeness, or risk acceptability.
+
+### Security-assessment and corrective-action package
+
+- **Request and owner:** Security practitioners and assessment owners provide original implementation records, evidence references, assessment plans/results, limitations, findings, corrective-action register, retest records, and evidence coverage dates.
+- **Validate and limit:** Sample one assessment observation from its scope and evidence reference through finding/limitation, accountable owner, corrective action, and retest/open status. This does not establish assessment completeness, safeguard effectiveness, or acceptable residual risk.
+
+### Authorization-input and continuous-monitoring package
+
+- **Request and owner:** The system owner and authorizing-decision authorities provide decision records, conditions, monitoring outputs, incident/change records, exception/risk decisions, reassessment schedule, and source-change log.
+- **Validate and limit:** Trace one open condition or material change from detection to human decision, required follow-up, monitoring evidence, and next review. This can show a governed record; it cannot accept risk, authorize operation, or attest that monitoring is complete.
+
+</details>
 
 ## Failure branches and decisions
 

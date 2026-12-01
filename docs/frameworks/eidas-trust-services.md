@@ -22,6 +22,8 @@ Follow the [agent runbook](../agent-runbook.md). Name trust-service operations, 
 
 ## Ordered workflow
 
+**Trust-service status review.** Identify the exact provider, service, jurisdiction and historic time. Check the trusted-list entry and status history before relying on a credential or signature claim.
+
 | Step | Action and accountable owner | Output and exit condition |
 | --- | --- | --- |
 | 1. Resolve legal and service scope | Counsel and service owners identify applicable roles, service types and current requirements. | Source register and approved scope, including transitions and unresolved legal questions. |
@@ -47,6 +49,8 @@ Follow the [agent runbook](../agent-runbook.md). Name trust-service operations, 
 A fictional QA validation record reports a successful HTTP request but an indeterminate signature result because status evidence is unavailable. The work item is `inconclusive` for the assertion that the supplied evidence establishes the expected validation result. Preserve the original response and artifact identifier; the validation owner must retrieve the missing evidence or approve the method's defined handling. This is not a failed signature conclusion or permission to sign a replacement.
 
 ## Evidence and test plan
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 **Source and rights snapshot.** Use the [European Commission eIDAS overview](https://digital-strategy.ec.europa.eu/en/policies/discover-eidas), applicable official EU legal material, the relevant trusted-list source, and approved counsel; prior snapshot 2026-07-31; verify amended legal framework and service status. This is original evidence-planning language, not legal advice, a qualified-status determination, a trusted-list assertion, or a trust-service certification. Counsel and competent authorities determine legal effect and qualified status.
 

@@ -51,6 +51,8 @@ Follow the [agent runbook](../agent-runbook.md).
 
 ## Ordered workflow
 
+**Payment-trigger review.** Capture entity coverage, payer, payment and awareness timestamps. Reconcile the payment record with the reporting decision, approval and lodgement receipt, retaining only permitted evidence.
+
 | Step | Action and owner | Output and exit check |
 | --- | --- | --- |
 | 1. Resolve readiness scope | Legal/finance establish entity, period, turnover and critical-infrastructure facts. | Source-backed scope record with any threshold conflict unresolved explicitly. |
@@ -63,12 +65,34 @@ Follow the [agent runbook](../agent-runbook.md).
 
 ## Evidence and test plan
 
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
 | Evidence and custodian | Check | Expected observation | Failure or limit |
 | --- | --- | --- | --- |
 | Scope record, legal/finance | Trace entity, financial period and infrastructure status to evidence. | Scope rationale covers the correct entity and any part-year case. | Group assumptions cannot replace entity analysis. |
 | Event timeline, incident command | Exercise direct-payment and third-party-awareness fictional cases. | Distinct timestamps drive the approved clock correctly. | Incident detection alone is not an interchangeable payment trigger. |
 | Draft/fact register, records | Reconcile report assertions and unknown fields to source records/enquiries. | No invented malware attribution or payment details. | Unknown fields do not justify indefinitely delaying the packet. |
 | QA reporting exercise, readiness lead | Simulate review and receipt handling without submitting a real report. | Owner can distinguish prepared, approved, submitted and acknowledged states. | A tabletop does not prove real portal availability or delivery. |
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### Applicability and reporting-readiness record
+
+- **Request and owner:** Legal, compliance, executive, and records owners provide entity/group context, turnover and sector assumptions, dated applicability analyses, reporting contacts, delegated authorities, insurer and supplier escalation contacts, and playbook version history.
+- **Validate and limit:** Trace a selected readiness assumption to its source, named owner, approval/review date, and incident-playbook location. This supports prepared escalation; it cannot determine applicability, calculate a reporting deadline, or authorize a payment or notification.
+
+### Time-stamped incident and decision-evidence package
+
+- **Request and owner:** Incident command, security, finance, legal, and records owners provide incident timeline records, demand/payment facts and preservation references, communications, approvals, insurer/law-enforcement coordination records, report drafts, and factual-source register.
+- **Validate and limit:** Follow a selected material incident fact from source/time record through validation, accountable decision, communication or report draft, and retained approval. This supports factual traceability; it cannot decide what occurred, validate every fact, direct response, or approve a submission.
+
+### Exercise, independent challenge, and remediation workpaper
+
+- **Request and owner:** Security, legal, finance, records, and assurance owners provide tabletop/exercise scenarios and outputs, reporting workflow observations, exception log, improvement actions, accountable due dates, and closure/retest evidence.
+- **Validate and limit:** Trace a selected exercise observation or readiness gap to its owner, corrective action, decision rationale, completion evidence, and independent challenge or retest. This supports preparedness improvement; it cannot prove incident performance, accept residual risk, or close an action without human approval.
+
+</details>
 
 ## Failure branches and decisions
 

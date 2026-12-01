@@ -2,6 +2,12 @@
 
 > Original operational guidance, not Binding Operational Directive text, a cloud authorization decision, a federal applicability determination, or a compliance claim. Confirm current material through [CISA’s cybersecurity directives](https://www.cisa.gov/news-events/directives) and applicable agency, component, cloud-service, and authority direction.
 
+## Engagement work order
+
+**Tenant-by-tenant baseline and exception register.** Use the tenant list, applicable SCuBA baselines, configuration exports and extension requests. Compare actual policy settings in each tenant to the relevant baseline and verify how exclusions affect users and installed services.
+
+Use the [CISA directive 25-01](https://www.cisa.gov/news-events/directives/bod-25-01-implementing-secure-practices-cloud-services) and confirm the instrument adopted by the customer.
+
 ## Engagement focus
 
 For applicable Federal Civilian Executive Branch cloud-service use, maintain a governed security-practices engagement that connects cloud-service scope, shared-responsibility assumptions, accountable owners, security operating evidence, configuration and access reviews, monitoring, incidents, supplier commitments, exceptions, and improvement work. Preserve the distinction between documented service evidence and human decisions on authorization, architecture, risk acceptance, or production change.
@@ -34,6 +40,8 @@ Apply the [agent runbook](../agent-runbook.md). Obtain tenant inventory, agency 
 | 8. Sustain and hand off | Program lead assigns recurring execution, failure alerts, baseline-change review and independent challenge. | Evidence index, active gaps, owners and next required events. |
 
 ## Evidence and test plan
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 **Source and rights snapshot.** Use the official [CISA cybersecurity directives index](https://www.cisa.gov/news-events/directives) and current agency/component cloud direction at engagement start; prior locator snapshot 2026-07-31; current detailed-source review pending. This is original evidence-planning guidance, not directive text, a cloud authorization, or a determination that a service is in federal scope.
 

@@ -49,6 +49,8 @@ while authorized inventory work continues.
 
 ## Ordered workflow
 
+**Database and rights review.** Trace a declared database and purpose to a collection notice, transfer destination and access or correction case. Route registration and international-transfer questions to the privacy owner.
+
 | Step | Action and owner | Output and exit check |
 | --- | --- | --- |
 | 1. Define database scope and roles | Business/privacy owners identify responsible entities, purposes, data categories and reporting/service relationships; counsel resolves applicability. | Approved role/scope record and registration decision or open question. |
@@ -64,12 +66,34 @@ actual obligations; this table is not a legal interpretation or official form.
 
 ## Evidence and test plan
 
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
 | Request and custodian | Check | Expected observation | Failure or limit |
 | --- | --- | --- | --- |
 | Database and purpose register from business/privacy | Trace a selected dataset to collection, purpose, owner, recipients and retention decision. | Records reconcile and decisions address the same activity. | Inventory completeness does not prove a lawful purpose. |
 | Request cases from privacy | Exercise access and correction/suppression separately using fictional records and approved clocks. | Routing, time calculation, decision and output match the case plan. | A generic one-month timer must not replace the applicable Argentine rule. |
 | Correction/retention records from operations | Read back the authorized action and any required downstream follow-up; test a held-record branch. | Actual record state matches the approved decision. | Ticket closure alone does not prove a correction or permitted deletion. |
 | Recipient/transfer register from procurement and counsel | Match actual recipient, destination and service to the approved decision and current source reference. | Scope and conditions are explicit and still applicable. | A vendor contract alone cannot establish transfer legality. |
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### Database, purpose, and data-lifecycle register
+
+- **Request and owner:** Database/data-set register connecting purpose, collection source, data categories, subjects, systems, owner, recipients, retention, and disposal; notice/collection artifacts; and any counsel-owned registration assessment inputs.
+- **Validate and limit:** Trace a selected dataset from collection source to use, recipient, retention rule, and accountable owner using approved metadata. This supports a factual lifecycle record; it cannot decide registration, lawful collection, consent, or purpose compatibility.
+
+### Rights, accuracy, and access-control operations
+
+- **Request and owner:** Access/rectification/suppression request procedures and redacted logs, identity-verification steps, data-quality correction records, access reviews, and retention/disposal execution evidence owned by privacy, operations, and records teams.
+- **Validate and limit:** Independently trace a redacted request or correction case to intake, identity decision authority, source record, action, escalation, and closure. This supports workflow traceability; it cannot decide identity, a rights outcome, exception, or legal deadline.
+
+### Recipient, international, and incident governance
+
+- **Request and owner:** Recipient/vendor register, contract/instruction evidence, cross-border review inputs, security incident timeline, complaint/escalation records, management review, and remediation/retest log.
+- **Validate and limit:** Trace a selected recipient or incident to owner, stated purpose, decision authority, security evidence provenance, corrective action, and review date. This supports an accountable record; it cannot approve a disclosure/transfer or determine incident, authority, or regulator duties.
+
+</details>
 
 ## Failure branches and decisions
 

@@ -2,6 +2,12 @@
 
 > Original operational guidance, not Bahamian legal advice or a compliance conclusion.
 
+## Applicable routes on 1 December 2026
+
+The Data Protection Act, **No. 74 of 2025**, received assent on 9 December 2025. Section 1(2) provides for commencement by ministerial Gazette notice and permits different dates for different provisions. The official principal-legislation index lists this Act under **Not in Force**. Check the Gazette and any provision-specific notice as of the case date. [Gazetted Act, §§ 1 and 101](https://laws.bahamas.gov.bs/cms/images/LEGISLATION/PRINCIPAL/2025/2025-0074/2025-0074.pdf) · [Government status register](https://laws.bahamas.gov.bs/cms/legislation/acts_only/not-in-force.html)
+
+Use Chapter 324A for a current processing or rights case unless counsel identifies a change in force. Keep a separate implementation file for the successor Act covering notices, rights intake, processor relationships and the regulator. Link a cutover decision to the published commencement instrument and any transitional provision before changing the live response clock. [Chapter 324A](https://laws.bahamas.gov.bs/cms/images/LEGISLATION/PRINCIPAL/2003/2003-0003/2003-0003.pdf)
+
 ## Source and applicability
 
 The [official Act PDF](https://laws.bahamas.gov.bs/cms/images/LEGISLATION/PRINCIPAL/2003/2003-0003/2003-0003.pdf)
@@ -10,11 +16,7 @@ establishment and equipment-based processing; exclusions need a specific legal
 basis. Its definition of days is working days. Do not import another jurisdiction's
 calendar-day request rule.
 
-An official [2025 bill](https://laws.bahamas.gov.bs/cms/images/LEGISLATION/BILLS/2025/2025-0079/2025-0079.pdf)
-is also available. This review has not established its enactment, commencement or
-replacement effect. A bill is not proof of operative law. Before legal conclusions,
-counsel must verify current law, amendments and commencement and pin the applicable
-version. See the [author record](../refresh-reviews/bahamas-data-protection.md).
+Record any later commencement and transitional instruments against the provision and processing date. See the [author record](../refresh-reviews/bahamas-data-protection.md).
 
 ## Engagement focus
 
@@ -40,6 +42,8 @@ storage and fictional records are used for QA.
 
 ## Ordered workflow
 
+**Privacy operations and statutory transition.** Match each database to the operative Act, commencement instrument, controller, purpose and rights process. Revisit the authority and form before processing a live request.
+
 | Step | Action and owner | Output and exit check |
 | --- | --- | --- |
 | 1. Resolve law and scope | Counsel checks operative version, entity/equipment facts and exclusions. | Source-backed scope record; unresolved transition is visible. |
@@ -52,12 +56,34 @@ storage and fictional records are used for QA.
 
 ## Evidence and test plan
 
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
 | Evidence and custodian | Check | Expected observation | Failure or limit |
 | --- | --- | --- | --- |
 | Entity/equipment map, business/legal | Trace scope rationale to actual processing locations and source version. | Decision and facts agree. | A Bahamas address alone does not settle all scope questions. |
 | Handling/supplier register, privacy | Trace a collection to purpose, recipients and approved retention. | Material routes have owners and evidence. | A missing overseas route remains unassessed. |
 | Fictional rights records, privacy | Run access, correction and marketing cases separately under approved rules. | Correct route, timer and authorised outcome are observed. | One successful access case cannot prove all rights paths. |
 | Disposal/hold receipts, records | Compare eligible and held fictional records before/after authorised action. | Observed state matches the approved disposition. | A retention policy is not proof of deletion. |
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### Personal-data processing and ownership record
+
+- **Request and owner:** Processing inventory with purposes, data categories, individuals, collection sources, systems, owners, recipients, locations, retention, and notices, maintained by business and privacy owners.
+- **Validate and limit:** Trace a selected processing route to its source, purpose statement, system, owner, recipient, and retention evidence. This supports factual traceability; it cannot determine whether processing is permitted or whether a notice/consent is sufficient.
+
+### Individual request, quality, and security operation evidence
+
+- **Request and owner:** Request intake and redacted disposition logs, identity-verification procedure, correction/quality records, access-control reviews, security-operation evidence, retention/disposal execution, and training records.
+- **Validate and limit:** Trace a selected request or disposal event to intake, authorized reviewer, source system, action, escalation, and closure. This supports operating evidence; it cannot decide an individual outcome, identity, exemption, or adequacy of safeguards.
+
+### Supplier, incident, and regulatory-decision record
+
+- **Request and owner:** Supplier/data-sharing register, contract or instruction evidence, incident timeline and investigation inputs, regulatory correspondence records, human decision log, management review, and remediation/retest evidence.
+- **Validate and limit:** Trace a selected supplier, incident, or regulator interaction to facts, human authority, approved communication, corrective action, and review date. This supports accountable governance; it cannot decide reportability, make a submission, or provide a legal conclusion.
+
+</details>
 
 ## Failure branches and decisions
 
@@ -78,7 +104,7 @@ overseas handling, material releases or legislative changes.
 ## Completion and handoff
 
 Deliver scope/source decisions, handling map, protected evidence index, QA results,
-findings/retests and next queue. Name the unresolved 2025 bill/current-law check.
+findings/retests and next queue. Name the owner of the next Gazette commencement check.
 No legal readiness claim is complete until that gap is resolved. Independent
 reviews and named human publication approval remain pending; original prose and
 links only, with no statutory text or personal evidence reproduced.

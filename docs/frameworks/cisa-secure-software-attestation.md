@@ -2,6 +2,12 @@
 
 > Original operational guidance, not an attestation, legal conclusion, or authorization to submit. Consult the [CISA attestation resource](https://www.cisa.gov/resources-tools/resources/secure-software-development-attestation-form) and the applicable solicitation.
 
+## Engagement work order
+
+1. OMB M-26-05 rescinded M-22-18 and M-23-16. Agencies may still choose to request the common form. Obtain current agency direction or the actual contract before treating a form or an update as required. [OMB memorandum, January 23, 2026](https://www.whitehouse.gov/wp-content/uploads/2026/01/M-26-05-Adopting-a-Risk-based-Approach-to-Software-and-Hardware-Security.pdf).
+2. Identify covered products, release identifiers and components. Tie each representation to build/release provenance, access approvals, supplier evidence and unresolved exceptions. Test one assertion against the shipped release and its build, then identify the untested population.
+3. Draft a claim-by-claim evidence package and route exceptions and signature to authorized officials. Capture the agency receipt and change/renewal conditions only if an actual submission was requested. [CISA common form](https://www.cisa.gov/resources-tools/resources/secure-software-development-attestation-form).
+
 ## Engagement focus
 
 Maintain the requested-product boundary, responsible parties, development and supply-chain evidence, exception analysis, release records, supporting artifacts, and customer communication history.
@@ -32,6 +38,8 @@ Apply the [agent runbook](../agent-runbook.md). Obtain the actual request, contr
 | 8. Execute only with authority | Named representative signs; authorized submitter uses the confirmed route after approval. | Separate signed, transmitted, received and accepted states with actual receipts. Upload success is not buyer acceptance. |
 
 ## Evidence and test plan
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 **Source and rights snapshot.** Use the official [CISA secure-software development attestation resource](https://www.cisa.gov/resources-tools/resources/secure-software-development-attestation-form), the requesting agency's current solicitation, and organization-approved legal direction; prior locator snapshot 2026-07-31; current request/form verification required. This original plan does not reproduce the form, interpret a solicitation, determine an exception, complete an attestation, or authorize submission. Authorized human representatives confirm source currency, scope, and use conditions.
 

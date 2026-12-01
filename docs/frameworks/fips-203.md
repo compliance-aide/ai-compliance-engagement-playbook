@@ -2,6 +2,12 @@
 
 > Original operational guidance, not FIPS content, ML-KEM implementation instructions, a cryptographic approval, a validation claim, or a compliance claim. Confirm current requirements and errata through [FIPS 203](https://csrc.nist.gov/pubs/fips/203/final) and the organization’s approved security, cryptography, architecture, legal, and operational decisions.
 
+## Engagement work order
+
+**ML-KEM deployment and interoperability record.** Identify where a deployment uses ML-KEM to establish shared key material. Reconcile parameter set, cryptographic module, protocol integration, interoperability and migration evidence separately.
+
+Publisher record checked December 1, 2026. [FIPS 203](https://csrc.nist.gov/pubs/fips/203/final), published August 13, 2024. Read the publisher’s planning note and record the disposition of any draft or errata affecting the implementation.
+
 ## Engagement focus
 
 Operate a governed inventory-and-migration process for in-scope key-establishment uses that may adopt FIPS 203. Connect business and data-protection needs, protocols and applications, dependencies, cryptographic-module and provider versions, migration design, interoperability and performance testing, rollout approvals, exceptions, rollback readiness, and lifecycle evidence to accountable owners. A vendor announcement, lab result, or enabled setting is evidence to assess; it does not prove a deployment is suitable, interoperable, validated, quantum-safe in context, or compliant.
@@ -29,6 +35,8 @@ Record the protected use, data lifetime, peers, actual protocol, parameter set, 
 7. **Review claims and next actions.** Reconcile all scoped peers, exceptions, version changes and observed outcomes. Assign remaining gaps and required retests. Output a draft rollout packet for the authorized owner, not a blanket quantum-safe or validated-system claim.
 
 ## Evidence and test plan
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 ### Uses, peers and approved integration
 

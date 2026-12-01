@@ -4,6 +4,8 @@
 
 ## Source and applicability
 
+GSMA’s scheme publication located. The evaluation contract and product release determine the working edition. [GSMA FS.13 NESAS Framework v3.0](https://www.gsma.com/solutions-and-impact/technologies/security/gsma_resources/fs-13-network-equipment-security-assurance-scheme-overview-2/)
+
 Use the [GSMA documentation catalog](https://www.gsma.com/solutions-and-impact/technologies/security/nesas-documents/?tab=documents), [results directory](https://www.gsma.com/solutions-and-impact/technologies/security/nesas-results/?tab=product) and [recognized laboratories](https://www.gsma.com/solutions-and-impact/technologies/security/nesas-security-test-laboratories-2/). Indexed official descriptions distinguish vendor development/lifecycle assessment from product evaluation against applicable Security Assurance Specifications (SCAS). Results identify product releases and evaluation context; do not infer all releases of a vendor are covered.
 
 Source limitation: official catalog/resource descriptions were located, but full current FS.15/FS.16/FS.47 documents, applicable SCAS, recognition scope and market-specific rules remain unverified. Search exposes older versions alongside version-3 resource pages. Record current approved versions and transition rules before technical evaluation; a search result's crawl date is not a document's effective date.
@@ -24,6 +26,8 @@ Use the [agent runbook](../agent-runbook.md). Record vendor/legal entity, produc
 
 ## Ordered workflow
 
+**Network equipment assurance.** Separate the vendor development-process evaluation from the product-specific evaluation. Verify that the evaluated network product, release and test laboratory match the procurement claim.
+
 1. **Freeze the product boundary.** Identify the exact product under evaluation, release, configuration, interfaces and intended market. Reconcile aliases and component versions. Output: product identity manifest with every mismatch retained.
 2. **Confirm evaluation authority and sources.** Verify the current evaluator/laboratory recognition and relevant scope, scheme versions and applicable SCAS through authoritative records. Output: route/source register; a generic accreditation logo is not proof of the required scope.
 3. **Trace lifecycle coverage.** Link the release to its actual development, maintenance and delivery processes and their audited scope. Output: process-to-release evidence chain. A vendor's process audit cannot by itself establish this release's evaluation outcome.
@@ -34,9 +38,11 @@ Use the [agent runbook](../agent-runbook.md). Record vendor/legal entity, produc
 
 ## Evidence and test plan
 
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
 ### Product, market and assurance-boundary package
 
-Restore PR340's package with full scoped product/release reconciliation. Product, regulatory and procurement owners supply identifiers, target markets, configurations, suppliers and scope decisions. Map each represented product to the relevant result and date. A family name, earlier release or different hardware platform cannot establish coverage without evidence.
+Reconcile the full scoped product and release inventory. Product, regulatory and procurement owners supply identifiers, target markets, configurations, suppliers and scope decisions. Map each represented product to the relevant result and date. A family name, earlier release or different hardware platform cannot establish coverage without evidence.
 
 ### Supplier process and evaluation-readiness package
 
@@ -47,6 +53,21 @@ Process, engineering and laboratory-coordination owners supply lifecycle audit r
 Leadership and quality owners provide release decisions, changes, findings, remedies, retests and approved customer/market wording. Separate internal readiness, process audit outcome, product result and deployment decision. Preserve limitations when summarizing; passing product tests does not prove operator configuration or every real-world network condition is secure.
 
 For every test/result record the approved criterion, source/version, product/configuration, method, expected and observed outcome, date, evaluator and limitation. Maintain the full declared test/evidence population with all exclusions and untested cases visible; do not silently sample or cap assessment evidence. Keep protected scheme text, proprietary artifacts and customer network information outside this public repository.
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### Product, market, and assurance-boundary package
+
+- **Request and owner:** Product security, regulatory, procurement, and release owners provide equipment/product-release inventory, target markets, version boundaries, supplier identities, lifecycle status, scheme applicability analysis, and accountable approvals.
+- **Validate and limit:** Trace a selected product release to its version identifier, intended market, supplier, assurance-boundary decision, evidence owner, and review date. This supports scoped readiness; it cannot determine scheme applicability or certify a product.
+
+### Release governance and improvement packet
+
+- **Request and owner:** Product leadership, security governance, quality, and independent-review owners provide release decisions, security signoffs, change records, customer/market communications approvals, audit observations, remediation tracking, and management review minutes.
+- **Validate and limit:** Trace a selected release or finding to its authority, evidence version, decision date, owner, follow-up action, and retest. It cannot make an accreditation or certification statement.
+
+</details>
 
 ## Failure branches and decisions
 

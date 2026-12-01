@@ -1,15 +1,44 @@
 # UK employment data protection — engagement guide
 
+## Source and applicability
+
 > Original operational guidance, not ICO guidance or employment-law advice. Check the [ICO employment guidance hub](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/employment/).
+
+The ICO marks its worker-monitoring guidance under review following the Data (Use and Access) Act. Check the applicable commencement provisions and latest ICO position before reaching a legal conclusion. [ICO worker monitoring guidance](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/employment/monitoring-workers/)
+
+## Ordered workflow
+
+**Workforce monitoring and HR privacy.** Trace one monitoring purpose through necessity, less intrusive alternatives, DPIA decision, worker notice and actual monitoring configuration. Review access, retention and the handling of a worker’s request.
 
 ## Engagement focus
 
 Maintain lifecycle processing, guidance-watch, hiring, retention, health, monitoring, biometric, home-working, sharing, request, automated-screening, and accommodation evidence.
 
-## Roles and annual rhythm
+## Roles
 
-Humans decide legal and employment-relations issues; independent reviewers sample notices and requests. AI drafts workpacks, but cannot make interpretations or decisions. Review quarterly and annually.
+Humans decide legal and employment-relations issues; independent reviewers sample notices and requests. AI drafts workpacks, but cannot make interpretations or decisions.
 
+## Before starting
+
+Confirm who owns the worker monitoring decision file, the population it covers and where the reviewer can inspect the underlying records. Use the [agent runbook](../agent-runbook.md) to record the agreed scope.
+
+## Evidence and test plan
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
+Have the HR data owner and privacy officer provide the worker monitoring decision file and access to its underlying records. Compare the monitoring configuration with the approved collection, access and retention limits and the notice workers actually received.
+
+## Failure branches and decisions
+
+If the source records disagree with the worker monitoring decision file, retain the conflicting versions. Ask the HR data owner and privacy officer to resolve the discrepancy or record the affected conclusion as inconclusive.
+
+## Cadence and renewal
+
+Review quarterly and annually. Confirm which dates the governing source or agreement makes binding.
+
+## Completion and handoff
+
+Deliver the worker monitoring decision file to the HR data owner and privacy officer with evidence locators, actual coverage, exceptions and any open retest. Record the reviewer’s finding and the accountable decision separately.
 
 ## Universal engagement contract
 

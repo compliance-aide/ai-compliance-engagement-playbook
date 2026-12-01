@@ -24,6 +24,8 @@ Apply the [agent runbook](../agent-runbook.md). Identify the entity/module, data
 
 ## Ordered workflow
 
+**Historical MARS-E evidence and ARC-AMPE intake.** Identify the Marketplace or Medicaid module and applicable authority. Preserve the MARS-E decision in its original period, then build the current SSPP against the ARC-AMPE baseline where CMS directs it.
+
 | Step | Action and accountable owner | Output and exit condition |
 | --- | --- | --- |
 | 1. Resolve historical or current use | Program and authorization owners verify assessment period, module, agreements and current CMS direction. | Source-linked baseline decision; old template names do not decide applicability. |
@@ -44,6 +46,8 @@ Apply the [agent runbook](../agent-runbook.md). Identify the entity/module, data
 - **Wrong repository or missing receipt:** confirm the actual program-specific route before transmission. Prepared or uploaded does not mean accepted or authorized.
 
 ## Evidence and test plan
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 **Source and rights snapshot.** Use the official [CMS MARS-E program page](https://security.cms.gov/learn/mars-e), current CMS direction, applicable agreement terms, and the organization’s authorized system context; prior snapshot dated 2026-07-31; historical source context, not confirmation of current applicability. This is original evidence-planning language, not CMS framework text, a package template, an assessment result, an authorization decision, or a claim of federal compliance. CMS and organizational authorities decide use, scope, release, risk, and any external representation.
 

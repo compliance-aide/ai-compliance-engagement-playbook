@@ -2,6 +2,12 @@
 
 > Original operational guidance, not CISA model text, an architecture certification, a maturity rating, or a compliance claim. Confirm current materials through [CISA’s Zero Trust Maturity Model Version 2](https://www.cisa.gov/sites/default/files/2023-04/CISA_Zero_Trust_Maturity_Model_Version_2_508c.pdf).
 
+## Engagement work order
+
+**Cross-pillar improvement plan.** Map planned maturity improvements to the agency’s own environment and CISA pillars. Trace one access decision through identity, device, application and telemetry owners, recording missing signals and sequencing the next changes.
+
+Use the [Publisher reference](https://www.cisa.gov/sites/default/files/2023-04/CISA_Zero_Trust_Maturity_Model_Version_2_508c.pdf) and confirm the instrument adopted by the customer.
+
 ## Engagement focus
 
 Maintain a zero-trust transformation record that connects mission and service context, identity and access decisions, device and workload ownership, data and network dependencies, telemetry, implementation evidence, exceptions, remediation, and independent review. Treat the engagement as a governed operating change rather than a checklist or an automated declaration that an architecture is safe.
@@ -41,6 +47,8 @@ Follow the [agent runbook](../agent-runbook.md). Create one work item per assess
 - A test cannot collect logs: record the collection failure and affected coverage. Do not convert missing telemetry into either an access-control pass or proof of a breach.
 
 ## Evidence and test plan
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 **Source and rights snapshot.** Use [CISA’s Zero Trust Maturity Model Version 2](https://www.cisa.gov/sites/default/files/2023-04/CISA_Zero_Trust_Maturity_Model_Version_2_508c.pdf), current agency mission and authorization context, and authorized source material; prior plan snapshot dated 2026-07-31; revalidate the adopted source and agency direction before use. This plan is original evidence-planning guidance, not copied model text, a target-state decision, a maturity rating, an authorization, or a compliance conclusion. Authorized agency officials decide architecture, scope, risk, and representation.
 

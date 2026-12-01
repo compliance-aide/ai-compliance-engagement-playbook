@@ -3,6 +3,12 @@
 > Original operational guidance for privacy-risk management, not a legal
 > determination or an authorization to process or disclose personal data.
 
+## Engagement work order
+
+1. Identify each processing purpose, data action, affected people and possible consequences. Build Current and Target Profiles with privacy, engineering and business owners. Identify legal duties separately with counsel.
+2. For an asserted deletion, follow a permitted request through the primary system, service provider and backup/retention exceptions. Map actual behavior to the chosen outcome and keep uncovered copies visible. Draft the operating procedure, owner escalation and retest before closing the gap.
+3. Give management the profile differences, tradeoffs and workplan. The NIST program page still labels 1.1 an initial public draft at this check. Keep any trial mapping to 1.1 versioned separately. [NIST Privacy Framework](https://www.nist.gov/privacy-framework).
+
 ## Source and applicability
 
 Use the [NIST Privacy Framework program page](https://www.nist.gov/privacy-framework)
@@ -58,12 +64,34 @@ iteratively; the owner can establish the target first when appropriate.
 
 ## Evidence and test plan
 
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
 | Request and custodian | Check | Expected observation | Failure or limit |
 | --- | --- | --- | --- |
 | Processing/data-flow inventory from business and technology | Trace a reviewer-selected activity across source, use, recipients and retention records. | Records agree on the same activity, owners and data categories. | Unobserved transfers or missing systems leave coverage inconclusive. |
 | Notices and approved purpose records from privacy | Compare the approved notice version with the documented activity and change history. | Statements and approved operating records are consistent for the period. | Consistency does not establish legal adequacy. |
 | Request/retention workflow records from privacy and operations | Trace a fictional or authorized redacted case through intake, approved decision, execution and readback. | The documented handoff and decision trail can be demonstrated. | AI cannot decide identity, exemptions, legal deadlines or deletion authority. |
 | Supplier/event records from supplier and privacy owners | Follow a material change or event to impact review, accountable decision and follow-up. | Affected processing records and actions were updated with evidence. | A contract or questionnaire alone does not prove supplier performance. |
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### Data-processing and privacy-risk map
+
+- **Request and owner:** An approved inventory of personal-data categories, purposes, systems, data flows, recipients, retention points, and affected people, plus privacy-risk scenarios and accountable owners.
+- **Validate and limit:** Trace a selected processing entry to a system/data-flow source and responsible owner, documenting unknowns and access constraints. This can support a current risk-management view; it cannot prove legal accuracy, completeness of all flows, or a lawful purpose.
+
+### Communication, rights, and data-management evidence
+
+- **Request and owner:** Notice/version records, rights-request workflow metrics, retention/deletion evidence, data-quality or minimization decisions, training material, and complaint/escalation records from privacy and operational owners.
+- **Validate and limit:** Independently trace a selected request or disposal event to source records, timing, responsible party, and escalation while redacting personal data. This can support that a process operates with recorded artifacts; it cannot determine the correct individual disposition or legal deadline.
+
+### Supplier, incident, and improvement record
+
+- **Request and owner:** Vendor data-handling inventory, responsibility/change records, privacy-event or exercise records, remediation register, and governance-review decisions from vendor, security, and privacy owners.
+- **Validate and limit:** Trace a selected supplier or event to source provenance, decision authority, and corrective action. This can support accountable improvement tracking; it cannot prove a supplier's privacy performance or determine incident-reporting duties.
+
+</details>
 
 ## Failure branches and decisions
 

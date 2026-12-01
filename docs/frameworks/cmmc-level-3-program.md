@@ -2,6 +2,14 @@
 
 > Original operational guidance, not CMMC assessment content, a DoD determination, or a certification claim. Confirm contract applicability and current program rules through the [DoD CMMC program page](https://dodcio.defense.gov/CMMC/).
 
+## Engagement work order
+
+1. Verify an express government assessment need. Establish that Final Level 2 (C3PAO) covers the Level 3 assessment boundary and identify the CUI flows, high-value assets and external services included.
+2. Map the 24 requirements selected by § 170.14 from the February 2021 SP 800-172 to the scoped implementation and objective evidence. Draft the SSP changes and procedures that operators can substantiate. Trace a monitoring or incident-handling objective from design through a real operating record and owner response.
+3. Prepare the evidence package for DCMA DIBCAC. Record government findings, any eligible conditional closeout within 180 days and the triennial assessment. Track annual affirmation for Level 3 and its underlying Level 2 status. Refer scheduling and award questions to the government/customer owner.
+
+The program route below comes from [32 CFR part 170, §§ 170.14–170.24](https://www.govinfo.gov/content/pkg/CFR-2025-title32-vol1/pdf/CFR-2025-title32-vol1-part170.pdf). The Department suspended the planned November 10, 2026 Phase II rollout and subsequent implementation milestones while maintaining Phase I self-assessments. Check the solicitation, modifications, and any newer implementation notice before scheduling formal work in 2027. [the Department’s July 13, 2026 implementation notice](https://business.defense.gov/Engage/News/Article/4542563/forging-the-arsenal-of-freedom-department-of-war-suspends-cmmc-phase-ii-require/).
+
 ## Engagement focus
 
 Maintain a traceable, contract-aware engagement record for advanced protection activities: in-scope systems and data, accountable owners, implementation evidence, assessment preparation, changes, findings, corrective actions, and supplier dependencies.
@@ -43,6 +51,10 @@ Use the [agent runbook](../agent-runbook.md). Name the contract, system, evidenc
 - An assessor appointment is unconfirmed: retain the request state and next owner. Do not advertise certification, award eligibility or an agreed assessment date.
 
 ## Evidence and test plan
+
+**Preserve certification evidence.** Retain the hashed evidence artifacts for six years from the CMMC Status Date. The organization uses a NIST-approved hash algorithm. DCMA DIBCAC assessors collect the artifact names, hash values and algorithm and upload that information to CMMC eMASS. Verify retrieval and integrity against the retained manifest. [32 CFR § 170.18(c)(4)](https://www.govinfo.gov/content/pkg/CFR-2025-title32-vol1/pdf/CFR-2025-title32-vol1-part170.pdf)
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 **Source and rights snapshot.** Use the current official [DoD CMMC program information](https://dodcio.defense.gov/CMMC/); prior snapshot dated 2026-07-31; revalidate before use. This is original engagement guidance, not restricted assessment content, a scope determination, an assessment result, or a certification statement.
 

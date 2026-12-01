@@ -23,6 +23,10 @@ production systems without the approval specified in the engagement charter.
 
 ## Start here
 
+The [December 1, 2026 catalog review](docs/refresh-reviews/2026-12-01-catalog-refresh.md) covers 537 packets and records the depth of source checks.
+
+Choose the customer’s requested outcome in the [engagement router](docs/choosing-a-packet.md). For a large evidence set, use the [two-pass evidence review](docs/two-pass-evidence-review.md) to check both model responses against the original pages.
+
 1. Read [the operating model](docs/operating-model.md), then execute one item at
    a time with [the agent runbook](docs/agent-runbook.md) and
    [work-item record](templates/work-item.md).

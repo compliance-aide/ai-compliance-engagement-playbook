@@ -22,6 +22,8 @@ Follow the [agent runbook](../agent-runbook.md). Name the department, service, t
 
 ## Ordered workflow
 
+**Cloud control inheritance.** For the specified GC service and profile, separate provider controls from departmental configuration. Test a customer responsibility against tenant evidence and attach the governing contract or assurance report.
+
 | Step | Action and owner | Output and exit check |
 | --- | --- | --- |
 | 1. Establish category and version | Security/service owners supply the approved categorization and current profile. For legacy Appendix A evidence, obtain the applicable transition direction and record its owner. | Applicability and version record. An unresolved migration question remains visible and cannot be treated as grandfathered approval. |
@@ -36,6 +38,8 @@ Follow the [agent runbook](../agent-runbook.md). Name the department, service, t
 
 ## Evidence and test plan
 
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
 These original examples help build workpapers; they are not a substitute control catalog. Reconcile coverage against the complete approved profile. Preserve all evidence supplied to an assessment scorer; record any test population and untested coverage separately.
 
 | Package and owner | Verification task | Limitation to retain |
@@ -48,6 +52,26 @@ These original examples help build workpapers; they are not a substitute control
 | Exit and retention — records/service owners | Reconcile approved export/disposal instructions with retained export checks, provider confirmation and remaining copies/dependencies. | A cancellation notice is not evidence that data was exported successfully or all required disposal occurred. |
 
 Each workpaper contains a requirement reference, owner, source, collection date, covered period, evidence location, expected and actual observation, limitation, reviewer decision and follow-up. Clearly distinguish a missing artifact, a failed observation, a disputed interpretation and a completed administrative task.
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### Service boundary and shared-responsibility package
+
+- **Request and owner:** The service owner, cloud architect, and contract/procurement owner provide the service description, tenant and interface boundary, data/service dependency inventory, responsibility assignment, provider/subprocessor register, and material-change record.
+- **Validate and limit:** Trace one interface or shared service from the boundary record to its accountable customer/provider owner, operating assumption, contract or service reference, and evidence location. This checks traceability; it cannot select the profile, determine service scope, or decide suitability of the data or provider.
+
+### Provider-assurance and customer-operation package
+
+- **Request and owner:** Provider relationship owners and customer operators provide authorized provider assurance artifacts or evidence references, customer configuration/process records, service-level and incident contacts, exception register, and evidence dates/coverage statements.
+- **Validate and limit:** Sample one customer responsibility and one provider dependency to their evidence reference, period covered, stated limitation, accountable owner, and open action. This does not assess provider controls, validate an assurance report, or establish that all responsibilities operate effectively.
+
+### Change, incident, and authorization-input package
+
+- **Request and owner:** The service/security owner provides material-change assessments, incident and escalation records, remediation/retest evidence, risk and exception decisions, deployment approvals, and monitoring/review schedule.
+- **Validate and limit:** Trace one change, incident, or exception from detection through impact review, accountable decision, corrective action, and next verification. This supports an auditable input record; it cannot authorize a service, accept risk, or approve a production connection.
+
+</details>
 
 ## Failure branches and decisions
 

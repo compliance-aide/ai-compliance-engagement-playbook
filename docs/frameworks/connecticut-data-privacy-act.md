@@ -2,6 +2,11 @@
 
 > Original operational guidance, not legal advice. Confirm the live [Connecticut privacy program source](https://portal.ct.gov/AG/Sections/Privacy-/The-Connecticut-Data-Privacy-Act).
 
+## Engagement decisions for December 2026 and early 2027
+
+1. Recalculate scope under **1 July 2026** amendments. For entities doing business in or targeting Connecticut, separate the preceding-calendar-year tests covering at least 35,000 consumers, processing sensitive data, or offering personal data for sale. Record the statutory payment-only exclusions for the first two branches, exemptions and the distinct consumer-health-data-controller route. [2026 statutory supplement, §§ 42-516–517](https://www.cga.ct.gov/2026/sup/chap_743jj.htm) · [AG applicability explanation](https://portal.ct.gov/en/ag/sections/privacy/the-connecticut-data-privacy-act)
+2. Map actual sale, ad-tech and profiling recipients, sensitive and minor data, and controller/processor roles. Assign privacy notices, processor contracts, consent and risk assessments to business owners. Test withdrawal or a qualifying opt-out signal from browser capture through suppression at the recipient. Trace an appeal to its reviewer and final response. [AG controller guidance](https://portal.ct.gov/en/ag/sections/privacy/the-connecticut-data-privacy-act)
+
 ## Engagement focus
 
 Track legal changes, collection, sharing, sensitive/minor-data, automated-decision, vendor, rights, opt-out, consent, notice, retention, and assessment evidence.
@@ -21,6 +26,8 @@ Use the [current statutory supplement](https://www.cga.ct.gov/2026/sup/chap_743j
 Follow the [agent runbook](../agent-runbook.md). Name the legal, privacy, product, data, support and processor owners. Record the applicable population, processing period and approved evidence environment. Use synthetic test identities and permitted metadata; do not infer a real person’s age or collect extra sensitive data merely to populate a checklist.
 
 ## Ordered workflow
+
+**Consumer privacy and minors’ data review.** Select processing by purpose and consumer age, and identify which amendment applies for the period. Follow an opt-out or deletion through the controller and processor.
 
 | Step | Action and accountable owner | Output and exit condition |
 | --- | --- | --- |
@@ -42,6 +49,8 @@ Follow the [agent runbook](../agent-runbook.md). Name the legal, privacy, produc
 - **Profiling appeal returns the same automated result:** have the responsible human assess whether the implemented route meets the applicable review obligation; repeated automation is not proof of meaningful review.
 
 ## Evidence and test plan
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 **Source and rights snapshot.** Use the live [Connecticut privacy program source](https://portal.ct.gov/AG/Sections/Privacy-/The-Connecticut-Data-Privacy-Act) and qualified Connecticut privacy/legal review; prior snapshot dated 2026-07-31; revalidate amendments and effective dates. This original plan does not determine coverage, controller/processor role, a minor’s status, consent, automated-decision obligations, assessment need, request result, or any regulator-facing duty.
 

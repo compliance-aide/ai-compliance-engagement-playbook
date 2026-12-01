@@ -22,6 +22,8 @@ Follow the [agent runbook](../agent-runbook.md). Name privacy, legal, product, e
 
 ## Ordered workflow
 
+**Consumer rights and opt-out review.** Test the documented opt-out path, including a recognized universal signal where applicable, across the website and downstream advertising partners. Keep request timing and appeal outcomes.
+
 | Step | Action and accountable owner | Output and exit condition |
 | --- | --- | --- |
 | 1. Verify source and scope | Counsel reviews current thresholds, exclusions, amendments and entity roles. | Dated source-linked applicability decisions, including separate minors/biometrics screening. |
@@ -42,6 +44,8 @@ Follow the [agent runbook](../agent-runbook.md). Name privacy, legal, product, e
 - **Minor or biometric use discovered:** reopen the relevant applicability and safeguards review; do not assume the original general CPA analysis covered the new facts.
 
 ## Evidence and test plan
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 **Source and rights snapshot.** Use the [Colorado Attorney General privacy page](https://coag.gov/resources/colorado-privacy-act/) and qualified Colorado privacy/legal review; prior snapshot dated 2026-07-31; revalidate amended law and current rules before use. This original plan does not decide applicability, controller/processor status, consent, sensitive-data treatment, a universal opt-out mechanism result, assessment need, request outcome, or enforcement posture.
 

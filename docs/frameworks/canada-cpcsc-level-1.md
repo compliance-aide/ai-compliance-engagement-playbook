@@ -4,6 +4,8 @@
 
 ## Source and applicability
 
+Level 1 is an annual supplier self-assessment. PSPC’s plan places Level 2 in selected defence contracts beginning in spring 2027. Confirm the requirement and milestone in the solicitation before committing resources. [PSPC Level 1 program announcement](https://www.canada.ca/en/public-services-procurement/news/2026/04/canadian-program-for-cyber-security-certification-level-1.html)
+
 Use the current PSPC [Level 1 criteria](https://www.canada.ca/en/public-services-procurement/services/industrial-security/security-requirements-contracting/cyber-security-certification-defence-suppliers-canada/cyber-security-certification-level1.html), [supplier instructions](https://www.canada.ca/en/public-services-procurement/services/industrial-security/security-requirements-contracting/cyber-security-certification-defence-suppliers-canada/meet-level1-certification-requirements.html), [scoping guide](https://www.canada.ca/en/public-services-procurement/services/industrial-security/security-requirements-contracting/cyber-security-certification-defence-suppliers-canada/meet-level1-certification-requirements/scoping-guide.html) and the actual solicitation/contract. Source check: 2026-09-04. Record versions and retrieval dates in the engagement; recheck before relying on them.
 
 The supplier instructions describe an annual self-assessment of 13 requirements, introduced in selected defence contracts from summer 2026. They state assessment is required at award rather than bidding, but also direct suppliers to provide attestation proof and expiry when bidding. Record this timing ambiguity and obtain the contracting authority's direction for the specific procurement; do not silently select the easier interpretation. CMMC recognition is case by case and depends on scope verification, not an automatic exemption. The online tool is encouraged, not the only permitted assessment route. These facts do not establish this supplier's eligibility.
@@ -24,6 +26,8 @@ Require the contract or recorded authority direction, information categories, sy
 
 ## Ordered workflow
 
+**Defence procurement self-assessment.** Read the solicitation and supplier instructions together. Match protected contract information to the systems evaluated, reconcile each applicable objective to evidence and obtain the signatory’s decision on the declaration.
+
 | Step | Action and owner | Output and exit check |
 | --- | --- | --- |
 | 1. Confirm the route | Contract owner records which requirement applies, the procurement stage, governing dates and whether self-assessment or recognition of existing certification is proposed. Resolve the timing ambiguity above with the authority. | Applicability record with source clause, owner and outstanding questions. A proposed recognition route stays unconfirmed until its acceptance is evidenced. |
@@ -37,6 +41,8 @@ Require the contract or recorded authority direction, information categories, sy
 
 ## Evidence and test plan
 
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
 These are original working examples. The assessment lead selects safe methods and records coverage against all official objectives; do not use this table as the control set or reduce evidence sent to an assessment scorer.
 
 | Evidence package and owner | Verification task | Record the limitation |
@@ -49,6 +55,26 @@ These are original working examples. The assessment lead selects safe methods an
 | Assessment and declaration — reviewer/signatory | Reconcile all objective outcomes, gaps, retests and source changes with each drafted answer, then compare any approved submission with its receipt. | Tool completion is not independent assessment, government acceptance or permission to represent a broader scope. |
 
 For each workpaper preserve the evidence location, collection date, covered period, source system, collector, objective reference, expected observation, actual observation and reviewer decision. State any selected test population and untested coverage; never present limited observation as exhaustive assurance.
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### Contract, organization, and system-scope package
+
+- **Request and owner:** Contract/program applicability record, organization ownership chart, in-scope system/service inventory, supplier and shared-service register, evidence-owner roster, and scope-change log from contract, security, technology, and procurement owners.
+- **Validate and limit:** Trace a selected system or service to its accountable owner, contract/program scope assumption, supplier/shared-service dependency, and supporting inventory record. This supports a readiness fact base; it cannot decide contract eligibility or program applicability.
+
+### Implemented-practice and operating-evidence package
+
+- **Request and owner:** Human-selected criterion mapping references, implementation descriptions in original language, configuration/change evidence, access/operations records, training or review evidence, and known-gap register from system and security owners.
+- **Validate and limit:** Trace a selected claimed practice to dated operational evidence, responsible owner, evidence location, limitation, and corrective action. This can show evidence availability; it cannot assess the organization, prove effectiveness, or conclude that any program criterion is satisfied.
+
+### Assessment, corrective-action, and declaration-governance package
+
+- **Request and owner:** Independent-review workpapers, gap and corrective-action register, retest evidence, management-review decisions, source-change watch, declaration/submission authority record, and retained official receipts where applicable.
+- **Validate and limit:** Trace a selected gap or readiness assertion to source evidence, reviewer challenge, accountable decision, target date, retest, and unresolved limitation. This supports governed preparation; it cannot certify, accept risk, submit a declaration, or make a contract representation.
+
+</details>
 
 ## Failure branches and decisions
 

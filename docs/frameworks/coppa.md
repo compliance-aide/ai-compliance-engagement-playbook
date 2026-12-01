@@ -2,6 +2,12 @@
 
 > Original operational guidance, not FTC guidance or a compliance conclusion. Check the [FTC children’s privacy resource](https://www.ftc.gov/business-guidance/privacy-security/childrens-privacy).
 
+## Engagement decisions for December 2026 and early 2027
+
+1. Determine child-directed or actual-knowledge coverage and identify operator, embedded services, data paths and ages. Work from the version actually deployed and review changed audience, interface or SDK facts. The amended rule's general compliance date was **22 April 2026**, with separate safe-harbor provisions. [FTC final rule and dates](https://www.govinfo.gov/content/pkg/FR-2025-04-22/html/2025-05904.htm)
+2. Map each use and third-party disclosure to the parental notice, verifiable consent or a documented exception. For covered third-party disclosures, test the separate consent including the option to decline. Observe what the service transmits in that state using an authorized fictional account. Trace parent access/deletion through processors and compare actual deletion with the written retention policy. [FTC implementation FAQ](https://www.ftc.gov/business-guidance/resources/complying-coppa-frequently-asked-questions)
+3. Where general- or mixed-audience operators use age verification, evaluate the limited 2026 enforcement policy against its specific conditions and solely age-verification purpose. Record what happens to age-check data and send new uses to counsel. [FTC enforcement policy](https://www.ftc.gov/legal-library/browse/enforcement-policy-statement-promoting-adoption-age-verification-technology)
+
 ## Engagement focus
 
 Maintain service/data-flow, purpose, retention, third-party, parental notice/consent, withdrawal/deletion, advertising/SDK, incident, complaint, and feature-change evidence.
@@ -37,6 +43,8 @@ Follow the [agent runbook](../agent-runbook.md). Identify legal, product, parent
 
 ## Ordered workflow
 
+**Children’s service and consent review.** Match audience and actual-knowledge evidence to each collection channel. Test parental notice, consent, third-party disclosures, retention and deletion against the version operative for the period.
+
 | Step | Action and accountable owner | Output and exit condition |
 | --- | --- | --- |
 | 1. Resolve coverage | Legal and product owners review audience, knowledge, features and applicable exceptions. | Dated source-linked determination with unknowns assigned; an age field alone does not decide scope. |
@@ -57,6 +65,8 @@ Follow the [agent runbook](../agent-runbook.md). Identify legal, product, parent
 - **Changed purpose or recipient:** reopen notice, consent and provider review before relying on the previous permission record.
 
 ## Evidence and test plan
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 **Source and rights snapshot.** Use the [FTC children’s privacy resource](https://www.ftc.gov/business-guidance/privacy-security/childrens-privacy) and qualified U.S. privacy/legal review; prior snapshot dated 2026-07-31; revalidate current amended rule and guidance. This original plan does not reproduce COPPA requirements or decide whether a service is directed to children, has actual knowledge, needs parental consent, qualifies for an exception, or meets a regulatory obligation.
 

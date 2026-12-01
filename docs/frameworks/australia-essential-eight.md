@@ -1,7 +1,13 @@
-# Australia Essential Eight — engagement guide
+# Australia ASD Essentials for enterprise IT and Essential Eight transition
 
 > Original operational guidance for assessment preparation, not an ASD maturity
 > result or certification.
+
+## Choose the current or legacy engagement
+
+For a new enterprise IT uplift, start directly with **ASD Essentials for enterprise IT**. Where a contract, directive or regulator still calls for the Essential Eight, keep the existing maturity assessment and its reporting basis. Have the sponsor record which decision is required, the applicable systems and the governing instrument. ASD has published its transition guidance. [ASD transition guide](https://www.cyber.gov.au/publication/transitioning-from-the-essential-eight) · [ASD transition FAQ](https://www.cyber.gov.au/publication/frequently-asked-questions)
+
+For migration, inventory critical business functions and assets by domain. For each applicable Essentials action, link reusable evidence to its intended outcome, identify uncovered assets and verify effectiveness. Keep prior maturity levels attached to their original assessment. They do not convert to Essentials effectiveness ratings. Agree an improvement phase, assign owners and retest gaps. The remaining Essential Eight instructions apply when that model is still in scope.
 
 ## Source and applicability
 
@@ -42,6 +48,8 @@ or method, record it. Use the [agent runbook](../agent-runbook.md).
 
 ## Ordered workflow
 
+**Maturity baseline and target assessment.** Select the agreed target maturity and asset population. Test the applicable practices for each mitigation strategy, preserving lower-level gaps and unsupported exceptions before presenting an overall posture.
+
 | Step | Action and owner | Output and exit check |
 | --- | --- | --- |
 | 1. Fix scope and target | Leadership/security owners approve the environment, target and applicable external assessment obligations. | Scope and target decision with explicit boundaries; no automatic highest-level selection. |
@@ -57,12 +65,34 @@ alternative scoring algorithm.
 
 ## Evidence and test plan
 
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
 | Request and custodian | Check | Expected observation | Failure or limit |
 | --- | --- | --- | --- |
 | Population/strategy map from technology/security | Reconcile inventory totals, strategy scope and evidence coverage. | Unmanaged assets and unknown coverage remain visible. | A few configured devices do not prove fleet-wide implementation. |
 | Endpoint/application/identity records from operators | Observe approved checks on the stated population and compare actual behavior with the chosen method. | Configuration and operating evidence agree for the period. | A management-console setting alone does not prove enforcement everywhere. |
 | Recovery records from backup owners | Trace approved QA recovery to restored data/service and recorded limitations. | Recovery behavior is actually observed. | A successful backup job does not establish recoverability. |
 | Exception/remediation records from security and risk | Trace deviation to scope, approval, compensating evidence, expiry and retest. | Decisions and behavior are both evidenced. | Risk acceptance does not automatically establish the assessor's maturity result. |
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### Target posture, scope, and exception package
+
+- **Request and owner:** Approved mission/threat/impact inputs, in-scope environment and user/device inventory, target-posture decision, safeguard-boundary statement, exceptions, compensating-measure records, and ownership assignments from leadership, security, and technology owners.
+- **Validate and limit:** Trace a selected target or exception to its approved rationale, scope, owner, expiry, and compensating measure. This supports a consistent decision record; it cannot determine the appropriate target or a formal maturity result.
+
+### Safeguard-operation and recovery package
+
+- **Request and owner:** Human-approved safeguard implementation descriptions, configuration or administrative evidence, time-bounded operational records, backup/recovery evidence, incident exercise results, and remediation/retest records from security, endpoint, identity, application, and operations owners.
+- **Validate and limit:** Trace a sampled declared safeguard through its scoped asset/user population to contemporaneous evidence and an exception or test result. This can support a factual evidence observation; it cannot prove universal deployment, resilience, or maturity.
+
+### Assessment-readiness and leadership-review package
+
+- **Request and owner:** Assessment workpapers, evidence index, unresolved deviations, management-review inputs, investment decisions, independent-review observations, and source-change log from security and leadership owners.
+- **Validate and limit:** Reperform a selected evidence trace from stated target through evidence and open deviation, documenting limitations. This supports readiness for a human-led assessment; it cannot replace an ASD-authorized assessment or approve risk acceptance.
+
+</details>
 
 ## Failure branches and decisions
 

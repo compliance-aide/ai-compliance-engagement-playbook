@@ -2,6 +2,12 @@
 
 > Original operational guidance, not a designation, legal conclusion or proof of resilience.
 
+## Engagement decisions for December 2026 and early 2027
+
+1. Obtain the national authority's designation notice, date of receipt, essential services and applicable national instrument. The 17 July 2026 date was a Member State identification deadline. Calculate the entity's nine-month risk-assessment deadline and generally ten-month Chapter III application from its actual notification. Check Art. 8 sector carve-outs. [CER, Arts. 6, 8 and 12](https://eur-lex.europa.eu/eli/dir/2022/2557/oj/eng)
+2. Map hazards, site/service dependencies, cross-border suppliers and the consequences of a service loss. Inspect a continuity or physical-access exercise against the resilience plan, evidence of restored essential service and the corrective-action owner. Carry material cyber dependencies into the parallel [NIS2 packet](eu-nis2.md).
+3. Prepare the notification workflow for incidents actually or potentially significantly disrupting an essential service. Identify the national recipient and significant impact criteria, timestamp awareness, and assign the initial notice and, where relevant, detailed report. Preserve regulator acknowledgments and corrective actions. [CER, Arts. 13–15](https://eur-lex.europa.eu/eli/dir/2022/2557/oj/eng)
+
 ## Source and applicability
 
 Use [Directive (EU) 2022/2557](https://eur-lex.europa.eu/eli/dir/2022/2557/oj/eng), current amendments, national implementing law and the entity's authority notification. Record jurisdiction, sector, essential service, notification receipt and the legal owner's applicability decision. Sector membership alone does not replace designation evidence.
@@ -52,6 +58,8 @@ For every assertion record its source, owner, service, dependency, period, evide
 A fictional tabletop assumes an alternate site can sustain the essential service during a power outage. Both sites rely on the same unavailable utility feed. The assertion of independent power continuity is `not_supported` by the dependency record. Facilities identifies a viable alternative and the service owner commissions a safe follow-up exercise. Actual restored service remains `not_tested` until observed; discussion of a backup does not demonstrate recovery.
 
 ## Evidence and test plan
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 
 **Source and rights snapshot.** Use [Directive (EU) 2022/2557](https://eur-lex.europa.eu/eli/dir/2022/2557/oj/eng), applicable national transposition, competent-authority direction, and qualified legal review; prior snapshot 2026-07-31; verify current national measures. This original planning aid does not reproduce the Directive, determine designation or scope, set a resilience standard, or make a notification or compliance conclusion. Counsel and designated accountable owners confirm legal status and evidence handling.

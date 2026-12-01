@@ -31,6 +31,8 @@ Follow the [agent runbook](../agent-runbook.md). Name the governance sponsor, ma
 
 ## Ordered workflow
 
+**Enterprise governance design.** Use the sponsor’s priorities and design factors to identify governance objectives. For one objective, trace the decision right, metric, meeting decision and implemented change.
+
 | Step | Action and accountable owner | Output and exit condition |
 | --- | --- | --- |
 | 1. Define the problem | Sponsor and business owners specify stakeholder needs, affected I&T services, value expectations and constraints. | Agreed outcome and decision boundary with an accountable sponsor. |
@@ -51,6 +53,8 @@ Follow the [agent runbook](../agent-runbook.md). Name the governance sponsor, ma
 - **Rating requested without method access:** provide observed facts and source gaps; do not fabricate a capability or maturity score.
 
 ## Evidence and test plan
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 **Source and rights snapshot.** Use authorized current COBIT 2019 materials from the [ISACA COBIT store record](https://www.isaca.org/store2/product/CB19FGM); prior snapshot dated 2026-07-31; verify edition and permitted use before engagement. COBIT content is licensed. This original plan does not reproduce objectives, models, mappings, or assessment methods; a named governance owner confirms authorized access and permitted use before any engagement.
 

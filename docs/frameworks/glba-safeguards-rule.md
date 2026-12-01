@@ -2,6 +2,12 @@
 
 > Original operational guidance, not legal advice, a compliance conclusion or an FTC notification. Draft pending independent source, skeptical and rights review.
 
+## Engagement decisions for December 2026 and early 2027
+
+1. Identify the financial activity and the regulator with jurisdiction. For an FTC-covered institution, inventory customer information held directly and by service providers. Under § 314.6, maintaining information on fewer than 5,000 consumers limits §§ 314.4(b)(1), (d)(2), (h) and (i). Record the count and each applicable provision. The threshold leaves other safeguards and applicable notification duties in force. [Official 2026 CFR, Part 314](https://www.govinfo.gov/content/pkg/CFR-2026-title16-vol1/xhtml/CFR-2026-title16-vol1-part314.html)
+2. The Qualified Individual maps each relevant risk to the written security program, an accountable owner and dated operating evidence. Inspect a real access review, a provider oversight record and the disposition of testing findings. Where § 314.4(i) applies, trace significant risks and recommendations into the written report to the board or equivalent governing body at least annually. [FTC implementation guide](https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know)
+3. On suspected acquisition, capture discovery, people affected, encryption and key status, and contrary evidence. Send the legal owner a decision under § 314.4(j). A qualifying event involving at least 500 consumers triggers FTC notice as soon as possible and no later than 30 days after discovery. Preserve decision, submission and amendments in the case record. [FTC rule and amendments](https://www.ftc.gov/legal-library/browse/rules/safeguards-rule)
+
 ## Source and applicability
 
 Use [16 CFR Part 314](https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-314) and the [FTC business guide](https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know). The FTC guide was read; current eCFR text returned an access challenge. Full regulation and entity-specific interpretation remain unverified.
@@ -36,9 +42,11 @@ Follow the [agent runbook](../agent-runbook.md). Record entity activities, custo
 
 ## Evidence and test plan
 
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
 ### Customer-information boundary and accountability package
 
-Restore the PR340 package with full-population reconciliation. Legal, privacy and business owners supply jurisdiction/applicability, customer-information flows, program ownership and the Qualified Individual's designation. Tie every scoped system and service to actual data and an accountable owner. Record outsourced supervision responsibilities rather than treating outsourcing as transfer of accountability.
+Reconcile the full population of systems handling customer information. Legal, privacy and business owners supply jurisdiction/applicability, customer-information flows, program ownership and the Qualified Individual's designation. Tie every scoped system and service to actual data and an accountable owner. Record outsourced supervision responsibilities rather than treating outsourcing as transfer of accountability.
 
 ### Risk, safeguard and provider package
 
@@ -47,6 +55,26 @@ Security and procurement supply risk records, approved criteria, configurations,
 ### Incident, reporting and oversight package
 
 Incident, legal and program owners supply case chronology, affected-population reconciliation, investigation facts, notifications and management reports. Deduplicate consumer counts without erasing affected records. Keep known facts separate from estimates; escalate uncertainty promptly instead of waiting for forensic perfection. Preserve draft, approved, submitted and acknowledged states separately. Retain notice revisions and their receipts. Governance reporting must preserve adverse findings and source limitations rather than presenting ticket closures as proven effectiveness.
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### Customer-information boundary and program-accountability package
+
+- **Request and owner:** Legal, privacy, security, and business owners provide the human-approved applicability analysis, customer-information/data-flow inventory, covered-system and service inventory, written program ownership, qualified-individual designation, and material scope decisions.
+- **Validate and limit:** Trace a selected information flow or service to its owner, boundary decision, program record, and source evidence. This supports a traceable program boundary; it cannot determine legal applicability, inventory completeness, or the adequacy of a program.
+
+### Risk, safeguard-operation, and provider package
+
+- **Request and owner:** Security and supplier-management owners provide risk assessment records, chosen-safeguard evidence, access/change/monitoring evidence for the scoped period, service-provider due-diligence records, contract/responsibility inputs, and exception decisions.
+- **Validate and limit:** Inspect time coverage and access controls, then trace a selected risk or provider to accountable owner, evidence, decision, and follow-up. This supports selected-record governance; it cannot prove effectiveness, determine reasonable safeguards, or validate a supplier.
+
+### Incident, reporting, and annual oversight package
+
+- **Request and owner:** Incident, legal, executive, and program owners provide incident logs, investigation/decision records, communications and reporting approvals where applicable, remediation tracking, board/senior-governance reporting, and annual program-review evidence.
+- **Validate and limit:** Trace a selected incident or governance issue to its authority, evidence, decision, remediation owner, and subsequent review. This supports oversight traceability; it cannot determine notification/reporting duties, approve communications, or conclude that safeguards are compliant.
+
+</details>
 
 ## Failure branches and decisions
 

@@ -24,6 +24,8 @@ Apply the [agent runbook](../agent-runbook.md). Obtain the signed or otherwise a
 
 ## Ordered workflow
 
+**Moderate-impact cloud package.** Freeze the offering and Moderate boundary, including relevant providers. Trace inherited controls to current assurance and local controls to test results, then prepare the assessment and monitoring handoff.
+
 1. **Bind the scope decision.** Match the government requirement, information/service consequences and approved Moderate category to the actual offering. Output: dated boundary/level record; a commercial product name alone is insufficient.
 2. **Select the exact package.** Record current baseline, parameters, program route and any overlay/additional requirement separately. Resolve incompatible versions. Output: complete obligation register with sources and owners; never substitute a minimum-readiness set for a full-authorization assessment.
 3. **Reconcile dependencies.** Inventory all included regions, components, administrative paths, interfaces and shared services. Identify inherited, provider and customer portions. Output: full responsibility matrix with unverified dependencies retained.
@@ -33,6 +35,8 @@ Apply the [agent runbook](../agent-runbook.md). Obtain the signed or otherwise a
 7. **Review and prepare decisions.** Give independent reviewers the full evidence and disagreements. Freeze the package for authorized submission and separately verify program status and buyer acceptance. Output: bounded decision record with remaining work, not an automatic authorization claim.
 
 ## Evidence and test plan
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 ### Category, baseline and overlay package
 

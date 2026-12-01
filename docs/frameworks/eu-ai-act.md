@@ -2,6 +2,12 @@
 
 > Original operational guidance, not a legal classification, conformity determination or authorization to market an AI system.
 
+## Engagement decisions for December 2026 and early 2027
+
+1. Separate system, model and operator. For each, record intended and observed use, actual role, first market date, changes, exemption and supporting source. Assign product counsel disputed classifications. Preserve data-protection and sector-law assessments alongside the AI Act workpaper.
+2. **2 December 2026.** Check the pre-2 August market date for a provider relying on the Art. 111(4) synthetic-content transition. For covered Art. 50(2) outputs, retain the version and evidence that machine-readable marking survives the intended output path, including failures. Screen the new Art. 5 prohibition taking effect that day using design and governance records. [Amending Regulation (EU) 2026/1744](https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng) · [Commission enforcement guidance](https://digital-strategy.ec.europa.eu/en/policies/enforcement-ai-act)
+3. Route Annex III high-risk use cases to the **2 December 2027** track and Annex I product-related high-risk systems to **2 August 2028**. Document any legacy-system transition separately. Track currently applicable GPAI and transparency duties against the actor, and use a qualified conformity body where the applicable route requires one. [Commission implementation timeline](https://ai-act-service-desk.ec.europa.eu/en/ai-act/eu-ai-act-implementation-timeline)
+
 ## Source and applicability
 
 Use the [current consolidated Regulation (EU) 2024/1689](https://eur-lex.europa.eu/eli/reg/2024/1689), applicable amendments and official implementation material. Record the consolidation date and verify the operative Official Journal acts before legal sign-off. Do not use a proposal, press release or old implementation chart as the sole legal authority.
@@ -59,13 +65,15 @@ These are planning prompts, not a replacement for the complete legal requirement
 - Test access fails: record `not_tested` with the tool error and recovery owner; do not infer product behavior.
 - Applicability is unresolved: record `inconclusive` for the disputed conclusion and assign legal review; do not convert it to `not_applicable`.
 - Monitoring finds potential harm: preserve evidence, invoke the approved incident process and prepare the decision packet. Do not wait for an annual review or independently send a regulator report.
-- Model or configuration changes after evaluation: determine affected assertions and retest scope; a unchanged product name does not preserve evidence validity.
+- Model or configuration changes after evaluation: determine affected assertions and retest scope; an unchanged product name does not preserve evidence validity.
 
 ## Worked handoff example
 
 Fictional QA system “Applicant assistant” was approved only to draft internal notes. A new configuration ranks applicants, while its inventory still lists note drafting. The assertion “current use matches the approved purpose” is `not_supported` from the observed configuration. The legal classification remains `inconclusive` pending review; the agent does not declare it prohibited or high risk. Product supplies the current purpose and deployment record, legal reassesses the applicable route, and the tester prepares new authorized evaluation criteria. The old approval cannot close the changed-use work item.
 
 ## Evidence and test plan
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 
 **Source and rights snapshot.** Use the [European Commission AI regulatory framework](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai), the applicable official EU legal text and implementation material, and qualified EU legal review; prior snapshot 2026-07-31; recheck current sources. This is original evidence-planning language, not AI Act text, a legal classification, conformity assessment, declaration, registration, or market-access conclusion. Legal and accountable product owners confirm source status, applicability, role, and permitted handling of supplied records.

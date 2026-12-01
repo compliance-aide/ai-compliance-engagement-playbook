@@ -2,9 +2,15 @@
 
 > Original operational guidance, not OSFI content, legal advice, supplier approval or a supervisory conclusion.
 
+## Identify the arrangement before issuing a diligence request
+
+The November 19, 2026 consumer-driven banking amendment took effect immediately. For sharing customer-permitted data with a participating entity within the federal framework, OSFI expects reliance on Government of Canada accreditation in place of the B-10 counterparty risk assessment and contract that would otherwise apply. The institution still owns residual operational resilience, data integrity and cyber risks. [OSFI amendment](https://www.osfi-bsif.gc.ca/en/news/backgrounder-targeted-amendment-guideline-b-10-consumer-driven-banking)
+
+Have legal and the business owner document the activity, participant accreditation, permitted data flows and boundary of any additional commercial relationship. For a mixed relationship assess separately the services outside the framework. Test one authorized data flow for integrity, access, incident routing and interruption handling. Assign residual gaps and follow-up to management. Apply the ordinary B-10 diligence and agreement workflow below to other arrangements as appropriate. [OSFI B-10](https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/third-party-risk-management-guideline)
+
 ## Source and applicability
 
-Use the current [B-10 guideline](https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/third-party-risk-management-guideline) and [foreign-branch clarification](https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/consequential-amendments-guidelines-b-10-b-13-related-foreign-branches). Checked 2026-09-04. OSFI expects federally regulated financial institutions to manage all third-party arrangements proportionately to risk and criticality while retaining accountability. Do not limit intake to critical outsourced IT vendors: strategic and smaller arrangements also need a recorded disposition. The branch clarification addresses Canadian operations subject to applicable requirements and legal obligations; legal/compliance owners confirm the entity-specific position.
+Use the current [B-10 guideline](https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/third-party-risk-management-guideline) and [foreign-branch clarification](https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/consequential-amendments-guidelines-b-10-b-13-related-foreign-branches). OSFI expects federally regulated financial institutions to manage all third-party arrangements proportionately to risk and criticality while retaining accountability. Do not limit intake to critical outsourced IT vendors: strategic and smaller arrangements also need a recorded disposition. The branch clarification addresses Canadian operations subject to applicable requirements and legal obligations; legal/compliance owners confirm the entity-specific position.
 
 B-10 recognizes non-negotiable or absent contracts without removing the need to manage risk. An inability to change terms is therefore a decision input, not an exemption. Legal and compliance owners identify applicable records, location, access and notification requirements; this guide does not infer them from a vendor's country.
 
@@ -22,6 +28,8 @@ Follow the [agent runbook](../agent-runbook.md). Name the regulated entity, arra
 
 ## Ordered workflow
 
+**Third-party risk supervision.** Reconcile the provider register with material arrangements, concentration and subcontracting. Walk a critical arrangement through due diligence, contract, continuity exercise and exit feasibility.
+
 | Step | Action and owner | Output and exit check |
 | --- | --- | --- |
 | 1. Reconcile intake | Procurement and business owners compare purchasing, service, technology and strategic-arrangement records to the third-party inventory. Identify duplicates, omissions and shared providers. | Arrangement inventory with owner and service dependencies; no unsupported exclusion because spend is low. |
@@ -35,6 +43,8 @@ Follow the [agent runbook](../agent-runbook.md). Name the regulated entity, arra
 
 ## Evidence and test plan
 
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
 These original examples guide workpapers; the institution's approved methodology determines coverage and intensity. Preserve the complete evidence corpus and do not trim material sent to an assessment scorer.
 
 | Package and owner | Verification task | Limitation |
@@ -46,6 +56,26 @@ These original examples guide workpapers; the institution's approved methodology
 | Exceptions and remediation — risk/reviewer | Trace a limitation to its decision authority, mitigation, review date and verified retest or open status. | Accepted risk does not establish that a failed safeguard now works. |
 
 Record evidence source, collector, date, covered period, arrangement, expected/observed result, limitation, reviewer and follow-up. Identify selected test populations and untested coverage separately from the full inventory.
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### Supplier scope, criticality, and approval record
+
+- **Request and owner:** Current service-provider inventory, service and data-flow descriptions, materiality/criticality method and outcomes, dependency and concentration inputs, due-diligence results, accountable owners, and approval records from procurement, business, technology, risk, and legal owners.
+- **Validate and limit:** Trace a human-selected provider from the inventory through service dependency, criticality rationale, due-diligence source, accountable owner, and approval date. This can support a transparent third-party planning record; it cannot determine regulatory materiality, approve a supplier, or establish that all dependencies have been identified.
+
+### Contract, resilience, and ongoing-monitoring evidence
+
+- **Request and owner:** Executed-contract governance extracts, service-level and incident/escalation arrangements, subcontractor disclosures, continuity/exit artifacts, performance and control-monitoring results, and issue/escalation records from legal, vendor-management, service, and security owners.
+- **Validate and limit:** For a selected critical provider, trace a contractual or operational expectation to evidence of monitoring, an identified gap or result, the responsible owner, and a dated response. This can support evidence traceability for the selected relationship; it cannot interpret enforceability, prove service resilience, or approve a contract variation.
+
+### Exception, exit, and independent-challenge workpaper
+
+- **Request and owner:** Exception and risk-treatment log, concentration analysis, exit/transition plans and exercises, management decisions, remediation/retest evidence, and independent review outputs from risk, business-continuity, procurement, and independent-review owners.
+- **Validate and limit:** Trace a selected exception or exit dependency to approval authority, mitigation, expiry/review date, test or exercise evidence, and retest status. This can support accountable oversight; it cannot accept risk, certify exit readiness, or replace an independent review.
+
+</details>
 
 ## Failure branches and decisions
 

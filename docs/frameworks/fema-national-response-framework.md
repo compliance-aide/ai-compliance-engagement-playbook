@@ -4,6 +4,8 @@
 
 ## Source and applicability
 
+Publication of the fourth edition corroborated. Verify the operational annex, jurisdiction and plan for the exercise. [FEMA fourth-edition publication notice](https://www.fema.gov/print/pdf/node/354661)
+
 Start with the [FEMA National Response Framework collection](https://www.fema.gov/emergency-managers/national-preparedness/frameworks/response) and its linked current edition, then obtain the jurisdiction's approved authorities, response plans, agreements and organizational responsibilities. The NRF describes national response coordination; a preparation review does not confer command authority, grant eligibility or a certification.
 
 Source checkpoint, 2026-09-04: the collection returned HTTP 403. Official indexed [NRF fourth-edition text](https://www.fema.gov/sites/default/files/documents/NRF_FINALApproved_2011028.pdf) describes adaptable coordination and community lifelines. Full edition, current annexes, NIMS interfaces and jurisdiction-specific authorities remain to be verified before substantive conformity conclusions. A search crawl date is not an edition date. The procedures below are original preparation checks, not newly inferred federal mandates.
@@ -24,6 +26,8 @@ Create a work item using the [agent runbook](../agent-runbook.md). Define each c
 
 ## Ordered workflow
 
+**Incident coordination exercise.** Assign the actual jurisdiction, incident authority and supporting partners. Reconstruct an exercise request, resource decision, handoff and unresolved action from time-stamped records.
+
 1. **Establish the source boundary.** Save edition identifiers, applicable local authority references, approval dates and unresolved conflicts. Output: source register. If authority is unclear, route the question to the authorized owner and continue only independent preparation work.
 2. **Map decisions and interfaces.** For each activation, escalation, request, information release and demobilization decision, record the responsible role, alternate, trigger, receiving organization and evidence of authority. Output: decision map; a contact's name alone does not prove authority.
 3. **Map needs and dependencies.** Link scenario impacts to affected services, populations, facilities and partner dependencies. Record capacity assumptions, availability evidence and competing requests. Output: dependency and resource register. An agreement or resource listing is not proof of present availability.
@@ -34,6 +38,8 @@ Create a work item using the [agent runbook](../agent-runbook.md). Define each c
 8. **Hand over the record.** Give the next authorized owner the current situation, outstanding decisions, resource commitments, uncertain observations and next update point. Output: received handoff and open-action register. Keep recovery responsibilities explicit when response activity ends; closing an exercise does not close real operational commitments.
 
 ## Evidence and test plan
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 ### Authority, role and coordination package
 
@@ -46,6 +52,26 @@ Operations, continuity, communications and partner owners provide objectives, de
 ### Escalation and improvement package
 
 Authorized leaders provide decision logs, escalation criteria, request/status records, approved communications, transition decisions and corrective actions. Reconcile the complete request and action populations, including rejected, cancelled and duplicate records. Verify closure against the defined outcome and receiving owner's evidence. Record schedule targets as local decisions unless an applicable source establishes a requirement.
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### Authority, role, and coordination-scope package
+
+- **Request and owner:** Emergency-management, legal, executive, and continuity owners provide applicable authority references, approved emergency/continuity plans, role and contact roster, coordination and mutual-aid agreements, jurisdiction/dependency assumptions, and approval history.
+- **Validate and limit:** Trace one selected role, coordination relationship, or authority reference to its source, accountable official, current contact, scope limitation, and review date. This checks preparation records; it cannot activate a structure, validate legal authority, or direct a response.
+
+### Readiness, exercise, and information-sharing package
+
+- **Request and owner:** Operations, continuity, communications, information-security, and partner-management owners provide readiness checklists, exercise objectives/scenarios, participant records, information-sharing protocols, dependency inventories, exercise observations, and approved lessons learned.
+- **Validate and limit:** Sample a selected exercise or readiness item to its stated objective, participants, evidence source, observed result, limitation, improvement owner, and target date. This does not prove real-incident performance or authorize release of protected information.
+
+### Activation, escalation, and improvement-governance package
+
+- **Request and owner:** Authorized incident leaders, legal, communications, and executive owners provide escalation criteria, decision/activation logs, situation-report governance, approved public/private coordination records, demobilization or recovery decisions, corrective-action register, and management review.
+- **Validate and limit:** Trace one selected activation scenario or improvement item to authority, timing, factual record, communication approval, limitation, assigned owner, and closure review. This supports accountability review; it cannot decide activation, issue public direction, or represent a government entity.
+
+</details>
 
 ## Failure branches and decisions
 

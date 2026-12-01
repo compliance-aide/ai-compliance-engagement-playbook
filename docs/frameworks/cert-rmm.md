@@ -25,6 +25,8 @@ Follow the [agent runbook](../agent-runbook.md). Name the service, model edition
 
 ## Ordered workflow
 
+**Operational resilience appraisal planning.** Map one service to the people, information, technology and facilities it depends on. Use actual disruptions and exercises to challenge the maturity claim before a sponsor selects improvements.
+
 | Step | Action and owner | Output and exit check |
 | --- | --- | --- |
 | 1. Establish service priorities | Leadership/service owners identify intended outcomes, disruption assumptions and scope. | Approved service context with accountable decisions; AI does not invent acceptable disruption. |
@@ -37,6 +39,8 @@ Follow the [agent runbook](../agent-runbook.md). Name the service, model edition
 
 ## Evidence and test plan
 
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
 These original examples supplement the complete scoped coverage register. Do not reproduce proprietary mappings or trim evidence supplied to an assessment scorer.
 
 | Package and owner | Verification | Limitation |
@@ -47,6 +51,26 @@ These original examples supplement the complete scoped coverage register. Do not
 | Improvements — leadership/reviewer | Trace a gap through priority, resource decision, implementation and retest. | Plans or closed tickets alone do not prove improvement. |
 
 Workpapers record source, date, period, service/process, expected/actual observation, evidence pointer, collector, reviewer, limitation and next action. Record test populations and untested scope. Retain original adverse evidence even when later retests improve.
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### Critical-service, asset, and dependency package
+
+- **Request and owner:** Service, business, technology, supplier, and resilience owners provide critical-service inventory, disruption-tolerance statements, service-owner assignments, asset and dependency maps, supplier commitments, recovery assumptions, and scope-change records.
+- **Validate and limit:** Trace one critical service to its accountable owner, stated disruption tolerance, material dependency, supplier or shared-service record, and latest review date. This supports a reviewable service fact base; it cannot prove complete dependency discovery, validate supplier performance, or approve recovery priorities.
+
+### Resilience-operation and disruption-exercise package
+
+- **Request and owner:** Process, incident, continuity, technology, people, and facilities owners provide operating procedures in original language, role/handoff records, exercise design approvals, scenario records, dated exercise outputs, communications logs, recovery evidence, and observed limitations.
+- **Validate and limit:** Trace one approved scenario from service context through designated participants, exercise execution, recorded outcome, exception, and accountable follow-up. This can support a bounded observation about preparedness evidence; it cannot prove real-event resilience, establish all recovery capabilities, or authorize service changes.
+
+### Risk, improvement, and independent-challenge package
+
+- **Request and owner:** Leadership, risk, service, and program owners provide risk decisions, improvement portfolio, corrective actions, resource decisions, target dates, retest evidence, management-review records, and independent-review workpapers.
+- **Validate and limit:** Trace a selected resilience gap from source observation through human priority and residual-risk decision, action owner, follow-up, and open limitation. This supports governance traceability; it cannot accept residual risk, issue an appraisal, or certify completion.
+
+</details>
 
 ## Failure branches and decisions
 

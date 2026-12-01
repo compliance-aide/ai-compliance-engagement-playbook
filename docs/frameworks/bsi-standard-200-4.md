@@ -41,6 +41,8 @@ authority and are never sent as an unmarked exercise.
 
 ## Ordered workflow
 
+**Business-continuity program.** Take a critical service from impact analysis and continuity strategy to exercise results. Reconcile the actual restoration time with the approved business target and plan a retest.
+
 | Step | Action and owner | Output and exit check |
 | --- | --- | --- |
 | 1. Establish scope and authority | Leadership defines covered services, continuity owners and intended method. | Dated scope and decision route; source uncertainty remains explicit. |
@@ -54,12 +56,34 @@ authority and are never sent as an unmarked exercise.
 
 ## Evidence and test plan
 
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
 | Evidence and custodian | Check | Expected observation | Failure or limit |
 | --- | --- | --- | --- |
 | Impact/dependency map, business | Trace service priority to disruption effects and required people, facilities, suppliers and technology. | Assumptions and owners are explicit. | A technical inventory alone cannot establish business priorities. |
 | Capability/strategy record, continuity | Compare approved objectives with demonstrated resources and contractual dependencies. | Shortfalls have decisions and owners. | A supplier promise is not an exercised recovery result. |
 | Exercise log, director/operators | Compare expected outcomes with timestamped observations and scenario limits. | Simulated and actual behavior are distinguishable. | A tabletop cannot prove a full live recovery time. |
 | Correction/retest packet, reviewer | Trace failed outcome to changed plan/capability and repeated observation. | Retest addresses the original failure. | Editing the plan alone cannot establish recoverability. |
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### Critical-service, dependency, and disruption-assumption package
+
+- **Request and owner:** Business and continuity owners provide critical-service/process inventory, prioritized dependencies, disruption assumptions, recovery priorities/objectives, stakeholder commitments, supplier/facility links, and accountable-role approvals.
+- **Validate and limit:** Trace a selected critical service to its business owner, dependency evidence, disruption assumption, and approved recovery-priority decision. This can support an explicit planning boundary; it cannot prove every dependency is known or that a recovery objective is achievable.
+
+### Response, recovery, and exercise package
+
+- **Request and owner:** Continuity, technical, and communications owners provide current plan/version references, response roles/contact records, exercise design and results, recovery/communications artifacts, issues, exceptions, and corrective actions.
+- **Validate and limit:** Inspect one human-approved exercise trail from scenario through assigned roles, observed result, exception, corrective action, and retest/follow-up. This can support behavior under tested conditions; it cannot establish crisis readiness, activate a response, or prove recovery in untested conditions.
+
+### Management readiness and improvement package
+
+- **Request and owner:** Executive and continuity owners provide readiness-review inputs, unresolved exercise issues, resource and priority decisions, action registers, test/retest evidence, and annual review records.
+- **Validate and limit:** Trace a selected unresolved issue to responsible authority, mitigating decision, due date, retest evidence, and current status. This can support accountable improvement oversight; it cannot accept risk for management or make an assurance statement.
+
+</details>
 
 ## Failure branches and decisions
 

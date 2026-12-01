@@ -2,6 +2,12 @@
 
 > Original operational guidance, not Brazilian legal advice or a compliance conclusion.
 
+## Applicable routes on 1 December 2026
+
+For a transfer, record source country, actual recipient, destination, onward recipients, purpose and data categories. Brazil and the EU adopted reciprocal adequacy decisions in January 2026. Identify the applicable decision and its scope for the particular direction. For other destinations or uncovered transfers, document the Art. 33 route, including ANPD standard clauses where selected. Test the signed agreement and actual onward transfer against the approved mechanism. [ANPD adequacy announcement](https://www.gov.br/anpd/pt-br/assuntos/noticias/brasil-e-uniao-europeia-reconhecem-adequacao-mutua-em-protecao-de-dados-pessoais) · [ANPD international transfer rules](https://www.gov.br/anpd/pt-br/assuntos/assuntos-internacionais/transferencia-internacional-de-dados)
+
+The controller assesses whether the incident could cause relevant risk or harm, timestamps its knowledge of the personal-data impact, and identifies applicable deadlines. The general ANPD and affected-person route runs in **three working days**, subject to specific law and applicable conditions. Preserve recipients, delivery and supplemental information. [ANPD incident procedure](https://www.gov.br/anpd/pt-br/canais_atendimento/agente-de-tratamento/comunicado-de-incidente-de-seguranca-cis)
+
 ## Source and applicability
 
 Use the [consolidated Portuguese LGPD](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm),
@@ -44,6 +50,8 @@ the [agent runbook](../agent-runbook.md); keep private evidence outside this rep
 
 ## Ordered workflow
 
+**Controller and operator review.** Trace an actual processing purpose to its legal basis, notice and operator instructions. Reconcile a rights request or security incident with the controller’s response and any ANPD decision.
+
 | Step | Action and owner | Output and exit check |
 | --- | --- | --- |
 | 1. Resolve scope and roles | Privacy/legal evaluate territorial facts, roles and relevant regimes. | Dated applicability record with unresolved questions and owners. |
@@ -56,12 +64,34 @@ the [agent runbook](../agent-runbook.md); keep private evidence outside this rep
 
 ## Evidence and test plan
 
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
 | Evidence and custodian | Check | Expected observation | Failure or limit |
 | --- | --- | --- | --- |
 | Processing/decision register, privacy | Trace an actual activity to purpose, role, decision and notice version. | Facts and approved representations reconcile. | A consent form cannot prove all processing conditions. |
 | Supplier/transfer map, business/legal | Follow each declared route to destination and approved mechanism/decision. | Dependencies and unresolved transfers are visible. | A domestic contract does not settle international-transfer legality. |
 | Fictional rights/disposal cases, records | Compare approved outcome and timing with source-system state. | Correct record returned/changed/disposed as authorised, with readback. | A closed ticket alone proves no underlying action. |
 | Incident exercise, security/privacy | Compare awareness timestamp, approved working-day calendar and review route. | Escalation and draft preparation continue while unknown facts are labelled. | An exercise cannot prove reportability or actual notification. |
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### Processing, role, and lifecycle map
+
+- **Request and owner:** Controller/operator and DPO inputs, processing-purpose/data-category map, sensitive/child-data flags where applicable, system and vendor/transfer register, retention/disposal decision record, from privacy, product, and vendor owners.
+- **Validate and limit:** Trace a selected processing activity to system flow, purpose, owner, vendor/transfer entry, and retention record. This can support a fact base for human legal decisions; it cannot determine lawful basis, role, or international-transfer legality.
+
+### Notice, rights, safeguards, and incident-operation evidence
+
+- **Request and owner:** Notice/version records, rights intake/response records, safeguards evidence, access/change records, vendor instructions, incident exercise/timeline, and remediation records from operational owners.
+- **Validate and limit:** Trace a human-approved selection to source, timing, owner, limitation, and follow-up while excluding personal data from the workpaper. This can support that declared workflows produce records; it cannot establish rights outcomes, security effectiveness, or notification duty.
+
+### Impact, exception, and annual governance record
+
+- **Request and owner:** Human-approved impact/risk inputs where warranted, exceptions and remediation/retest records, management-review decisions, source-change watch, and annual scope review from privacy and leadership owners.
+- **Validate and limit:** Trace a selected exception or assessment input to authority, evidence, expiry, and retest. This can support accountable governance; it cannot make a legal conclusion or accept risk.
+
+</details>
 
 ## Failure branches and decisions
 

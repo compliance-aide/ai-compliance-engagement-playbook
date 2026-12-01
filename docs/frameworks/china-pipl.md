@@ -2,6 +2,12 @@
 
 > Original operational guidance, not statutory text, Chinese legal advice, a regulatory filing, or a compliance claim. Confirm the applicable text and implementing measures through the [National People’s Congress English reference](https://en.npc.gov.cn.cdurl.cn/2021-12/29/c_694559_3.htm) and qualified local counsel.
 
+## Applicable routes on 1 December 2026
+
+For a compliance audit, count people whose information the handler processes and record the population basis. Under CAC Order 18, a handler processing information of **more than 10 million people** must audit compliance at least once every two years. Periodic self-initiated audits may use an internal unit or a professional institution. Where the authority orders a professional audit, preserve its scope, deadline, report submission and corrective-action evidence. [CAC audit measures, Arts. 3–11](https://www.cac.gov.cn/2025-02/14/c_1741233507681519.htm)
+
+For an export, separately record exporter category, important data, sensitive data, year-to-date outbound volumes, exemptions, recipient and onward use. Under the measures effective **1 January 2026**, assess certification against the standard-contract or mandatory security-assessment route. Monitor cumulative volumes after certification because crossing an assessment threshold can change the required route. [CAC export certification measures](https://www.cac.gov.cn/2025-10/17/c_1762449728720008.htm) · [September 2026 CAC clarification](https://www.cac.gov.cn/2026-09/11/c_1790876549989064.htm)
+
 ## Engagement focus
 
 Maintain a jurisdiction-aware record of personal-information activities connected to China: processing purpose, data categories, people and organizations involved, system and supplier data flows, individual-facing notices and request handling, security and incident evidence, retention, cross-border activities, and material changes. Track uncertainty separately from facts and preserve the legal and operational decisions that determine applicability.
@@ -22,6 +28,8 @@ Follow the [agent runbook](../agent-runbook.md). Record entity, activity, system
 
 ## Ordered workflow
 
+**Personal information impact and rights review.** Trace a sensitive-data or overseas-transfer activity through necessity, notices, consent or other legal basis, assessment and recipient. Route transfer mechanism and exceptions to local counsel.
+
 | Step | Action and owner | Output and exit check |
 | --- | --- | --- |
 | 1. Confirm legal route | Privacy/legal owners document applicable duties, roles, source versions, special processing and assessment/audit requirements. | Approved obligation register with unresolved questions and decision owners. |
@@ -35,6 +43,8 @@ Follow the [agent runbook](../agent-runbook.md). Record entity, activity, system
 
 ## Evidence and test plan
 
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
 Use the entire approved obligation register. These original examples do not reproduce legal requirements. Preserve the full evidence corpus and do not trim material supplied to a scorer.
 
 | Package and owner | Verification | Limitation |
@@ -46,6 +56,26 @@ Use the entire approved obligation register. These original examples do not repr
 | Safeguards/audits — security/reviewer | Follow a finding through operating evidence, correction and retest; reconcile audit preparation with actual review scope. | A prepared checklist is not an independent audit result. |
 
 Record source, collector, date, period, activity, requirement, expected/actual result, evidence pointer, limitation, reviewer and next action. State test populations and untested scope. No production changes, real disclosures or intrusive testing are authorized here.
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### China-facing processing, sensitive-data, and localization map
+
+- **Request and owner:** China-connected processing inventory; purpose, category, sensitive/child-data review inputs; system/location/data-flow map; handler/entrusted-party record; retention record; and approved cross-border or localization assessment inputs from product, security, privacy, and local owners.
+- **Validate and limit:** Trace a selected China-facing flow to system, purpose, categories, owner, entrusted party, storage/location, and retention. This supports a factual packet; it cannot decide applicability, sensitive-data classification, consent, or localization obligation.
+
+### Notice, consent, rights, and security-operation evidence
+
+- **Request and owner:** Notice/version records, human-approved consent or other decision records where used, request-handling and identity-verification procedures, authorization/access records, incident exercise/timeline, and remediation evidence.
+- **Validate and limit:** Trace a redacted sample to source, timing, owner, escalation, and disposition evidence while excluding personal information. This can support that a declared process has records; it cannot determine consent validity, a rights outcome, security effectiveness, or notification/reporting duty.
+
+### Cross-border, entrusted-party, and governance decision record
+
+- **Request and owner:** Approved transfer/entrusted-processing review inputs, supplier instructions/change evidence, representative/contact records where applicable, exceptions, management decisions, remediation/retest, and regulatory-change watch.
+- **Validate and limit:** Trace a selected vendor or outbound-flow decision to human authority, facts, conditions, expiry, and retest. This supports accountable review; it cannot approve a transfer, submit a filing, accept risk, or attest.
+
+</details>
 
 ## Failure branches and decisions
 

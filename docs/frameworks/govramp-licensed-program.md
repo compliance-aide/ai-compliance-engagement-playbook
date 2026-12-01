@@ -26,6 +26,8 @@ Follow the [agent runbook](../agent-runbook.md). Obtain approved offering name, 
 
 ## Ordered workflow
 
+**State cloud assurance intake.** Identify the precise offering, sponsor, impact level and requested status. Reconcile the authorization package, independent assessment and current listing to the agency’s separate procurement decision.
+
 1. **Define offering and route.** Match the proposed service to its actual boundary, program pathway and buyer requirements. Record questions about impact or sponsor decisions for their owners. Output: approved scope/route register.
 2. **Verify status representations.** Match any claim to the authoritative offering record, exact status, level, date and scope. Preserve official wording and distinguish ongoing assessment from issued status. Output: claim/source matrix; a directory section heading is not a product status.
 3. **Reconcile dependencies.** Map all components, regions, integrations and shared services in scope. Document provider, inherited and customer responsibilities separately using authorized sources. Output: full boundary/inheritance register with uncovered dependencies retained.
@@ -36,9 +38,11 @@ Follow the [agent runbook](../agent-runbook.md). Obtain approved offering name, 
 
 ## Evidence and test plan
 
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
 ### Offering, sponsor and status-boundary package
 
-Restore PR340's package with complete scoped-offering reconciliation. Offering, security and liaison owners provide catalog/release identifiers, boundary decisions, pathway/sponsor records and approved external wording. Match every claimed feature and region to actual scope. Preserve historical and current status dates; do not extend an old letter to changed services without a decision.
+Reconcile the full scoped cloud offering. Offering, security and liaison owners provide catalog/release identifiers, boundary decisions, pathway/sponsor records and approved external wording. Match every claimed feature and region to actual scope. Preserve historical and current status dates; do not extend an old letter to changed services without a decision.
 
 ### Assessment, finding and remediation package
 
@@ -49,6 +53,26 @@ Security, engineering and program owners provide authorized assessment reference
 Engineering and operations provide current architecture/build, supplier changes, monitoring asset coverage, failures, incident chronology, recovery results and approved communication decisions. Reconcile the full asset/service population to monitoring results; empty outputs do not establish incident absence or healthy operation. Track failed collection, excluded assets and unobserved periods explicitly. Verify actual deployed behavior after a change rather than relying on a merge or ticket.
 
 Every test records criterion, authorized method, expected result, actual result, build/scope/time, evidence reference and limitation. Keep protected assessment packages, credentials and customer data out of the public repository. Complete population accounting is not a claim that every possible technical case was tested.
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### Offering, sponsor, and authorization-status boundary
+
+- **Request and owner:** Request the approved service/offering inventory, service-version identifiers, customer or sponsor relationship record, documented boundary and inherited-service inputs, program-status communication approval, and named offering, security, sponsor-liaison, and legal owners. Cover the offering and time period formally approved for the engagement, rather than every company service.
+- **Validate and limit:** Trace a selected represented offering from its catalog/release identifier through boundary inputs, accountable owner, sponsor-facing status source, and approved external wording. Reconcile dated status claims to an authoritative program or sponsor record without copying protected program material. This can support an accountable representation trail; it cannot establish authorization, impact categorization, procurement eligibility, or program conformance.
+
+### Assessment, finding, and remediation lineage
+
+- **Request and owner:** Obtain authorized assessment references, evidence-request registers, finding/remediation logs, risk-decision references, corrective-action owners and dates, and independent-review workpapers from security, engineering, operations, and program-management owners. Preserve only permitted identifiers and links for the defined assessment cycle.
+- **Validate and limit:** Sample a finding or readiness concern from intake through evidence owner, approved corrective action, retest/reference, and current disposition; inspect that independence and decision authority are recorded. This can support traceability of the organization’s response process; it cannot score an assessment, validate remediation effectiveness across the service, accept risk, or close a program finding.
+
+### Operational change, incident, and monitoring record
+
+- **Request and owner:** Request approved architecture/change records, material supplier and shared-service changes, access/monitoring summary references, incident and recovery decision records, continuous-monitoring calendar, and management-review minutes from engineering, operations, security, and supplier-management owners. Define the service boundary and reporting period before collection.
+- **Validate and limit:** Trace a selected material change or incident to affected offering scope, review/approval metadata, monitoring or follow-up record, customer/sponsor communication decision where applicable, and closure rationale. This can support a lifecycle evidence trail; it cannot prove monitoring coverage, incident absence, timeliness, or required notification compliance.
+
+</details>
 
 ## Failure branches and decisions
 

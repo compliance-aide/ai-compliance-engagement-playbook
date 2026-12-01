@@ -22,6 +22,8 @@ Follow the [agent runbook](../agent-runbook.md). Name HR, employment counsel, ac
 
 ## Ordered workflow
 
+**Employment selection process review.** Identify which tool affects which employment decision and who can override it. Review accommodation and adverse-impact evidence with HR and counsel using the actual decision population.
+
 | Step | Action and accountable owner | Output and exit condition |
 | --- | --- | --- |
 | 1. Define use and authority | HR and counsel identify jobs, decisions, affected populations and legal scope. | Complete use-case register with accountable human decision-makers and unresolved legal questions. |
@@ -43,6 +45,8 @@ Follow the [agent runbook](../agent-runbook.md). Name HR, employment counsel, ac
 - **Tool changes during recruitment:** retain versions and affected decision periods; do not combine results as though one unchanged procedure was used.
 
 ## Evidence and test plan
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 **Source and rights snapshot.** Consult current [EEOC AI publications](https://www.eeoc.gov/index.php/eeoc-publications); prior snapshot 2026-07-31; verify current source status. This is original operational planning, not EEOC guidance, legal advice, a validation protocol, or a discrimination conclusion. Qualified employment counsel confirms legal scope, jurisdictions, and permissible use before each engagement.
 

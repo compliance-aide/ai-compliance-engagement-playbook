@@ -4,6 +4,12 @@
 > [binding DORA regulation](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022R2554),
 > technical standards, and local supervisor guidance.
 
+## Engagement decisions for December 2026 and early 2027
+
+1. Identify the regulated financial entity and competent authority. Map each critical or important function through its ICT assets and provider contracts to the register of information. Management reviews risk, contract gaps, continuity and tested exit arrangements. Obtain resilience-test results and remediation evidence from system owners. Record separately whether the authority identified the entity for advanced threat-led penetration testing. [DORA, Arts. 5, 24–28](https://eur-lex.europa.eu/eli/reg/2022/2554/oj/eng)
+2. Walk one major-incident scenario through the classifier and decision log. Record awareness and classification separately. The initial report is due as early as possible, within four hours of major classification and ordinarily within 24 hours of awareness. If classified later, calculate from classification under Art. 5(2). Calendar the intermediate report within 72 hours of the initial notification and the final within a month of the intermediate or latest updated intermediate report. Apply entity-specific timing exceptions only after review. [Classification thresholds](https://eur-lex.europa.eu/eli/reg_del/2024/1772/oj/eng) · [Reporting clocks, Art. 5](https://eur-lex.europa.eu/eli/reg_del/2025/301/oj/eng)
+3. Have the incident lead prepare the authority's form with missing facts clearly marked. Retain the human-authorized transmission, receipt, recovery report and improvements from the review. [Implementing forms and procedures](https://eur-lex.europa.eu/eli/reg_impl/2025/302/oj/eng)
+
 ## Engagement focus
 
 Confirm entity and service scope and accountable management; maintain recurring
@@ -61,6 +67,8 @@ Track initial, intermediate and final reporting requirements under the applicabl
 - Management accepted risk but remediation is untested: preserve the acceptance record and technical finding separately; acceptance is not a successful retest.
 
 ## Evidence and test plan
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 
 **Source and rights snapshot.** Use the current binding [DORA Regulation](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022R2554), applicable technical standards, and the competent authority's current guidance; prior snapshot 2026-07-31; verify current measures. This original plan is not legal advice, a materiality decision, or a regulated report.

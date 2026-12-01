@@ -2,6 +2,12 @@
 
 > Original operational guidance, not Binding Operational Directive text, a scope determination, an exposure decision, a production-change authorization, or a compliance claim. Confirm current material through [CISA BOD 23-02](https://www.cisa.gov/news-events/directives) and applicable agency, component, system-owner, and authority direction.
 
+## Engagement work order
+
+**Management-interface disposition register.** Reconcile the approved external-service inventory with management endpoints visible in existing exposure reports. Trace each endpoint to removal or a policy enforcement point independent of the interface and verify the closure record.
+
+Use the [CISA’s directive announcement](https://content.govdelivery.com/accounts/USDHSCISA/bulletins/35fc39d) and confirm the instrument adopted by the customer.
+
 ## Engagement focus
 
 For applicable Federal Civilian Executive Branch environments, maintain a governed program for identifying and reducing risk from internet-exposed networked management interfaces. Connect interface inventories to ownership, exposure assessment, approved access architecture, protective measures, validation evidence, exceptions, remediation, and reporting records. Preserve the boundary between an observed interface and a decision to remove exposure, change access design, or approve an alternative protection.
@@ -34,6 +40,8 @@ Apply the [agent runbook](../agent-runbook.md). Obtain interface and service inv
 | 8. Renew coverage | Independent reviewer reconciles scope, findings and changes. | Handoff with unresolved paths, owners and next review triggers. |
 
 ## Evidence and test plan
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 **Source and rights snapshot.** Use the official [CISA cybersecurity directives index](https://www.cisa.gov/news-events/directives) to confirm current BOD 23-02 material together with applicable agency/component direction; prior locator snapshot 2026-07-31; detailed current-source review pending. This is original evidence-planning guidance, not directive text, an exposure decision, or a federal compliance conclusion.
 

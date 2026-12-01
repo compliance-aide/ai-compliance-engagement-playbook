@@ -8,6 +8,8 @@ Inventory legacy artifacts, preserve retention-required records, identify linger
 
 ## Source and applicability
 
+Official retirement notice checked. Treat legacy scores as historical. [FFIEC CAT sunset statement](https://www.ffiec.gov/press/pdf/CAT_Sunset_Statement_FFIEC_Letterhead.pdf)
+
 The [official sunset statement](https://www.ffiec.gov/sites/default/files/media/press-releases/2024/cat-sunset-statement-ffiec-letterhead.pdf) announced August 31, 2025 as the CAT sunset date. Official indexed material checked 2026-09-04 also states that FFIEC does not endorse a particular tool and that assessment tools are not examination programs. Verify current supervisory communications and the institution's approved successor approach. A reference to NIST, CISA or another resource is not evidence of a mandated replacement or an automatic equivalence.
 
 ## Roles
@@ -20,6 +22,8 @@ Record institution, business scope, legacy assessment periods, repositories, app
 
 ## Ordered workflow
 
+**Retired assessment migration.** Lock the final historical CAT results to their original date. Inventory live reports still using that score and require new evidence and an approved successor method before presenting a current rating.
+
 1. **Preserve the historical baseline.** Inventory all legacy assessments, evidence indexes, approvals, findings and working files. Record version, date, custodian, access boundary and retention status. Keep originals intact; relabeling a historical assessment as current would change its meaning.
 2. **Find active dependencies on CAT.** Review the full authorized policy, dashboard, questionnaire, training, contract and reporting populations. Use searches as discovery aids and reconcile against the repository inventory, including unsearchable files and failed access. Output a reference register; zero keyword hits do not prove complete discovery.
 3. **Classify each reference by use.** Separate historical quotations, live decision rules, contractual language, recurring jobs and public claims. Assign an owner and action to each. Historical references may remain with clear dates; an active claim needs separate review. Do not edit executed contracts as if they were ordinary templates.
@@ -29,6 +33,8 @@ Record institution, business scope, legacy assessment periods, repositories, app
 7. **Reconcile findings and close migration gaps.** Transfer every open legacy finding to an owned successor action or documented disposition. Preserve adverse facts and original deadlines. Retest changed workflows and collect readback. Output a closure packet with unresolved items, not a blanket certification.
 
 ## Evidence and test plan
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 ### Legacy records and retention package
 
@@ -47,6 +53,26 @@ For an automated report, identify the scheduler, actual input path, transformati
 Risk, compliance and successor-framework owners provide the selection decision, current source/version, applicability rationale, migration milestones, evidence mapping and unresolved findings. Reconcile all successor assertions and all legacy open findings. Mark one-to-many mappings, unsupported mappings and evidence outside the relevant period explicitly; matching titles do not prove equivalent criteria.
 
 For each migration claim, distinguish transferred evidence, newly collected evidence, criterion evaluation and approval. Preserve original adverse findings even when their identifiers change. Require an owner-approved disposition for findings that do not map directly; absence from the successor checklist does not resolve the underlying risk. Independent reviewers challenge both evidence coverage and the claim that the new workflow operates as described.
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### Legacy-record inventory and retention package
+
+- **Request and owner:** Records, security, risk, and compliance owners provide the legacy CAT artifact inventory, locations, custodians, retention/legal-hold decisions, access restrictions, and preservation exceptions.
+- **Validate and limit:** Trace a human-selected legacy artifact to its repository, owner, retention basis, access boundary, and review date. This establishes a bounded custody trail; it cannot determine all records are complete or authorize deletion.
+
+### Active-reference discovery and remediation package
+
+- **Request and owner:** Security governance, policy, vendor-management, and business owners provide policy/procedure references, contracts, questionnaires, dashboards, reports, training material, open findings, and remediation tickets that still cite the retired tool.
+- **Validate and limit:** Sample one reference to its business use, owner, retirement decision, replacement or removal action, due date, and evidence of change. This can show a controlled cleanup path; it cannot prove every reference has been found or endorse a successor framework.
+
+### Successor-governance and independent-challenge packet
+
+- **Request and owner:** Compliance leadership, risk, audit, and approved framework owners provide the successor approach decision, applicability rationale, leadership approval, transition milestones, exception register, independent-review observations, and closure/retest evidence.
+- **Validate and limit:** Trace a selected migration claim to a named authority, current framework source, transition decision, accountable owner, and independent challenge result. It cannot make a regulator-facing representation or accept residual risk.
+
+</details>
 
 ## Failure branches and decisions
 

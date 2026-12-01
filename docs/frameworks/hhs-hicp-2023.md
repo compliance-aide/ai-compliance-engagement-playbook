@@ -24,6 +24,8 @@ Apply the [agent runbook](../agent-runbook.md). Record organization/services, lo
 
 ## Ordered workflow
 
+**Healthcare practice improvement.** Select the organization-size volume and critical care process. Link an identified threat to a practice, operational owner and evidence, then review residual patient-service risk with clinical leadership.
+
 1. **Define scope and practices.** Owners select applicable guidance and distinguish voluntary adoption, internal policy and legal/contractual duties. Output: source/practice register with explicit owners and unresolved applicability.
 2. **Map care dependencies.** Reconcile services with IT, devices, identity, communications, facilities and suppliers. Include downtime and recovery dependencies. Output: complete scoped dependency register; AI does not assign clinical priority.
 3. **Bind operational evidence.** Link each adopted practice to actual implementations, workforce responsibilities, vendors, period and evidence. Output: manifest with missing systems and unavailable records retained.
@@ -34,9 +36,11 @@ Apply the [agent runbook](../agent-runbook.md). Record organization/services, lo
 
 ## Evidence and test plan
 
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
 ### Care-delivery dependency and risk package
 
-Restore PR340's package with complete scoped service coverage. Clinical operations, biomedical engineering, facilities and IT provide service maps, assets, owners, downtime assumptions, supplier dependencies and escalation records. Reconcile all included locations and shifts. One department's successful exercise cannot establish hospital-wide resilience.
+Reconcile the full population of scoped clinical services. Clinical operations, biomedical engineering, facilities and IT provide service maps, assets, owners, downtime assumptions, supplier dependencies and escalation records. Reconcile all included locations and shifts. One department's successful exercise cannot establish hospital-wide resilience.
 
 ### Protective operations and incident-readiness package
 
@@ -47,6 +51,21 @@ Security, IT, biomedical and incident owners supply access/change records, maint
 Leadership, HR, privacy/legal and review owners provide adopted practices, training populations, exercise observations, risk decisions and remediation/retests. Reconcile workforce coverage including relevant contractors and changing roles. Course completion proves participation, not operational competence by itself. Preserve each known action and service impact, including deferred work and its decision owner.
 
 For each test record criterion/source, approved expectation, environment, scope, actual outcome, time, observer and limitation. Maintain the complete known service/asset population and all gaps; technical test selection cannot silently remove untested services from the record. Keep patient information and confidential incident records out of this public project.
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### Care-delivery dependency and risk-context package
+
+- **Request and owner:** Clinical operations, biomedical engineering, facilities, IT, security, and risk owners provide care-delivery service maps, critical-device and service inventories, downtime dependencies, patient-safety escalation routes, risk decisions, and accountable approvals.
+- **Validate and limit:** Trace a selected clinical-support dependency to its service owner, supporting asset/service, stated continuity assumption, escalation route, and latest review. This maps a bounded dependency; it cannot establish safety, clinical priority, or complete operational resilience.
+
+### Governance, workforce, and improvement packet
+
+- **Request and owner:** Security leadership, privacy/legal, clinical leadership, HR/training, and independent-review owners provide governance minutes, workforce training evidence, risk register entries, exceptions, assessment observations, management decisions, and retest/closure evidence.
+- **Validate and limit:** Trace a selected finding or exception to its authority, affected service, owner, due date, decision record, and retest result. It cannot approve a clinical workflow or make a regulator-facing assertion.
+
+</details>
 
 ## Failure branches and decisions
 

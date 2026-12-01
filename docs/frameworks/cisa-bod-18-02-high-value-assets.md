@@ -2,9 +2,15 @@
 
 > Original operational guidance, not an HVA designation, system authorization, directive text or federal compliance conclusion.
 
+## Engagement work order
+
+**HVA assessment and remediation queue.** Reconcile proposed high-value assets to mission dependencies and the agency’s signed designation. Follow a priority finding from its assessment through the owner, interim protection, retest and risk disposition.
+
+Use the [CISA HVA guidance](https://www.cisa.gov/sites/default/files/publications/CISAInsights-Cyber-SecureHighValueAssets_S508C.pdf) and confirm the instrument adopted by the customer.
+
 ## Source and applicability
 
-Read the [original directive](https://cyber.dhs.gov/assets/report/bod-18-02.pdf), [CISA directive index](https://www.cisa.gov/news-events/directives) and current agency instructions. BOD 18-02 replaced BOD 16-01. Its first two actions cover agency coordination and inventory; additional actions concern agencies selected for assessments. Authority must verify applicability, current selection criteria, reporting channels and any later direction before execution. Do not infer formal HVA designation from an AI criticality score.
+Read the [CISA guidance derived from the directive](https://www.cisa.gov/sites/default/files/publications/CISAInsights-Cyber-SecureHighValueAssets_S508C.pdf), [CISA directive index](https://www.cisa.gov/news-events/directives) and current agency instructions. BOD 18-02 replaced BOD 16-01. Its first two actions cover agency coordination and inventory; additional actions concern agencies selected for assessments. Authority must verify applicability, current selection criteria, reporting channels and any later direction before execution. Do not infer formal HVA designation from an AI criticality score.
 
 ## Engagement focus
 
@@ -39,6 +45,8 @@ Record trigger evidence, due date, timezone/calendar interpretation, action owne
 
 ## Evidence and test plan
 
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
 Maintain three connected packages:
 
 - **Candidate, designation and mission dependencies:** enterprise register, designation authority, mission rationale, component ownership, architecture and provider dependencies. Reconcile the whole declared population before tracing individual assets. Preserve candidate and designated states separately.
@@ -46,6 +54,26 @@ Maintain three connected packages:
 - **Reporting and challenge:** calculation lineage, full source population, authority signatures, submission/readback, independent objections and follow-up. Reconcile totals to finding identifiers and retain contradictory evidence instead of removing inconvenient records.
 
 Use approved assessment methods and preserve their limits. Any approved inspection selection must identify its population and cannot prove unexamined coverage. Never trim, sample or cap evidence passed to an assessment scorer. Record unavailable evidence and collection failures explicitly. Keep restricted reports in their authorized system and use protected references in internal workpapers.
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### Candidate, designation, and mission-dependency package
+
+- **Request and owner:** Mission/business, asset, and security owners provide candidate or designated-asset registers, approved designation decisions, mission/criticality rationale, accountable owners, dependency maps, scope boundaries, and review history.
+- **Validate and limit:** Independently trace a selected recorded asset from register through mission context, accountable owner, documented designation or non-designation decision, dependencies, and review date. This cannot designate an asset, validate every dependency, or decide agency scope.
+
+### Assessment, monitoring, and treatment package
+
+- **Request and owner:** Security, system, platform, incident, and risk owners provide assessment workpapers, monitoring outputs, findings, remediation plans, validation/retest evidence, incident handoffs, exception requests, and supplier evidence.
+- **Validate and limit:** Sample one recorded finding or assessment observation from source artifact through asset linkage, owner assignment, treatment decision, test/retest result, and open or closed status. This does not authorize operation, validate all safeguards, or approve remediation.
+
+### Reporting, escalation, and independent-assurance package
+
+- **Request and owner:** Program leadership, reporting owners, and independent reviewers provide reporting inputs, metric/source lineage, escalation records, management decisions, evidence limitations, review samples, and corrective-action follow-up.
+- **Validate and limit:** Trace a selected reported measure or escalation from source population through calculation/assumption record, review challenge, accountable decision, limitation, and follow-up date. This cannot submit a federal report, certify reporting accuracy, or attest for management.
+
+</details>
 
 ## Failure branches and decisions
 

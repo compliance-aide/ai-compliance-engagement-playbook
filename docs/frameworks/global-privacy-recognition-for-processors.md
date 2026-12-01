@@ -4,6 +4,8 @@
 
 ## Source and applicability
 
+Global PRP launched on June 2, 2025. Verify the processor-specific instrument and Accountability Agent. The controller program’s April 2027 transition needs its own source before being applied to PRP. [Global CBPR Forum launch notice](https://www.globalcbpr.org/the-global-cbpr-and-global-prp-system-are-now-live/)
+
 Use the [Forum catalog](https://www.globalcbpr.org/documents/), [certification overview](https://www.globalcbpr.org/privacy-certifications/) and [linked PRP requirements document](https://www.globalcbpr.org/wp-content/uploads/Global-PRP-Program-Requirements_Final.pdf). The six-page document read for this draft groups its 18 questions under security safeguards and accountability measures. It addresses controller instructions, incident/request routing, disposal/return, employees and subprocessors. Certification authority belongs to Forum-recognized Accountability Agents.
 
 Confirm current jurisdictional eligibility, program recognition, questionnaire and policy versions. The catalog's CBPR edition transition is not automatically a PRP transition. Full companion policies, applicable contracts and law, source-status reconciliation and rights clearance remain pending. Do not copy the questionnaire or assessment criteria into this public guide; keep authorized references in engagement records.
@@ -24,6 +26,8 @@ Follow the [agent runbook](../agent-runbook.md). Record applicant entity, progra
 
 ## Ordered workflow
 
+**Processor recognition preparation.** Trace customer instructions to a processor control, subprocessor approval and operating record. Confirm the recognized Accountability Agent and exact scope of the proposed recognition.
+
 1. **Confirm program and scope.** Verify entity/role, jurisdiction and agent recognition for PRP. Identify the applicable source versions and assessment period. Output: route register with unresolved questions assigned; a CBPR claim is not PRP evidence by default.
 2. **Reconcile instruction coverage.** Link each customer/service/data route to the controlling instruction, version, purpose, locations and accountable contacts. Retain missing or conflicting instructions. Output: complete instruction-to-service matrix.
 3. **Map downstream processing.** Trace every scoped subprocessor and relevant further dependency to data, purpose, contractual mechanism, controller-notice/approval requirements and actual use. Output: downstream register; distinguish notice from approval when the contract requires both.
@@ -34,9 +38,11 @@ Follow the [agent runbook](../agent-runbook.md). Record applicant entity, progra
 
 ## Evidence and test plan
 
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
 ### Customer instruction and processing-scope package
 
-Restore PR340's package with full scoped population tracking. Account, legal and service owners supply contracts, instructions, data categories, purposes, locations and change history. Trace instructions to actual configuration and job behavior. An unsigned draft, sales promise or internal assumption cannot substitute for an authorized customer instruction. Preserve historical versions and effective dates.
+Track the complete population of processor services in scope. Account, legal and service owners supply contracts, instructions, data categories, purposes, locations and change history. Trace instructions to actual configuration and job behavior. An unsigned draft, sales promise or internal assumption cannot substitute for an authorized customer instruction. Preserve historical versions and effective dates.
 
 ### Subprocessor, transfer and security package
 
@@ -47,6 +53,26 @@ Procurement, security and privacy owners supply downstream inventories, contract
 Service, privacy and leadership owners supply request/complaint routing, training, legal-demand escalation, controller-contact records, disposal/return results and management decisions. Preserve receipt, acknowledgement, action and completion as distinct events. Check current escalation contacts, fallback ownership and unresolved cases. Legal restrictions on communications require the designated authority's decision, not an automated notification.
 
 For every case record criterion/source, approved expectation, customer/service scope, evidence date, authorized method, observed outcome, limitation and owner. Keep all known services and dependencies in the population; disclose technical testing gaps rather than silently sampling them away. No private customer data or protected program text belongs in this repository.
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### Customer-instruction and processing-scope record
+
+- **Request and owner:** Customer agreements and documented instructions, service/data-processing inventory, personal-data categories, processing locations, customer contacts, service owners, and scope-change approvals from account, privacy, legal, and service-delivery owners.
+- **Validate and limit:** Trace a human-selected customer service or processing activity to the documented instruction, service scope, accountable contacts, location context, and review date. This supports bounded traceability; it cannot interpret an instruction, decide controller duties, or establish complete processing coverage.
+
+### Subprocessor, transfer, and security-operation evidence
+
+- **Request and owner:** Subprocessor/service-provider inventory, approval and contractual records, processing-location/transfer context, due-diligence and assurance evidence, security incident records, access-review evidence, and corrective-action tracking from procurement, security, privacy, and supplier owners.
+- **Validate and limit:** Trace a selected subprocessor or incident to approval/oversight context, owner, action, customer-notice decision, and closure evidence. This can demonstrate a selected evidence trail; it cannot authorize a subprocessor, determine transfer legality, or decide notification duties.
+
+### Processor-accountability and review workpaper
+
+- **Request and owner:** Customer inquiry/complaint handling records, audit or assessment inputs where authorized, exception/remediation register, management-review decisions, retention/deletion evidence, and independent-review workpapers from privacy, service, legal, leadership, and review owners.
+- **Validate and limit:** Trace a selected exception, inquiry, or review observation to its source record, accountable decision, due date, customer-facing constraint, and retest. This supports review readiness; it cannot settle a customer dispute, accept risk on a customer’s behalf, or replace an accountability-agent assessment.
+
+</details>
 
 ## Failure branches and decisions
 

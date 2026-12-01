@@ -2,6 +2,12 @@
 
 > Original operational guidance, not CISA content or a federal architecture authorization. Confirm current material through the [CISA TIC 3.0 program guidebook](https://www.cisa.gov/sites/default/files/publications/CISA%2520TIC%25203.0%2520Program%2520Guidebook%2520v1.1.pdf).
 
+## Engagement work order
+
+**Use-case and visibility matrix.** Map each approved network use case to traffic flows, trust zones and security capabilities. Trace a permitted service path through agency and provider telemetry and identify gaps at shared boundaries.
+
+Use the [Publisher reference](https://www.cisa.gov/sites/default/files/publications/CISA%2520TIC%25203.0%2520Program%2520Guidebook%2520v1.1.pdf) and confirm the instrument adopted by the customer.
+
 ## Engagement focus
 
 Maintain agency scope, network and service inventory, traffic and trust-boundary decisions, architecture evidence, cloud and remote-work dependencies, exceptions, testing results, and improvement records.
@@ -32,6 +38,8 @@ Apply the [agent runbook](../agent-runbook.md). Obtain agency scope, service/tra
 | 8. Handoff and sustain | Agency lead reviews residual gaps, decisions and reporting requirements. | Source-linked packet, owners and change triggers; no architecture authorization inferred. |
 
 ## Evidence and test plan
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 **Source and rights snapshot.** Use the official [CISA TIC 3.0 Program Guidebook](https://www.cisa.gov/sites/default/files/publications/CISA%2520TIC%25203.0%2520Program%2520Guidebook%2520v1.1.pdf), current federal and agency/component direction, and authorized source material; prior locator snapshot 2026-07-31; current source bundle review pending. This is original evidence-planning guidance, not reproduced TIC text, an architecture authorization, an applicability decision, or a federal compliance conclusion. Designated federal authorities confirm scope and source-use boundaries.
 

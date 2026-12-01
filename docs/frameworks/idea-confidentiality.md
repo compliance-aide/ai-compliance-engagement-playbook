@@ -24,6 +24,8 @@ Record agency, program, school year, systems, record categories, owners, vendors
 
 ## Ordered workflow
 
+**Special-education record handling.** Map participating agencies and special-education records. Reconstruct one access, disclosure or destruction request with consent or exception, custodian and disposition evidence.
+
 1. **Establish coverage.** Reconcile all scoped records, systems, paper files, exports, providers and receiving agencies. Identify who maintains each record and who may authorize access. Resolve Part B versus other program treatment before applying requirements.
 2. **Check safeguards and accountability.** Record access roles, approvals, training, logging and responsible officials against current requirements. Compare actual access with approved roles; retain discrepancies. Vendor contracts alone do not prove access restriction or offboarding.
 3. **Receive and route rights requests.** Preserve original request date and requested records. Record any impending IEP meeting, hearing or resolution session. Apply the verified authority procedure without creating unnecessary delay. Escalate timing conflicts immediately; internal reassignment does not restart the clock.
@@ -33,6 +35,8 @@ Record agency, program, school year, systems, record categories, owners, vendors
 7. **Resolve gaps and hand off.** Assign findings, retest corrected controls and document unresolved copies, requests or disclosures. Escalate suspected unauthorized access through the incident process. Legal owners determine reporting and family communications from current duties; this checklist does not decide them.
 
 ## Evidence and test plan
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 Maintain full scoped population accounting, including failed requests and unavailable records. Preserve all evidence provided for assessment without silent trimming or sampling. State actual test coverage separately; a complete inventory does not prove every access path works.
 

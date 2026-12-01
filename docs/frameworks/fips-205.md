@@ -2,6 +2,12 @@
 
 > Original operational guidance, not SLH-DSA implementation instructions, certification, legal advice or permission to sign. Draft pending independent source, skeptical and rights review.
 
+## Engagement work order
+
+**SLH-DSA interoperability and decision record.** Identify the SLH-DSA parameter set, use case and signer/verifier versions. Verify compatibility and operational acceptance of the signature size and timing for the target deployment.
+
+Publisher record checked December 1, 2026. [FIPS 205](https://csrc.nist.gov/pubs/fips/205/final), published August 13, 2024.
+
 ## Source and applicability
 
 Start with the [NIST publication record](https://csrc.nist.gov/pubs/fips/205/final) and [FIPS 205](https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.205.pdf), published August 13, 2024. Read current updates and the applicable contract before concluding this algorithm is required for a particular system.
@@ -37,6 +43,8 @@ Obtain the approved message/encoding contract, context, algorithm identifiers, p
 7. **Classify and prepare decisions.** Use supported, not_supported, inconclusive, not_applicable or not_tested for each bounded assertion. Keep failures separate from uncertain neighboring claims. Output: review packet and named decision owners; delivery is not approval.
 
 ## Evidence and test plan
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 ### Package A — signature route and dependency register
 

@@ -22,6 +22,8 @@ Record entities, services, jurisdictional facts, purposes, data categories, subj
 
 ## Ordered workflow
 
+**Controller and processor compliance review.** Trace a processing purpose, legal basis and processor instruction to actual collection, retention and rights handling. Link cross-border and incident questions to the applicable implementing authority.
+
 1. **Establish the source baseline and scope.** Create a provision-level register naming source, version, effective period, relevant judgment, interpretation owner and unresolved questions. Have legal approve the engagement boundary and current duties. Source uncertainty blocks only dependent conclusions; continue authorized inventory work with gaps visible.
 2. **Reconcile the complete known processing population.** Compare business, system, vendor and data inventories. Give each purpose and route a stable ID. Map collection, transformation, storage, access, disclosure, return and destruction, including onward processing and remote access. Record missing stores or unknown destinations explicitly; never silently sample, trim or cap evidence.
 3. **Resolve authority and higher-risk conditions.** Attach the legal-owner decision and supporting facts to each purpose, role and claimed exception. Record applicable notice/consent versions and special-data considerations. Route impact-assessment and data-protection-officer appointment questions to counsel using current sources, including the Article 53 judgment. A vendor's claim or policy label is not the organization's legal determination.
@@ -31,6 +33,8 @@ Record entities, services, jurisdictional facts, purposes, data categories, subj
 7. **Verify remediation and prepare decisions.** Define expected outcomes for authorized synthetic QA before running it. Capture exact configuration, actual result, deviations, owner and retest evidence. Reconcile all scoped findings and unresolved obligations. Named humans approve legal conclusions, external communications and closure; retain open gaps with next actions rather than issuing an unconditional readiness claim.
 
 ## Evidence and test plan
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 The following packages preserve the earlier tailored plan while expanding selected-record checks to full known scoped population accounting.
 
@@ -43,6 +47,26 @@ The following packages preserve the earlier tailored plan while expanding select
 Use the [agent runbook](../agent-runbook.md) statuses `supported`, `not_supported`, `inconclusive`, `not_applicable` and `not_tested` for individual assertions. Keep task state separate. Split compound conclusions; known failures remain failures even when other evidence is incomplete. Full population accounting does not imply every technical configuration has been tested.
 
 Fictional author desk case: the approved register lists domestic hosting, but an authorized support log identifies access by a foreign support team. Domestic storage does not establish that no cross-border processing occurs. Preserve the access evidence, reopen the route's legal review and assign the vendor owner to resolve the discrepancy. AI does not decide the transfer's legality or independently disable production access.
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### Data processing and accountability record
+
+- **Request and owner:** Privacy and service owners maintain a data-processing register for categories, sensitive data, purpose, systems, owner, collection source, approved legal/consent rationale, retention, recipients, processors, and cross-border route.
+- **Validate and limit:** Trace selected records to source system, owner, documented purpose, notice/consent artifact where applicable, recipient, and retention execution. This supports factual traceability; it cannot interpret statutory conditions or validate the rationale.
+
+### Individual, security, and incident record
+
+- **Request and owner:** Redacted request/complaint files, identity-verification procedure, access and security-operation evidence, incident investigation/exercise timeline, vulnerability/remediation inputs, and data deletion/quality records.
+- **Validate and limit:** Sample cases to intake, authorized reviewer, affected service, action, escalation, and closure without placing personal data in public workpapers. This cannot decide an individual outcome, incident impact, safeguards, or reportability.
+
+### Processor, transfer, and governance record
+
+- **Request and owner:** Processor instruction/contract register, transfer review inputs, vendor due diligence, risk/exception decisions, management review, corrective-action/retest, and legal/regulatory change watch.
+- **Validate and limit:** Trace selected third-party or transfer records to a human decision, evidence supplied, approved instruction, expiry, and corrective action. This supports governance review; it cannot approve a transfer, accept risk, or make a representation.
+
+</details>
 
 ## Failure branches and decisions
 

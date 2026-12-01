@@ -24,6 +24,8 @@ Follow the [agent runbook](../agent-runbook.md). Record product/version, audienc
 
 ## Ordered workflow
 
+**Consumer representation review.** Capture the actual privacy or security promise and publication dates. Compare it with production data practices and vendor disclosures, preserve contradictions and assign legal review.
+
 1. **Define scope and authority.** Obtain counsel's applicable-obligation and order register and the product owner's surface/data inventory. Output: versioned scope with unresolved applicability questions assigned, not assumed away.
 2. **Capture representations.** Preserve exact approved wording, placement, audience, effective dates, surrounding context and consumer journey. Distinguish express statements from possible implications needing review. Output: statement register tied to historical versions and owners.
 3. **Map actual practices.** Trace collection, purpose, storage, access, sharing, retention and disposal through the product and providers. Include behavior before and after relevant consumer choices. Output: data-flow register with actual implementation evidence and unknowns.
@@ -33,6 +35,8 @@ Follow the [agent runbook](../agent-runbook.md). Record product/version, audienc
 7. **Review and verify correction.** Give the reviewer the complete packet and disagreements. Prepare changes for authorized owners, then verify approved implementation across affected surfaces and periods. Output: factual closure evidence and remaining decisions. A drafted rewrite is not a corrected live practice.
 
 ## Evidence and test plan
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 ### Consumer representations and data-practice package
 
@@ -47,6 +51,26 @@ Security, engineering and vendor owners provide inventory, risk/change records, 
 Support, incident, privacy and legal owners provide the complete authorized intake population, relevant timelines, investigations, approvals and remediation records. Reconcile duplicates without deleting distinct events. Complaint clusters help prioritize review but do not prove prevalence, harm or legal violation. Preserve original metadata and record missing channels; an empty queue proves nothing if intake failed.
 
 For every case record criterion, fixture or source reference, scope/date/build, expected and observed results, limitations and accountable owner. Keep raw consumer information, confidential incident details and credentials outside this public repository. Use redacted references and authorized synthetic QA fixtures.
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### Consumer representation and data-practice inventory package
+
+- **Request and owner:** Product, marketing, privacy, and legal owners provide an approved inventory of consumer-facing statements, notices, consent journeys where applicable, material data uses/sharing, product flows, and owner-approved change history.
+- **Validate and limit:** Trace a selected public statement to its approved source, the described product/data behavior, review authority, and evidence reference. This supports evidence-backed consistency review; it cannot determine truthfulness in law, consumer understanding, or legal sufficiency.
+
+### Security and service-provider practice package
+
+- **Request and owner:** Security, engineering, privacy, and vendor owners provide the scoped data/system inventory, risk and change records, selected security-operation evidence, provider responsibility records, and exception decisions.
+- **Validate and limit:** Inspect evidence provenance and trace a selected data flow or provider relationship to an owner, risk/change record, and follow-up. This supports scoped diligence; it cannot prove security, determine reasonable practice, or establish provider performance.
+
+### Complaint, incident, and corrective-action package
+
+- **Request and owner:** Customer-support, incident, legal, privacy, and executive owners provide complaint themes, incident timelines, decisions, communications approvals, corrective-action plans, and management-review records.
+- **Validate and limit:** Trace a selected complaint or incident from intake through triage, authority, decision, action owner, and follow-up. This supports accountable response evidence; it cannot determine a notification duty, legal exposure, consumer harm, or closure adequacy.
+
+</details>
 
 ## Failure branches and decisions
 

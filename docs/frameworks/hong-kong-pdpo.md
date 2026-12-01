@@ -4,6 +4,8 @@
 
 ## Source and applicability
 
+Principles corroborated in publisher material. Check current law and the applicable code for the specific use. [Office of the Privacy Commissioner, Ordinance principles](https://www.pcpd.org.hk/english/resources_centre/publications/books/files/Perspective_2nd.pdf)
+
 Use the [PCPD Ordinance overview](https://www.pcpd.org.hk/english/data_privacy_law/ordinance_at_a_Glance/ordinance.html), read 2026-09-04. It describes six data protection principles, data-user responsibility for processors, additional direct-marketing rules and case-specific exemptions. Silence is not direct-marketing consent. Access/correction refusals require reasons and a refusal log. These are overview-level statements; verify the current ordinance, commencement, detailed requirements and applicable codes before legal decisions.
 
 This workflow covers organization-owned processing records and operational tests. Full current statutory text, request timing and exceptions, direct-marketing formalities, transfer restrictions and incident-reporting requirements remain source-review gaps. Do not import GDPR terminology, lawful bases or deadlines as Hong Kong requirements.
@@ -22,6 +24,8 @@ Record entity, processing scope, systems, channels, locations, recipients, proce
 
 ## Ordered workflow
 
+**Data user and marketing review.** Select a collection route and trace stated purpose through use, processor handling and retention. Test a marketing opt-out against the next permitted audience record and retain mismatches.
+
 1. **Identify processing and responsibility.** Reconcile all scoped collection channels, systems, exports, processors and recipients. Record purpose, data categories, owner and lifecycle state. A vendor label does not settle its role when it also uses data for its own purposes.
 2. **Check collection and transparency.** Associate each collection interface with its actual notice version and configured fields. Compare collected data with the owner's documented need. Escalate unnecessary fields, undisclosed recipients and stale notices; legal owners decide sufficiency.
 3. **Review use and marketing separately.** Record proposed use, original purpose and approved decision. For marketing, retain the applicable permission evidence, disclosures, preference history and downstream audience controls. Separate using data for own marketing from providing it to another party for marketing. No permission record means permission is unproven; a checked import box is not sufficient evidence by itself.
@@ -31,6 +35,8 @@ Record entity, processing scope, systems, channels, locations, recipients, proce
 7. **Retest and hand off.** Assign each defect an owner, due date and required closure evidence. Retest actual behavior and affected downstream paths. Record residual uncertainty and approved next steps; a task marked closed does not establish compliance.
 
 ## Evidence and test plan
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 Maintain complete population accounting for collection routes, purposes, requests, recipients, processors and findings. Keep all evidence supplied for assessment intact; do not silently trim or sample it. Document testing coverage and limits separately from inventory completeness.
 

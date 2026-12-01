@@ -6,6 +6,19 @@ scope, evidence and tests. It does not replace the governing source or assessor
 method. Use the same steps regardless of model capability. A more capable model
 may explain uncertainty better; it receives no additional authority.
 
+For a corpus that an LLM reads in chunks, follow the [two-pass evidence review](two-pass-evidence-review.md) before handing off its finding.
+
+## From an obligation to an operating policy
+
+Locate the exact obligation, its source and version, who it applies to, and the outcome being assessed. Ask the process owner to walk through one ordinary case and one exception. Compare existing policy, procedure, employee instructions and system behavior before drafting. A missing document is a different finding from a control that failed in operation.
+
+1. **Decide what document is needed.** Record whether the source requires a written artifact or whether management wants one to make the process repeatable. Reuse an adequate approved policy. Put step-by-step operations in the procedure, and legal triggers or technical parameters in a controlled appendix when they need separate owners.
+2. **Draft from actual responsibilities.** Identify the person accountable, systems and people covered, trigger or frequency, steps, retained evidence, exception route and escalation. Mark facts awaiting confirmation. Do not describe a planned control as already operating.
+3. **Review and put it into use.** Obtain operator, legal or security review as applicable and the designated policy owner's approval. Record version, effective date, audience, communication or training, and superseded version. Record implementation separately from document approval.
+4. **Test a real occurrence.** Select the agreed population and period. Follow a case through its source record, approval, completed action and exception handling. Retain failed, late and untested cases. Amend and retest when the workflow fails.
+
+For example, a fictional team adopts a quarterly privileged-access review. Its policy took effect on 1 October. The ticket dated 7 October names the reviewer but omits a vendor administrator because the population came from the employee directory. The signed policy supports its approval date. The ticket supports review of the employee roster. Record the vendor omission, obtain the complete role export, assign remediation, and retest the next review. Preserve the original ticket and leave quarters before October open until contemporaneous evidence is found. The quarterly frequency in this example is the team's choice.
+
 ## Start here
 
 1. Read the selected guide and its source-status record. Confirm that its edition

@@ -35,6 +35,8 @@ the owner's criteria and retain any limitations of the test design.
 
 ## Ordered workflow
 
+**Identity theft prevention program.** Determine covered accounts and regulator. Follow a detected red flag through verification, response, escalation and program oversight, recording where a service provider handled a step.
+
 
 1. Have legal identify the relevant entity, regulator and account-coverage basis.
    Reconcile existing and proposed account types, opening channels and access paths.
@@ -89,8 +91,9 @@ Business and compliance owners determine covered-account scope; operational team
 
 ## Evidence and test plan
 
-These three packages retain PR #340's useful evidence requests, with full in-scope
-coverage. Earlier review does not approve this revised guide.
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
+Cover the full in-scope population in these workpapers.
 
 ### 1. Covered-account and risk-assessment record
 

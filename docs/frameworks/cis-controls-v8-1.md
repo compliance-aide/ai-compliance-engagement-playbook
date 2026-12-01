@@ -2,6 +2,12 @@
 
 > Original operational guidance, not CIS content or a conformance claim. Consult authorized CIS material for safeguard details and assessment criteria.
 
+## Field guide for the engagement
+
+**Select a programme baseline.** CIS uses cumulative Implementation Groups. Ask the sponsor to document assets, sensitive data, obligations and available defensive resources before selecting the group. Make a coverage register in the authorized edition, including additional safeguards needed for the business. [CIS v8.1](https://www.cisecurity.org/controls/v8-1) · [Implementation Groups](https://www.cisecurity.org/controls/implementation-groups)
+
+Pair each policy or procedure with a source population and an operational check. For account revocation, reconcile HR exits, privileged accounts and actual disablement timestamps. Document which platforms and dates the results cover, preserve exceptions, assign fixes and retest. Report current coverage, risks and the next tranche of work to the sponsor.
+
 ## Source and applicability
 
 The [official v8.1 source](https://www.cisecurity.org/controls/v8-1) describes an update to v8, including asset-class and description changes and alignment with the NIST CSF 2.0 Govern function. Pin the version and inspect the authorized change log before carrying forward a v8 assessment. A matching identifier alone does not establish that the old evidence still answers the current requirement.
@@ -35,6 +41,8 @@ Apply the [agent runbook](../agent-runbook.md). Obtain the authorized v8.1 sourc
 
 ## Evidence and test plan
 
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
 Maintain three connected packages:
 
 - **Assets, software, accounts and configurations:** approved inventories, authoritative system references, owners, baseline versions and changes. Reconcile the full declared populations before tracing individual items. Follow an account or configuration change from request through execution to resulting state; an administrative ticket alone leaves verification incomplete.
@@ -42,6 +50,26 @@ Maintain three connected packages:
 - **Governance and renewal:** group-selection rationale, risk decisions, exceptions, remediation dependencies, independent challenge and scope renewal. Link each exception to authority, affected services, expiry and review evidence. Record disagreement rather than averaging competing conclusions.
 
 Use source and engagement-approved criteria for each test; these examples are not a complete CIS assessment method. Preserve full evidence supplied to an assessment scorer without trimming, sampling or capping. If reviewers use an approved inspection selection, state its population, rationale and limitations and do not extrapolate unsupported coverage. Track freshness across the complete evidence index rather than checking only convenient records.
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### Asset, software, account, and configuration evidence
+
+- **Request and owner:** Security operations provides approved asset and software inventories, account administration records, configuration baselines, change records, and system owners for the selected tier and boundary.
+- **Validate and limit:** Independently trace a selected asset, privileged account, and configuration change from inventory entry to authoritative system record, owner, and dated evidence. This tests observable evidence linkage; it cannot establish complete discovery or CIS conformance.
+
+### Protective-operation and response evidence
+
+- **Request and owner:** Security and IT owners provide vulnerability/remediation records, security event triage records, backups or recovery-test results, protective-service configurations, and an exercised response scenario.
+- **Validate and limit:** Sample a risk-ranked event or exposure through detection, owner assignment, action, timing, and retest record; compare recovery exercise claims with retained results. This supports a bounded operational observation, not a conclusion that all threats were prevented or recovered.
+
+### Governance, exceptions, and renewal evidence
+
+- **Request and owner:** Program leadership supplies selected-tier rationale, risk decisions, exception register, remediation ownership, independent-review notes, and annual scope/priority review record.
+- **Validate and limit:** Trace sampled exceptions to named human approval, scope, compensating evidence, expiry, and retest. This can demonstrate accountable exception handling; it cannot decide acceptability or issue an attestation.
+
+</details>
 
 ## Failure branches and decisions
 

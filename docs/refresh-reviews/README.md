@@ -29,7 +29,11 @@ completion gates for **all** guides. The latter must fail while any guide remain
 pending, drafted or awaiting approval. Inspect review substance before claiming
 completion even when that command passes.
 
-## Existing draft work
+## December 1, 2026 review
+
+The [catalog-wide author record](2026-12-01-catalog-refresh.md) covers all 537 updated packets. Look up a guide by its filename in [catalog.json](catalog.json) for the source, depth of review and content hash. The September records describe earlier revisions. The [two-pass evidence example](../two-pass-worked-audit.md) includes actual extraction and synthesis outputs and a bounded model retest.
+
+## Earlier draft work
 
 [PR #340](https://github.com/compliance-aide/ai-compliance-engagement-playbook/pull/340)
 contains a separate unfinished evidence-plan effort. Its inspected head was
@@ -58,6 +62,6 @@ Remaining PR #340 content must be reconciled during each affected guide review.
   distinguishes structural integrity from completion and factual accuracy.
 - All publication approvals are recorded against the final guide versions.
 
-The catalog starts with no completed refresh reviews. Initial inspection covered
+At the start of the September 2026 work there were no completed refresh reviews. Initial inspection covered
 the first 20 alphabetical guides plus the three NIST core guides; inspection is
 not a refresh completion credit. Other guides remain to be read in full.

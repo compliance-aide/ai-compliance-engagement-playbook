@@ -12,6 +12,8 @@ Operators run intake and remediation; independent reviewers sample notice-to-sys
 
 ## Source and applicability
 
+Statutory source located independently of the SIC overview. [Colombian government, Ley Estatutaria 1581 de 2012](https://normativa.archivogeneral.gov.co/ley-estatutaria-1581-de-2012/)
+
 Start with [Law 1581 of 2012 in the official legal repository](https://www1.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=49981), its implementing rules and current SIC instructions. Have Colombian privacy/legal owners identify applicable general and sector-specific regimes, entity roles, exclusions and special data categories. Do not assume that every Colombian database has the same registration duty or that a foreign privacy-law basis is interchangeable with Colombian authorization rules.
 
 Articles 14 and 15 distinguish consultas from reclamos. Their procedures and clocks differ; identify the actual request rather than placing everything in a generic privacy ticket. Official indexed text confirms a ten-business-day consultation period and a fifteen-business-day complaint period with different starting wording. Article 15 complaint branches are summarized below; verify current applicability and calendar interpretation before operational deadline calculation. This guide supplies no automatic deadline calculator.
@@ -21,6 +23,8 @@ Articles 14 and 15 distinguish consultas from reclamos. Their procedures and clo
 Apply the [agent runbook](../agent-runbook.md). Record organization, processing boundary, responsible privacy owner, authorized tools and evidence locations. Use redacted request metadata and safe source pointers; keep identity documents and sensitive records in approved systems. Separate intake facts, counsel decisions, proposed actions and verified execution. Never contact a requester or change their records without the required authority.
 
 ## Ordered workflow
+
+**Data controller and database review.** Trace a specific database to collection authorization, notice, controller and processor. Check evidence for an actual query or complaint and have counsel establish applicable registry duties.
 
 | Step | Action and accountable owner | Output and exit condition |
 | --- | --- | --- |
@@ -53,6 +57,8 @@ Record original receipt, completeness request, completed intake, transfer, marke
 - **Registration not required:** retain that specific applicability decision separately from other protection duties; do not label the organization exempt from the law.
 
 ## Evidence and test plan
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 **Source and rights snapshot.** Use the [Colombian data-protection authority hub](https://www.sic.gov.co/proteccion-de-datos-personales) and qualified Colombian privacy/legal review; prior snapshot dated 2026-07-31; revalidate before use. This original plan does not reproduce Colombian legal text or decide controller/processor status, authorization validity, database-registration duty, international-transfer conditions, data-subject outcome, or regulator filing.
 

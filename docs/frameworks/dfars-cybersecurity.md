@@ -1,7 +1,13 @@
 # DFARS cybersecurity clauses — engagement guide
 
 > Original operational guidance, not a CMMC certification, SPRS submission, or
-> contractual representation. Verify incorporated clauses at [Acquisition.gov](https://www.acquisition.gov/dfars/subpart-204.75-cybersecurity).
+> contractual representation. Verify incorporated clauses at [Acquisition.gov](https://www.acq.osd.mil/dpap/dars/dfars/html/current/204_75.htm).
+
+## Engagement work order
+
+1. Build a clause matrix from the executed award and flowed-down subcontracts. Record exact clause/date/deviation, data, covered systems, triggering event, owner, deadline and delivery channel. Inspect 252.204-7012 for safeguarding and incident duties, the assessment language in 7019/7020 or the incorporated deviation, and 7021 for any CMMC obligation. Consult [DFARS Part 240 deviation 2026-O0025](https://www.acq.osd.mil/dpap/dars/classdev/DFARS_RFO/Part-240/2026-O0025_TAB_A_Deviation_Memo_DFARS_240.pdf) and the [DFARS safeguarding deviation 2024-O0013, revision 1](https://www.acq.osd.mil/dpap/policy/policyvault/USA001074-24-DPC.pdf).
+2. Trace a CDI flow through the SSP, supplier, external cloud service, and defensive evidence. For an external cloud, obtain evidence for the security-equivalence and incident obligations in the actual clause. Have procurement reconcile those duties with each subcontract and service agreement.
+3. Exercise the 7012 incident procedure using synthetic facts. Record when discovery started the applicable 72-hour rapid-report clock, authorized report channel, media/image preservation for at least 90 days after report submission, evidence custodian and government follow-up. Keep the assessment score, incident-report receipt and CMMC status in distinct records. [DFARS 252.204-7012](https://www.acquisition.gov/dfars/252.204-7012-safeguarding-covered-defense-information-and-cyber-incident-reporting.).
 
 ## Engagement focus
 
@@ -59,7 +65,9 @@ For external cloud handling covered defense information under 7012(b)(2)(ii)(D),
 
 ## Evidence and test plan
 
-**Source and rights snapshot.** Use the current [DFARS cybersecurity subpart](https://www.acquisition.gov/dfars/subpart-204.75-cybersecurity), the applicable solicitation/award and modifications, and authorized organization records; prior snapshot 2026-07-31; revalidate incorporated versions and deviations. This plan is original operational guidance, not contract text, legal advice, a CMMC certification, an SPRS submission, an incident report, or a contractual representation. Contracts, legal, security, and authorized corporate officials decide clause applicability, information handling, notifications, submissions, and representations.
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
+**Source and rights snapshot.** Use the current [DFARS cybersecurity subpart](https://www.acq.osd.mil/dpap/dars/dfars/html/current/204_75.htm), the applicable solicitation/award and modifications, and authorized organization records; prior snapshot 2026-07-31; revalidate incorporated versions and deviations. This plan is original operational guidance, not contract text, legal advice, a CMMC certification, an SPRS submission, an incident report, or a contractual representation. Contracts, legal, security, and authorized corporate officials decide clause applicability, information handling, notifications, submissions, and representations.
 
 ### 1. Award, clause, information-flow, and supplier package
 

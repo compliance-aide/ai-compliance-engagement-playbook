@@ -42,6 +42,8 @@ its factual inputs and list affected steps as pending. Use the
 
 ## Ordered workflow
 
+**Critical-infrastructure risk program.** Identify the covered asset, responsible entity and material hazard. Trace a mitigation through its operating record, board review and the reporting-period version of the program.
+
 | Step | Action and owner | Output and exit check |
 | --- | --- | --- |
 | 1. Resolve each asset's scope | Counsel/responsible entity compare asset class, ownership, declarations and transition provisions. | Asset-by-asset applicability record with source/date; no company-wide inference from one asset. |
@@ -57,12 +59,34 @@ register supply the binding duties, not this table.
 
 ## Evidence and test plan
 
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
 | Request and custodian | Check | Expected observation | Failure or limit |
 | --- | --- | --- | --- |
 | Asset/applicability record from counsel and asset owner | Trace asset IDs to relevant source provisions and decisions. | Baseline/enhanced status and transition rationale are explicit. | An old declaration alone cannot prove current enhanced scope. |
 | Hazard/treatment map from risk owner | Follow one scenario across dependencies, treatment and operating evidence. | Treatment actually addresses the scoped scenario with an owner. | A cyber-only review leaves other hazards untested. |
 | Exercise/results from operations | Compare observed behavior with the approved method and expected result. | Assumptions, adverse observations and coverage are retained. | A discussion cannot demonstrate live operational resilience. |
 | Governance/report packet from responsible entity | Trace each material report assertion to evidence and authorised review. | Assertions match the asset and period; unresolved matters are visible. | An AI draft cannot establish statutory compliance or submission. |
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### Asset scope and accountable-risk-program package
+
+- **Request and owner:** Asset/service inventory, ownership and responsible-entity inputs, scope rationale, critical dependencies, all-hazards risk-program charter, and accountable-role records from asset, legal, risk, and executive owners.
+- **Validate and limit:** Trace a selected asset/service from inventory through scope rationale and accountable owner to the program record, preserving uncertainties. This can support a transparent scope workpaper; it cannot decide regulated critical-infrastructure status or legal applicability.
+
+### Hazard, treatment, and exercise package
+
+- **Request and owner:** Risk scenarios and analysis inputs, treatment records, protective-security/continuity dependencies, exercise designs/results, incident records, and remediation/retest evidence from risk, operations, and security owners.
+- **Validate and limit:** Trace a sampled hazard through risk input, approved treatment, scenario exercise or incident observation, and follow-up record. This supports evidence linkage for the sampled path; it cannot establish that risks are complete, treatments sufficient, or an exercise predictive of live events.
+
+### Annual assurance and reporting-boundary package
+
+- **Request and owner:** Annual program-review inputs, responsible-entity approvals, exceptions, source-change log, independent-review observations, and any report-preparation evidence from legal, risk, and executive owners.
+- **Validate and limit:** Trace a selected exception or program-review statement to its source, authority, limitation, and remediation date. This can support accountable review; it cannot authorize, sign, or submit a report.
+
+</details>
 
 ## Failure branches and decisions
 

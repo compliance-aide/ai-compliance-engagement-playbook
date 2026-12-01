@@ -13,6 +13,8 @@ Product and security leaders validate evidence; certification bodies and indepen
 
 ## Source and applicability
 
+EUCC applies from February 27, 2025. Use the current consolidated Implementing Regulation 2024/482 and the certification scheme documents for the target, assurance level, evaluation and certificate lifecycle. [EUR-Lex consolidated implementing regulation](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02024R0482-20251229)
+
 Retrieve the current EUCC implementing regulation and amendments, applicable scheme documents, evaluation-method editions and certification-body instructions. Record the required assurance level and its approved basis. Keep provider readiness, independent evaluation and customer verification as separate activities. A generic Common Criteria certificate is not automatically a current EUCC certificate; establish the actual scheme and status from the issuing records.
 
 ## Before starting
@@ -20,6 +22,8 @@ Retrieve the current EUCC implementing regulation and amendments, applicable sch
 Use the [agent runbook](../agent-runbook.md). Identify the product and target-of-evaluation boundary, intended use, configuration, life-cycle records, sponsor, evaluation laboratory and certification-body route where selected. Obtain permitted evidence locations and an agreed test plan. Preserve confidential design information outside public workpapers. If a method or source is unavailable, prepare exact evidence requests rather than inventing criteria.
 
 ## Ordered workflow
+
+**Common Criteria product certification.** Identify the target of evaluation, version, security target, applicable assurance level and certificate-holder responsibilities. Reconcile laboratory evidence, certification-body decision, maintenance and public certificate status for that exact target.
 
 | Step | Action and owner | Output and exit condition |
 | --- | --- | --- |
@@ -33,6 +37,8 @@ Use the [agent runbook](../agent-runbook.md). Identify the product and target-of
 | 8. Maintain and verify claims | Product owner tracks versions, vulnerabilities and certificate status. | Dated authoritative references and change/renewal actions. |
 
 ## Evidence and test plan
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 ### Product and security-target alignment
 

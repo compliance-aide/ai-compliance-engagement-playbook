@@ -2,6 +2,12 @@
 
 > Original operational guidance, not California legal advice or a compliance determination.
 
+## Engagement decisions for December 2026 and early 2027
+
+- **Privacy lead and product owner.** For a covered significant decision, link the use of automated decisionmaking technology (ADMT) to its pre-use notice, applicable opt-out/access process and a test of what the decision system does with the choice. The ADMT rules apply from **1 January 2027**. Record any exception and supporting facts. [CPPA final regulations, art. 11](https://cppa.ca.gov/regulations/ccpa_updates)
+- **Risk lead and auditor.** Screen each processing activity for risk assessment before covered processing begins. Track continuing pre-2026 activities separately, with assessments due by 31 December 2027 where applicable. Capture the risk decision, benefit, safeguards and owner. Test the separate cybersecurity-audit threshold and revenue band under §§ 7120–7121. The first covered cohort needs evidence from 1 January 2027 for its April 2028 deadline. Assign audit independence and the executive certification separately. [Final regulatory text](https://cppa.ca.gov/regulations/pdf/ccpa_updates_cyber_risk_admt_appr_text.pdf) · [CPPA phased dates](https://cppa.ca.gov/announcements/2025/20250923.html)
+- **Data-broker branch.** If the Delete Act applies, inspect access to DROP at least every 45 days from 1 August 2026, match/disposition records, and deletion instructions to service providers. Reconcile an actual processing cycle to its deadline and receipt. [CPPA data-broker guidance](https://cppa.ca.gov/data_brokers/)
+
 ## Source and applicability
 
 Use the [CPPA laws and regulations page](https://cppa.ca.gov/regulations/) and the current operative statute and regulations it links. Checked 2026-09-04. The agency identifies a January 1, 2026 effective regulation set, including cybersecurity-audit, risk-assessment and automated decisionmaking provisions. Effective date is not necessarily each provision's compliance deadline. Preliminary rulemaking is not operative law. Counsel must record applicable thresholds, exceptions, duties and transition dates for the actual entity and processing activities.
@@ -35,6 +41,8 @@ Follow the [agent runbook](../agent-runbook.md). Name the entity, processing act
 
 ## Evidence and test plan
 
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
 Use the complete approved obligation register. These original examples are not the legal requirement set. Preserve the full evidence corpus; never trim evidence supplied to a scorer.
 
 | Package and owner | Verification | Limitation |
@@ -46,6 +54,26 @@ Use the complete approved obligation register. These original examples are not t
 | Assessment/remediation — privacy/security | Trace an applicable assessment finding to action, implementation and retest, retaining unresolved limitations. | Prepared workpapers do not establish independent audit completion or filed certification. |
 
 Record source, collector, time, period, activity, expected/observed result, evidence pointer, limitation, reviewer and next action. Keep consumer records access-controlled and minimize copies; never substitute missing evidence with invented data.
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### Applicability, data-use, and party inventory
+
+- **Request and owner:** A human-approved applicability record; inventory of California consumer data categories, purposes, sources, disclosures, service providers/contractors/third parties, and stated retention rules, maintained by privacy, product, and vendor owners.
+- **Validate and limit:** Trace a selected data use to its system source, purpose record, recipient, and accountable owner. This can support a fact base for counsel's decision; it cannot establish an exemption, a sale/share classification, or legal scope.
+
+### Notice, choice, and consumer-request operation
+
+- **Request and owner:** Published notice/version history, preference and opt-out handling tests where applicable, request-intake and response records, verification procedures, and escalation log, owned by privacy and customer operations.
+- **Validate and limit:** Independently trace a selected request or preference event to its intake, system action, timestamp, and review record while minimizing consumer data. This can support operational traceability; it cannot decide a request outcome, identity determination, deadline, or statutory exception.
+
+### Contract, retention, and incident evidence
+
+- **Request and owner:** Provider/contractor responsibility records, retention/deletion outputs, security or incident exercises, actual incident decision records, and remediation approval from vendor, records-management, security, and privacy owners.
+- **Validate and limit:** Trace a selected vendor or deletion/incident event to source records, authority, and corrective action. This can support governance evidence; it cannot prove contract sufficiency, legal compliance, breach notice duties, or provider performance.
+
+</details>
 
 ## Failure branches and decisions
 

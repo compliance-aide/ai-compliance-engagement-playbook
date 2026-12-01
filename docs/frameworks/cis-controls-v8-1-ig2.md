@@ -2,6 +2,12 @@
 
 > Original operational guidance, not CIS Controls text, a certification, or an implementation verdict. Use authorized CIS material for safeguard details.
 
+## Field guide for the engagement
+
+**Set coverage.** Build on IG1 with the 74 additional safeguards in IG2. Segment the review by business function, administration boundary and sensitive data. Record the selected group and applicable safeguards against a named owner, policy or procedure, asset population and evidence period. [CIS IG2](https://www.cisecurity.org/controls/implementation-groups/ig2)
+
+**Verify and prioritize.** Compare evidence for one safeguard across headquarters, a remote office and the relevant cloud service. Preserve distinct exceptions where one team cannot verify another’s implementation. Have the programme sponsor agree action priority and revisit the group selection when operational complexity or exposure changes.
+
 ## Source and applicability
 
 The official [CIS IG2 resource](https://www.cisecurity.org/controls/implementation-groups/ig2) identifies 74 additional safeguards built on IG1's 56: the combined scope is 130, not the additional 74 alone. CIS describes IG2 in terms of greater operational complexity and dedicated technology responsibilities. These characteristics inform an accountable owner's group-selection decision; headcount or an AI classification alone does not decide suitability. Pin v8.1 and the authorized source edition before building the engagement register. Do not confuse an implementation group with a CIS Benchmark configuration profile or certification.
@@ -35,6 +41,8 @@ Use the [agent runbook](../agent-runbook.md). Record the authorized services, bu
 
 ## Evidence and test plan
 
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
 Maintain three connected packages:
 
 - **Environment and dependencies:** service inventory, data and hosting boundaries, owners, provider responsibilities and approved priority rationale. Reconcile the full declared population before tracing individual services; identify stale or unowned relationships. Record differences between departments instead of assuming a shared platform produces identical coverage.
@@ -42,6 +50,26 @@ Maintain three connected packages:
 - **Remediation and decisions:** issue scope, dependency impact, action owner, decision authority, exception expiry and retest. Follow a cross-owner failure through all affected responsibilities; one team's closure does not close another team's unresolved action.
 
 Preserve the full evidence corpus and distinguish coverage from inspection depth. Never trim, sample or cap evidence passed to an assessment scorer. Any approved inspection selection must state its population, rationale and limits; it cannot support an unexamined-population claim. Keep confidential source evidence in the authorized system, with references here only.
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### Differentiated environment and dependency record
+
+- **Request and owner:** A service and environment inventory that distinguishes business contexts, data sensitivity inputs, hosting/network boundaries, critical dependencies, accountable owners, and supplier relationships, maintained by architecture, service, security, and procurement owners. Include in-scope complex environments and changes since the last review.
+- **Validate and limit:** Trace a selected service or dependency through the recorded context, named owner, supplier/responsibility record, and human-reviewed priority rationale. This can support a differentiated evidence boundary; it cannot establish complete discovery, supplier performance, or the correct implementation group.
+
+### Specialized operating-practice evidence
+
+- **Request and owner:** Time-bounded evidence references for the approved complex-environment practices, including access/governance reviews, technical monitoring or validation metadata, change/release records, incident follow-up, recovery exercises, and service-provider oversight, supplied by accountable operational owners with population and access constraints.
+- **Validate and limit:** Inspect a human-approved cross-environment selection, tracing source records to the relevant service, period, owner, and follow-up action while preserving log, customer, and supplier confidentiality. This can support that declared practices have traceable operating evidence; it cannot prove continuous effectiveness, tool accuracy, or complete implementation.
+
+### Cross-owner remediation and risk-decision record
+
+- **Request and owner:** Prioritized remediation items, dependency impacts, exception records, decision authority, compensating-context narrative in original language, due dates, and retest evidence from security, risk, service, and procurement owners.
+- **Validate and limit:** Trace a selected issue to its scope, accountable owners, supplier dependency if any, approved decision, expiry, and retest/renewal result. This can support governed remediation; it cannot accept risk, establish legal or contractual sufficiency, or replace independent review.
+
+</details>
 
 ## Failure branches and decisions
 

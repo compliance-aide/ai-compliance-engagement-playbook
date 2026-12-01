@@ -42,6 +42,8 @@ blocks the affected scope conclusion. Follow the [agent runbook](../agent-runboo
 
 ## Ordered workflow
 
+**Product supply and declaration.** Match a device model and supply date to the manufacturer's supporting records. Compare the published support period and vulnerability contact with customer-facing information and the supplied statement.
+
 | Step | Action and owner | Output and exit check |
 | --- | --- | --- |
 | 1. Resolve scope | Product supplies facts; legal evaluates date, use, exclusions and entity role. | Model/batch applicability record with source and decision owner. |
@@ -54,12 +56,34 @@ blocks the affected scope conclusion. Follow the [agent runbook](../agent-runboo
 
 ## Evidence and test plan
 
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
 | Evidence and custodian | Check | Expected observation | Failure or limit |
 | --- | --- | --- | --- |
 | Manufacturing/role register, supply chain | Trace a model/batch to dated production and channel records. | Scope facts are supported. | A sales invoice alone cannot settle manufacture date. |
 | Credential QA results, engineering | Compare actual setup and operational states against the approved legal criteria. | Tested hardware/software and expected/observed outcomes are explicit. | Testing one state cannot establish every variant's behavior. |
 | Support/intake evidence, support | Reconcile public dates and contact route with an approved fictional internal case. | Commitments agree and a responsible owner handles the case. | A published page cannot prove future update delivery. |
 | Statement packet, signatory/records | Match statement, product, approval, supply method and retention schedule. | Same approved artifact is retained and supplied by the authorised route. | A draft or generic QR code is not proof of legal sufficiency. |
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### Product, role, and scope-decision register
+
+- **Request and owner:** Product, legal, supply-chain, and security owners provide product/model/version catalogue entries, manufacturer/importer/distributor role records, Australian market channel context, connected-service/dependency records, dated scope analyses, and accountable approvals.
+- **Validate and limit:** Trace a selected marketed model/version to its role record, scope-decision source, support owner, and approval date. This supports auditable product context; it cannot determine statutory applicability, decide market access, or prove a complete catalogue.
+
+### Credential, vulnerability, update, and support-period package
+
+- **Request and owner:** Engineering, security, support, and supplier owners provide approved credential/security design records, vulnerability intake and response records, test references, update/release history, published support-period records, and supplier assurance artifacts.
+- **Validate and limit:** Follow a selected vulnerability or update from intake through accountable assessment, remediation/release decision, customer-impact record, and support communication. This supports a selected operational trail; it cannot establish absence of vulnerabilities, prove ongoing effectiveness, or authorize a release.
+
+### Statement, notification, and independent challenge workpaper
+
+- **Request and owner:** Product, legal, records, communications, and assurance owners provide controlled statement drafts/versions, source and product references, signer authorities, distribution records, failure/recall-notification procedures and records where applicable, exceptions, and review findings.
+- **Validate and limit:** Trace a selected statement or notification artifact to the model/version, retained support, authorized reviewer/signatory, and distribution or decision record. This supports controlled representation; it cannot approve a statement, determine a statutory notification duty, or certify a product.
+
+</details>
 
 ## Failure branches and decisions
 

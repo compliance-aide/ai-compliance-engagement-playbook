@@ -5,6 +5,8 @@
 
 ## Source and applicability
 
+The Commission’s EudraLex Volume 4 index lists the January 2011 Annex 11 for computerised systems. Keep consultation material apart from the effective text. Check the applicable human or veterinary manufacturing regime and the batch or release date. [European Commission EudraLex Volume 4](https://health.ec.europa.eu/medicinal-products/eudralex/eudralex-volume-4_en)
+
 Source check, 2026-09-04: the official [EudraLex Volume 4 collection](https://health.ec.europa.eu/medicinal-products/eudralex/eudralex-volume-4_en)
 still lists Annex 11 as the January 2011 revision. Read the complete five-page
 [official Annex 11](https://health.ec.europa.eu/document/download/8d305550-dd22-4dad-8463-2ddb4a1345f1_en).
@@ -57,6 +59,8 @@ If safe representative testing is unavailable, collect authorized documentation
 and mark the unexecuted tests explicitly; do not improvise in production.
 
 ## Ordered workflow
+
+**Computerised system validation and periodic review.** Classify the system’s GMP impact. Trace a critical record from approved user requirements and validated release through audit trail, review, backup restoration and change control before the quality unit’s decision.
 
 1. **Reconcile the estate.** Match the system inventory to process maps,
    application/configuration records and supplier services. Include spreadsheets,
@@ -120,8 +124,9 @@ approves the assertions and methods appropriate to the intended use.
 
 ## Evidence and test plan
 
-Retain these three packages from PR #340, expanded to full in-scope coverage.
-A prior review of an earlier artifact does not approve this revised workflow.
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
+Cover the full in-scope population in these workpapers.
 
 ### 1. GxP computerized-system intended-use and lifecycle evidence
 

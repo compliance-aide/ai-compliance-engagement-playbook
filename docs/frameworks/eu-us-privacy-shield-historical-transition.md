@@ -4,6 +4,8 @@
 
 ## Source and applicability
 
+Maintain historical records under the transfer basis applicable at the time. For current reliance on the EU–US DPF, verify the exact participating US entity and applicable certification scope, including HR data where relevant. [European Commission transfer decision](https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/eu-us-data-transfers_en)
+
 Use the [agent runbook](../agent-runbook.md). The official Court of Justice
 [16 July 2020 announcement](https://curia.europa.eu/site/upload/docs/application/pdf/2020-07/cp200091en.pdf)
 identifies the invalidation of Decision 2016/1250. Its indexed announcement was
@@ -35,6 +37,8 @@ website publishing, procurement and privacy records. A repository search alone
 cannot prove coverage of externally hosted notices or signed agreements.
 
 ## Ordered workflow
+
+**Transfer mechanism migration.** Identify transfers relying on the retired Privacy Shield and preserve their historical basis. For current transfers verify the receiving legal entity and scope on the active DPF list or document a different valid mechanism and its review.
 
 
 1. Establish the complete authorized source inventory: active contract templates,
@@ -86,6 +90,8 @@ Qualified privacy and legal owners determine transition obligations and current 
 
 
 ## Evidence and test plan
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 | Evidence package | Owner and execution | Supported conclusion and limit |
 | --- | --- | --- |

@@ -2,6 +2,12 @@
 
 > Original operational guidance, not FIPS text or a federal authorization decision. Confirm current status at the [NIST publication record](https://csrc.nist.gov/pubs/fips/200/final).
 
+## Engagement work order
+
+**Minimum-requirements disposition ledger.** Start from the approved FIPS 199 category and applicable minimum requirements. Trace a selected requirement through baseline selection, tailoring rationale, implementation and assessor evidence.
+
+Publisher record checked December 1, 2026. [FIPS 200](https://csrc.nist.gov/pubs/fips/200/final), published March 2006.
+
 ## Engagement focus
 
 Maintain boundary and categorization dependencies, implementation evidence, inherited-service records, exceptions, assessment results, remediation decisions, risk acceptance, and authorization-package traceability.
@@ -31,6 +37,8 @@ Record agency, system, boundary version, approved categorization, mission, revie
 
 ## Evidence and test plan
 
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
 ### Boundary and categorization dependencies
 
 System, information and architecture owners provide the complete boundary inventory, categorization decision, interconnections, common-service dependencies and ownership records. Reconcile these inputs to the same version and period. Preserve missing interfaces, disputed scope and unapproved changes as open dependencies rather than forcing them into a favorable baseline.
@@ -48,6 +56,26 @@ For each assertion, record the system/configuration, period, method, criterion a
 System/security owners, monitoring teams and designated authorities provide actual decisions, conditions, change records, monitoring schedules, remediation registers and risk decisions. Match each approval to the precise scope and version; a decision reference without its conditions cannot establish permission for every operation.
 
 Reconcile monitoring findings through ownership, action and retest. Keep planned, implemented and verified corrections distinct. An overdue action does not disappear because a new assessment period began. Preserve accepted residual risk as a decision alongside the factual control result, not as a replacement for it. Track expired evidence and significant changes to the responsible review process.
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### System boundary and categorization-dependency package
+
+- **Request and owner:** System owner, security officer, enterprise architecture, data owner, and authorization-support staff provide the system boundary description, inventory references, information-type/categorization dependency records, interconnection and inherited-service records, and accountable-owner assignments.
+- **Validate and limit:** Trace a selected component or service through boundary, data/context record, inherited-service relationship, and owner approval. This can support documented scope and dependency traceability; it cannot determine categorization, authorize a boundary, or establish that every dependency is complete.
+
+### Implementation and assessment-evidence package
+
+- **Request and owner:** Security engineering, operations, control owners, assessment support, and service providers provide approved implementation references, evidence locator records, assessment plans/results where appropriately shareable, remediation links, and inheritance or provider evidence.
+- **Validate and limit:** Inspect a selected implementation claim to its evidence locator, period, responsible owner, access restriction, and related assessment or remediation record. This can show evidence governance and traceability; it cannot select safeguards, independently assess technical operation, or establish effectiveness.
+
+### Authorization, continuous monitoring, and risk package
+
+- **Request and owner:** Authorizing officials, risk executives, system/security owners, continuous-monitoring teams, and records owners provide authorization artifacts or decision references, monitoring schedules, change/risk registers, POA&M or remediation tracking, exceptions, and management-review records.
+- **Validate and limit:** Trace a selected monitoring finding or change through detection, owner assignment, decision authority, remediation status, and review evidence. This can support an accountable monitoring trail; it cannot accept risk, grant authorization, close a finding, or assert compliance.
+
+</details>
 
 ## Failure branches and decisions
 

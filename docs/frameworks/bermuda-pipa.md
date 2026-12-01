@@ -43,6 +43,8 @@ an exemption or exporting private evidence to this repository.
 
 ## Ordered workflow
 
+**Privacy program review.** Identify the privacy officer and document each purpose and overseas recipient. Reconcile an access request or breach escalation with the approved process and decision record.
+
 | Step | Action and owner | Output and exit check |
 | --- | --- | --- |
 | 1. Establish accountability | Privacy/legal resolve scope, current source, owners and decision authority. | Dated applicability record and named privacy officer/decision route. |
@@ -55,12 +57,34 @@ an exemption or exporting private evidence to this repository.
 
 ## Evidence and test plan
 
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
 | Evidence and custodian | Check | Expected observation | Failure or limit |
 | --- | --- | --- | --- |
 | Purpose/notice inventory, privacy | Trace actual use to the correct notice and approved decision. | Facts and representations agree. | A policy cannot prove all uses are covered. |
 | Overseas provider records, supplier/privacy | Reconcile data routes, instructions and incident escalation with provider facts. | Relevant responsibilities and evidence owners are explicit. | Vendor assurance alone does not settle PIPA duties. |
 | Fictional rights/disposal cases, records | Compare approved action and timing with observed source-system result. | Correct person's QA record changes or is returned; unrelated records stay protected. | A workflow status alone is insufficient readback. |
 | Fictional breach timeline, security/privacy | Trace detection to owner review, decision and notification preparation. | Escalation does not wait for every forensic detail; unknowns are preserved. | An exercise cannot prove actual delivery or decide legal reportability. |
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### Purpose, accountability, and processing inventory
+
+- **Request and owner:** Processing register tying purposes, personal-information categories, individuals, systems, accountable owners, service providers, disclosures, locations, notices, and retention to the privacy program and business owners.
+- **Validate and limit:** Trace a selected processing change or route to purpose, source, owner, system, provider/disclosure record, and retention evidence. This supports a documented accountability trail; it cannot decide permissibility, consent, organizational role, or privacy-impact assessment requirements.
+
+### Individual, access, and lifecycle operations
+
+- **Request and owner:** Individual-request procedure and redacted case log, identity-verification controls, access review, notice/version record, correction/quality workflow, retention/disposal evidence, and workforce training.
+- **Validate and limit:** Independently trace a redacted request or disposal event from intake through human authority, source record, action, escalation, and closure. This supports operational traceability; it cannot decide identity, a request outcome, exception, or legal timing.
+
+### Service-provider, incident, and change-assurance record
+
+- **Request and owner:** Service-provider register and instruction/assurance records, change-review or privacy-impact assessment inputs, incident/exercise timeline, complaint/escalation records, management decisions, and remediation/retest log.
+- **Validate and limit:** Trace a selected provider change, incident, or assessment input to factual basis, human authority, expiry/review date, corrective action, and retest. This supports accountable oversight; it cannot prove safeguards effective, accept risk, determine notification, or submit to PrivCom.
+
+</details>
 
 ## Failure branches and decisions
 

@@ -2,6 +2,16 @@
 
 > Original operational guidance. This draft does not reproduce HITRUST requirements or provide an assessment, score, or certification.
 
+## Field guide for the engagement
+
+**Choose product and milestone.** Document the customer's contractual assurance request and entity/systems. Select readiness or validated assessment and the e1, i1 or risk-tailored r2 product with the assessor. Record the MyCSF object, edition, assessment factors, fieldwork window and submission reservation. For r2, schedule the applicable interim assessment with the assessor. [HITRUST portfolio](https://hitrustalliance.net/assessments-and-certifications)
+
+**Decisions with dates.** HAA 2026-006 disables creation of e1 and i1 objects under v11.8.0 on December 31, 2026, including rapid assessments. It disables submission of v11.8.0 and earlier e1/i1 assessments effective March 31, 2027. Check reservations and plan upgrades ahead of the cutoff. Confirm the product and object version against the applicable advisory and handbook. [HITRUST transition advisory](https://hitrustalliance.net/advisories/haa-2026-006-csf-v11.8-creation-deadline-for-e1-and-i1-assessments)
+
+**r2 transition.** HAA 2026-007 covers r2 objects using CSF 11.0.0 through 11.3.2. Create new r2 objects on CSF 11.4 or later from December 23, 2026. MyCSF disables creation on the affected editions December 31, 2026 and disables submission of those r2 objects for report processing March 31, 2027. Confirm the reservation and actual submission date. Interim and Bridge Assessments retain the original r2 Validated Assessment edition. Check the source object’s expiry before relying on internal or external inheritance. [HITRUST HAA 2026-007](https://hitrustalliance.net/advisories/haa-2026-007-csf-version-11.0-11.3-decommission-notice)
+
+Have process owners document policy approval, operating frequency, population and exceptions. In the authorized assessment workspace link each scoped item to a dated policy, procedure and actual implementation record as appropriate to the product. Trace one inherited control to the provider's assessed service and period. Obtain remediation, operating evidence and assessor retest where coverage fails. The external assessor validates the submission and HITRUST decides issuance.
+
 ## Source and applicability
 
 The [HITRUST assessment portfolio](https://hitrustalliance.net/assessments-and-certifications) distinguishes e1, i1 and r2, with different assurance scope; it also describes separate AI products and authorized external assessors. Reusing prior work or provider controls does not establish certification of a new scope. Select the actual required product with the engagement owner and assessor; do not infer it from organization size alone.
@@ -35,6 +45,8 @@ Use only the approved workspace. Define allowed data, recipients, retention and 
 7. **Verify the outcome and maintain scope.** Read the actual issued artifact through an authorized path. Record entity, covered services, assessment product, dates, conditions and exclusions. Approve any external wording against that artifact. Track changes, ongoing obligations and renewal milestones using current program instructions; reopen affected evidence when the boundary or implementation changes.
 
 ## Evidence and test plan
+
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 ### 1. Scope and entitlement package
 

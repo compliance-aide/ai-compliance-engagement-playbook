@@ -4,6 +4,8 @@
 
 ## Source and applicability
 
+Use the February 2026 FDA premarket guidance when planning the cybersecurity portions of a device submission. Identify statutory requirements, FDA recommendations and the manufacturer’s specific evidence separately. [FDA final premarket cybersecurity guidance](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/cybersecurity-medical-devices-quality-management-system-considerations-and-content-premarket)
+
 Use the [agent runbook](../agent-runbook.md). Source checkpoint, 2026-09-04:
 FDA's indexed [February 2026 guidance record](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/cybersecurity-medical-devices-quality-management-system-considerations-and-content-premarket)
 identifies current premarket cybersecurity recommendations; the indexed PDF cover
@@ -31,6 +33,8 @@ unavailable device variant remains untested; another model's passing test cannot
 silently fill its evidence gap.
 
 ## Ordered workflow
+
+**Premarket submission and postmarket support.** Identify the device, submission type and whether section 524B applies. Link lifecycle plans, software inventory, security evidence and unresolved risks to the submission owner and postmarket change process.
 
 
 1. Record manufacturer responsibility, product/model, intended use, lifecycle stage,
@@ -87,8 +91,9 @@ Product owners make safety, release, and regulatory decisions. Independent revie
 
 ## Evidence and test plan
 
-Retain these three PR #340 packages with full in-scope coverage. Prior review
-of another revision does not approve this guide. Preserve all evidence for scoring.
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
+Cover the full in-scope population in these workpapers. Preserve all evidence for scoring.
 
 ### 1. Product boundary and safety-cyber risk package
 

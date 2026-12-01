@@ -4,6 +4,8 @@
 
 ## Source and applicability
 
+From April 1, 2027, first-time certifications and recertifications at renewal use the updated Global CBPR program requirements. Pin the assessment date and prepare the added evidence with the Accountability Agent. [Global CBPR Forum transition notice](https://www.globalcbpr.org/updates-to-the-global-cross-border-privacy-rules-system-strengthen-global-interoperability-and-privacy/)
+
 Use the [Forum document catalog](https://www.globalcbpr.org/documents/) and [privacy certification page](https://www.globalcbpr.org/privacy-certifications/). Read 2026-09-04: the catalog labels one CBPR requirements set valid through March 31, 2027 and another effective April 1, 2027. Confirm the applicable assessment/transition instructions with the recognized Accountability Agent; do not mix editions or treat publication as immediate effect.
 
 The certification page assigns certification authority to Forum-recognized Accountability Agents and distinguishes CBPR from the processor-focused PRP system. Confirm jurisdictional eligibility, entity role and the agent's current recognition for the actual program. Forum membership alone is not an organization's certification.
@@ -26,6 +28,8 @@ Follow the [agent runbook](../agent-runbook.md). Record applicant legal entity, 
 
 ## Ordered workflow
 
+**Accountability Agent certification preparation.** Identify the participating jurisdiction, controller scope and recognized Accountability Agent. Trace a cross-border flow to the privacy program and complaint route before requesting independent review.
+
 1. **Confirm the route.** Map entity, jurisdiction and role to the intended certification program and recognized agent. Record actual recognition sources and any unresolved eligibility questions. Output: route decision packet for authorized owners.
 2. **Freeze the assessment baseline.** Identify requirements, questionnaire and policy versions with effective dates. Record any transition decision. Output: versioned source register; do not silently overwrite an earlier assessment when the catalog changes.
 3. **Reconcile processing scope.** Inventory all included services, data categories, purposes, countries, recipients and roles. Compare product, procurement and data-flow records. Output: full scoped population with exclusions and unknowns assigned to owners.
@@ -36,9 +40,11 @@ Follow the [agent runbook](../agent-runbook.md). Record applicant legal entity, 
 
 ## Evidence and test plan
 
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
 ### Processing, transfer and scope package
 
-Restore the PR340 package with complete population tracking. Privacy, legal and business owners provide entity/service scope, data flows, purposes, categories, countries, recipient roles and decisions. Tie each transfer context to its legal analysis separately from certification. Do not extend one entity's scope to its affiliates, acquisitions or new services without evidence.
+Track the full transfer population in scope. Privacy, legal and business owners provide entity/service scope, data flows, purposes, categories, countries, recipient roles and decisions. Tie each transfer context to its legal analysis separately from certification. Do not extend one entity's scope to its affiliates, acquisitions or new services without evidence.
 
 ### Notice, choice, access and incident package
 
@@ -49,6 +55,26 @@ Privacy, operations and security owners supply versioned notices, choice behavio
 Procurement, privacy and leadership supply recipient inventories, instructions/contracts, due diligence, operating evidence, remediation and review records. A recipient certificate supports only its verified program/entity/scope/status; it does not prove this particular transfer or integration is appropriate. Link every questionnaire answer to an owner and evidence. Track prepared, approved, submitted, under review and issued states independently, with current public status and mark permissions separately verified.
 
 For each test record approved criterion, source/version, scope, period, fixture/evidence reference, expected result, actual result and limitations. Preserve the entire known population; risk-based test selection does not justify omitting untested services from the ledger. Keep personal data and confidential assessment material outside this public repository.
+
+<details>
+<summary>Additional evidence requests and checks</summary>
+
+### Processing, transfer, and scope record
+
+- **Request and owner:** Approved data-flow and processing inventory, purpose and data-category records, legal-entity/service scope, transfer contexts, recipient roles, and accountable owner assignments from privacy, legal, product, and business owners.
+- **Validate and limit:** Trace a human-selected processing or transfer context to its approved scope record, purpose, owner, data categories, recipient role, and review date. This supports a bounded readiness record; it cannot determine legal basis, transfer validity, or full inventory completeness.
+
+### Notice, choice, access, and incident evidence
+
+- **Request and owner:** Approved privacy notices and public representations, choice/consent or preference-operation evidence where applicable, individual-rights handling records, complaint/escalation records, incident response records, and retention/deletion operation evidence from privacy, customer operations, security, and records-management owners.
+- **Validate and limit:** Trace a selected request, complaint, notice revision, or event through source evidence, accountable handling, escalation, action, and closure. This can demonstrate a selected case trail; it cannot decide an individual’s entitlement, establish statutory compliance, or resolve a complaint.
+
+### Recipient oversight and certification-readiness workpaper
+
+- **Request and owner:** Recipient and supplier inventory, relevant contractual commitments, privacy/security due-diligence evidence, assessment or assurance records, exception/remediation register, accountable management decisions, and review calendar from procurement, privacy, legal, security, and leadership owners.
+- **Validate and limit:** Trace a selected recipient or open exception to oversight context, accountable decision, mitigation, due date, and retest. This supports supplier-evidence transparency; it cannot approve a transfer, select an accountability agent, or replace a certification assessment.
+
+</details>
 
 ## Failure branches and decisions
 

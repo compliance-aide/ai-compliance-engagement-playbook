@@ -1,6 +1,12 @@
 # DISA STIG program engagement guide
 
-> Original operational guidance, not STIG or Security Requirements Guide text, an authorization-to-operate decision, a production-change authorization, or a compliance claim. Confirm current material through the [DISA STIG program](https://public.cyber.mil/stigs/) and applicable DoD, component, system-owner, and authorization direction.
+> Original operational guidance, not STIG or Security Requirements Guide text, an authorization-to-operate decision, a production-change authorization, or a compliance claim. Confirm current material through the [DISA STIG program](https://www.cyber.mil/stigs/) and applicable DoD, component, system-owner, and authorization direction.
+
+## Engagement work order
+
+**Versioned STIG checklist and exception register.** Select the benchmark and release for the actual product version and operating role. Reconcile automated results with manual evidence, local applicability and documented exceptions, then retest resolved settings.
+
+Use the [DISA SRG/STIG library compilations](https://www.cyber.mil/stigs/compilations/) and confirm the instrument adopted by the customer.
 
 ## Engagement focus
 
@@ -14,7 +20,7 @@ AI may organize supplied applicability, assessment, and remediation evidence, fl
 
 ## Source and applicability
 
-Select current authorized STIG/SRG packages through [Cyber Exchange](https://www.cyber.mil/stigs/), matching product, version, role and environment. Record package version/release, publication date and approved baseline date separately. Retrieve overview, revision history, manual checks and applicable automation; never infer that a scanner covers the entire guide. The [DISA GPO page](https://public.cyber.mil/stigs/gpo/) warns that GPO and STIG publication dates can differ, so a downloaded policy bundle must be reconciled with the selected baseline.
+Select current authorized STIG/SRG packages through [Cyber Exchange](https://www.cyber.mil/stigs/), matching product, version, role and environment. Record package version/release, publication date and approved baseline date separately. Retrieve overview, revision history, manual checks and applicable automation; never infer that a scanner covers the entire guide. The [DISA GPO page](https://www.cyber.mil/stigs/gpo/) warns that GPO and STIG publication dates can differ, so a downloaded policy bundle must be reconciled with the selected baseline.
 
 System owners and assessors decide applicability under governing component and authorization direction. Keep draft guidance, approved baselines and candidate upgrades distinct. A vendor implementation guide or third-party mirror is not a substitute for verifying the official package and its scope.
 
@@ -46,7 +52,9 @@ Follow the [agent runbook](../agent-runbook.md). Identify assets, product versio
 
 ## Evidence and test plan
 
-**Source and rights snapshot.** Use the official [DISA STIG program](https://public.cyber.mil/stigs/), applicable authorized guide/version access, and controlling DoD, component, system-owner, and authorization direction; prior snapshot 2026-07-31; verify current release and access terms. STIG and SRG materials may have controlled distribution or use conditions. This guide stores only original evidence objectives and organization-created records—not guide text, check content, automated results beyond approved metadata, or mappings. Humans confirm source rights, applicability, release use, exceptions, production changes, and authorization decisions.
+Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
+
+**Source and rights snapshot.** Use the official [DISA STIG program](https://www.cyber.mil/stigs/), applicable authorized guide/version access, and controlling DoD, component, system-owner, and authorization direction; prior snapshot 2026-07-31; verify current release and access terms. STIG and SRG materials may have controlled distribution or use conditions. This guide stores only original evidence objectives and organization-created records—not guide text, check content, automated results beyond approved metadata, or mappings. Humans confirm source rights, applicability, release use, exceptions, production changes, and authorization decisions.
 
 ### 1. Technology inventory, guidance-selection, and baseline package
 
