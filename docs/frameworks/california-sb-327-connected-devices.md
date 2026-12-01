@@ -54,6 +54,10 @@ records and QA devices. Define test authority and abort conditions. Use the
 | 6. Handle vulnerabilities | Owners trace reports to affected versions, approved fixes and retest. | Finding/change/retest chain with customer-impact decisions. |
 | 7. Renew | Product reviews material changes and updates evidence and claims through the approved route. | Current versioned packet and next queue. |
 
+### Test authentication in the shipped configuration
+
+For each covered connected device equipped for authentication outside a local network, verify the preprogrammed password is unique to each device or that first access requires credentials newly set by the user, if relying on that statutory route. Document other security features appropriate to the device, information and use. Reconcile the model, firmware and factory configuration to production evidence. [Source for this decision](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1798.91.04.)
+
 ## Evidence and test plan
 
 Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).

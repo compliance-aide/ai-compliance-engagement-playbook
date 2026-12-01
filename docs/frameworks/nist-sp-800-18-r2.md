@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 800-18 Rev. 2](https://csrc.
 
 **Coordinated system plans and revision log.** Reconcile security, privacy and C-SCRM plan boundaries to deployed components, data flows, service providers and control owners. Locate and resolve one discrepancy before authorizing a plan update.
 
+Reconcile the system security, privacy and supply-chain risk management plans. Verify that each names the same boundary and that shared or inherited implementations can be followed to the responsible provider. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-18r2.pdf)
+
 ## Engagement focus
 
 Maintain an accountable system-plan record that connects each in-scope system’s purpose, ownership, authorization boundary, information and service dependencies, security, privacy, and supply-chain planning context, implemented and planned safeguards, evidence locations, exceptions, decisions, approvals, change history, and next review date. Use the record to make planning assumptions inspectable: distinguish a current fact, planned action, unresolved question, and accepted exception. Keep a named source and date for material statements so reviewers can test the record without treating it as self-proving.
@@ -42,7 +44,7 @@ Read and map the admitted evidence using the [two-pass evidence review](../two-p
 
 ### Decision, exception, and independent-readiness package
 
-- **Request and owner:** Risk, designated-authority, legal/records, system, and independent-review owners provide decision records, exceptions, risk dispositions, approvals, change history, remediation plans, annual review workpapers, and follow-up evidence.
+- **Request and owner:** Risk, designated-authority, legal/records, system, and independent-review owners provide decision records, exceptions, risk dispositions, approvals, change history, remediation plans, scheduled review workpapers, and follow-up evidence.
 - **Validate and limit:** Trace a selected exception or material change to source plan impact, named human authority, limitation, approval/decision date, remediation or review date, and independent challenge. This cannot accept risk, authorize use, attest, or close an exception.
 
 ## Failure branches and decisions
@@ -51,7 +53,7 @@ If the **Safeguard, evidence, and planned-work package** workpaper lacks the req
 
 ## Cadence and renewal
 
-Reassess the plan before material mission, data, architecture, supplier, control, privacy, incident, or authorization changes; review update status routinely and conduct an annual independent readiness review. Confirm which dates the governing source or agreement makes binding.
+Reassess the plan before material mission, data, architecture, supplier, control, privacy, incident, or authorization changes; review update status routinely and conduct an independent readiness review.
 
 ## Completion and handoff
 

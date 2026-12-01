@@ -24,6 +24,8 @@ Business owners accept supplier risk; independent reviewers test residual-risk s
 
 ## Before starting
 
+**Check the scope of the work.** Apply Part 2 from the perspectives of both acquirer and supplier. Select a material dependency and reconcile the agreed requirements with evidence from purchase, operation and exit. Assign any control neither party operates to the contracting owners. [ISO published scope](https://www.iso.org/standard/82060.html)
+
 Request the supplier tier, contract, performance evidence and exit obligations. Record their owners, scope and period in the [agent runbook](../agent-runbook.md).
 
 ## Evidence and test plan
@@ -38,7 +40,7 @@ If the source records disagree with the contract, operating assurance and exit f
 
 ## Cadence and renewal
 
-Review quarterly and annually. Confirm which dates the governing source or agreement makes binding.
+Have the programme owner set the review interval from the risk, operating changes and applicable commitments. Confirm which dates the governing source or agreement makes binding.
 
 ## Completion and handoff
 

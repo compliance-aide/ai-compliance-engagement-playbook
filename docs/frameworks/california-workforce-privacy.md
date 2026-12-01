@@ -58,6 +58,10 @@ Use fictional QA records and the [agent runbook](../agent-runbook.md).
 | 6. Correct and retest | Owners address failed handoffs and provider gaps through approved work; reviewer repeats the case. | Finding/change/retest chain and remaining issues. |
 | 7. Renew governance | HR/privacy review new tools, monitoring, provider and legal changes. | Updated evidence, decisions and next queue. |
 
+### Verify real human involvement before excluding a hiring tool
+
+For a hiring system defended as human-reviewed, trace an actual redacted decision. Confirm the reviewer understands the output, considered it and other relevant information, and had authority to make or change the decision. Collect the reviewer mandate and decision record. If the evidence shows routine automatic adoption, reopen the ADMT scope decision and the applicable pre-use notice and rights work before the January 2027 obligation date. [CPPA §§7001(e), 7200–7203](https://cppa.ca.gov/regulations/pdf/ccpa_updates_cyber_risk_admt_appr_text.pdf)
+
 ## Evidence and test plan
 
 Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).

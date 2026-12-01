@@ -10,6 +10,10 @@ Official Decree-Law 45 of 2021 located. Check implementing measures and the appl
 
 **UAE privacy jurisdiction review.** Identify the establishment, processing location, federal coverage and any free-zone regime. Trace an applicable processing activity and transfer to notices, contracts and rights handling.
 
+### Work the federal breach notification route
+
+Verify the data and entity are within the federal regime, including any free-zone law exclusion. Log processor discovery and its alert to the controller. For a qualifying breach affecting privacy, confidentiality or security, identify the Bureau notice, required investigation, affected categories, likely effects and corrective actions. Determine the separate notice to affected individuals. Record the applicable executive measure and recipient before calculating a statutory deadline; the decree delegates timing details. [Federal Decree-Law 45 of 2021, Arts. 2 and 9](https://uaelegislation.gov.ae/en/legislations/1972/download)
+
 ## Engagement focus
 
 Maintain entity/location, processing, notice, owner, vendor, rights, breach, transfer, change, and board-risk evidence.
@@ -47,7 +51,7 @@ If the **Notice, rights, security, and incident-operation evidence** workpaper l
 
 ## Cadence and renewal
 
-Review quarterly and annually. Confirm which dates the governing source or agreement makes binding.
+The engagement owner sets review dates from the risks, changes and commitments in scope.
 
 ## Completion and handoff
 

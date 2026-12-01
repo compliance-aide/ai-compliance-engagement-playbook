@@ -50,6 +50,8 @@ Follow the [agent runbook](../agent-runbook.md). Identify device models, firmwar
 
 ## Evidence and test plan
 
+**Reopen the v2 incident coverage on migration.** For an organization adopting v3, assign an owner to the added incident-management domain. Reconstruct one device incident across the device operator, cloud provider and product supplier, including notification and recovery ownership. Reassess added or changed entries in the permitted matrix before transferring a prior v2 result. [CSA v3 release](https://cloudsecurityalliance.org/artifacts/iot-security-controls-framework-v3)
+
 Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 **Source and rights snapshot.** Use the [CSA IoT Security Controls Framework v2 record](https://cloudsecurityalliance.org/artifacts/csa-iot-security-controls-framework-v2) and current CSA terms; prior snapshot 2026-07-31; revalidate edition and terms. This plan is original device-lifecycle evidence planning, not CSA framework text, a device-security evaluation, a safety determination, or a conformance claim. Authorized humans confirm source rights, scope, product context, and release authority.

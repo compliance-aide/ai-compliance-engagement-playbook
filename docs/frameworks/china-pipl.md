@@ -41,6 +41,10 @@ Follow the [agent runbook](../agent-runbook.md). Record entity, activity, system
 | 7. Remediate and decide | Owners obtain separate implementation approval and reviewers retest. Authorized decision makers review open limitations and exact proposed communications. | Finding/action/retest chain and recorded decisions with destination readback. |
 | 8. Maintain | Privacy owner monitors changed purposes, vendors, locations, incidents and rules; reopen affected evidence and decisions. | Owned review calendar distinguishing internal reminders from applicable legal dates. |
 
+### Close an authority-ordered audit with the rectification report
+
+Where the authority requires an external audit, record the selected professional institution and the authority-approved period or extension. Obtain the audit report bearing the required signatures and institutional seal. After completing required rectification, submit its separate report within 15 working days of completion and retain the receipt. For handlers processing personal information of at least one million people, identify the personal information protection officer responsible for audit work. Maintain this threshold separately from the ten-million-person audit frequency test. [CAC Order 18, Arts. 8–12](https://www.cac.gov.cn/2025-02/14/c_1741233507681519.htm)
+
 ## Evidence and test plan
 
 Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).

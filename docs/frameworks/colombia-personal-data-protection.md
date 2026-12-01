@@ -4,7 +4,7 @@
 
 ## Engagement focus
 
-Maintain use and disclosure inventory, notices, authorizations, complaints, supplier oversight, registration-review, and public-claim evidence. Test requests and vendor evidence quarterly and reconcile public claims annually.
+Maintain use and disclosure inventory, notices, authorizations, complaints, supplier oversight, registration-review, and public-claim evidence. Test requests and vendor evidence and reconcile public claims under the review plan.
 
 ## Roles
 
@@ -36,6 +36,10 @@ Apply the [agent runbook](../agent-runbook.md). Record organization, processing 
 | 6. Test actual execution | Authorized operators and reviewers trace approved corrections, disclosures or disposal across relevant systems and recipients. | Dated observations and limitations; drafted responses and scheduled jobs remain distinct from completed actions. |
 | 7. Resolve supplier and incident issues | Privacy/security owners evaluate recipient roles, instructions, cross-border arrangements, incidents and registration obligations. | Documented legal decisions, remediation and reporting preparation; no assumed transfer approval or regulator filing. |
 | 8. Review and sustain | Independent reviewers challenge lifecycle coverage and closure; accountable owners approve communications and actions. | Evidence-backed closure, verified delivery or filing receipt where authorized, and next review dates. |
+
+### Route a disputed record and its extension
+
+For a consulta, calendar ten working days after receipt and, if justified, advise the applicant of the reason and a response date within five further working days. For a complete reclamo, add the required pending-claim notation in the database within two working days, preserve it until resolution and calendar 15 working days from the day after receipt. If needed, give reasons and a completion date within eight further working days. Map the decision to any correction and complaint avenue. [Law 1581 of 2012, Arts. 14–16](https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=49981)
 
 ## Complaint event checklist
 
@@ -78,7 +82,7 @@ Read and map the admitted evidence using the [two-pass evidence review](../two-p
 
 - **Request and owner:** Supplier/recipient register; contractual/instruction and due-diligence evidence; cross-border or transfer-review inputs; counsel-owned database-registration review inputs; incident/complaint timeline; management decisions; and remediation/retest records.
 - **Validate and limit:** Trace a selected supplier, registration-review input, transfer, complaint, or incident item to evidence provenance, accountable authority, limitation, corrective action, and review date. This supports an accountable governance record; it cannot approve a transfer, determine registration or notification duties, establish supplier performance, or make a compliance conclusion.
-- **AI and trigger:** AI may flag stale supplier records and prepare an approved-metadata packet. Legal, privacy, security, and communications humans approve contracts, filings, external communications, risk decisions, and closure. Refresh after a supplier, transfer, incident, source update, or annual review.
+- **AI and trigger:** AI may flag stale supplier records and prepare an approved-metadata packet. Legal, privacy, security, and communications humans approve contracts, filings, external communications, risk decisions, and closure. Refresh after a supplier, transfer, incident, source update, or scheduled review.
 
 
 ## Cadence and renewal

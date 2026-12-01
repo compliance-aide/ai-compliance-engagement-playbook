@@ -37,6 +37,10 @@ Follow the [agent runbook](../agent-runbook.md). Name the service, model edition
 | 6. Improve and retest | Leadership prioritizes gaps; owners propose actions and obtain necessary resource/change approvals. Reviewers verify implemented improvements and repeat affected checks. | Observation/action/retest chain with unresolved limitations retained. |
 | 7. Review and sustain | Leadership reviews measured outcomes, remaining risks and resources. Coordinator reads back decisions and assigns continuing monitoring and reassessment. | Owned improvement portfolio and decision record, without a fabricated appraisal rating. |
 
+### Define the unit being appraised
+
+Select an organizational unit, services, assets and applicable process areas. Separate performance of individual resilience activities from evidence that the process is institutionalized across the agreed unit. Keep the appraisal method, interview corroboration, unresolved weaknesses and service-owner improvement commitments with the findings. [Source for this decision](https://www.sei.cmu.edu/library/cert-resilience-management-model-cert-rmm-collection/)
+
 ## Evidence and test plan
 
 Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).

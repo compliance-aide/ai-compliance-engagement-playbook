@@ -8,6 +8,10 @@
 
 **Organizational cyber-risk assessment.** Select the mission process and relevant threat assumptions. Match its protection target to implemented measures and an observed service outcome, then assign the residual issue to the risk owner.
 
+### Choose the assessment depth for an actual process
+
+Use the National Cyber Directorate’s methodology to establish the organization’s exposure and the business asset or process at risk. Document the basis for the assessment route and its depth, evidence for the selected safeguards, residual impact and management action. If a regulator requires a separate instrument, retain its obligations and owner alongside this review. [Source for this decision](https://www.gov.il/BlobFolder/generalpage/cyber_security_methodology_2/en/ICDM%20V2.pdf#page=8)
+
 ## Engagement focus
 
 Maintain a cybersecurity operating record that connects organizational scope, accountable leadership, assets and services, risk and defense activities, suppliers, incident evidence, recovery decisions, assessment inputs, and improvement work. Preserve the relationship to any applicable Israeli sectoral requirements as a human legal and regulatory decision, not a framework mapping exercise.
@@ -45,7 +49,7 @@ If the **Defense activity, supplier, and change traceability** workpaper lacks t
 
 ## Cadence and renewal
 
-Review annually and at material asset, service, supplier, threat, incident, or regulatory changes. Confirm which dates the governing source or agreement makes binding.
+Review on the agreed schedule and at material asset, service, supplier, threat, incident, or regulatory changes.
 
 ## Completion and handoff
 

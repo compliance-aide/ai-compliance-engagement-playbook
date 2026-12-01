@@ -14,6 +14,10 @@ For access, rectification, cancellation or opposition (ARCO), record receipt, id
 
 **Private-sector privacy program.** Confirm the operative federal law, authority and privacy notice. Follow one ARCO request from identity verification to the source systems and the human-approved response.
 
+### Track ARCO determination and execution separately
+
+For a valid access, rectification, cancellation or objection request, calculate the statutory decision period of 20 days from receipt. If granted, verify it was made effective within the next 15 days after the response was communicated. Record any justified one-time extension of the applicable period and use the Act’s definition of days. Test a cancellation across the blocking period and eventual erasure, preserving lawful retention decisions. [2025 private-sector data protection law, Art. 31](https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPDPPP.pdf)
+
 ## Engagement focus
 
 Maintain a year-round record for personal-data processing in the private sector that connects processing purposes, accountable owners, data categories, notices and communications, individual-request handling, consent or other authorized bases as determined by counsel, service-provider arrangements, cross-border or onward-transfer decisions, safeguards, incidents, exceptions, and review dates. Treat the record as operating evidence; it does not resolve legal applicability or make a legal determination.
@@ -53,7 +57,7 @@ If the **Rights, service-provider, and transfer records** workpaper lacks the re
 
 ## Cadence and renewal
 
-Reassess before material processing, notice, recipient, supplier, incident, or legal changes; conduct quarterly reviews and an annual independent readiness review. Confirm which dates the governing source or agreement makes binding.
+Reassess before material processing, notice, recipient, supplier, incident, or legal changes; conduct scheduled reviews and an independent readiness review.
 
 ## Completion and handoff
 

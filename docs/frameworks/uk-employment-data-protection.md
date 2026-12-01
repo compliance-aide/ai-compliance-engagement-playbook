@@ -10,6 +10,10 @@ The ICO marks its worker-monitoring guidance under review following the Data (Us
 
 **Workforce monitoring and HR privacy.** Trace one monitoring purpose through necessity, less intrusive alternatives, DPIA decision, worker notice and actual monitoring configuration. Review access, retention and the handling of a worker’s request.
 
+### Work a biometric timekeeping alternative
+
+For a fingerprint or facial attendance system, document necessity, less intrusive means, the lawful basis and separate special-category condition for biometric identification. If relying on explicit consent, trace a worker declining or withdrawing and verify access to a viable alternative such as a pass card without disadvantage. Reconcile template deletion, continued access to pay and the DPIA with the operator’s actual process. [ICO biometric time and access monitoring guidance](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/employment/monitoring-workers/can-we-use-biometric-data-for-time-and-access-control-and-monitoring/)
+
 ## Engagement focus
 
 Maintain lifecycle processing, guidance-watch, hiring, retention, health, monitoring, biometric, home-working, sharing, request, automated-screening, and accommodation evidence.
@@ -34,7 +38,7 @@ If the source records disagree with the worker monitoring decision file, retain 
 
 ## Cadence and renewal
 
-Review quarterly and annually. Confirm which dates the governing source or agreement makes binding.
+The engagement owner sets review dates from the risks, changes and commitments in scope.
 
 ## Completion and handoff
 

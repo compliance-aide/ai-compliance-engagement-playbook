@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 800-56C Rev. 2](https://csrc
 
 **Key derivation after establishment workpaper.** Trace shared-secret processing through the chosen derivation method and application key use. Verify the specified context and parameters from approved artifacts without handling secret material.
 
+Identify the specific one-step or two-step key-derivation procedure and the context inputs. Verify that participants derive the intended keying material for the same purpose without exposing secrets in the assessment. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-56Cr2.pdf)
+
 ## Engagement focus
 
 Operate a controlled engagement for key-derivation capabilities used after in-scope key establishment. Connect the documented purpose and scope of each capability to approved design decisions, established-secret dependencies, implementation and parameter dependencies, consuming systems, interfaces, access, logging, test evidence, supplier dependencies, change control, incidents, transition planning, and retirement. A configuration extract, source or build record, supplier statement, test result, or audit log is evidence to assess; none alone proves appropriate derivation, protected secret material, correct implementation, approved use, secure operation, or compliance.
@@ -51,7 +53,7 @@ If the **Implementation, release, and operational-event package** workpaper lack
 
 ## Cadence and renewal
 
-Reconcile capabilities, owners, dependencies, integrations, and suppliers quarterly; review derivation-related alerts, implementation changes, exceptions, incidents, transition needs, and unresolved risks at least quarterly; and complete an annual management review after material cryptographic, product, provider, threat, or publication changes. Before annual renewal, an independent reviewer samples purpose-to-implementation-to-operation-to-review traceability; auditors test supplied evidence without deriving or accessing protected material, changing configuration, approving exceptions, accepting risk, or attesting for management. Confirm which dates the governing source or agreement makes binding.
+Reconcile capabilities, owners, dependencies, integrations, and suppliers under the operating plan; review derivation-related alerts, implementation changes, exceptions, incidents, transition needs, and unresolved risks on the agreed schedule; and complete a management review after material cryptographic, product, provider, threat, or publication changes. At the scheduled review, an independent reviewer samples purpose-to-implementation-to-operation-to-review traceability; auditors test supplied evidence without deriving or accessing protected material, changing configuration, approving exceptions, accepting risk, or attesting for management.
 
 ## Completion and handoff
 

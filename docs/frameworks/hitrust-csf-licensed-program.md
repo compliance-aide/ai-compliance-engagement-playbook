@@ -4,7 +4,7 @@
 
 ## Field guide for the engagement
 
-**Choose product and milestone.** Document the customer's contractual assurance request and entity/systems. Select readiness or validated assessment and the e1, i1 or risk-tailored r2 product with the assessor. Record the MyCSF object, edition, assessment factors, fieldwork window and submission reservation. For r2, schedule the applicable interim assessment with the assessor. [HITRUST portfolio](https://hitrustalliance.net/assessments-and-certifications)
+**Choose product and milestone.** Document the customer's contractual assurance request and entity/systems. Select readiness or validated assessment and the e1, i1 or risk-tailored r2 product with the assessor. Record the MyCSF object, edition, assessment factors, fieldwork window and submission reservation. For r2, schedule its applicable interim milestone with the assessor. Use the current handbook to determine whether a qualifying e1 or i1 can meet it. [HITRUST portfolio](https://hitrustalliance.net/assessments-and-certifications)
 
 **Decisions with dates.** HAA 2026-006 disables creation of e1 and i1 objects under v11.8.0 on December 31, 2026, including rapid assessments. It disables submission of v11.8.0 and earlier e1/i1 assessments effective March 31, 2027. Check reservations and plan upgrades ahead of the cutoff. Confirm the product and object version against the applicable advisory and handbook. [HITRUST transition advisory](https://hitrustalliance.net/advisories/haa-2026-006-csf-v11.8-creation-deadline-for-e1-and-i1-assessments)
 
@@ -16,7 +16,7 @@ Have process owners document policy approval, operating frequency, population an
 
 The [HITRUST assessment portfolio](https://hitrustalliance.net/assessments-and-certifications) distinguishes e1, i1 and r2, with different assurance scope; it also describes separate AI products and authorized external assessors. Reusing prior work or provider controls does not establish certification of a new scope. Select the actual required product with the engagement owner and assessor; do not infer it from organization size alone.
 
-Source check: 2026-09-04, public portfolio page. Before assessment execution, the licensee must verify the current Assessment Handbook, advisories, applicable CSF version, assessment options, platform terms and authorized assessor requirements. Full current program rules and license permissions were not verified for this draft. The [directory terms](https://directory.hitrustalliance.net/terms-of-service) are not proof of permission to process licensed framework content with an AI service.
+Source check: 2026-09-04, public portfolio page. Before assessment execution, the licensee must verify the current Assessment Handbook, advisories, applicable CSF version, assessment options, platform terms and authorized assessor requirements. The public version-transition advisories and selected handbook changes are checked above. Confirm clause-level assessment instructions, product-specific timing and processing rights in the authorized programme materials. The [directory terms](https://directory.hitrustalliance.net/terms-of-service) are not proof of permission to process licensed framework content with an AI service.
 
 ## Engagement focus
 
@@ -46,6 +46,8 @@ Use only the approved workspace. Define allowed data, recipients, retention and 
 
 ## Evidence and test plan
 
+**Handle evidence assembled by another platform.** Identify the original system, extraction period, filters, transformations, record population and access custody behind a GRC dashboard or automated evidence feed. Give the external assessor the source records and process description needed to carry out the handbook’s intermediate-platform procedures. Mark an unverified green indicator as unresolved. At r2 renewal, ask whether a qualifying e1 or i1 can satisfy that interim under chapter 15.4. Record the assessor’s basis, scope and due date before changing the plan. QA applies the v1.2 updates to submissions from April 15, 2026. [HITRUST HAA 2026-001, chapters 11.3, 12.2 and 15.4](https://hitrustalliance.net/advisories/haa-2026-001)
+
 Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 ### 1. Scope and entitlement package
@@ -65,6 +67,8 @@ Keep handoff manifest, unresolved findings, authorized submissions, receipt hist
 Use the [agent runbook](../agent-runbook.md) statuses for internal assertions: supported, not_supported, inconclusive, not_applicable and not_tested. Split compound claims. A verified failure stays visible even if another part is uncertain.
 
 ## Failure branches and decisions
+
+**Check whether the fix can be tested in time.** Record separate effective dates for a revised policy or procedure and for the operational control. HITRUST publishes incubation periods of 60 calendar days for new or remediated policies and procedures and 90 for implementation, measured and managed controls. The maximum e1, i1 and r2 validated fieldwork window is 90 calendar days. For a change deployed only 30 days before planned testing, verify the dates and available options with the external assessor. Keep immature evidence open or reschedule testing within the permitted window. Preserve the authorized management representation and submission dates. Use the current handbook and product-specific assessment instrument for formal scoring or reliance. [HITRUST published timing reference, page 2](https://hitrustalliance.net/hubfs/Thought%20Leadership/HITRUST-CSF-Control-Maturity-Scoring-Rubrics.pdf#page=2)
 
 - Missing current program rules: assign retrieval to the licensee; stop dependent eligibility or assessment conclusions.
 - Restricted material arrives in an unapproved workspace: stop further processing, restrict access and follow the authorized handling procedure; never copy it into this repository.

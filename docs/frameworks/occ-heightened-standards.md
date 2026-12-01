@@ -14,6 +14,10 @@ Have risk leadership link risk appetite, limits, frontline ownership and indepen
 
 **Covered-bank governance review.** Establish the bank and applicable appendix, risk appetite and independent risk roles. Trace a breach of a risk limit from front-line reporting through challenge, board visibility and remediation.
 
+### Test reliance on the parent’s risk framework
+
+Compare the bank and parent risk profiles under Appendix D before accepting a parent framework. Trace a breached limit to the front line, independent risk management challenge, escalation and board oversight. Where the profiles or activities differ, identify which bank-specific processes and board evidence are necessary. [Source for this decision](https://www.ecfr.gov/current/title-12/chapter-I/part-30/appendix-Appendix%20D%20to%20Part%2030)
+
 ## Engagement focus
 
 Maintain covered-status, board-facing risk governance, strategic, control, escalation, remediation, and rule-change evidence.
@@ -51,7 +55,7 @@ If the **Risk-data, escalation, and control-assessment record** workpaper lacks 
 
 ## Cadence and renewal
 
-Review quarterly and annually. Confirm which dates the governing source or agreement makes binding.
+The engagement owner sets review dates from the risks, changes and commitments in scope.
 
 ## Completion and handoff
 

@@ -8,13 +8,15 @@
 
 Use the [Publisher reference](https://www.cisa.gov/sites/default/files/publications/CISA%2520TIC%25203.0%2520Program%2520Guidebook%2520v1.1.pdf) and confirm the instrument adopted by the customer.
 
+Identify the TIC use case and trust zones for the actual network path. Map capabilities to the agency and provider enforcement points, then verify what visibility and telemetry the agency retains when traffic moves outside its premises. [Source for this check](https://www.cisa.gov/sites/default/files/publications/CISA%2520TIC%25203.0%2520Program%2520Guidebook%2520v1.1.pdf)
+
 ## Engagement focus
 
 Maintain agency scope, network and service inventory, traffic and trust-boundary decisions, architecture evidence, cloud and remote-work dependencies, exceptions, testing results, and improvement records.
 
 ## Roles
 
-Federal architecture, security, and system owners authorize design and operation decisions; independent assessors test evidence. AI maps approved artifacts and flags drift, but cannot configure connectivity, approve architecture, or authorize operation. Review changes continuously and annually.
+Federal architecture, security, and system owners authorize design and operation decisions; independent assessors test evidence. AI maps approved artifacts and flags drift, but cannot configure connectivity, approve architecture, or authorize operation. Review material changes as they occur and revisit scope under the operating plan.
 
 ## Source and applicability
 
@@ -59,7 +61,7 @@ Read and map the admitted evidence using the [two-pass evidence review](../two-p
 
 - **Request and owner:** Security governance and service owners provide exception requests, compensating-action records, monitoring and escalation evidence, approval/expiry records, remediation plans, retest evidence, source-change monitoring, and independent-assessor workpapers.
 - **Validate and limit:** Trace a selected exception or significant monitoring signal from observation through owner assignment, authorized decision, compensating action, review date, and current status. This supports accountable oversight; it cannot accept risk, certify continuous operation, or make an authoritative federal report.
-- **AI and trigger:** AI may flag expiring exceptions and assemble review packets. Humans approve risk treatment, external reporting, operation, and closure; independent assessors test evidence without configuring connectivity or authorizing designs. Refresh after a material alert, exception expiry, missed review, source update, and annual review.
+- **AI and trigger:** AI may flag expiring exceptions and assemble review packets. Humans approve risk treatment, external reporting, operation, and closure; independent assessors test evidence without configuring connectivity or authorizing designs. Refresh after a material alert, exception expiry, missed review, source update, and scheduled review.
 
 
 ## Failure branches and decisions

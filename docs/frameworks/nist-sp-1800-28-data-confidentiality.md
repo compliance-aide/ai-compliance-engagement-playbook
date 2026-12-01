@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 1800-28](https://csrc.nist.g
 
 **Data-confidentiality exposure and ownership register.** Trace one sensitive information flow across repositories and endpoints. Compare classifications and authorized access against actual sharing and retention, including derivative copies.
 
+Compare discovery and classification results with an independent repository population. Follow one sensitive file to a downstream copy and capture whether the intended protective policy followed it. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1800-28.pdf)
+
 ## Engagement focus
 
 Manage a year-round engagement for identifying and protecting important data and supporting assets against confidentiality attacks. Maintain traceability among data types, locations, systems, identities, interfaces, business uses, owners, suppliers, attack scenarios, protections, monitoring, recovery dependencies, and evidence. Prioritize based on approved business and risk decisions; do not treat a data inventory, tool report, architecture diagram, or vendor statement as standalone proof that data is protected.
@@ -40,7 +42,7 @@ If the source records disagree with the data-confidentiality exposure and owners
 
 ## Cadence and renewal
 
-Reconcile critical-data scope, ownership, access evidence, supplier dependencies, and open actions at least quarterly; review material changes and incidents promptly; and conduct an annual protection-strategy review. Confirm which dates the governing source or agreement makes binding.
+Reconcile critical-data scope, ownership, access evidence, supplier dependencies, and open actions on the agreed schedule; review material changes and incidents promptly; and conduct an annual protection-strategy review.
 
 ## Completion and handoff
 

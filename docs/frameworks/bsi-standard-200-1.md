@@ -5,10 +5,7 @@
 ## Source and applicability
 
 Use the [official BSI 200-1 publication](https://www.bsi.bund.de/SharedDocs/Downloads/EN/BSI/Grundschutz/International/bsi-standard-2001_en_pdf.pdf?__blob=publicationFile&v=2).
-Checked 2026-09-04: official search identifies Information Security Management
-Systems, version 1.0, October 2017. Direct PDF retrieval returned 403, so full
-source and current-edition verification remain pending. Obtain the authorised
-source before making requirement-level judgments; an indexed title is insufficient.
+For the ISMS engagement, bind the management process and its implementation method to the edition that the customer adopted. The BSI publication covers the organisation of security management and its continuing improvement. [BSI Standard 200-1](https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Grundschutz/BSI_Standards/standard_200_1.pdf?__blob=publicationFile&v=2#page=9)
 See the [author record](../refresh-reviews/bsi-standard-200-1.md).
 
 This guide coordinates management-system evidence. Record the policy, contract or
@@ -51,6 +48,10 @@ mark dependent decisions pending. Use the [agent runbook](../agent-runbook.md).
 | 5. Evaluate effectiveness | Security and independent reviewers compare evidence to expected outcomes and coverage. | Supported findings, contradictory evidence and limitations remain visible. |
 | 6. Review with leadership | Security presents risks, findings, resource needs and options; leadership records decisions. | Decisions name owner, due date and any conditions; AI does not infer acceptance. |
 | 7. Improve and verify | Owners perform approved corrective work; reviewer checks the original issue again. | Finding/change/retest trail and renewed evidence/review queue. |
+
+### Follow a security objective back to top management
+
+Check whether the information security officer can report directly to management. Reconcile the agreed objective, policy, assigned resources, operating indicators, review and management response. Where authority or funding is missing, retain management’s decision and the effect on the ISMS. [Source for this decision](https://www.bsi.bund.de/SharedDocs/Downloads/EN/BSI/Grundschutz/International/bsi-standard-2001_en_pdf.pdf?__blob=publicationFile&v=2#page=36)
 
 ## Evidence and test plan
 

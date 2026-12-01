@@ -12,7 +12,7 @@ Confirm sector, critical-service boundaries, designation, authority, and reporti
 
 ## Roles
 
-Operators maintain operating records; independent reviewers test reporting rehearsal and traceability. AI reconciles inventories and prepares drafts, but cannot determine designation or severity, notify authorities, or attest. Review quarterly and perform annual readiness review.
+Operators maintain operating records; independent reviewers test reporting rehearsal and traceability. AI reconciles inventories and prepares drafts, but cannot determine designation or severity, notify authorities, or attest. Set the readiness review date with the accountable operator and reopen evidence after material change.
 
 
 ## Before starting
@@ -27,6 +27,10 @@ Obtain service and legal entity boundaries, OES designation or RDSP registration
 2. Map the authority's expected security outcomes to policies and actual evidence. Review one dependency outage or exercise, response evidence, service recovery and any unresolved customer impact. Give open findings a service owner and planned retest.
 3. For an OES, assess significant impact on continuity and route to the designated sector authority. For an RDSP, assess substantial impact on the digital service and notify the ICO where the test is met. Record awareness and report without undue delay and no later than 72 hours as applicable. Run any UK GDPR breach analysis separately. [NIS Regulations, regs. 11–12](https://www.legislation.gov.uk/uksi/2018/506/contents) · [ICO RDSP incident reporting](https://ico.org.uk/for-organisations/the-guide-to-nis/incident-reporting)
 4. Keep proposed expansion to other suppliers or services as a planning decision. When an amending law starts, record the operative provision, commencement, affected entity and authority before modifying procedures.
+
+### Work an incident through the correct UK reporting branch
+
+For an operator of essential services, assess significant impact on continuity under regulation 11. Notify the designated competent authority without undue delay and within 72 hours of awareness where the rule applies. For a relevant digital service provider, assess the separate substantial-impact and information conditions and the ICO route. Preserve the two decisions where an entity has both roles. [Source for this decision](https://www.legislation.gov.uk/uksi/2018/506)
 
 ## Evidence and test plan
 

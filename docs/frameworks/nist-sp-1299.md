@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 1299](https://csrc.nist.gov/
 
 **Decision-to-resource register.** Identify the question the team needs answered and select the appropriate official CSF 2.0 Core, Profile, Tier or supporting guide. Verify the local plan cites the artifact and edition actually used.
 
+Give each selected CSF resource a purpose in the engagement. If a requester asks for an implementation procedure, route the outcome to an applicable reference and a system owner who can demonstrate operation. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1299.pdf)
+
 ## Engagement focus
 
 Manage the use of CSF-related resources as a controlled engagement input rather than a collection of disconnected downloads. Maintain an authoritative register of the resources the organization relies on, including publication or resource identity, version or release date, purpose, owner, applicability, source location, licensing or usage considerations, related profiles or work items, and last review. Record why a resource is relevant and which local decision or evidence it informs.
@@ -40,7 +42,7 @@ If the source records disagree with the decision-to-resource register, retain th
 
 ## Cadence and renewal
 
-Review high-use and high-impact resources at least quarterly, validate the source register before annual planning and assessment preparation, and perform an annual governance review of resource ownership, currency, usage, and unresolved impacts. Trigger targeted review when a publisher releases a material change, an engagement scope changes, a new contractual or regulatory requirement appears, or a material incident reveals a gap. Confirm which dates the governing source or agreement makes binding.
+Review high-use and high-impact resources on the agreed schedule, validate the source register before planning and assessment preparation, and perform a governance review of resource ownership, currency, usage, and unresolved impacts. Trigger targeted review when a publisher releases a material change, an engagement scope changes, a new contractual or regulatory requirement appears, or a material incident reveals a gap.
 
 ## Completion and handoff
 

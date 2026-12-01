@@ -8,6 +8,10 @@
 
 **IoT cybersecurity assessment.** Identify the IoT deployment, device owner, connected platform and lifecycle support. Trace onboarding, updates and retirement for one real device model against approved operational records.
 
+### Separate a recommended IoT practice from a binding control
+
+Record whether the published guideline was adopted by the organization, required by a contract or supplemented by a mandatory NCA instrument. Select an actual device model and check ownership across procurement, commissioning, secure maintenance and retirement. Trace an unsupported device to an owned decision on replacement or continued use. [Source for this decision](https://cdn.nca.gov.sa/api/files/public/upload/207a41a9-febf-45ea-9517-5519e863028a_CGIoT-.pdf#page=8)
+
 ## Engagement focus
 
 Maintain an IoT cybersecurity engagement record that connects device and service inventory, intended operating context, accountable product and service owners, supplier and software dependencies, authorized evidence, security events, remediation, and independently reviewable assurance. Keep safety, product design, and regulatory decisions with accountable human owners rather than converting collected evidence into an automated approval.
@@ -45,7 +49,7 @@ If the **Software, update, and operational-security package** workpaper lacks th
 
 ## Cadence and renewal
 
-Review annually and before material device, software, data, connectivity, supplier, safety, incident, or regulatory changes. Confirm which dates the governing source or agreement makes binding.
+Review on the agreed schedule and before material device, software, data, connectivity, supplier, safety, incident, or regulatory changes.
 
 ## Completion and handoff
 

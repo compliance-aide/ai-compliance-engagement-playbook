@@ -41,6 +41,10 @@ Follow the [agent runbook](../agent-runbook.md). Obtain entity/group structure, 
 | 7. Review for assurance | Management and assurance teams resolve questions through their agreed process. | Reviewed statement and explicit open matters; agent checks do not substitute for assurance. |
 | 8. Freeze and hand off | Authorized owner approves the exact package and publication route. | Immutable version, supporting evidence, approvals and next-period changes; no inferred filing. |
 
+### Trace an exclusion through consolidation and national law
+
+Use the reporting entity’s balance-sheet date, employee average and turnover, the applicable group rules, national transposition and transition relief. For an entity relying on consolidated reporting, verify the parent report, inclusion and disclosures required for the exemption. For an in-scope entity, connect material impacts, risks and opportunities to ESRS disclosures and the assurance evidence file. [Source for this decision](https://eur-lex.europa.eu/eli/dir/2026/470/oj/eng)
+
 ## Evidence and test plan
 
 Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).

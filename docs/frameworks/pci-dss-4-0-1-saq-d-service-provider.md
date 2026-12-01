@@ -26,6 +26,8 @@ AI may organize supplied evidence, trace services to ownership and customer-resp
 
 ## Before starting
 
+**Prepare the additional assessment documentation.** Have the assessor document section 2a and the test results for each requirement in section 2b. Reconcile each result to service, method and evidence. A ticked response without its required description leaves the service-provider handoff incomplete. [PCI SSC instructions, printed page 23](https://dyaid2ib0e53p.cloudfront.net/wp-content/uploads/SAQ-Instructions-Guidelines-PCI-DSS-v4-0-1-r1.pdf#page=27)
+
 Confirm who owns the SAQ D Service Provider eligibility workpaper and channel evidence, the population it covers and where the reviewer can inspect the underlying records. Use the [agent runbook](../agent-runbook.md) to record the agreed scope.
 
 ## Evidence and test plan
@@ -39,6 +41,8 @@ Reconcile the complete payment-channel and provider inventory to the SAQ D Servi
 If the source records disagree with the SAQ D Service Provider eligibility workpaper and channel evidence, retain the conflicting versions. Ask the payment channel owner and authorized signatory to resolve the discrepancy or record the affected conclusion as inconclusive.
 
 ## Cadence and renewal
+
+**Schedule the provider’s scoping review.** Calendar the documented scope confirmation at least every six months and upon significant change under 12.5.2.1. Tie each sign-off to the contemporaneous service and system inventory and retain the intervening review with the annual attestation. [PCI SSC scope confirmation, requirements 12.5.2 and 12.5.2.1](https://www.pcisecuritystandards.org/wp-content/uploads/2025/09/NACM_WEDNESDAY_Track-2_09_TECH-EXCHANGE-The-Future-is-Upon-Us-Navigating-and-Complying-With-New-PCI-DSS-v4.0-Controls_Marc-Jackson_FINAL_APPROVED_9.12.pdf#page=14)
 
 Before annual validation, an independent reviewer samples operating evidence and responsibility boundaries; management confirms the selected profile and submission route with the receiving entity. Confirm which dates the governing source or agreement makes binding.
 

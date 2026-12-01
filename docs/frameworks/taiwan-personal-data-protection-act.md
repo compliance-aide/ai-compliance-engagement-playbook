@@ -8,6 +8,10 @@
 
 **Sector-specific personal-data review.** Identify public or non-public agency role and sector rules. Trace one collection purpose through notice, use, recipient and retention with controlled access to the underlying evidence.
 
+### Use the correct response clock for the requested right
+
+For an Article 10 information, review or copy request, determine acceptance or rejection within 15 days. For an Article 11 correction, cessation or deletion request, use 30 days. A necessary extension may add up to the original period for that route and requires written notice of the reason. Record the decision separately from execution and apply the operative Chinese text and commencement date for other provisions. [Taiwan PDPA, Art. 13, authority reference translation](https://law.pdpc.gov.tw/EngLawContent.aspx?id=5&lan=E&media=downloadPDF)
+
 ## Engagement focus
 
 Maintain personal-data inventory, collection and use rationale, notices, sharing and vendor records, access and correction requests, security incidents, retention evidence, exception decisions, and remediation history.
@@ -45,7 +49,7 @@ If the **Individual requests, security, and incident package** workpaper lacks t
 
 ## Cadence and renewal
 
-Review quarterly and annually. Confirm which dates the governing source or agreement makes binding.
+The engagement owner sets review dates from the risks, changes and commitments in scope.
 
 ## Completion and handoff
 

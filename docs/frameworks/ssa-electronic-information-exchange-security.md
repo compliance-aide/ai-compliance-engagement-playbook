@@ -8,6 +8,10 @@
 
 **Information-exchange agreement review.** Identify the SSA agreement, approved purpose, systems and downstream recipients. Trace a permitted exchange to access authorization, logging, retention and the scheduled review.
 
+### Follow an agreement-specific incident across recipients
+
+Read the signed exchange agreement and applicable SSA security requirements for the specific recipient. Identify where SSA data reaches contractors, applicable use restrictions, incident recipients and notice clocks. Walk a suspected disclosure from first awareness to authorized notice and follow-up. Do not borrow another agency’s deadlines or permitted uses. [Source for this decision](https://www.ssa.gov/dataexchange/security.html)
+
 ## Engagement focus
 
 Maintain a controlled exchange record connecting the executed agreement, authorized data exchange purpose, participating organizations, accountable contacts, approved systems and interfaces, access boundaries, evidence custodians, incident and loss procedures, review dates, exceptions, and renewal or termination actions. Treat agreement-specific requirements and SSA-provided detailed materials as restricted source material; do not reproduce them in public workpapers or external AI systems.
@@ -47,7 +51,7 @@ If the **Access, safeguarding, and operating-evidence record** workpaper lacks t
 
 ## Cadence and renewal
 
-Reassess before material agreement, participant, system, interface, access, incident, or data changes; perform scheduled reviews and an annual independent readiness review. Confirm which dates the governing source or agreement makes binding.
+Reassess before material agreement, participant, system, interface, access, incident, or data changes; perform scheduled reviews and an independent readiness review.
 
 ## Completion and handoff
 

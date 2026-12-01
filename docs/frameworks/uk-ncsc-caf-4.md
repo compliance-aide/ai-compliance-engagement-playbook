@@ -10,13 +10,17 @@ The October 30, 2026 Core Profile uses CAF v4.0. Ask the regulator or adopting b
 
 **Essential-service resilience assessment.** Select the regulator’s applicable profile and essential function. Reconcile each outcome judgment with operating evidence, service dependencies, adverse observations and independent challenge.
 
+### Evaluate the essential function against the assigned profile
+
+Identify the essential function and the sector profile or regulator’s instructions. For each contributing outcome, consider the relevant indicators of good practice alongside observed evidence and local context. Explain how gaps affect the outcome. A tally of indicators does not determine whether the outcome was achieved. [Source for this decision](https://www.ncsc.gov.uk/collection/cyber-assessment-framework/core-profile)
+
 ## Engagement focus
 
 Maintain service scope, essential-function dependencies, governance decisions, security operations evidence, resilience exercises, supplier records, metrics, findings, and improvement commitments.
 
 ## Roles
 
-Service owners validate critical-function reality; independent assessors reach their own conclusions. AI organizes evidence and signals inconsistencies, but cannot classify essential functions or determine adequacy. Test meaningful scenarios quarterly and review annually.
+Service owners validate critical-function reality; independent assessors reach their own conclusions. AI organizes evidence and signals inconsistencies, but cannot classify essential functions or determine adequacy. Set scenario tests from the service risk, assurance commitments and outstanding gaps.
 
 ## Before starting
 

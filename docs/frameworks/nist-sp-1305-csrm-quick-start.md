@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 1305](https://csrc.nist.gov/
 
 **Supply-chain CSF profile and supplier action list.** Identify critical supply-chain roles and acquisition decisions. Compare a supplier’s performance and reporting commitments with actual monitoring, escalation and exit responsibilities.
 
+Capture supplier cybersecurity expectations before acquisition and assign oversight after onboarding. Reconcile the supplier's incident-coordination and end-of-relationship commitments to operating owners and testable evidence. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1305.pdf#page=5)
+
 ## Engagement focus
 
 Operate a repeatable cybersecurity supply-chain risk-management capability that connects material technology acquisitions and supplier relationships to business context, service dependencies, risk ownership, due diligence, contractual expectations, change monitoring, exception decisions, and offboarding. Treat the quick-start guide as an organizing resource for both acquirer and supplier responsibilities. Keep documented risk analysis separate from selection, contracting, acceptance, and risk-acceptance decisions made by authorized people.
@@ -38,7 +40,7 @@ If the source records disagree with the supply-chain CSF profile and supplier ac
 
 ## Cadence and renewal
 
-Review critical suppliers, high-impact services, assumptions, and open treatment plans quarterly; reassess when a material supplier, product, data flow, architecture, ownership, or threat changes. Before annual renewal, an independent reviewer samples supplier records from intake through monitoring; auditors test the evidence trail without selecting suppliers, negotiating terms, accepting risk, or attesting for management. Confirm which dates the governing source or agreement makes binding.
+Review critical suppliers, high-impact services, assumptions, and open treatment plans on the agreed schedule; reassess when a material supplier, product, data flow, architecture, ownership, or threat changes. At the scheduled review, an independent reviewer samples supplier records from intake through monitoring; auditors test the evidence trail without selecting suppliers, negotiating terms, accepting risk, or attesting for management.
 
 ## Completion and handoff
 

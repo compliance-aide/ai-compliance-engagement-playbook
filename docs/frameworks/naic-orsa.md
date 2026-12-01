@@ -8,6 +8,10 @@
 
 **Own risk and solvency assessment.** Confirm domiciliary requirements and the legal entity or group. Trace a material scenario through assumptions, capital effects, challenge and board consideration before preparing the confidential summary.
 
+### Test both group and insurer thresholds
+
+Calculate applicable premium measures for the domestic legal entity and group, including stated exclusions. Verify adopted state thresholds, any waiver and the commissioner’s power to request a report. Trace the ORSA analysis into board oversight, the confidential summary report and the actual filing decision or request. [Source for this decision](https://content.naic.org/sites/default/files/inline-files/orsa-guidance-manual-2026-final-posted-version.pdf#page=7)
+
 ## Engagement focus
 
 Maintain a current enterprise-risk record: material risk inventory, ownership, risk and capital decision inputs, scenario evidence, business-plan changes, governance discussions, and the controlled drafting and review history for any required summary reporting.

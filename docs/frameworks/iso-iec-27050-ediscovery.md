@@ -20,9 +20,11 @@ Maintain legal-hold authority, matter scope, data-source inventory, preservation
 
 ## Roles
 
-Legal and authorized matter owners make preservation and production decisions; independent reviewers verify handling evidence. AI inventories approved records and drafts status questions, but cannot identify legal obligations, collect data, or produce records. Test readiness annually and review on each matter.
+Legal and authorized matter owners make preservation and production decisions; independent reviewers verify handling evidence. AI inventories approved records and drafts status questions, but cannot identify legal obligations, collect data, or produce records. Set readiness exercises with counsel and review the scope on each matter.
 
 ## Before starting
+
+**Check the scope of the work.** Identify which edition and part covers the requested work. Part 1 defines the discovery concepts. Counsel owns hold scope and privilege decisions. Reconcile preserved, reviewed and produced populations, with explicit records for withheld items. [ISO published scope](https://www.iso.org/standard/78647.html)
 
 Agree the population, review period and custodians for **Matter authority, source inventory, and preservation package**. Record access restrictions and outstanding requests in the [agent runbook](../agent-runbook.md).
 

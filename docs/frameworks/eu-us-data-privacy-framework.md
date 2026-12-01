@@ -78,6 +78,10 @@ original workflow recommendation for an authorized read-only review.
    discrepancies, source gaps and human decisions. Approval to draft this packet is
    not approval to transfer data or claim participation.
 
+### Time complaints and verify independent recourse
+
+Send a controlled example complaint through the participant’s published contact process and check the required response within 45 days of receipt. Verify an unresolved case can reach the designated independent recourse mechanism free of charge. Check the applicable DPA cooperation route for EU HR data transferred in an employment relationship and reconcile the published mechanism with the certification record for that category. [US Commerce, DPF joining and recourse requirements](https://www.dataprivacyframework.gov/program-articles/How-to-Join-the-Data-Privacy-Framework-%28DPF%29-Program-%28part%E2%80%932%29)
+
 ## Failure branches and decisions
 
  an unavailable registry check is `not_tested`; current
@@ -94,7 +98,7 @@ is justified. No real company, transfer or certification is represented.
 
 ## Roles
 
-Qualified privacy and legal owners determine eligibility, program obligations, and transfer mechanisms; business owners approve service scope and public statements; operations and suppliers maintain evidence; independent reviewers test traceability and renewal readiness. AI may organize approved records, flag stale statements or evidence, and draft nonbinding questions, but cannot self-certify, submit a filing, decide eligibility, respond to a complaint, select a legal transfer mechanism, or claim participation. Reassess before any material entity, service, data-flow, supplier, public-statement, complaint, or program-status change and complete an accountable human annual review.
+Qualified privacy and legal owners determine eligibility, program obligations, and transfer mechanisms; business owners approve service scope and public statements; operations and suppliers maintain evidence; independent reviewers test traceability and renewal readiness. AI may organize approved records, flag stale statements or evidence, and draft nonbinding questions, but cannot self-certify, submit a filing, decide eligibility, respond to a complaint, select a legal transfer mechanism, or claim participation. Reassess before any material entity, service, data-flow, supplier, public-statement, complaint, or program-status change and complete an accountable huma scheduled review.
 
 
 ## Evidence and test plan

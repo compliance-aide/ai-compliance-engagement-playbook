@@ -8,6 +8,10 @@
 
 **Safeguards and breach review.** Map New York residents’ private information and the statutory role of each holder. Connect administrative, technical and physical safeguards to actual operation, and run incident facts through the separate notice analysis.
 
+### Document the narrow inadvertent-disclosure exception
+
+For a covered breach, track the most expedient resident notice without unreasonable delay and the 30-day outside limit from discovery, with any law-enforcement delay recorded. A maintainer routes the qualifying event to the owner or licensee immediately. If counsel relies on inadvertent disclosure by an authorised person, record the statutory harm findings, retain the written determination for at least five years and send it to the Attorney General within ten days after determination if more than 500 New York residents are affected. [New York General Business Law §899-aa(2)–(4)](https://www.nysenate.gov/legislation/laws/GBS/899-AA)
+
 ## Engagement focus
 
 Maintain private-information inventory, safeguards evidence, vendor records, incident detection and decision logs, investigation artifacts, notification authority, remediation, and annual review evidence.
@@ -45,7 +49,7 @@ If the **Provider and incident-decision record** workpaper lacks the requested r
 
 ## Cadence and renewal
 
-Review quarterly and annually. Confirm which dates the governing source or agreement makes binding.
+The engagement owner sets review dates from the risks, changes and commitments in scope.
 
 ## Completion and handoff
 

@@ -32,6 +32,10 @@ Record the engagement period, legal entities, locations, employee/customer uses,
 6. **Validate behavior with approved evidence.** Compare designed controls with actual configuration and logs. For authorized synthetic QA, define expected results before execution: a missing release must not proceed through the collection gate; the wrong notice version must be flagged; overdue lifecycle actions must surface visibly. Use no real biometric capture. Record tested versions, results and limitations. Inventory reconciliation is not proof that every technical combination was tested.
 7. **Remediate and hand off.** Assign each discrepancy an owner, due date and required verification evidence. Retest affected configurations after approved changes and retain the original finding. Prepare a decision package with the scope, evidence index, unresolved issues and counsel decisions. Complaints, preservation conflicts and potential violations go to legal through the approved process; AI must not calculate definitive damages or send legal responses.
 
+### Compute destruction dates per person
+
+Compare the date the original collection purpose was satisfied with three years from the individual’s last interaction with the entity. Use the earlier trigger for permanent destruction under the public written policy, subject to the statutory warrant or subpoena provision. A payroll vendor continuing to hold a former worker’s template is an open destruction finding. Examine whether either party sells, leases, trades or otherwise profits from the biometric data and assign a separate disposition from collection consent. [740 ILCS 14/15(a), (c)–(e)](https://www.ilga.gov/legislation/ilcs/fulltext?DocName=074000140K15)
+
 ## Evidence and test plan
 
 Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).

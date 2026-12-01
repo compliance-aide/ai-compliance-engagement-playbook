@@ -8,6 +8,10 @@
 
 **Regulated record lifecycle.** Follow a critical result from first capture and metadata through processing, review and archive. Compare a corrected value with its audit trail and the released decision.
 
+### Reconstruct a result from its original record
+
+Ask an independent reviewer to recreate a reported result from the contemporaneous source, metadata, processing history and audit trail. Compare a static export with the original dynamic record or validated true copy. Verify that the retained form preserves the information required for reconstruction over the retention period and that an archive can actually be read. [Source for this decision](https://www.gov.uk/government/publications/guidance-on-gxp-data-integrity)
+
 ## Engagement focus
 
 Maintain GxP data lifecycle, outsourced flows, criticality, lineage, anomalous changes, training, investigations, CAPA, provenance, and closure evidence.
@@ -45,7 +49,7 @@ If the **Record provenance, access, and review trace** workpaper lacks the reque
 
 ## Cadence and renewal
 
-Review quarterly and annually. Confirm which dates the governing source or agreement makes binding.
+The engagement owner sets review dates from the risks, changes and commitments in scope.
 
 ## Completion and handoff
 

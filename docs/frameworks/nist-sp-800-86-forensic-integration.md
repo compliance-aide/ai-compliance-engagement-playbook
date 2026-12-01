@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 800-86](https://csrc.nist.go
 
 **Forensic evidence and custody chronology.** Identify lawful collection authority, sources, preservation procedures and evidence custodians for the incident. Trace acquired material through integrity checks, analysis, chain of custody and approved disposition.
 
+Trace collection, examination, analysis and reporting separately. Record custody, preservation and provenance and have the authorized investigator decide how conflicting timestamps or incomplete evidence affect the interpretation. [Source for this check](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-86.pdf)
+
 ## Engagement focus
 
 Maintain a forensic-readiness capability that enables appropriate technical investigation of security incidents and operational issues without compromising legal, privacy, or business decision-making. Connect material systems and data sources to preservation procedures, evidence access, handling records, technical collection methods, analysis handoffs, case records, retention decisions, and communication boundaries. Treat technical evidence collection as distinct from legal privilege, law-enforcement activity, personnel action, regulatory reporting, and conclusions about responsibility.
@@ -51,7 +53,7 @@ If the **Preservation, collection, and chain-of-handling package** workpaper lac
 
 ## Cadence and renewal
 
-Review material evidence sources, access paths, and preservation assumptions quarterly; test representative forensic handoffs at least annually and after material system, data, provider, or legal-process changes. Before annual renewal, an independent reviewer samples evidence-handling and exercise records; auditors test the evidence trail without conducting an investigation, directing legal strategy, reaching a culpability finding, accepting risk, or attesting for management. Confirm which dates the governing source or agreement makes binding.
+Assign review of forensic guidelines and procedures to management. NIST generally recommends at least annual review and review when relevant policies, procedures or other conditions change. Separately schedule exercises of evidence preservation and handoffs appropriate to the sources and jurisdictions in scope. [SP 800-86, policy and procedure review](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-86.pdf#page=22)
 
 ## Completion and handoff
 

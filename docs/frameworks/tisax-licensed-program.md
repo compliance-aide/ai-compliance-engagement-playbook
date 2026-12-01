@@ -47,11 +47,13 @@ Read and map the admitted evidence using the [two-pass evidence review](../two-p
 
 ## Failure branches and decisions
 
+**Calendar corrective action and follow-up.** Record the conclusion of the initial assessment and the audit provider’s nine-month follow-up window. For a temporary label, have the provider assess the corrective-action plan and confirm the eligible overall result. If no temporary label is needed, the participant can request follow-up directly once changes are implemented. Retain evidence of the follow-up decision and verify the actual label and sharing permissions in ENX. [ENX participant handbook §§5.4.9–10](https://portal.enx.com/handbook/)
+
 If the **Site evidence, supplier, and corrective-action package** workpaper lacks the requested record or contradicts another source, identify the affected assertion, request the missing evidence from its custodian and retain both observations for review.
 
 ## Cadence and renewal
 
-Review quarterly and before assessment. Confirm which dates the governing source or agreement makes binding.
+Review before assessment and on the dates agreed with the audit provider. Confirm which dates the governing source or agreement makes binding.
 
 ## Completion and handoff
 

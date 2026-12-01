@@ -8,6 +8,10 @@
 
 **Texas consumer privacy review.** Determine the entity’s coverage and any provisions applying to a small business. Trace a sensitive-data sale or opt-out from notice and consent through the receiving party.
 
+### Run a denial and an agent opt-out
+
+Calendar 45 days from receipt for the rights response, with one necessary extension of up to 45 days after timely notice and reasons. Give a denied requester the appeal channel. Within 60 days of appeal receipt issue a reasoned written decision and, on denial, explain how to contact the Texas Attorney General. Test the separate authorised-agent technology route for sale or targeted advertising against the statutory validation conditions. For a small business under §541.107, trace a sale of sensitive data back to prior consumer consent. [Texas Business and Commerce Code §§541.051–.055 and .107](https://statutes.capitol.texas.gov/Docs/BC/pdf/BC.541.pdf)
+
 ## Engagement focus
 
 Refresh personal/sensitive-data and processor maps; validate notices, consent, rights, appeals, preferences, security, and high-risk-processing evidence.
@@ -45,7 +49,7 @@ If the **Consent, preference, request, and appeal package** workpaper lacks the 
 
 ## Cadence and renewal
 
-Review quarterly and annually. Confirm which dates the governing source or agreement makes binding.
+The engagement owner sets review dates from the risks, changes and commitments in scope.
 
 ## Completion and handoff
 

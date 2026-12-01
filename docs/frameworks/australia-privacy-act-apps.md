@@ -66,6 +66,10 @@ status and the applicable clock before configuring response tasks. Use the
 These are original operating steps, not legal decision rules or a complete APP
 assessment method.
 
+### Exercise suspicion, assessment and notification as separate decisions
+
+Record when the entity first had reasonable grounds to suspect an eligible data breach. Take all reasonable steps to finish the assessment within 30 calendar days after awareness of those grounds. If grounds to believe an eligible breach occurred arise earlier, move promptly to Commissioner and affected-person notification. Record whether effective remedial action prevented likely serious harm, who remains at risk and why the chosen notification population meets the rule. [OAIC NDB guidance, Privacy Act ss. 26WH, 26WK and 26WL](https://www.oaic.gov.au/privacy/notifiable-data-breaches/preventing-preparing-for-and-responding-to-data-breaches/data-breach-preparation-and-response/part-4-notifiable-data-breach-ndb-scheme)
+
 ## Evidence and test plan
 
 Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
@@ -92,7 +96,7 @@ Read and map the admitted evidence using the [two-pass evidence review](../two-p
 
 ### Vendor, incident, and governance-review record
 
-- **Request and owner:** Vendor oversight/change records, incident or exercise timeline, remediation/retest, exception approvals, and quarterly/annual governance decisions from accountable owners.
+- **Request and owner:** Vendor oversight/change records, incident or exercise timeline, remediation/retest, exception approvals, and governance decisions from accountable owners.
 - **Validate and limit:** Trace a selected vendor or incident to source evidence, authority, limitation, and corrective action. This can support accountable follow-through; it cannot determine notification/reportability or approve risk acceptance.
 
 </details>

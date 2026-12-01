@@ -8,6 +8,10 @@
 
 **Executive governance review.** Trace one executive cyber-risk direction through funding, a supplier requirement and evidence that a business unit implemented it. Present deviations at management review.
 
+### Test management direction through the supply chain
+
+Have senior management name the responsible executive and establish resources and risk direction. Take an important supplier through contractual expectations, evidence of implementation and joint response/recovery arrangements. Return a funding, staffing or oversight gap to management and retain its decision and follow-up. [Source for this decision](https://www.meti.go.jp/policy/netsecurity/downloadfiles/CSM_Guideline_v3.0_en.pdf#page=6)
+
 ## Engagement focus
 
 Set board-sponsored objectives, decision rights, risk, asset, supplier, incident, investment, recovery, and measurable outcome evidence.
@@ -36,7 +40,7 @@ Read and map the admitted evidence using the [two-pass evidence review](../two-p
 
 ### Measurement, exception, and improvement oversight
 
-- **Request and owner:** Metrics definitions and trend records, exception/risk decisions, remediation evidence, internal-review workpapers, annual program review, and source-change watch from security governance and independent-review owners.
+- **Request and owner:** Metrics definitions and trend records, exception/risk decisions, remediation evidence, internal-review workpapers, scheduled program review, and source-change watch from security governance and independent-review owners.
 - **Validate and limit:** Trace one adverse metric or exception to facts, human authority, expiry, remediation, and retest. This supports transparent oversight; it cannot accept risk or make an audit conclusion.
 
 ## Failure branches and decisions
@@ -45,7 +49,7 @@ If the **Business-risk, supplier, and operational resilience record** workpaper 
 
 ## Cadence and renewal
 
-Review quarterly and annually. Confirm which dates the governing source or agreement makes binding.
+The engagement owner sets review dates from the risks, changes and commitments in scope.
 
 ## Completion and handoff
 

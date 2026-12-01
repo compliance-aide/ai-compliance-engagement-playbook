@@ -12,6 +12,8 @@
 
 Use the moderate-impact material in Appendix F of [SP 800-82 Rev. 3](https://csrc.nist.gov/pubs/sp/800/82/r3/final). NIST lists it in the [current overlay repository](https://csrc.nist.gov/projects/risk-management/sp800-53-controls/scor-overview/current-overlays). The Rev. 4 initial public draft is a change-watch item.
 
+Reconcile the moderate OT overlay with the selected baseline, process dependencies and site-specific tailoring. Compare the controls protecting vendor remote access with actual maintenance authorization and session closure. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-82r3.pdf)
+
 ## Engagement focus
 
 Use this engagement only after accountable owners document the OT system boundary, the moderate-impact determination, process and service dependencies, safety constraints, and the authority context for applying the overlay. Maintain a controlled record of physical processes, assets, communications, suppliers, shared services, access paths, maintenance windows, emergency procedures, inherited capabilities, tailoring rationale, exceptions, and material changes. The overlay supports partial tailoring; it does not authorize operation, set safety tolerances, or replace engineering and operations judgment.
@@ -42,7 +44,7 @@ Read and map the admitted evidence using the [two-pass evidence review](../two-p
 
 ### Authorized assurance and remediation package
 
-- **Request and owner:** OT operations, safety, security, incident, supplier, risk, and independent-review owners provide safe-test authorizations, non-disruptive verification outputs, incident and safety escalation records, corrective-action tracking, retest or rationale, and quarterly management review.
+- **Request and owner:** OT operations, safety, security, incident, supplier, risk, and independent-review owners provide safe-test authorizations, non-disruptive verification outputs, incident and safety escalation records, corrective-action tracking, retest or rationale, and scheduled management review.
 - **Validate and limit:** Trace a selected issue or approved check from safety authorization through result, responsible owner, remediation evidence, retest or documented limitation, and human review. This can support a reviewable improvement record; it cannot prove comprehensive security, establish safety, or accept residual risk.
 
 ## Failure branches and decisions
@@ -51,7 +53,7 @@ If the **Tailoring, access, and maintenance-control package** workpaper lacks th
 
 ## Cadence and renewal
 
-Review scope, impact, overlay rationale, exceptions, safety constraints, dependencies, and open findings quarterly and before material operational changes. Before annual renewal, an independent reviewer samples the overlay record and critical operating evidence; auditors test decision support without classifying the system, tailoring the overlay, directing operations, accepting risk, or making safety decisions. Confirm which dates the governing source or agreement makes binding.
+Review scope, impact, overlay rationale, exceptions, safety constraints, dependencies, and open findings on the agreed schedule and before material operational changes. At the scheduled review, an independent reviewer samples the overlay record and critical operating evidence; auditors test decision support without classifying the system, tailoring the overlay, directing operations, accepting risk, or making safety decisions.
 
 ## Completion and handoff
 

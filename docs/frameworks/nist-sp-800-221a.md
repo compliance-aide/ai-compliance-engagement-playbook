@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 800-221A](https://csrc.nist.
 
 **ICT outcome-to-enterprise risk map.** Map each desired ICT risk outcome to a business objective, accountable owner, evidence and reporting decision. Identify where aggregated enterprise metrics conceal local failures.
 
+Map each selected ICT risk outcome to the enterprise risk-management objective and owner. Follow the same outcome across a business-unit boundary and document what evidence informs the enterprise decision. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-221A.pdf)
+
 ## Engagement focus
 
 Operate a year-round engagement that shows whether an ICT risk-management program produces the outcomes the enterprise expects across technology, privacy, cybersecurity, supplier, and related risk. Connect outcome statements to scope, accountable owners, operating activities, evidence, measurement, dependencies, management reporting, improvement work, and enterprise decisions. Use this engagement to test coherence between the desired outcomes and actual operating practice, not to copy a framework catalog into a risk register.
@@ -53,7 +55,7 @@ If the **Measurement, evidence-quality, and reporting package** workpaper lacks 
 
 ## Cadence and renewal
 
-Reconcile outcome coverage, metric currency, ownership, dependencies, and evidence quality at least quarterly; update after material incidents, strategy changes, acquisitions, supplier shifts, or regulatory developments; and conduct an annual governance review. Confirm which dates the governing source or agreement makes binding.
+Reconcile outcome coverage, metric currency, ownership, dependencies, and evidence quality on the agreed schedule; update after material incidents, strategy changes, acquisitions, supplier shifts, or regulatory developments; and conduct a governance review.
 
 ## Completion and handoff
 

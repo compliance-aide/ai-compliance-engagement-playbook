@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 800-204D](https://csrc.nist.
 
 **CI/CD supply-chain provenance review.** Trace a released software artifact to source, dependencies, build identity, provenance and deployment approval. Record any unverifiable stage and establish the scope of affected releases.
 
+Follow a shipped artifact through source, build, package, deployment and associated attestations. Ask the release owner how a missing provenance link changes acceptance and traceability after delivery. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-204D.pdf)
+
 ## Engagement focus
 
 Maintain a traceable supply-chain assurance record for DevSecOps delivery pipelines. Connect each material component, build input, supplier or repository, build environment, pipeline version, verification evidence, artifact provenance, release decision, exception, vulnerability response, and retirement or replacement action to accountable owners. Do not treat an automated pipeline result, a signature, or a supplier statement as a complete assurance conclusion without reviewing its scope, integrity, and current relevance.
@@ -38,7 +40,7 @@ If the source records disagree with the CI/CD supply-chain provenance review, re
 
 ## Cadence and renewal
 
-Reassess after material pipeline, component, supplier, vulnerability, build-environment, or release-process changes; review exceptions quarterly and complete an annual independent readiness review. Confirm which dates the governing source or agreement makes binding.
+Reassess after material pipeline, component, supplier, vulnerability, build-environment, or release-process changes; review exceptions on the agreed schedule and complete an independent readiness review.
 
 ## Completion and handoff
 

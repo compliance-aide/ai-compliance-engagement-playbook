@@ -86,6 +86,10 @@ Maintain separate records for current operation and future readiness.
    the prior baseline and open customer/provider cases; a release does not prove
    every pre-existing transaction or complaint moved to the new process.
 
+### Run one payment under the presently applicable regime
+
+Choose the regulated provider, service and Member State. For a disputed transaction, reconstruct consent and authentication evidence, customer notification and the redress decision under the national PSD2 regime. In parallel, map the future rule or licensing change to its actual adoption, publication and application milestones. Keep current complaint and payment records available while transition dates remain open. [Source for this decision](https://eur-lex.europa.eu/eli/dir/2015/2366/oj/eng)
+
 ## Failure branches and decisions
 
  absent official publication evidence leaves the proposed
@@ -120,7 +124,7 @@ Cover the full in-scope population in these workpapers.
 - **Validate and limit:** Trace each in-scope payment journey or exception to its owner, dated operational record, escalation, and remediation. This supports process traceability; it cannot validate authentication adequacy, approve a customer treatment, or determine liability.
 - **AI and trigger:** AI may index redacted operational records and flag failed controls or aging exceptions; it may not approve payment changes. Refresh after a fraud event, interface change, material provider issue, or control failure.
 
-### 3. Incident, external engagement, and annual readiness review
+### 3. Incident, external engagement, and scheduled readiness review
 
 - **Request and owner:** Incident timelines, regulatory and customer communication approvals, complaint/escalation records, provider oversight evidence, internal audit/review outputs, remediation/retest, and management transition decisions.
 - **Validate and limit:** Trace each in-scope incident or transition decision to facts, owner, authority, approved communication, remediation, and review date. This supports accountability; it cannot decide reportability, make a submission, or declare compliance.

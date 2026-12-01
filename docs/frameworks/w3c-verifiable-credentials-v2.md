@@ -14,6 +14,10 @@ Document who issues, holds and verifies credentials, accepted proofs, issuer tru
 
 **Credential interoperability review.** Identify the issuer, holder, verifier, credential profile and trust policy. Verify the presentation, issuer authority, status and time conditions separately when deciding whether to rely on the claim.
 
+### Separate technical verification from issuer trust
+
+For a presented credential, verify its integrity, status when applicable, relevant validity dates and binding required by the profile. Then apply the verifier’s policy on issuer authority, claim semantics and fitness for this transaction. Reject or escalate a validly signed credential from an untrusted issuer. Retain the validation decision without exposing unnecessary credential attributes. [Source for this decision](https://www.w3.org/TR/vc-data-model-2.0/)
+
 ## Engagement focus
 
 Maintain issuer, holder, verifier, purpose, schema, status, key, registry, flow, issuance, presentation, expiry, revocation, privacy, and accessibility evidence.
@@ -51,7 +55,7 @@ If the **Holder presentation, verifier, and consent-boundary package** workpaper
 
 ## Cadence and renewal
 
-Review quarterly and annually. Confirm which dates the governing source or agreement makes binding.
+The engagement owner sets review dates from the risks, changes and commitments in scope.
 
 ## Completion and handoff
 

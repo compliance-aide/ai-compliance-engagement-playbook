@@ -23,7 +23,7 @@ production systems without the approval specified in the engagement charter.
 
 ## Start here
 
-The [December 1, 2026 catalog review](docs/refresh-reviews/2026-12-01-catalog-refresh.md) covers 537 packets and records the depth of source checks.
+The [requirements and engagement walkthroughs](docs/refresh-reviews/2026-12-01-workflow-walkthroughs.md) cover 537 packets and show how the revised guides handle realistic decisions. The [catalog](docs/refresh-reviews/catalog.json) records the decision and source checked for each packet.
 
 Choose the customer’s requested outcome in the [engagement router](docs/choosing-a-packet.md). For a large evidence set, use the [two-pass evidence review](docs/two-pass-evidence-review.md) to check both model responses against the original pages.
 

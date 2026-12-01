@@ -8,6 +8,8 @@
 
 Use the [44 U.S.C. §§ 3554–3555, GPO edition](https://www.govinfo.gov/content/pkg/USCODE-2024-title44/html/USCODE-2024-title44-chap35.htm) and confirm the instrument adopted by the customer.
 
+Distinguish the agency’s information security program under 44 USC 3554 from the annual independent evaluation under 3555. Record the evaluator, representative subset assessed, report recipient, and management plan for information-security deficiencies. [Source for this check](https://www.govinfo.gov/content/pkg/USCODE-2024-title44/html/USCODE-2024-title44-chap35.htm)
+
 ## Source and applicability
 
 Start with the [current statutory collection](https://www.govinfo.gov/content/pkg/USCODE-2024-title44/html/USCODE-2024-title44-chap35.htm), current OMB/CISA direction and agency policy. The [NIST FISMA overview](https://csrc.nist.gov/topics/laws-and-regulations/laws/fisma) distinguishes the 2014 modernization act from the original 2002 act.

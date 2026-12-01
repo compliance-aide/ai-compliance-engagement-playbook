@@ -54,6 +54,10 @@ work may continue but source-alignment conclusions remain pending. Follow the
 | 6. Correct and retest | Engineering performs approved fixes; reviewer repeats affected checks. | Finding/change/retest links and remaining gaps. |
 | 7. Review representations | Product/legal compare proposed wording with exact source, version and observed coverage. | Reviewed draft and named claim owner; no implied certification. |
 
+### Separate old stock from a newly manufactured batch
+
+For identical model names manufactured on different dates, retain evidence of the date for each batch and screen consumer use and exclusions. For units within the mandatory smart-device rules, open a new product assessment including the manufacturer's statement accompanying supply. Preserve the historic voluntary assessment with its original period. [Source for this decision](https://www.homeaffairs.gov.au/about-us/our-portfolios/cyber-security/security-standards-for-smart-devices)
+
 ## Evidence and test plan
 
 Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).

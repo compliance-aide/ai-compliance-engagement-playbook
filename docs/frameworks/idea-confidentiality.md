@@ -34,6 +34,10 @@ Record agency, program, school year, systems, record categories, owners, vendors
 6. **Execute and verify lifecycle actions.** Confirm access delivery or transfer through an authorized receipt. For destruction, document notice, request, approved scope and any justified retained records before execution. Trace all affected copies and vendor actions; an instruction to delete is not deletion evidence. Preserve failed or unavailable verification.
 7. **Resolve gaps and hand off.** Assign findings, retest corrected controls and document unresolved copies, requests or disclosures. Escalate suspected unauthorized access through the incident process. Legal owners determine reporting and family communications from current duties; this checklist does not decide them.
 
+### Process an access request before an IEP meeting
+
+Log the request and the scheduled IEP meeting or hearing. Arrange access without unnecessary delay, before the applicable meeting or hearing and within 45 days. Document the participating agency’s disclosure/access controls and, when information is no longer needed, route parental notification and any destruction request through § 300.624. [Source for this decision](https://sites.ed.gov/idea/regs/b/f/300.613)
+
 ## Evidence and test plan
 
 Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
@@ -56,7 +60,7 @@ Maintain full scoped population accounting, including failed requests and unavai
 
 - **Request and owner:** Request retention/disposition schedule references, deletion/destruction approvals, education-vendor data terms and access/offboarding evidence, incident intake/escalation records, corrective-action plans, and governance-review minutes from records, IT, security, procurement, and legal owners.
 - **Validate and limit:** Reconcile all scoped dispositions, vendor departures and incidents and trace each applicable record to applicable record boundary, authorization/decision record, execution evidence, follow-up action, and review. This can support accountable lifecycle handling; it cannot prove complete deletion, vendor compliance, incident absence, or notification duty.
-- **AI and trigger:** AI may flag stale vendor attestations, missed review dates, or incomplete evidence links. Authorized humans decide retention, destruction, supplier action, incident communications, and remediation closure. Trigger on vendor onboarding/offboarding, retention cycle, incident, audit issue, or annual governance review.
+- **AI and trigger:** AI may flag stale vendor attestations, missed review dates, or incomplete evidence links. Authorized humans decide retention, destruction, supplier action, incident communications, and remediation closure. Trigger on vendor onboarding/offboarding, retention cycle, incident, audit issue, or governance review.
 
 
 ## Failure branches and decisions

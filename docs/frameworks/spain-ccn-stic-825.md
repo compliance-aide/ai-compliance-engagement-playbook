@@ -8,6 +8,10 @@
 
 **ENS and ISMS evidence reuse.** Build separate scopes for ENS and ISO/IEC 27001. Test whether each reused artifact covers the ENS service, category and period, and document residual ENS-specific obligations.
 
+### Test what can be reused from an ISO 27001 audit
+
+Compare the ISO certificate boundary with the public service and information system subject to ENS. For reusable evidence, record the ENS category, applicable measure, evidence period and owner. Have the security authority approve the ENS applicability decision. Deliver a separate list of ENS measures and conformity evidence still outstanding. [Source for this decision](https://www.ccn-cert.cni.es/es/series-ccn-stic/guias/series-ccn-stic/800-guia-esquema-nacional-de-seguridad/543-ccn-stic-825-ens-iso27001/file.html#page=15)
+
 ## Engagement focus
 
 Maintain a separate evidence record for the organization’s National Security Framework context, its information-security management activities, scope decisions, approved evidence reuse, assessment observations, remediation, and certification-related communications. Treat comparison and reuse as an evidence-management task; do not assert equivalence between frameworks, certifications, or a particular organization’s obligations.
@@ -45,7 +49,7 @@ If the **Controlled evidence-reference and difference record** workpaper lacks t
 
 ## Cadence and renewal
 
-Review whenever scope, system, evidence, certification status, or applicable regulatory context materially changes and document annual renewal readiness. Confirm which dates the governing source or agreement makes binding.
+Review whenever scope, system, evidence, certification status, or applicable regulatory context materially changes and document readiness for the applicable renewal decision.
 
 ## Completion and handoff
 

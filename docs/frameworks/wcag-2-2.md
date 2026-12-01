@@ -8,13 +8,17 @@
 
 **Digital accessibility evaluation.** Pin the WCAG version, conformance level, complete processes and technology assumptions. Combine applicable automated observations with keyboard and assistive-technology evaluation of actual pages and states.
 
+### Trace the entire transaction before making a conformance claim
+
+For a multi-page transaction, evaluate every required page and state at the claimed level, including confirmation, errors and third-party steps. Document the accessibility-supported ways relied upon and check non-interference from other content. A representative sample can support an evaluation report. Limit any formal conformance claim to pages and complete processes meeting the W3C conditions. [Source for this decision](https://www.w3.org/TR/WCAG22/#conformance-reqs)
+
 ## Engagement focus
 
 Maintain product/content inventory, target level, acceptance, automated and human evaluation, findings, user feedback, remediation, retest, and unresolved-barrier evidence.
 
 ## Roles
 
-Humans validate with assistive technology and approve claims; independent reviewers sample results. AI triages issues and drafts suggestions, but cannot make conformance claims. Test continuously, review quarterly, and annually.
+Humans validate with assistive technology and approve claims; independent reviewers sample results. AI triages issues and drafts suggestions, but cannot make conformance claims. Test the claimed scope after material changes and on the accessibility review schedule.
 
 ## Before starting
 

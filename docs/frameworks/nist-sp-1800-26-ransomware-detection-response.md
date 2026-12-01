@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 1800-26](https://csrc.nist.g
 
 **Detection/response exercise record.** Walk a simulated integrity alert from existing telemetry through triage, containment approval and preservation. Confirm the right owner can identify an affected business process and recovery dependency.
 
+Review whether integrity-event reporting reaches an operator with authority to contain the affected service. Hand the recovery owner the affected data set and the interval within which trust was lost. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1800-26.pdf)
+
 ## Engagement focus
 
 Maintain evidence that material data-integrity events can be detected, assessed, contained, investigated, and handed over to recovery using accountable operational procedures. Connect critical data and services to telemetry, integrity signals, detection coverage, triage records, escalation paths, containment authorities, investigation records, communications, recovery handoffs, and lessons learned. Treat the practice guide as a structured way to test detection and response capabilities; do not treat monitoring tools, AI summaries, or playbook existence as an operational decision or proof that an event was handled appropriately.
@@ -51,7 +53,7 @@ If the **Triage, handoff, and exercise package** workpaper lacks the requested r
 
 ## Cadence and renewal
 
-Review material coverage and escalation assumptions quarterly; exercise representative detection-to-response paths at least annually and after material service, telemetry, supplier, or threat changes. Before annual renewal, an independent reviewer samples alerts, triage, escalation, and exercise records; auditors test the evidence trail without directing containment, deciding notification or payment, accepting risk, or attesting for management. Confirm which dates the governing source or agreement makes binding.
+Review material coverage and escalation assumptions under the operating plan; exercise representative detection-to-response paths on the agreed schedule and after material service, telemetry, supplier, or threat changes. At the scheduled review, an independent reviewer samples alerts, triage, escalation, and exercise records; auditors test the evidence trail without directing containment, deciding notification or payment, accepting risk, or attesting for management.
 
 ## Completion and handoff
 

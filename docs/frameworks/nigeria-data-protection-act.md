@@ -8,6 +8,10 @@
 
 **Privacy governance and regulator engagement.** Determine controller/processor role, registration classification and lawful basis. Trace a high-risk activity through impact review, transfer or sharing decision and the handling of objections.
 
+### Work a staggered breach report
+
+The processor alerts its controller on awareness. The controller assesses likely risk to rights and freedoms and, when triggered, notifies the Commission within 72 hours of awareness. Preserve available information at first notification, unknowns and supplementary updates. Separately consider immediate plain-language communication to affected subjects when high risk is likely, together with measures to protect themselves. Document the decision for each audience. [NDPC General Application and Implementation Directive 2025, breach notification under Act §40](https://ndpc.gov.ng/wp-content/uploads/2025/03/NDP-ACT-GAID-2025-MARCH-20TH.pdf)
+
 ## Engagement focus
 
 Maintain data-use, service, authority, rights, supplier, transfer, security, incident, exception, and remediation evidence; exercise requests and incidents.
@@ -45,7 +49,7 @@ If the **Individual, vendor, and transfer workflow evidence** workpaper lacks th
 
 ## Cadence and renewal
 
-Review quarterly and annually. Confirm which dates the governing source or agreement makes binding.
+The engagement owner sets review dates from the risks, changes and commitments in scope.
 
 ## Completion and handoff
 

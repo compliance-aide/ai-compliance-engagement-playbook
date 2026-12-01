@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST IR 8176](https://csrc.nist.gov/
 
 **Container assurance case.** Trace a Linux application image from builder and immutable digest to approved runtime policy, deployment and operations records. Separate image assurance from host and orchestrator controls.
 
+Trace each claimed isolation mechanism back to the shared Linux kernel and its assumptions. Seek independent evidence about containment, capabilities and resource isolation for the deployed workload before relying on an image provenance check. [Source for this check](https://nvlpubs.nist.gov/nistpubs/ir/2017/NIST.IR.8176.pdf)
+
 ## Engagement focus
 
 Maintain an assurance record for Linux application-container deployments that connects the intended workload, platform and host assumptions, image and registry provenance, runtime and orchestration dependencies, responsible teams, verification evidence, known limitations, test and monitoring results, exceptions, and deployment decisions. The record should make it possible to assess whether the deployment evidence actually addresses the intended assurance objective, rather than relying on a generalized platform claim.
@@ -38,7 +40,7 @@ If the source records disagree with the container assurance case, retain the con
 
 ## Cadence and renewal
 
-Reassess after material workload, image, host, runtime, orchestration, supplier, vulnerability, or deployment changes; review exceptions quarterly and conduct an annual independent readiness review. Confirm which dates the governing source or agreement makes binding.
+Reassess after material workload, image, host, runtime, orchestration, supplier, vulnerability, or deployment changes; review exceptions on the agreed schedule and conduct an independent readiness review.
 
 ## Completion and handoff
 

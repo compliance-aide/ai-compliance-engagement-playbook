@@ -91,6 +91,8 @@ Monthly change checks, quarterly dependency review and annual renewal are engage
 
 ## Completion and handoff
 
+**Verify the STAR outcome requested.** If the provider wants a registry listing, check the specific Level 1 submission questionnaire and actual entry. If independent assurance is required, verify the current prerequisite Level 1 listing and the service boundary with the assessor. Deliver the private CCM control review separately from the public disclosure and retain its next update date. [CSA programme prerequisites](https://cloudsecurityalliance.org/star/about-star)
+
 Deliver the source register, complete control dispositions, service inventory, responsibility decisions, supplier/customer evidence, test workpapers and questionnaire reconciliation. Separate prepared, executed, reviewed and approved states. Each gap needs an owner, next action and required evidence without relying on prior chat. A complete workbook does not establish continuous control effectiveness or certification.
 
 ## Universal engagement contract

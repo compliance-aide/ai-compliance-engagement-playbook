@@ -64,6 +64,10 @@ while authorized inventory work continues.
 The steps are an original operating sequence. The legal register supplies the
 actual obligations; this table is not a legal interpretation or official form.
 
+### Propagate corrections and erasures to transferees
+
+When incorrect data has already been assigned or transferred, reconcile all transferees to the disclosure log. Notify them of the correction or suppression by the fifth working day after the change. While the data is checked, record blocking or the qualifying warning accompanying any disclosure. Keep the original request, database change and downstream notices with separate timestamps. [Law 25.326, Arts. 14 and 16](https://www.argentina.gob.ar/normativa/nacional/norma-64790/actualizacion)
+
 ## Evidence and test plan
 
 Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).

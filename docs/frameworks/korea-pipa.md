@@ -14,6 +14,10 @@ The mandatory **ISMS-P certification** provision for specified significant publi
 
 **Personal information handling review.** Trace a processing purpose through notice, lawful basis, entrusted handling or third-party provision, and deletion. Verify that foreign transfers and exceptions have a recorded decision.
 
+### Notify from known facts and issue a correction when facts develop
+
+For a covered leakage event, establish when the controller learned of it, the individual-notice route and the 72-hour period. When details of what leaked or when it happened remain unknown, send the facts then available as required and notify promptly when more is established. Keep delivery, any justified delay and its basis, and separate authority-reporting criteria in the event record. Verify the operative Korean provisions for the event date. [PIPA Enforcement Decree, Art. 39](https://law.go.kr/lsLinkCommonInfo.do?lspttninfSeq=67070)
+
 ## Engagement focus
 
 Maintain processing inventory, purpose and authority records, data flows, individual-rights handling, processor oversight, incident evidence, overseas-transfer decisions, retention records, privacy-impact reviews, and remediation history.
@@ -51,7 +55,7 @@ If the **Requests, processors, and cross-border decision evidence** workpaper la
 
 ## Cadence and renewal
 
-Review quarterly and annually. Confirm which dates the governing source or agreement makes binding.
+The engagement owner sets review dates from the risks, changes and commitments in scope.
 
 ## Completion and handoff
 

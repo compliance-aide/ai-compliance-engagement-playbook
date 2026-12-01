@@ -8,6 +8,10 @@
 
 **Database registration and privacy review.** Establish controller, database purpose and recipients. Follow a rights request or breach through data stores and processor handoffs to the URCDP-facing decision.
 
+### Trace a known breach through regulator notice
+
+For a personal-data security breach, record actual knowledge, immediate containment facts, the processor’s escalation and the controller’s timeline. Prepare notice to URCDP within 72 hours of knowledge. Keep a separate decision on direct communication to individuals under the applicable rights-impact condition. Retain the authority receipt, measures taken, affected records and latest investigation findings. [URCDP on Decree 64/020, Arts. 3–4](https://www.gub.uy/unidad-reguladora-control-datos-personales/comunicacion/noticias/se-promulgo-decreto-64020-reglamentario-nuevas-disposiciones-sobre)
+
 ## Engagement focus
 
 Maintain a processing and accountability record: data uses, owner and database decisions, rights-request evidence, supplier handling, security events, changes, registrations where applicable, and remediation.

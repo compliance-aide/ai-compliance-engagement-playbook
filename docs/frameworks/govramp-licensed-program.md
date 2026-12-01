@@ -36,6 +36,10 @@ Follow the [agent runbook](../agent-runbook.md). Obtain approved offering name, 
 6. **Verify continuing operation.** Connect monitoring coverage, changes, incidents and recovery to the same boundary and current build. Route program/sponsor notifications according to verified requirements. Output: lifecycle register with exact reporting periods and missing coverage.
 7. **Review and hand off.** Give the reviewer full evidence, gaps and disagreements. Prepare the authorized package and decision requests. After any approved external action, verify the corresponding decision or receipt independently. Output: separate submission, acceptance, status and buyer-decision records.
 
+### Keep status, impact level and ongoing evidence separate
+
+For the exact product, retain the program’s verified listing, status and applicable impact level. A Ready status uses independent assessment and PMO review. Assign its monthly continuous monitoring and annual reassessment, and keep government sponsorship and an authorization decision as separate milestones where required. [Source for this decision](https://govramp.org/hubfs/GovRAMP%20Security%20Assessment%20Framework%20%28July%202026%29.pdf#page=19)
+
 ## Evidence and test plan
 
 Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).

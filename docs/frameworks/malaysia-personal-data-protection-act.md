@@ -14,6 +14,10 @@ For a breach, have the controller assess significant harm and significant scale,
 
 **Commercial processing and amended duties.** Establish which entity controls the commercial processing. Check the operative amendments and guidance for DPO, breach and processor duties, then trace a decision to its dated operational evidence.
 
+### Exercise the significant-scale boundary
+
+Use two cases with 1,000 and 1,001 affected people. The scale criterion is more than 1,000. For both, separately assess significant harm, including sensitive information. A small medical-data breach can require Commissioner notice. For a scale-only 1,001-person event, make a separate decision about individual notice under the significant-harm criterion. Retain the headcount methodology, risk facts, decision dates and receipts for the applicable routes. [Commissioner Data Breach Notification Guidelines, §§5–9](https://www.pdp.gov.my/wp-content/uploads/2025/08/GP_DBN_ENG.pdf)
+
 ## Engagement focus
 
 Maintain a lifecycle record of commercial personal-data processing: data purpose and ownership, processing and sharing decisions, notices, consent or other decision records, vendor evidence, registrations where applicable, incident handling, and change reviews.

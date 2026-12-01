@@ -71,6 +71,10 @@ silently fill its evidence gap.
    and owner; no trimming of evidence bound for scoring. A new release does not
    prove the installed fleet received it.
 
+### Reconcile the submission to the shipped cyber device
+
+For a device subject to FD&C Act § 524B, compare the release-specific SBOM, including commercial, open-source and off-the-shelf components, with the submission and the maintained device. Review the postmarket vulnerability-handling plan, coordinated disclosure, routine updates and urgent fixes. Route unsupported dependencies or a planned release change to the regulatory owner for the submission or maintenance decision. [Source for this decision](https://www.fda.gov/medical-devices/medical-device-cybersecurity/cybersecurity-resources-medical-device-manufacturers-guidance-resources-and-faqs)
+
 ## Failure branches and decisions
 
  unknown component version leaves applicability
@@ -111,7 +115,7 @@ Cover the full in-scope population in these workpapers. Preserve all evidence fo
 
 - **Request and owner:** Security, quality, and incident owners provide intake/triage records, impact analyses, coordinated-disclosure records where applicable, remediation and communication decisions, field monitoring, and management review minutes.
 - **Validate and limit:** Trace each in-scope vulnerability or field signal to time-stamped intake, assigned authority, evidence, decision, and follow-up. This supports response governance; it cannot decide exploitability, patient impact, reporting, notification, or corrective-action closure.
-- **AI and trigger:** AI may de-duplicate authorized tickets and prepare a human review packet. Authorized humans decide disclosure, communications, regulatory contact, and closure. Refresh on a significant vulnerability, incident, recall-related signal, or annual review.
+- **AI and trigger:** AI may de-duplicate authorized tickets and prepare a human review packet. Authorized humans decide disclosure, communications, regulatory contact, and closure. Refresh on a significant vulnerability, incident, recall-related signal, or scheduled review.
 
 
 ### Component-to-field traceability

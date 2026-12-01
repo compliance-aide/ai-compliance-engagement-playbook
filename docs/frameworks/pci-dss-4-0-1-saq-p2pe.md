@@ -36,11 +36,13 @@ Reconcile the complete payment-channel and provider inventory to the SAQ P2PE el
 
 ## Failure branches and decisions
 
+**Handle legacy data and an expired listing.** During a terminal migration, inspect older electronic archives, call recordings and exports for account-data storage using authorized records. Validate implementation of the solution provider’s P2PE Instruction Manual across all relevant sites. If the solution’s validation has expired, retain the listing status and obtain the acquirer or brand’s eligibility decision. [PCI SSC FAQ 1247](https://www.pcisecuritystandards.org/faqs/1247/)
+
 If the source records disagree with the SAQ P2PE eligibility workpaper and channel evidence, retain the conflicting versions. Ask the payment channel owner and authorized signatory to resolve the discrepancy or record the affected conclusion as inconclusive.
 
 ## Cadence and renewal
 
-Reconcile the payment environment and solution evidence quarterly and after any device, provider, process, location, or network change. Before annual validation, management confirms eligibility and submission expectations with the recipient; an independent reviewer samples the scope statement and operations evidence. Confirm which dates the governing source or agreement makes binding.
+Reconcile the payment environment and solution evidence on the payment owner’s review schedule and after any device, provider, process, location, or network change. Before annual validation, management confirms eligibility and submission expectations with the recipient; an independent reviewer samples the scope statement and operations evidence. Confirm which dates the governing source or agreement makes binding.
 
 ## Completion and handoff
 

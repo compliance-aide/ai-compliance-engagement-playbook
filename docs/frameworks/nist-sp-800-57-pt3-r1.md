@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 800-57 Part 3 Rev. 1](https:
 
 **Application-specific key-management profile.** Choose the protected application and map its protocol-specific key requirements. Compare issuer, relying party, renewal, revocation and recovery settings with operating evidence.
 
+Choose the section applicable to the actual protocol or application. Reconcile certificate or key lifecycle events with relying-party behavior and newer governing protocol requirements before accepting a legacy deployment. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-57Pt3r1.pdf)
+
 ## Engagement focus
 
 Operate a governed application-specific key-management engagement. Connect each in-scope application and protocol to approved purpose and scope, system and user responsibilities, implementation and configuration decisions, key and trust dependencies, interface and interoperability needs, access, logging, validation, supplier dependencies, changes, incidents, transition planning, and retirement. A configuration extract, application inventory, supplier statement, test result, or audit log is evidence to assess; none alone proves an application is securely configured, key material is protected, users made correct choices, or compliance.
@@ -51,7 +53,7 @@ If the **Implementation, deployment, and transition package** workpaper lacks th
 
 ## Cadence and renewal
 
-Reconcile applications, owners, user-facing options, dependencies, interfaces, and suppliers quarterly; review configuration changes, exceptions, incidents, transition needs, and unresolved risks at least quarterly; and complete an annual management review after material application, protocol, provider, cryptographic, threat, or publication changes. Before annual renewal, an independent reviewer samples application decision-to-configuration-to-operation-to-review traceability; auditors test supplied evidence without accessing keys, changing application configuration, approving exceptions, accepting risk, or attesting for management. Confirm which dates the governing source or agreement makes binding.
+Reconcile applications, owners, user-facing options, dependencies, interfaces, and suppliers under the operating plan; review configuration changes, exceptions, incidents, transition needs, and unresolved risks on the agreed schedule; and complete a management review after material application, protocol, provider, cryptographic, threat, or publication changes. At the scheduled review, an independent reviewer samples application decision-to-configuration-to-operation-to-review traceability; auditors test supplied evidence without accessing keys, changing application configuration, approving exceptions, accepting risk, or attesting for management.
 
 ## Completion and handoff
 

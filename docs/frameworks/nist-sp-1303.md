@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 1303](https://csrc.nist.gov/
 
 **Cyber-to-ERM escalation record.** Translate a security finding to a mission risk with owner, likelihood, impact and enterprise response. Reconcile risk-register aggregation with underlying system-level evidence.
 
+Carry the same scenario identity, assumptions and exposure through the cybersecurity and enterprise risk registers. Ask the enterprise owner to adjudicate competing mission priorities before reporting a consolidated response. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1303.pdf)
+
 ## Engagement focus
 
 Manage a year-round engagement that integrates cybersecurity risk information into enterprise risk management without flattening important technical and operational context. Connect material services, systems, data, suppliers, risk scenarios, owners, impacts, assumptions, treatments, escalation paths, enterprise reporting, and management decisions. Make the transition from system-level evidence to enterprise-level discussion traceable so decision-makers can understand what is known, uncertain, changing, or unresolved.
@@ -40,7 +42,7 @@ If the source records disagree with the cyber-to-ERM escalation record, retain t
 
 ## Cadence and renewal
 
-Reconcile material cybersecurity risks, enterprise mappings, owners, evidence freshness, and treatment progress at least quarterly; update after material incidents, strategic changes, acquisitions, supplier shifts, or regulatory developments; and conduct an annual enterprise-risk governance review. Confirm which dates the governing source or agreement makes binding.
+Reconcile material cybersecurity risks, enterprise mappings, owners, evidence freshness, and treatment progress on the agreed schedule; update after material incidents, strategic changes, acquisitions, supplier shifts, or regulatory developments; and conduct an annual enterprise-risk governance review.
 
 ## Completion and handoff
 

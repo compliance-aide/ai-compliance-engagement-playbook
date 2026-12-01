@@ -9,6 +9,8 @@
 2. Trace a CDI flow through the SSP, supplier, external cloud service, and defensive evidence. For an external cloud, obtain evidence for the security-equivalence and incident obligations in the actual clause. Have procurement reconcile those duties with each subcontract and service agreement.
 3. Exercise the 7012 incident procedure using synthetic facts. Record when discovery started the applicable 72-hour rapid-report clock, authorized report channel, media/image preservation for at least 90 days after report submission, evidence custodian and government follow-up. Keep the assessment score, incident-report receipt and CMMC status in distinct records. [DFARS 252.204-7012](https://www.acquisition.gov/dfars/252.204-7012-safeguarding-covered-defense-information-and-cyber-incident-reporting.).
 
+**Gate the subcontract award and calendar rebuttals.** Where the executed award uses 252.204-7020 (NOV 2023), apply (g) to the relevant instrument, including commercial acquisitions and its COTS exception. Verify the qualifying subcontractor assessment for every relevant covered system before award. Under (e), a contractor has 14 business days after a Medium or High Assessment to substantiate an unobserved requirement or rebut findings before the score is posted. Record the start event, submission and adjudication. For a deviation, read its corresponding provisions and dates. [Governing source](https://www.acquisition.gov/dfars/252.204-7020-nist-sp-800-171dod-assessment-requirements.)
+
 ## Engagement focus
 
 Extract obligations award by award; make a human-approved applicability decision;
@@ -23,7 +25,7 @@ Operators own boundary evidence, remediation, and authorized communications.
 Independent reviewers distinguish evidence from assertion. AI maintains an
 obligation calendar and review packets; it cannot score, certify, submit, infer
 information sensitivity, or transmit incidents. Reconcile contracts, changes,
-and supplier events monthly and revalidate annually.
+and supplier events and revalidate when commitments change.
 
 ## Source and applicability
 
@@ -85,7 +87,7 @@ Read and map the admitted evidence using the [two-pass evidence review](../two-p
 
 - **Request and owner:** Incident-response, legal, contracts, executive, and security owners provide incident/runbook governance records, authorized contact and escalation paths, time-sensitive request/notification decision records, status reviews, exceptions, risk decisions, and representation-preparation records.
 - **Validate and limit:** Trace a selected scenario, decision, or exception to its source, named authority, timing record, limitation, approval path, and follow-up. This can show preparedness and governance; it cannot decide reportability, transmit an incident, accept contractual risk, submit to SPRS, or make a representation.
-- **AI and trigger:** AI may flag stale contacts, deadlines, unowned exceptions, and missing decision records. Authorized humans make legal, notification, submission, risk, and external-representation decisions; independent reviewers challenge the trail. Review monthly and after an incident, request, contract change, or source update.
+- **AI and trigger:** AI may flag stale contacts, deadlines, unowned exceptions, and missing decision records. Authorized humans make legal, notification, submission, risk, and external-representation decisions; independent reviewers challenge the trail. Review on the agreed schedule and after an incident, request, contract change, or source update.
 
 
 ## Cadence and renewal

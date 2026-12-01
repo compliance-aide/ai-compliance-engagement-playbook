@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 800-150](https://csrc.nist.g
 
 **Information-sharing decision log.** Trace an approved threat-information exchange through source rights, sharing markings, recipient restrictions and operational use. Verify that redistribution followed the agreement.
 
+Define authorized recipients, handling restrictions, dissemination and feedback before accepting a sharing arrangement. Check whether participants can withdraw or correct information already distributed. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-150.pdf)
+
 ## Engagement focus
 
 Operate governed cyber-threat information sharing that connects organizational objectives, approved communities and counterparties, information sources, handling rules, publication and distribution decisions, technical exchange paths, receipt and use records, and lessons learned. Preserve the distinction between an intelligence artifact, an operational recommendation, and a decision to disclose, act, notify, attribute, or share personal, confidential, or regulated information.
@@ -38,7 +40,7 @@ If the source records disagree with the information-sharing decision log, retain
 
 ## Cadence and renewal
 
-Review sharing relationships, handling assumptions, and high-value use cases quarterly; exercise representative inbound and outbound sharing workflows at least annually and after material legal, privacy, supplier, technology, or threat changes. Before annual renewal, an independent reviewer samples governed exchanges and evidence of authorized use; auditors test the evidence trail without authorizing disclosure, directing an incident, making attribution, accepting risk, or attesting for management. Confirm which dates the governing source or agreement makes binding.
+Review sharing relationships, handling assumptions, and high-value use cases under the operating plan; exercise representative inbound and outbound sharing workflows on the agreed schedule and after material legal, privacy, supplier, technology, or threat changes. At the scheduled review, an independent reviewer samples governed exchanges and evidence of authorized use; auditors test the evidence trail without authorizing disclosure, directing an incident, making attribution, accepting risk, or attesting for management.
 
 ## Completion and handoff
 

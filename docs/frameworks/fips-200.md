@@ -8,6 +8,8 @@
 
 Publisher record checked December 1, 2026. [FIPS 200](https://csrc.nist.gov/pubs/fips/200/final), published March 2006.
 
+Build the minimum-requirement register across all 17 security areas. Link each disposition to the applicable system baseline or an authorized tailoring decision before accepting evidence for a single control. [Source for this check](https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.200.pdf#page=8)
+
 ## Engagement focus
 
 Maintain boundary and categorization dependencies, implementation evidence, inherited-service records, exceptions, assessment results, remediation decisions, risk acceptance, and authorization-package traceability.

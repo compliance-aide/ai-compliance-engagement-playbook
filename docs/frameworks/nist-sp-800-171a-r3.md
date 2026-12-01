@@ -14,6 +14,8 @@ Publisher record checked December 1, 2026. [NIST SP 800-171A Rev. 3](https://csr
 
 **Objective-level CUI assessment plan and results.** For each Rev. 3 objective, select assessment method, objects, depth and coverage appropriate to the authorization and purpose. Compare the observed implementation with the criterion, recording missing access separately.
 
+**Report an unobservable objective using the assessment vocabulary.** Reconcile every selected determination statement, including relevant ODP determinations, to the approved plan. Use satisfied or other than satisfied in the assessment results. For an objective with insufficient evidence, explain whether the assessor lacked access or actually observed a deficiency, identify the affected system and record what would resolve the finding. Transfer remediation and retest to their owners with the original determination intact. [Governing source](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/800-171Ar3/NIST.SP.800-171Ar3.html)
+
 ## Engagement focus
 
 Agree charter, independence, scope, evidence handling, and reporting standards;

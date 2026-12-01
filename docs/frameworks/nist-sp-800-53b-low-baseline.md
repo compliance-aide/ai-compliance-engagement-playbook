@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 800-53B](https://csrc.nist.g
 
 **Low-impact tailored baseline.** Verify the approved low categorization and scope before selecting the baseline. Reconcile each tailored addition or removal with system context, overlays and authorizing rationale.
 
+If the low-impact system processes PII, route the privacy baseline to its owner in parallel. Document each tailored exclusion, addition, parameter and compensating control in the resulting system plan. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53B.pdf)
+
 ## Engagement focus
 
 Use the low-impact baseline only after the organization has a documented, accountable system-impact determination and authority context. Maintain a controlled scope statement for the system, data, people, services, inherited capabilities, common controls, suppliers, boundaries, and material changes. Record the baseline selection source, tailoring rationale, overlays, deviations, risk decisions, and evidence ownership. Treat baseline selection as a starting point for a system-specific program; do not infer authorization or adequacy merely from a low-impact label.
@@ -38,7 +40,7 @@ If the source records disagree with the low-impact tailored baseline, retain the
 
 ## Cadence and renewal
 
-Review system impact, scope, tailoring decisions, inherited-control claims, and open findings at least quarterly and after material changes. Before annual renewal, an independent reviewer samples the baseline-selection record and evidence trail; auditors test support for the decisions without selecting the baseline, tailoring controls, accepting risk, or granting authorization. Confirm which dates the governing source or agreement makes binding.
+Review system impact, scope, tailoring decisions, inherited-control claims, and open findings on the agreed schedule and after material changes. At the scheduled review, an independent reviewer samples the baseline-selection record and evidence trail; auditors test support for the decisions without selecting the baseline, tailoring controls, accepting risk, or granting authorization.
 
 ## Completion and handoff
 

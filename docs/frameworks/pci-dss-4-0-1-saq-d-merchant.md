@@ -26,6 +26,8 @@ AI may organize supplied evidence, trace records to scope and ownership, flag mi
 
 ## Before starting
 
+**Handle a partially assessed merchant.** If merchant systems receive card data or retain it electronically, or additional applicable requirements fall outside a shorter form, review D eligibility. Document all applicable entries. For a recipient-requested limited assessment, keep the tested subset, justified exclusions and the resulting partial validation visible in the AOC. [PCI SSC instructions, printed page 23](https://dyaid2ib0e53p.cloudfront.net/wp-content/uploads/SAQ-Instructions-Guidelines-PCI-DSS-v4-0-1-r1.pdf#page=27)
+
 Confirm who owns the SAQ D Merchant eligibility workpaper and channel evidence, the population it covers and where the reviewer can inspect the underlying records. Use the [agent runbook](../agent-runbook.md) to record the agreed scope.
 
 ## Evidence and test plan

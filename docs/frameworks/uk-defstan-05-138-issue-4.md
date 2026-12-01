@@ -10,6 +10,10 @@ MOD Industry Security Notice 2026/01 clarifies the covering text and scope follo
 
 **MOD supply contract assurance.** Record the contract risk profile, covered supplier and flow-downs. Reconcile the required Defence Cyber Certification level or other contract evidence with the supplier’s actual assessment scope.
 
+### Follow a contract’s risk profile into the supply chain
+
+Obtain the MOD contract requirements, Cyber Risk Profile and applicable Cyber Security Model instructions. Reconcile the supplier response or certification evidence with that profile. Document gaps, any required improvement plan and explicit acceptance by the procurement authority. Check which requirements and assurance evidence flow to each relevant subcontractor. [Source for this decision](https://www.gov.uk/government/publications/cyber-security-for-defence-suppliers-def-stan-05-138-issue-4)
+
 ## Engagement focus
 
 Maintain a contract-aware supplier cybersecurity record: relevant contracts and subcontractors, authority-provided scope and risk-profile decisions, information and service boundaries, supplier flowdown evidence, security operating records, assurance-readiness evidence, remediation, approved improvement plans, and contract or material-change events. Keep customer or MOD determinations, certification, and submission actions separate from internal preparation.
@@ -47,7 +51,7 @@ If the **Protective security operation and incident package** workpaper lacks th
 
 ## Cadence and renewal
 
-Review at contract award, renewal, subcontract, material service, incident, and annual engagement checkpoints. Confirm which dates the governing source or agreement makes binding.
+Review at contract award, renewal, subcontract, material service, incident, and annual engagement checkpoints.
 
 ## Completion and handoff
 

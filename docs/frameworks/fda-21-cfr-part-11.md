@@ -69,6 +69,10 @@ for a different configuration.
    Retest approved changes while preserving original failures. Have quality decide
    acceptance; an agent cannot close a validation deviation or approve submission.
 
+### Check what a signature certifies
+
+Establish whether the electronic signature is used for a record subject to a predicate rule. Verify signer identity, name, date/time, meaning and linkage to the record. Obtain the organization’s § 11.100(c) certification to FDA that electronic signatures are intended as legally binding equivalents where applicable. Retain evidence of that submission separately from each signed record. [Source for this decision](https://www.fda.gov/media/166215/download#page=25)
+
 ## Failure branches and decisions
 
  missing predicate mapping leaves scope `inconclusive`.

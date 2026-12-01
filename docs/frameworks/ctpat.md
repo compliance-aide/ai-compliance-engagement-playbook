@@ -37,6 +37,10 @@ Follow the [agent runbook](../agent-runbook.md). Assign trade compliance, logist
 | 7. Reconcile the profile | Trade compliance compares each proposed statement with current evidence and prior CBP findings. | Human-approved factual profile draft; unresolved gaps and supporting records retained for authorized review. |
 | 8. Sustain and hand off | Management prepares for authorized CBP engagement and tracks profile review, changes and findings. | Separate preparation/submission/certification/validation records with actual evidence and next owners. |
 
+### Keep certification and supply-chain validation distinct
+
+Agree the participant type, security profile and minimum security criteria. Prepare partners, sites and documents for CBP validation, normally required within a year of certification under the SAFE Port Act. Trace the specialist’s observations through the member’s corrective actions and actual CBP disposition. Keep the certification date separate from the validation result. [Source for this decision](https://www.help.cbp.gov/s/article/Article-1869?language=en_US)
+
 ## Failure branches and decisions
 
 - **Partner status is asserted but unverified:** request authorized current verification and record its date and scope; a logo cannot prove participation or performance.

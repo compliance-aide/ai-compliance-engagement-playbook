@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 800-63A-4](https://csrc.nist
 
 **Identity proofing and enrollment assessment.** Walk a synthetic applicant through the selected proofing process, including resolution, validation, verification, exception handling and redress. Check assurance and accessibility evidence separately.
 
+Document how a person can challenge a failed identity-proofing outcome and access an alternative path consistent with the selected IAL. Assess the evidence for validation, verification and fraud mitigation at that level. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63a-4.pdf#page=80)
+
 ## Engagement focus
 
 Maintain proofing scope, risks, evidence source, enrollment, exception, recovery, privacy, accessibility, fraud, vendor, and traceability records.
@@ -36,7 +38,7 @@ If the source records disagree with the identity proofing and enrollment assessm
 
 ## Cadence and renewal
 
-Review quarterly and annually. Confirm which dates the governing source or agreement makes binding.
+Where proofing agents or trusted referees perform visual biometric comparisons or evidence validation, verify annual reassessment and needed remedial training. For evidence validation, include action on significant new threats. Monitor the other proofing outcomes under the credential service provider’s approved plan. [SP 800-63A-4, proofing personnel assessment](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63a-4.pdf#page=42)
 
 ## Completion and handoff
 

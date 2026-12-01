@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 800-131A Rev. 2](https://csr
 
 **Algorithm transition matrix.** Record algorithm, key length, purpose and legacy compatibility across services. Separate new protection from processing previously protected data and justify migration timing for each use.
 
+Classify every algorithm by operation and date. Determine whether restrictions concern generating new protection, processing legacy data, or both before scheduling retirement of a verifier or decryptor. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-131Ar2.pdf)
+
 ## Engagement focus
 
 Run a governed transition program for in-scope cryptographic algorithms, key lengths, implementations, and dependent services. Connect the transition rationale and scoped inventory to approved target-state decisions, system and protocol dependencies, data and interoperability impacts, supplier posture, migration sequencing, implementation changes, validation, exceptions, residual-risk decisions, incident response, decommissioning, and evidence retention. A discovery record, vendor statement, migration plan, test result, or configuration extract is evidence to assess; none alone proves an approved transition path, successful cutover, suitable cryptography, secure operation, or compliance.
@@ -38,7 +40,7 @@ If the source records disagree with the algorithm transition matrix, retain the 
 
 ## Cadence and renewal
 
-Reconcile inventory coverage, dependencies, owners, milestones, and supplier posture quarterly; review emerging cryptographic risks, missed milestones, configuration changes, exceptions, incidents, and unresolved risks at least quarterly; and complete an annual management review after material algorithm, key-length, provider, product, threat, or publication changes. Before annual renewal, an independent reviewer samples discovery-to-decision-to-transition-to-review traceability; auditors test supplied evidence without selecting algorithms, changing cryptographic configuration, approving exceptions, accepting risk, or attesting for management. Confirm which dates the governing source or agreement makes binding.
+Reconcile inventory coverage, dependencies, owners, milestones, and supplier posture under the operating plan; review emerging cryptographic risks, missed milestones, configuration changes, exceptions, incidents, and unresolved risks on the agreed schedule; and complete a management review after material algorithm, key-length, provider, product, threat, or publication changes. At the scheduled review, an independent reviewer samples discovery-to-decision-to-transition-to-review traceability; auditors test supplied evidence without selecting algorithms, changing cryptographic configuration, approving exceptions, accepting risk, or attesting for management.
 
 ## Completion and handoff
 

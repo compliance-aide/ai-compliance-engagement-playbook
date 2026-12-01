@@ -12,6 +12,8 @@
 
 Use the low-impact material in Appendix F of [SP 800-82 Rev. 3](https://csrc.nist.gov/pubs/sp/800/82/r3/final). NIST lists it in the [current overlay repository](https://csrc.nist.gov/projects/risk-management/sp800-53-controls/scor-overview/current-overlays). The Rev. 4 initial public draft is a change-watch item.
 
+Before applying the low-impact OT overlay, have the process owner verify the underlying impact categorization. Document whether disruption of a connected component could invalidate the low-impact assumption. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-82r3.pdf)
+
 ## Engagement focus
 
 Use this engagement only after accountable owners document the OT system boundary, the low-impact determination, operational dependencies, and the authority context for applying the overlay. Maintain a controlled record of physical process relationships, assets, communications, suppliers, shared services, safety constraints, maintenance windows, emergency procedures, inherited capabilities, tailoring rationale, and material changes. Treat the overlay as partial tailoring support, not an automatic authorization or a replacement for safety, engineering, and operations decisions.
@@ -42,7 +44,7 @@ Read and map the admitted evidence using the [two-pass evidence review](../two-p
 
 ### Safe verification, incident, and renewal package
 
-- **Request and owner:** OT operations, safety, security, incident, supplier, and independent-review owners provide authorized non-disruptive verification records, maintenance/test approvals and results, incident or safety-escalation handoffs, supplier support evidence, corrective actions, and quarterly review records.
+- **Request and owner:** OT operations, safety, security, incident, supplier, and independent-review owners provide authorized non-disruptive verification records, maintenance/test approvals and results, incident or safety-escalation handoffs, supplier support evidence, corrective actions, and scheduled review records.
 - **Validate and limit:** Trace a selected approved check or event from safety authorization through observed result, operational handoff, corrective action or rationale, and review. This can support a reviewable operating record; it cannot authorize testing, determine safety, prove resilience, or accept residual risk.
 
 ## Failure branches and decisions
@@ -51,7 +53,7 @@ If the **Overlay-use and operating-safeguard package** workpaper lacks the reque
 
 ## Cadence and renewal
 
-Review scope, impact, overlay rationale, safety constraints, exceptions, and open findings quarterly and before material operational changes. Before annual renewal, an independent reviewer samples the overlay record and operational evidence; auditors examine decision support without classifying the system, tailoring the overlay, directing operations, accepting risk, or making safety decisions. Confirm which dates the governing source or agreement makes binding.
+Review scope, impact, overlay rationale, safety constraints, exceptions, and open findings on the agreed schedule and before material operational changes. At the scheduled review, an independent reviewer samples the overlay record and operational evidence; auditors examine decision support without classifying the system, tailoring the overlay, directing operations, accepting risk, or making safety decisions.
 
 ## Completion and handoff
 

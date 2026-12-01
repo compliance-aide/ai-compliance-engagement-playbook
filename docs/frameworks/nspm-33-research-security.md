@@ -12,6 +12,8 @@
 
 Use the [NSF research-security implementation guidance](https://www.nsf.gov/policies/nspm-33) and confirm the instrument adopted by the customer.
 
+For an NSF award or proposal, reconcile both the biographical sketch and current and pending support to the sponsor's current common forms and instructions. Route newly discovered or changed support through the sponsor's post-award procedure and preserve the submitted correction. [Source for this check](https://www.nsf.gov/policies/nspm-33)
+
 ## Engagement focus
 
 Maintain research scope, researcher disclosures, external affiliations, foreign-travel and export-control coordination, cyber and insider-risk program evidence, training records, conflict review, and grant-response approvals.
@@ -40,7 +42,7 @@ Read and map the admitted evidence using the [two-pass evidence review](../two-p
 
 ### Submission, certification, and annual oversight record
 
-- **Request and owner:** Request the pre-submission checklist, authorized approval/certification record, source-version watch, audit/review findings, corrective-action register, and annual leadership review from research administration, legal, and institutional officials.
+- **Request and owner:** Request the pre-submission checklist, authorized approval/certification record, source-version watch, audit/review findings, corrective-action register, and leadership review from research administration, legal, and institutional officials.
 - **Validate and limit:** Trace a selected proposed submission statement or finding to its evidence, human authority, follow-up action, and closure. This supports a human readiness review; it cannot certify, submit a grant, make a sponsor representation, or close a legal issue.
 
 ## Failure branches and decisions
@@ -49,7 +51,7 @@ If the **Disclosure, travel, cyber, and training operation** workpaper lacks the
 
 ## Cadence and renewal
 
-Review before submissions and annually. Confirm which dates the governing source or agreement makes binding.
+Review before each submission and when a disclosure or sponsor instruction changes.
 
 ## Completion and handoff
 

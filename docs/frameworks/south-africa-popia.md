@@ -14,6 +14,10 @@ Since **1 April 2025** use the Regulator's eServices portal for the organization
 
 **Responsible-party privacy review.** Identify responsible party, operators and Information Officer. Trace a special-information use or direct-marketing activity through authorization, objections, operator instructions and incident escalation.
 
+### Test the existing-customer marketing exception
+
+For an unsolicited electronic promotion, inspect how the responsible party obtained contact details at the sale, verify the offer is for its own similar products or services, and test the free, informal opportunity to object at collection and with each communication. For someone outside that route, verify prior consent or the conditions for the one-time approach to request it. Test an objection against the next send population and supplier suppression lists. [POPIA §69](https://inforegulator.org.za/wp-content/uploads/2025/08/PROTECTION-OF-PERSONAL-INFORMATION-ACT-4-OF-2013.pdf)
+
 ## Engagement focus
 
 Maintain an accountable-owner and information-flow register; test purpose, quality, retention, operator contracts, safeguards, requests, transfer routes, marketing, and automated-decision risks; rehearse incident escalation.
@@ -51,7 +55,7 @@ If the **Rights, safeguards, and incident evidence** workpaper lacks the request
 
 ## Cadence and renewal
 
-Review quarterly and renew scope annually. Confirm which dates the governing source or agreement makes binding.
+Revisit the scope when the processing, services or governing commitments change and at the review date set by the owner.
 
 ## Completion and handoff
 

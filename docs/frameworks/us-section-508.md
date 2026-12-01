@@ -8,6 +8,10 @@
 
 **Federal ICT acquisition and acceptance.** Identify the ICT, applicable Revised 508 Standards and exceptions. Verify a vendor accessibility report against representative workflows with assistive technology and document remaining barriers for acquisition.
 
+### Handle a purchase when no available product fully conforms
+
+Prepare the applicable Revised 508 criteria, including incorporated WCAG criteria and any non-web requirements. Under E202.7, document market research, which criteria cannot be met and why the selected ICT best meets the standards. Provide an alternative means of access as required and verify it in practice. Keep this distinct from an undue-burden determination. [Source for this decision](https://www.access-board.gov/508/)
+
 ## Engagement focus
 
 Maintain covered ICT, applicability, procurement/build scope, exception, vendor ACR/VPAT, testing, defect, remediation, escalation, and portfolio evidence.
@@ -45,7 +49,7 @@ If the **Accessibility evaluation and remediation package** workpaper lacks the 
 
 ## Cadence and renewal
 
-Review quarterly and annually. Confirm which dates the governing source or agreement makes binding.
+The engagement owner sets review dates from the risks, changes and commitments in scope.
 
 ## Completion and handoff
 

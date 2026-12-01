@@ -70,6 +70,10 @@ the owner's criteria and retain any limitations of the test design.
    approved program update, then retest affected paths. Preserve the original
    failure as well as the later correction; do not truncate scoring evidence.
 
+### Verify governance after an identity-theft exercise
+
+Check that the initial written program was approved by the board or an appropriate committee. Identify who now oversees administration, staff training, service providers and updates. Obtain the periodic report on effectiveness, significant incidents and proposed changes and trace one recommendation into the revised program and delivery evidence. [Source for this decision](https://www.ftc.gov/business-guidance/resources/fighting-identity-theft-red-flags-rule-how-guide-business)
+
 ## Failure branches and decisions
 
  an unavailable test environment means detection is

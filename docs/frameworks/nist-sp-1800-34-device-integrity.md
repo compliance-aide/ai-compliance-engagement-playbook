@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 1800-34](https://csrc.nist.g
 
 **Device integrity and provenance determination.** Compare computing-device component provenance at purchase, delivery and deployment. Investigate a discrepant component or unverified attestation through procurement and asset owners.
 
+Compare purchase or supplier reference attributes with a trustworthy device measurement at receipt and again following servicing. Quarantine an unresolved identity or component mismatch through the designated procurement owner. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1800-34.pdf)
+
 ## Engagement focus
 
 Manage a controlled lifecycle for validating the integrity and provenance of acquired computing devices. Connect procurement scope, device types, suppliers, orders, receiving records, component or platform identity evidence, validation methods, results, disposition, deployment controls, exceptions, incidents, and retention. Treat a technical validation result as investigation evidence: it does not by itself establish device safety, authenticity, supplier trustworthiness, or permission to deploy.
@@ -40,7 +42,7 @@ If the source records disagree with the device integrity and provenance determin
 
 ## Cadence and renewal
 
-Reconcile material device categories, suppliers, and validation coverage quarterly; review anomalies and supplier changes promptly; and conduct an annual integrity-program review. Confirm which dates the governing source or agreement makes binding.
+Reconcile material device categories, suppliers, and validation coverage on the agreed schedule; review anomalies and supplier changes promptly; and conduct an annual integrity-program review.
 
 ## Completion and handoff
 

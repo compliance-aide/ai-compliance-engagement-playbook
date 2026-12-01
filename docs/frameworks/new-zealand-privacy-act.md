@@ -14,6 +14,10 @@ For a suspected notifiable breach, record awareness, information involved, likel
 
 **Direct and indirect collection review.** Identify who supplied each data field and whether IPP3A applies. Trace notice or an approved exception through each indirect collection, then test a correction against downstream copies.
 
+### Handle a correction that the agency disputes
+
+If the agency declines to amend a record, ask whether the individual wants a statement of correction attached. Trace reasonable steps to attach it so future users see the dispute. For either a correction or an attached statement, identify previous recipients and, so far as reasonably practicable, inform each of them. Verify a downstream record or flag unresolved propagation. [Privacy Act 2020, IPP7 and Part 4](https://www.privacy.org.nz/privacy-principles/7/)
+
 ## Engagement focus
 
 Maintain processing and collection-channel inventories; test notices, rights, retention, disclosure, security, processors, cross-border sharing, and breach escalation.
@@ -38,7 +42,7 @@ If the source records disagree with the indirect collection notice and correctio
 
 ## Cadence and renewal
 
-Review quarterly and annually. Confirm which dates the governing source or agreement makes binding.
+The engagement owner sets review dates from the risks, changes and commitments in scope.
 
 ## Completion and handoff
 

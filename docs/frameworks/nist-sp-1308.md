@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 1308](https://csrc.nist.gov/
 
 **Workforce-to-risk action plan.** Map a cybersecurity outcome to roles, tasks and coverage across shifts. Compare assigned competencies with demonstrated performance and prioritize staffing, training or sourcing gaps.
 
+Tie workforce tasks to mission risks and check who can perform the work during absences or turnover. Give the workforce and risk owners the same gap register and revisit coverage after training or sourcing. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1308.pdf)
+
 ## Engagement focus
 
 Manage a year-round engagement that connects cybersecurity risk reality to enterprise risk communication and workforce planning. Relate material risks, planned responses, required capabilities, accountable roles, capacity constraints, training and development needs, suppliers, succession, evidence, and management decisions. Use the engagement to make staffing and skill decisions explainable in terms of real risk and mission need, rather than treating workforce lists or training completions as proof of operational readiness.
@@ -40,7 +42,7 @@ If the source records disagree with the workforce-to-risk action plan, retain th
 
 ## Cadence and renewal
 
-Reconcile material risk changes, role coverage, capacity assumptions, and key supplier dependencies at least quarterly; review staffing and capability impacts after material incidents or strategy changes; and conduct an annual workforce-and-risk governance review. Confirm which dates the governing source or agreement makes binding.
+Reconcile material risk changes, role coverage, capacity assumptions, and key supplier dependencies on the agreed schedule; review staffing and capability impacts after material incidents or strategy changes; and conduct an annual workforce-and-risk governance review.
 
 ## Completion and handoff
 

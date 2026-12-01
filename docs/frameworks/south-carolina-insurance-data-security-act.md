@@ -8,6 +8,10 @@
 
 **Licensee information-security program.** Confirm licensee status and exemptions. Trace a third-party event through investigation, harm and jurisdiction analysis to the insurance regulator’s reporting decision and board oversight.
 
+### Test the South Carolina regulator notification before applying a model-law rule
+
+Under § 38-99-40, establish the date the cybersecurity event was determined, domicile or home state and the affected-consumer and materiality or other-notice conditions. For a qualifying event, route notice to the director promptly and within 72 hours. Document any third-party-provider facts and follow-up information. For an insurer domiciled in the state, calendar the separate February 15 annual written certification under § 38-99-20(I) and preserve the supporting records for five years. [Source for this decision](https://www.scstatehouse.gov/code/t38c099.php)
+
 ## Engagement focus
 
 Maintain insurer evidence for information-security governance, risk decisions, system and data context, provider oversight, incident preparation and response, reporting decisions, and remediation.

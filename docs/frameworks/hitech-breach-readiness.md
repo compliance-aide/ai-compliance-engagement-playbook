@@ -10,7 +10,7 @@
 
 ## Source and applicability
 
-Use [HHS OCR breach resources](https://www.hhs.gov/hipaa/for-professionals/breach-notification/index.html) and current 45 CFR 164.400–414 with qualified counsel. The HHS overview read 2026-09-04 has a 2013 review date; full current regulation, amendments, applicable state law, contracts and encryption/destruction guidance remain unverified.
+Use [HHS OCR breach resources](https://www.hhs.gov/hipaa/for-professionals/breach-notification/index.html) and current 45 CFR 164.400–414 with qualified counsel. The 1 December 2026 check used Subpart D for discovery, substitute notice and delay. Confirm additional state duties, contractual deadlines and the HHS encryption/destruction guidance against the incident facts.
 
 HHS distinguishes individual, Secretary, media and business-associate notification routes. Its Secretary threshold is 500 or more affected individuals; its media threshold is more than 500 residents of a State or jurisdiction. Fewer-than-500 Secretary reporting does not postpone individual notice. Individual notice is due without unreasonable delay and no later than 60 days after discovery; this is an outer limit, not a waiting period. Confirm all clocks and discovery rules against binding sources before execution.
 
@@ -39,6 +39,12 @@ Use the [agent runbook](../agent-runbook.md). Record event/exercise identity, en
 5. **Prepare notices and delivery plans.** Bind content, recipient population, channel, approvals and any substitute-notice path to the applicable requirement. Output: reviewable versioned package. Test using synthetic recipients only; never send rehearsal notices to actual affected people.
 6. **Verify authorized execution.** When separately authorized, record sent/submitted versions, timestamps, recipient counts, acknowledgements, rejected deliveries and follow-up. Output: route-specific receipts. An upload screen or draft press release is not completed notification.
 7. **Review and improve.** Reconcile all obligations, late/failed actions, incident remediation and reassessment of new facts. Give independent reviewers full gaps and disagreements. Output: bounded closure or open-action packet with named owners.
+
+### Returned mail, substitute notices and investigative delays
+
+Calculate discovery from when the breach was known or reasonably should have been known with reasonable diligence. Record whose knowledge is attributable under the rule. For incorrect contact details, count affected living individuals who cannot receive direct notice. At ten or more, choose the prescribed home-page posting for 90 days or major local print/broadcast media and provide an active toll-free number for at least 90 days. Below ten, document the appropriate alternative means and its outcome. Retain the approved plain-language content covering what happened, data types, protective steps, organizational response and contacts.
+
+If law enforcement requests a delay on a qualifying ground, keep the official's identity and statement. A written request specifies the delay period. An oral request supports at most 30 days unless written confirmation arrives during that interval. Assign a restart owner and preserve the basis for a notification or non-notification decision. [45 CFR §§164.404, 164.410, 164.412 and 164.414](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164/subpart-D)
 
 ## Evidence and test plan
 

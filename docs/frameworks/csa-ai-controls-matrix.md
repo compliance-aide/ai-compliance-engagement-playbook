@@ -79,6 +79,8 @@ Quarterly and annual reviews are planning conventions, not universal CSA deadlin
 
 ## Completion and handoff
 
+**Verify which AI assurance was commissioned.** For a STAR for AI buyer request, confirm whether it requires an AI-CAIQ self-disclosure, Valid-AI-ted evaluation, ISO-based certification using the eligible 27001, 42001 or combined route, or independent attestation. Obtain the actual service listing and result for the requested level and record the prerequisites checked. [CSA STAR for AI submission routes](https://cloudsecurityalliance.org/star/submit)
+
 Deliver the complete objective-disposition register, role responsibilities, configuration snapshot, evidence/test workpapers, questionnaire reconciliation and unresolved decisions. Identify what was drafted, executed, verified and approved. Name the next owner, action and evidence needed without chat history. Keep preparation, self-assessment, independent assurance and published claims distinct.
 
 ## Universal engagement contract

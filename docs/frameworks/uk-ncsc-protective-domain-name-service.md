@@ -8,6 +8,10 @@
 
 **Protective DNS service assurance.** Identify eligible networks and any uncovered paths. Compare intended resolver routing and service visibility with records from managed sites, remote users and approved exceptions.
 
+### Resolve public-sector eligibility and coverage gaps
+
+Check eligibility for the NCSC service or select a suitable private-sector provider. Reconcile sites, remote clients and devices with the actual resolver path and notification contacts. Use an approved benign test and service logs to establish coverage, record bypassed clients and retest after DNS or endpoint changes. [Source for this decision](https://www.ncsc.gov.uk/information/pdns)
+
 ## Engagement focus
 
 Operate a governed protective-DNS service lifecycle for in-scope networks and devices. Establish service eligibility, asset and traffic scope, design decisions, authorized configuration changes, availability and failover expectations, monitoring, blocked-domain handling, user support, exception treatment, privacy considerations, suppliers, and evidence of periodic review. A blocked request, a service-status report, or use of a protective resolver does not prove complete coverage, absence of malicious activity, service availability, or compliance.
@@ -47,7 +51,7 @@ If the **Configuration-change, availability, and continuity package** workpaper 
 
 ## Cadence and renewal
 
-Reconcile protected networks and device populations quarterly; review block events, exceptions, operational performance, privacy impact, and unresolved risks at least quarterly; and complete an annual management review after material network, endpoint, provider, DNS, remote-work, or threat changes. Before annual renewal, an independent reviewer samples scope, change, exception, and block-event evidence; auditors test the evidence trail without determining eligibility, modifying DNS, authorizing allow lists, accepting risk, or attesting for management. Confirm which dates the governing source or agreement makes binding.
+Reconcile protected networks and device populations under the operating plan; review block events, exceptions, operational performance, privacy impact, and unresolved risks on the agreed schedule; and complete a management review after material network, endpoint, provider, DNS, remote-work, or threat changes. At the scheduled review, an independent reviewer samples scope, change, exception, and block-event evidence; auditors test the evidence trail without determining eligibility, modifying DNS, authorizing allow lists, accepting risk, or attesting for management.
 
 ## Completion and handoff
 

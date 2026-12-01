@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 800-38F](https://csrc.nist.g
 
 **Key-wrapping custody record.** Map the key-wrapping method, wrapping-key owner, protection boundary and permitted unwrap roles. Verify the import/export chain using metadata and approved evidence only.
 
+Document which wrapping method and key-encryption key protect the transported keys. Review how unwrap failures are handled and how the destination verifies custody and proper key use. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-38F.pdf)
+
 ## Engagement focus
 
 Operate a governed lifecycle for in-scope cryptographic-key-wrapping uses. Connect each use to an approved purpose and scope, protected-key and associated-data context, implementation and configuration decisions, wrapping-key dependencies, interfaces and transfer paths, access, logging, validation, supplier dependencies, changes, incidents, transition planning, and retirement. A configuration extract, implementation record, supplier statement, test result, or audit log is evidence to assess; none alone proves suitable wrapping design, correct implementation, protected keys, approved use, secure operation, or compliance.
@@ -51,7 +53,7 @@ If the **Release and key-transfer-operation package** workpaper lacks the reques
 
 ## Cadence and renewal
 
-Reconcile uses, owners, dependencies, interfaces, and suppliers quarterly; review key-handling alerts, implementation changes, exceptions, incidents, transition needs, and unresolved risks at least quarterly; and complete an annual management review after material cryptographic, product, provider, threat, or publication changes. Before annual renewal, an independent reviewer samples purpose-to-implementation-to-operation-to-review traceability; auditors test supplied evidence without wrapping or accessing keys, selecting modes or parameters, changing configuration, approving exceptions, accepting risk, or attesting for management. Confirm which dates the governing source or agreement makes binding.
+Reconcile uses, owners, dependencies, interfaces, and suppliers under the operating plan; review key-handling alerts, implementation changes, exceptions, incidents, transition needs, and unresolved risks on the agreed schedule; and complete a management review after material cryptographic, product, provider, threat, or publication changes. At the scheduled review, an independent reviewer samples purpose-to-implementation-to-operation-to-review traceability; auditors test supplied evidence without wrapping or accessing keys, selecting modes or parameters, changing configuration, approving exceptions, accepting risk, or attesting for management.
 
 ## Completion and handoff
 

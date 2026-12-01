@@ -65,6 +65,10 @@ claims; permitted metadata preparation may continue. Use the
 These coordination steps follow the source's broad lifecycle; the governing
 method and authorised decisions determine assessment detail.
 
+### Hand the authorising officer a usable decision record
+
+Connect categorisation, selected and tailored controls, system security plan, assessment results, residual risks and remediation milestones to the same system version. Present unassessed components and conditions for the authorising officer’s decision. Record what would reopen the authorisation, including boundary changes and monitoring results. [Source for this decision](https://www.cyber.gov.au/ism/2026-09)
+
 ## Evidence and test plan
 
 Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).

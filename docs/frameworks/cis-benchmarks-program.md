@@ -41,6 +41,8 @@ Follow the [agent runbook](../agent-runbook.md). Record product/release, asset p
 
 ## Evidence and test plan
 
+**Reconcile the scan to manual checks.** Freeze the selected benchmark version, profile, target role and configuration. Compare the analyzer’s assessed entries with the complete applicable recommendation list. Assign manual items to named operators and retain evidence and exceptions separately. CIS tooling’s automated percentage excludes manual recommendations. State the automated denominator and the outstanding manual work when presenting results. [CIS assessment and scoring](https://www.cisecurity.org/insights/blog/changes-to-cis-benchmark-assessment-recommendation-scoring)
+
 Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 These original examples do not reproduce benchmark content. Use the complete approved coverage register; preserve all authorized evidence supplied to an assessment scorer without trimming.

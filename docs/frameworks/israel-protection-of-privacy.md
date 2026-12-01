@@ -14,6 +14,10 @@ For each database distinguish registration from notification under § 8A(b). Whe
 
 **Database accountability and rights.** Classify the database and responsible parties under the amended law. Reconcile purposes, sensitive data and registration or notice decisions with current operations and processor agreements.
 
+### Reopen an existing database notification after changes
+
+For a previously notified database, log changes to the controller or DPO identity or contact details, and material changes requiring revision of the database definitions document. Calendar the 30-day update from the change and send the revised document for a qualifying material change. Retain the prior notice, change evidence and authority receipt together. [Israeli Privacy Protection Authority database notice form and change instructions](https://mojforms.justice.gov.il/mojaemprivacyprotectionauthority/noticeobligation.html)
+
 ## Engagement focus
 
 Maintain database, controller/processor, security, vendor, overseas transfer, rights, complaint, incident, and executive-governance evidence.
@@ -51,7 +55,7 @@ If the **Individual, access, and direct-marketing control package** workpaper la
 
 ## Cadence and renewal
 
-Review quarterly and annually. Confirm which dates the governing source or agreement makes binding.
+The engagement owner sets review dates from the risks, changes and commitments in scope.
 
 ## Completion and handoff
 

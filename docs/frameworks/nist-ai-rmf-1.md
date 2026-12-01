@@ -9,6 +9,8 @@
 2. Use Govern and Map to define responsibility, operating boundaries, impact assumptions and intervention procedures. Use Measure to compare observed outcomes, including disaggregated results and failure cases, with documented acceptance criteria. Use Manage to decide mitigation, monitoring, restricted use or retirement.
 3. Deliver a traceable risk register and evaluation record for the release owner. Repeat affected evaluations when the model, intended use, population or operating environment changes. NIST identifies AI RMF 1.0 as under revision. Treat a successor or sector profile as a distinct version until adopted. [NIST AI RMF program](https://www.nist.gov/itl/ai-risk-management-framework).
 
+Include the decision to discontinue the system in Manage. Identify the human fallback, downstream consumers to notify and the trigger for suspending or decommissioning a use whose residual risk exceeds tolerance. [Source for this check](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf)
+
 ## Source and applicability
 
 Use the [NIST AI RMF program page](https://www.nist.gov/itl/ai-risk-management-framework)

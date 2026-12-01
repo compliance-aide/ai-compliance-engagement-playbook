@@ -39,6 +39,12 @@ Follow the [agent runbook](../agent-runbook.md). Name the entity, processing act
 | 7. Assess and remedy | Responsible owners perform applicable assessments or audit preparation under their approved methods. Track gaps, corrective actions and retests before any required certification or submission decision. | Evidence-linked findings and decision packet. This guide does not authorize a filing or replace independent audit work. |
 | 8. Maintain | Privacy owner monitors changes, requests, incidents and new rules; reopens affected maps, notices, assessments and system checks. | Owned renewal/change queue and retained decision history. |
 
+### Set the clock by request type
+
+For delete, correct or know requests, confirm receipt within ten business days and respond within 45 calendar days from receipt, including time spent verifying. If necessary, send reasons and notice within that first period before using up to 45 additional calendar days. For sale/sharing opt-outs and qualifying sensitive-use limits, implement the choice as soon as feasible, at most 15 business days from receipt. Follow the relevant §7026 or §7027 downstream instructions and test an opt-out preference signal on both the browser and an associated known account. Use §7021’s separate application to covered ADMT access or appeal requests from the applicable date.
+
+The risk owner keeps the underlying assessment and assigns the §7157 reporting package to the designated executive. The first submission of required information for 2026 and 2027 assessments is due April 1, 2028. Reconcile counts by processing activity and keep submission evidence separate from the independent cybersecurity-audit certification. [CPPA regulations, §§7021, 7025–7027, 7157](https://cppa.ca.gov/regulations/pdf/ccpa_updates_cyber_risk_admt_appr_text.pdf)
+
 ## Evidence and test plan
 
 Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).

@@ -55,6 +55,10 @@ an exemption or exporting private evidence to this repository.
 | 6. Exercise breach escalation | Security/privacy use a fictional provider incident to test fact capture and timely legal/notification handoff. | Adverse-effect decision inputs, sequence and draft packet are traceable; no real notification sent. |
 | 7. Correct and renew | Owners implement approved corrections; reviewer retests and governance reviews residual issues. | Findings, change receipts, retests and next queue with accountable decisions. |
 
+### Time an access request separately from a breach
+
+For an access request, log when a complete request and necessary proof of identity reach the organisation. Record the ordinary 45-day response and, if a permitted extension is needed, the reason, notice and revised date for up to 30 more days. Make the responsible officer reconcile redactions or a refusal to the written response and available review mechanism. Keep this calculation independent of the without-undue-delay breach route. [PrivCom PIPA rights guide](https://www.privacy.bm/_files/ugd/f70f79_298f35cb913b4fd99c9387d5237986c3.pdf)
+
 ## Evidence and test plan
 
 Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).

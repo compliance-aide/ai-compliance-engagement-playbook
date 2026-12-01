@@ -8,6 +8,10 @@
 
 **Public-sector system conformity.** Identify the system category and governing ENS evidence route. Trace the categorization, statement of applicability and operational evidence to the appropriate self-assessment or independent audit decision.
 
+### Select the conformity route by system category
+
+Under Annex III, determine whether Basic-category self-assessment or an audit for Medium or High systems applies. Identify the required ordinary review interval and any substantial modification triggering an extraordinary review under Article 31. Trace deficiencies through the security owner’s corrective decision and retain the appropriate declaration or certificate for the exact service. [Source for this decision](https://www.boe.es/eli/es/rd/2022/05/03/311/con)
+
 ## Engagement focus
 
 Maintain a public-sector security-engagement record that connects in-scope services and systems, accountable roles, classification and categorization decisions made by authorized people, risk evidence, safeguards, supplier and service context, policy and governance records, assurance results, exceptions, remediation, and review dates. Retain sources, scope, uncertainty, and approval history for material statements. Connect the record to operating evidence so that an assessment can distinguish intended security arrangements from observed operation.
@@ -47,7 +51,7 @@ If the **Risk, safeguard-operation, and supplier evidence package** workpaper la
 
 ## Cadence and renewal
 
-Reassess before material service, system, data, supplier, authority, incident, or risk changes; review evidence routinely and conduct an annual independent readiness review. Confirm which dates the governing source or agreement makes binding.
+Reassess before material service, system, data, supplier, authority, incident, or risk changes; review evidence routinely and conduct an independent readiness review.
 
 ## Completion and handoff
 

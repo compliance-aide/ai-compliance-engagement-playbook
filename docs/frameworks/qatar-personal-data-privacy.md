@@ -8,6 +8,10 @@
 
 **Processing and privacy-by-design review.** Identify the controller, processor and competent authority for the activity. Map a proposed collection and any special-nature data to notice, safeguards and the applicable authorization decision.
 
+### Check permission before special-nature processing begins
+
+For a health or other special-nature dataset, identify each relevant field and purpose. Retrieve the competent department’s permission for that controller and processing, check its scope and compare its safeguards to the current flow. If the permission is missing or the purpose changed, assign legal review before starting that processing. Keep the statutory permission and the individual’s consent as separate evidence records. Verify the governing Arabic text. [Law 13 of 2016, Art. 16, NCSA English reference text](https://assurance.ncsa.gov.qa/sites/default/files/library/2022-09/NCSA-NCGAA-Law%20No.%20%2813%29%20of%202016%20%20on%20Protecting%20Personal%20Data%20Privacy%20-%20English.pdf)
+
 ## Engagement focus
 
 Maintain controller/processor, privacy-by-design, processing, risk, vendor, transfer, rights, incident, change, and exercise evidence.
@@ -45,7 +49,7 @@ If the **Rights, security, and incident-readiness record** workpaper lacks the r
 
 ## Cadence and renewal
 
-Review quarterly and annually. Confirm which dates the governing source or agreement makes binding.
+The engagement owner sets review dates from the risks, changes and commitments in scope.
 
 ## Completion and handoff
 

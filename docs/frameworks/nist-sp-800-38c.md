@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 800-38C](https://csrc.nist.g
 
 **CCM deployment review.** Trace a CCM implementation to nonce management, associated data handling and tag verification. Review benign interoperability and rejected-message test records for the deployed version.
 
+Assess how the sender maintains nonce uniqueness for a key and how the receiver verifies the authentication result. Include restarts and multi-instance deployments in the evidence request. [Source for this check](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-38c.pdf)
+
 ## Engagement focus
 
 Operate a governed lifecycle for in-scope uses of authenticated encryption with associated data based on CCM. Connect each use case to an approved purpose and scope, protected data and associated-data context, implementation and configuration decisions, key-management and input-handling dependencies, interfaces, access, logging, validation, supplier dependencies, changes, incidents, transition planning, and retirement. A configuration extract, implementation record, vendor statement, test result, or audit log is evidence to assess; none alone proves suitable authenticated-encryption design, correct implementation, protected keying material, approved use, confidentiality or integrity, secure operation, or compliance.
@@ -51,7 +53,7 @@ If the **Release and failure-handling package** workpaper lacks the requested re
 
 ## Cadence and renewal
 
-Reconcile uses, owners, dependencies, interfaces, and suppliers quarterly; review authentication or decryption failures, implementation changes, exceptions, incidents, transition needs, and unresolved risks at least quarterly; and complete an annual management review after material cryptographic, product, provider, threat, or publication changes. Before annual renewal, an independent reviewer samples purpose-to-implementation-to-operation-to-review traceability; auditors test supplied evidence without selecting a mode or parameters, accessing keying material, changing configuration, approving exceptions, accepting risk, or attesting for management. Confirm which dates the governing source or agreement makes binding.
+Reconcile uses, owners, dependencies, interfaces, and suppliers under the operating plan; review authentication or decryption failures, implementation changes, exceptions, incidents, transition needs, and unresolved risks on the agreed schedule; and complete a management review after material cryptographic, product, provider, threat, or publication changes. At the scheduled review, an independent reviewer samples purpose-to-implementation-to-operation-to-review traceability; auditors test supplied evidence without selecting a mode or parameters, accessing keying material, changing configuration, approving exceptions, accepting risk, or attesting for management.
 
 ## Completion and handoff
 

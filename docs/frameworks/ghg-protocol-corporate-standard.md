@@ -34,6 +34,10 @@ Follow the [agent runbook](../agent-runbook.md). Obtain entity, reporting period
 6. **Review changes and comparability.** Route structural changes, method changes, source corrections and base-year questions through the approved recalculation policy. Preserve both prior and revised versions. Output: change bridge explaining movements without automatically attributing them to operational reductions.
 7. **Review disclosure and hand off.** Trace every reported figure and claim to the calculation population and approved method. Preserve estimates, exclusions, uncertainty and unresolved disagreements. Output: review packet and named publication/assurance decisions; no publication or assurance is implied by delivery.
 
+### Handle a material acquisition during the inventory year
+
+Apply the organization’s documented boundary and significance policy to determine whether the structural change requires recalculation of base-year emissions. Reconcile acquired activity data, factors and changed totals to the published baseline and preserve the original figures. Separate calculation changes from operational reductions and identify the applicable edition before adopting a consultation proposal. [Source for this decision](https://ghgprotocol.org/sites/default/files/ghgp/standards/ghg-protocol-revised.pdf#page=39)
+
 ## Evidence and test plan
 
 Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).

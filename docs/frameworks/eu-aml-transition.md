@@ -45,6 +45,10 @@ Create one work item per entity/obligation/change. Record current rule, future r
 | 7. Approve cutover | Accountable owners review prerequisites and residual issues. | Named go/no-go decision and authorized implementation window; AI cannot approve account or reporting actions. |
 | 8. Verify and monitor | Operations reconciles post-change populations, queues and access. | Readback of changed behavior, unresolved items with owners and next review date. |
 
+### Separate the readiness date from the obliged-entity date
+
+For a business with multiple activities, map current national obligations and future AML Regulation coverage by activity. Calendar July 10, 2027 for generally applicable AMLR duties and check the July 10, 2029 exception for covered professional football clubs and football agents. Retain the entity’s present AML controls and assign separate readiness work for an activity newly entering scope. [Source for this decision](https://eur-lex.europa.eu/eli/reg/2024/1624/oj/eng)
+
 ## Transition tests to prepare
 
 These original QA prompts test the approved implementation; legal owners supply actual thresholds, deadlines and rules.
@@ -95,7 +99,7 @@ Read and map the admitted evidence using the [two-pass evidence review](../two-p
 
 - **Request and owner:** MLRO/compliance, investigations, legal, security, audit, and independent-review owners provide monitoring governance/version records, alert/case workflow evidence, escalation and reporting-decision logs, access/audit trails, quality assurance results, findings, remediation plans, and independent review workpapers.
 - **Validate and limit:** Trace a selected redacted alert, scenario test, or review finding to the source record, assigned owner, human decision/escalation, limitation, corrective action, and closure follow-up. This cannot determine suspicion, require or make a report, close an alert, restrict an account, or attest to AML effectiveness.
-- **AI and trigger:** AI may organize approved case metadata, identify overdue review/actions, and draft non-sensitive evidence indexes; it cannot investigate independently, file a report, or decide a case. Humans decide alert disposition, reporting, account action, risk acceptance, and external communications. Refresh after a material monitoring change, control failure, supervisory update, significant case trend, and at quarterly/annual review.
+- **AI and trigger:** AI may organize approved case metadata, identify overdue review/actions, and draft non-sensitive evidence indexes; it cannot investigate independently, file a report, or decide a case. Humans decide alert disposition, reporting, account action, risk acceptance, and external communications. Refresh after a material monitoring change, control failure, supervisory update, significant case trend, and at the scheduled review/scheduled review.
 
 
 ## Cadence and renewal

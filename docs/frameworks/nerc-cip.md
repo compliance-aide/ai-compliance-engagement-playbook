@@ -10,6 +10,10 @@ FERC-approved US standards follow their implementation plans. A standard effecti
 
 **Registered-entity compliance monitoring.** Pin the registered function, jurisdiction, asset categorization and applicable requirement effective dates. Trace a BES Cyber System change through approval, baseline, verification and exceptions for the applicable monitoring period.
 
+### Reconcile the categorization approval
+
+For an engagement governed by CIP-002-5.1a, apply R1 and Attachment 1 to the in-scope asset population. Under R2, check that the responsible entity reviewed its identifications, updated them where necessary and obtained dated approval from the CIP Senior Manager or delegate at least once every 15 calendar months, including when none were identified. Carry the resulting classifications into each applicable CIP standard. Use the regional implementation plan for a different effective edition. [Source for this decision](https://www.nerc.com/globalassets/standards/reliability-standards/cip/cip-002-5.1a.pdf)
+
 ## Engagement focus
 
 Establish the registered entity, jurisdiction, and bulk-electric-system scope for the engagement date. Maintain accountable ownership, asset and change evidence, exercises, incident and recovery records, third-party dependencies, and dated exception decisions.
@@ -36,7 +40,7 @@ Read and map the admitted evidence using the [two-pass evidence review](../two-p
 - **Request and owner:** Request read-only operational records for access, configuration/change control, monitoring, vulnerability or remediation tracking, recovery exercises, incident response, and approved exceptions from operations, security, engineering, and recovery owners.
 - **Validate and limit:** Select a change, alert, or recovery exercise and trace it to the declared scope, dated source record, accountable reviewer, corrective action, and retest where applicable. This supports evidence of a recorded operating process; it cannot prove continuous effectiveness or authorize an operational change.
 
-### Compliance decision, event, and annual review record
+### Compliance decision, event, and scheduled review record
 
 - **Request and owner:** Request compliance calendar, effective-version watch, self-assessment workpapers, event/notification decision records, audit or inquiry correspondence where applicable, corrective-action register, and management-review minutes from compliance, legal, and leadership owners.
 - **Validate and limit:** Trace a selected assertion, event, or exception to contemporaneous facts, authorized human decision, required follow-up, and closure record. This supports governance accountability; it cannot make a regulator submission, determine reportability, or certify compliance.
@@ -47,11 +51,11 @@ If the **Operational security, change, and recovery evidence** workpaper lacks t
 
 ## Cadence and renewal
 
-Review operational signals quarterly and scope annually. Confirm which dates the governing source or agreement makes binding.
+Assign monitoring and scope-review dates from the applicable CIP standards and the approved compliance programme.
 
 ## Completion and handoff
 
-Return the indexed workpapers for **Registered entity, asset, and responsibility scope**, **Operational security, change, and recovery evidence**, **Compliance decision, event, and annual review record**. Include each outstanding decision, its owner and the evidence required to close it.
+Return the indexed workpapers for **Registered entity, asset, and responsibility scope**, **Operational security, change, and recovery evidence**, **Compliance decision, event, and scheduled review record**. Include each outstanding decision, its owner and the evidence required to close it.
 
 ## Universal engagement contract
 

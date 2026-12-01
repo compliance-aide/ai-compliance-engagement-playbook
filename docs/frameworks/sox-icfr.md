@@ -34,6 +34,10 @@ Obtain legal entity and location scope, prior deficiencies, significant accounts
 3. Reconcile the test population, select and explain samples, inspect approvals and reperform key calculations. For service organizations, inspect report scope, period, exceptions, complementary user controls and any bridge-period evidence.
 4. Accumulate deficiencies, compensating controls, aggregation and remediation evidence. Management evaluates severity and its fiscal year-end conclusion. Where applicable the independent registered public accounting firm conducts its own integrated audit, evaluates its evidence and issues its own opinion. [PCAOB AS 2201](https://pcaobus.org/oversight/standards/auditing-standards/details/AS2201)
 
+### Take interim testing through the year-end decision
+
+If testing stopped before year end, identify the untested period, personnel or system changes and evidence needed to roll the assessment forward. Aggregate deficiencies by risk and account, including compensating controls and when remediation actually operated. A material weakness at the assessment date precludes an effective ICFR conclusion. In an integrated audit, track the auditor’s written communications to management and the audit committee under AS 2201 and retain the year-end disposition. [Source for this decision](https://pcaobus.org/oversight/standards/auditing-standards/details/AS2201)
+
 ## Evidence and test plan
 
 Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).

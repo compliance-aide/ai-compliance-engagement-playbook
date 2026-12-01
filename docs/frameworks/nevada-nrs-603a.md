@@ -8,6 +8,10 @@
 
 **Security, online privacy and health-data applicability.** Separate data-collector breach duties, covered web-operator sales opt-outs and the consumer-health-data provisions. Match each activity to its definition, then test a request or response in the downstream system.
 
+### Run the verified sale opt-out to downstream suppression
+
+For an in-scope operator or data broker, identify its designated request address and confirm the individual’s verified opt-out reaches both existing and later-collected covered information. For an operator, record receipt, respond within 60 days, and retain any reasonably necessary extension notice for up to 30 more days. Keep the sale definition and exclusions tied to the actual transfer. A completed opt-out record still needs a readback against the next sale population. [NRS 603A.345 and .346](https://www.leg.state.nv.us/division/legal/lawlibrary/nrs/NRS-603A.html)
+
 ## Engagement focus
 
 Maintain a Nevada-specific record of in-scope consumer-information activities: entity and service scope, information categories and sources, web and online-service behavior, privacy notices, consumer-request handling, security measures, supplier relationships, retention and destruction, event evidence, and approved external communications. Keep statutory version changes and any health-data or sectoral applicability questions in the legal review record.
@@ -32,7 +36,7 @@ If the source records disagree with the activity-specific privacy decision works
 
 ## Cadence and renewal
 
-Review annually and before material website, online-service, data-practice, supplier, notice, request, or incident changes. Confirm which dates the governing source or agreement makes binding.
+Review on the agreed schedule and before material website, online-service, data-practice, supplier, notice, request, or incident changes.
 
 ## Completion and handoff
 

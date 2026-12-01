@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 1314](https://csrc.nist.gov/
 
 **Scaled RMF decision package.** Choose a business-critical system, name the small enterprise’s decision owner, and document the smallest viable set of RMF artifacts. Trace a residual risk through control, assessment and disposition.
 
+Document who can approve the scaled risk decision for this business. After implementation, monitor the chosen safeguards and set a trigger for returning to a prior RMF step when the system changes. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1314.pdf)
+
 ## Engagement focus
 
 Manage a practical year-round risk engagement for a small or under-resourced organization without pretending that limited capacity removes accountability. Connect mission priorities, services, data, assets, people, suppliers, risks, safeguards, evidence, exceptions, incidents, and improvement work in one understandable operating record. Establish a sustainable rhythm that is proportionate to real exposure and capability, while keeping important decisions visible and reviewable.
@@ -40,7 +42,7 @@ If the source records disagree with the scaled RMF decision package, retain the 
 
 ## Cadence and renewal
 
-Reconcile the inventory, key risks, owners, evidence currency, and open actions at least quarterly; review material changes and incidents promptly; and conduct an annual management review that sets priorities and resource decisions for the next cycle. Confirm which dates the governing source or agreement makes binding.
+Reconcile the inventory, key risks, owners, evidence currency, and open actions on the agreed schedule; review material changes and incidents promptly; and conduct a management review that sets priorities and resource decisions for the next cycle.
 
 ## Completion and handoff
 

@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 1800-21](https://csrc.nist.g
 
 **COPE lifecycle and privacy review.** Trace a corporate-owned personally enabled device through enrollment, policy assignment, permitted personal use and retirement. Confirm monitoring and wipe limits with privacy and mobile administrators.
 
+Resolve personal-use and monitoring expectations before enrollment. For a lost or retired device, reconcile the enterprise-data action with the approved privacy boundary and the mobile management receipt. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1800-21.pdf)
+
 ## Engagement focus
 
 Manage a year-round engagement for corporate-owned, personally enabled mobile devices. Connect device inventory, ownership, enrollment, permitted personal use, enterprise data boundaries, identities, applications, network access, management configuration, monitoring, support, exceptions, offboarding, and evidence. Make the boundary between organizational control and employee privacy explicit; a management-tool signal is evidence for human review, not automatic authority to inspect, wipe, suspend, or discipline.
@@ -51,7 +53,7 @@ If the **Access, configuration, and support package** workpaper lacks the reques
 
 ## Cadence and renewal
 
-Reconcile ownership, enrollment, management posture, and high-risk access quarterly; review material device or policy changes promptly; and conduct an annual privacy and mobile-governance review. Confirm which dates the governing source or agreement makes binding.
+Reconcile ownership, enrollment, management posture, and high-risk access on the agreed schedule; review material device or policy changes promptly; and conduct an annual privacy and mobile-governance review.
 
 ## Completion and handoff
 

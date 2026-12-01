@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 800-57 Part 1 Rev. 5](https:
 
 **Key lifecycle and cryptoperiod register.** Inventory key types, protection needs, cryptoperiods and lifecycle states. Verify rollover and retirement using identifiers and audit records while excluding key values.
 
+Track key state, purpose and protection through compromise, revocation, recovery and destruction. Review how the application handles data protected before a key was compromised or retired. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-57pt1r5.pdf)
+
 ## Engagement focus
 
 Operate a governed lifecycle for cryptographic keys and related security parameters across approved systems, services, applications, and suppliers. Maintain traceability from business use and data sensitivity to ownership, key purpose, generation or establishment, protection, access, rotation or replacement, backup and recovery, suspension, compromise response, archival where permitted, and destruction. A key-inventory record, successful rotation, or technical scan is evidence to assess; it does not prove correct cryptographic design, secure implementation, lawful processing, or complete key coverage.
@@ -51,7 +53,7 @@ If the **Lifecycle event and recovery package** workpaper lacks the requested re
 
 ## Cadence and renewal
 
-Reconcile key inventories and ownership quarterly; review aging, access, rotation, exceptions, provider changes, recovery evidence, and unresolved findings at least quarterly; and complete an annual management review after material system, cryptographic, supplier, data-classification, or regulatory changes. Before annual renewal, an independent reviewer samples key records through lifecycle events and verifies closure evidence; auditors test the evidence trail without generating or accessing keys, changing cryptographic configuration, approving exceptions, accepting risk, or attesting for management. Confirm which dates the governing source or agreement makes binding.
+Reconcile key inventories and ownership under the operating plan; review aging, access, rotation, exceptions, provider changes, recovery evidence, and unresolved findings on the agreed schedule; and complete a management review after material system, cryptographic, supplier, data-classification, or regulatory changes. At the scheduled review, an independent reviewer samples key records through lifecycle events and verifies closure evidence; auditors test the evidence trail without generating or accessing keys, changing cryptographic configuration, approving exceptions, accepting risk, or attesting for management.
 
 ## Completion and handoff
 

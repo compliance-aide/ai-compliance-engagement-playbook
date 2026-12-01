@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 1301](https://csrc.nist.gov/
 
 **Paired Organizational Profiles and implementation plan.** Define one organizational unit and horizon. Gather evidence for Current Profile outcomes, agree target outcomes with management and assign funded actions to the measured differences.
 
+At the end of implementation, update the Current Profile, compare it again to the Target Profile and preserve the actions that remain unfunded or unverified. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1301.pdf)
+
 ## Engagement focus
 
 Manage organizational profiles as living decision-support records that connect business objectives, stakeholder expectations, threats, requirements, cybersecurity outcomes, current conditions, target conditions, gaps, priorities, and investment choices. Make clear whether each profile is enterprise-wide, service-specific, product-specific, or scoped to another defined boundary. Preserve the assumptions, sources, owners, and approval history behind each selected outcome so profile updates do not become untraceable spreadsheet edits.
@@ -40,7 +42,7 @@ If the source records disagree with the paired Organizational Profiles and imple
 
 ## Cadence and renewal
 
-Review profiles at least quarterly for evidence freshness, ownership, target progress, and material changes. Revisit them after an incident, service or architecture change, supplier change, acquisition, regulatory development, strategic shift, or material new risk. Conduct an annual profile review that confirms scope, stakeholder needs, current and target conditions, remaining gaps, resourcing decisions, and next-year priorities. Confirm which dates the governing source or agreement makes binding.
+Review profiles on the agreed schedule for evidence freshness, ownership, target progress, and material changes. Revisit them after an incident, service or architecture change, supplier change, acquisition, regulatory development, strategic shift, or material new risk. Conduct an annual profile review that confirms scope, stakeholder needs, current and target conditions, remaining gaps, resourcing decisions, and next-year priorities.
 
 ## Completion and handoff
 

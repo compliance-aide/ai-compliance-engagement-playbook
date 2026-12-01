@@ -6,7 +6,7 @@
 
 Start with the [official BPK record for Law 27 of 2022](https://peraturan.bpk.go.id/Details/229798/uuno-27-tahun-2022) and [Komdigi legal text](https://jdih.komdigi.go.id/produk_hukum/view/id/832/t/crc32/). The BPK record was read on 2026-09-04; it lists the law as in force and flags constitutional decision 151/PUU-XXII/2024 affecting Article 53(1)(b). Have counsel verify that decision before using an old checklist for appointment criteria. An empty related-rules field on another index does not prove there are no subsequent decisions or implementing measures.
 
-The full statutory text, judgment and current implementing/sector rules have not been reconciled for this draft. The Komdigi text could not be retrieved beyond its initial portion during the author check. Qualified Indonesian legal review must establish current coverage, duties, deadlines, authority and official submission routes before execution. Do not convert a source-access gap into an exemption or rely on a historical transition period without checking its end date.
+Use the [official text of Law No. 27 of 2022](https://peraturan.bpk.go.id/Download/224884/UU%20Nomor%2027%20Tahun%202022.pdf) for the Article 46 breach branch. Have Indonesian counsel reconcile the applicable court decision, implementing rules, sector requirements and current submission route for the processing activity before relying on a legal determination.
 
 ## Engagement focus
 
@@ -31,6 +31,10 @@ Record entities, services, jurisdictional facts, purposes, data categories, subj
 5. **Review processors and transfers.** Compare approved instructions, contracts and destinations with actual configuration and logs. Link each cross-border route to its legal decision, conditions and review trigger. Examine onward recipients and remote support access rather than just the hosting region. Do not approve a transfer because a supplier has a security certificate or standard contract. Escalate unsupported routes and retain the actual observed facts.
 6. **Review safeguards, incidents and lifecycle outcomes.** Link protection measures and detection evidence to the scoped data. For an event, preserve the factual timeline, affected population, uncertainty and evidence provenance; obtain counsel's reporting decision and approved timing rule promptly. Do not import a deadline from GDPR or a neighboring country's law. Reconcile retention and authorized erasure across processors, backups and failed jobs; resolve preservation conflicts before destruction.
 7. **Verify remediation and prepare decisions.** Define expected outcomes for authorized synthetic QA before running it. Capture exact configuration, actual result, deviations, owner and retest evidence. Reconcile all scoped findings and unresolved obligations. Named humans approve legal conclusions, external communications and closure; retain open gaps with next actions rather than issuing an unconditional readiness claim.
+
+### Prepare both written notifications after protection fails
+
+When the controller identifies a qualifying personal-data protection failure, preserve the chronology and apply the three-times-24-hour written-notice requirement to the data subjects and the statutory institution. Document the affected information, when and how it was disclosed, and response and recovery measures. Confirm the competent filing destination for the engagement date and assess the additional public notification branch for the specified circumstances. [Law 27/2022, Art. 46](https://peraturan.bpk.go.id/Download/224884/UU%20Nomor%2027%20Tahun%202022.pdf)
 
 ## Evidence and test plan
 

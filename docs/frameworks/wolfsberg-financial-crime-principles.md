@@ -8,6 +8,10 @@
 
 **Financial-crime program effectiveness review.** Select the institution’s locally adopted outcome and relevant legal requirement. Trace an alert through data lineage, investigator decision, quality review and remediation while protecting case confidentiality.
 
+### Challenge a claimed improvement in monitoring effectiveness
+
+Ask the institution to identify priority risks and the outcomes it expects for lawful reporting, useful information and risk-based controls. Compare an activity count with evidence of quality or actual coverage and inspect a missed or low-value result. Use local law for reporting decisions and keep the results of independent challenge and remediation. [Source for this decision](https://wolfsberg-group.org/resources/2024-statement-on-effective-monitoring-for-suspicious-activity/157)
+
 ## Engagement focus
 
 Define voluntary use case and local-law boundary; maintain governance, data, monitoring, investigation, third-party, outcome, automation, override, and remediation evidence.
@@ -45,7 +49,7 @@ If the **Customer, transaction-monitoring, and investigation evidence** workpape
 
 ## Cadence and renewal
 
-Review quarterly and annually. Confirm which dates the governing source or agreement makes binding.
+The engagement owner sets review dates from the risks, changes and commitments in scope.
 
 ## Completion and handoff
 

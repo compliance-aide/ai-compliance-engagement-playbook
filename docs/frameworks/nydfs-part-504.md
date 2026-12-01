@@ -8,6 +8,10 @@
 
 **Transaction-monitoring and filtering program.** Reconcile transaction sources with monitoring and filtering program coverage. Trace a change through validation, exceptions and the evidence used for the annual governing-body or senior-officer decision.
 
+### Close the annual transaction-monitoring and filtering filing
+
+Determine whether the entity is a regulated institution under Part 504. Reconcile source feeds and test coverage for both suspicious-activity monitoring and sanctions filtering. Document known areas needing material improvement, remediation work and decision evidence. The board or senior officer reviews the underlying records and the authorized filer submits the resolution or finding to DFS by April 15 for the preceding calendar year. Submit only the required certification form electronically. Material improvement work under § 504.3(d) must be documented and does not remove the filing duty. Keep supporting schedules, data and remediation records available for examination for five years. Record this receipt separately from the Part 500 filing. [Source for this decision](https://www.dfs.ny.gov/apps_and_licensing/banks_and_trusts/home)
+
 ## Engagement focus
 
 Maintain scope, filing ownership, program change, data quality, tuning, governance, testing, alert performance, training, independent testing, remediation, and certification-support evidence.
@@ -45,7 +49,7 @@ If the **Data quality, scenario/filter, and independent-testing record** workpap
 
 ## Cadence and renewal
 
-Review quarterly and annually. Confirm which dates the governing source or agreement makes binding.
+Calendar the April 15 filing for the preceding calendar year. Retain supporting records, including material issues and their remediation, for five years under Part 504.4. [DFS transaction monitoring](https://www.dfs.ny.gov/industry_guidance/transaction_monitoring)
 
 ## Completion and handoff
 

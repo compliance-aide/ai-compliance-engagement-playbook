@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 800-161 Rev. 1](https://csrc
 
 **Supplier risk and decision package.** Select the supplier, product, acquisition stage and critical mission dependency. Compare due-diligence claims with evidence, contractual protections and downstream dependencies, then assign remaining gaps before award.
 
+Use Appendix D's scoping and assessment material to define the supplier, offering, criticality and evidence gaps. Check the proposed response with the acquiring authority and retain the purchaser’s residual exposure after contract signature. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-161r1-upd1.pdf)
+
 ## Engagement focus
 
 Maintain assessment universe, tiering, supplier/product criticality, due diligence, corroboration, confidence, residual-risk, vulnerability, concentration, resilience, and closure evidence.
@@ -36,7 +38,7 @@ If the source records disagree with the supplier risk and decision package, reta
 
 ## Cadence and renewal
 
-Review quarterly and annually. Confirm which dates the governing source or agreement makes binding.
+The engagement owner sets review dates from the risks, changes and commitments in scope.
 
 ## Completion and handoff
 

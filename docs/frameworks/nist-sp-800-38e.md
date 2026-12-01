@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 800-38E](https://csrc.nist.g
 
 **Storage-confidentiality scope decision.** Identify each protected storage device and the XTS implementation. Check key management, storage encryption coverage and any independent integrity requirement for the actual use case.
 
+Confirm XTS-AES is being assessed for storage confidentiality and record the storage data-unit assumptions. Require independent support for claims of integrity or transport protection. [Source for this check](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-38e.pdf)
+
 ## Engagement focus
 
 Operate a governed lifecycle for in-scope storage-device confidentiality uses. Connect each use case to an approved purpose and scope, device and data context, implementation and configuration decisions, key-management dependencies, access and lifecycle controls, validation, supplier dependencies, changes, incidents, transition planning, and retirement. Explicitly document the security properties the use is intended to provide and those it is not intended to provide. A configuration extract, device inventory, vendor statement, test result, or audit log is evidence to assess; none alone proves suitable design, correct implementation, protected keying material, approved use, protected data, secure operation, or compliance.
@@ -51,7 +53,7 @@ If the **Build, provisioning, and operational package** workpaper lacks the requ
 
 ## Cadence and renewal
 
-Reconcile devices, owners, dependencies, configurations, and suppliers quarterly; review cryptographic alerts, device or configuration changes, exceptions, incidents, transition needs, and unresolved risks at least quarterly; and complete an annual management review after material cryptographic, device, provider, threat, or publication changes. Before annual renewal, an independent reviewer samples purpose-to-implementation-to-operation-to-review traceability; auditors test supplied evidence without selecting a mode or parameters, accessing keying material, changing device configuration, approving exceptions, accepting risk, or attesting for management. Confirm which dates the governing source or agreement makes binding.
+Reconcile devices, owners, dependencies, configurations, and suppliers under the operating plan; review cryptographic alerts, device or configuration changes, exceptions, incidents, transition needs, and unresolved risks on the agreed schedule; and complete a management review after material cryptographic, device, provider, threat, or publication changes. At the scheduled review, an independent reviewer samples purpose-to-implementation-to-operation-to-review traceability; auditors test supplied evidence without selecting a mode or parameters, accessing keying material, changing device configuration, approving exceptions, accepting risk, or attesting for management.
 
 ## Completion and handoff
 

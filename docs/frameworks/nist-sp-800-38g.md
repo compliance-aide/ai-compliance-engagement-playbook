@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 800-38G](https://csrc.nist.g
 
 **Format-preserving encryption risk disposition.** Identify the format-preserving scheme, domain, data format and deployed version. Compare the approved use against NIST’s current revision history and escalate weak or unsupported domain assumptions.
 
+Register the actual format, domain size and mode for each use. Check current NIST revision status and the protocol's security assumptions before accepting deployment on small domains. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-38G.pdf)
+
 ## Engagement focus
 
 Operate a governed lifecycle for in-scope uses of format-preserving encryption. Connect each use case to an approved purpose and scope, data format and domain context, implementation and configuration decisions, key-management and input-handling dependencies, interfaces, access, logging, validation, supplier dependencies, changes, incidents, transition planning, and retirement. A configuration extract, implementation record, supplier statement, test result, or audit log is evidence to assess; none alone proves suitable design, correct implementation, protected keying material, approved use, safe handling of the data format, secure operation, or compliance.
@@ -51,7 +53,7 @@ If the **Deployment and data-path-operation package** workpaper lacks the reques
 
 ## Cadence and renewal
 
-Reconcile uses, owners, data domains, dependencies, interfaces, and suppliers quarterly; review cryptographic alerts, implementation changes, exceptions, incidents, transition needs, and unresolved risks at least quarterly; and complete an annual management review after material cryptographic, data-format, product, provider, threat, or publication changes. Before annual renewal, an independent reviewer samples purpose-to-implementation-to-operation-to-review traceability; auditors test supplied evidence without selecting a method or parameters, accessing keying material, changing configuration, approving exceptions, accepting risk, or attesting for management. Confirm which dates the governing source or agreement makes binding.
+Reconcile uses, owners, data domains, dependencies, interfaces, and suppliers under the operating plan; review cryptographic alerts, implementation changes, exceptions, incidents, transition needs, and unresolved risks on the agreed schedule; and complete a management review after material cryptographic, data-format, product, provider, threat, or publication changes. At the scheduled review, an independent reviewer samples purpose-to-implementation-to-operation-to-review traceability; auditors test supplied evidence without selecting a method or parameters, accessing keying material, changing configuration, approving exceptions, accepting risk, or attesting for management.
 
 ## Completion and handoff
 

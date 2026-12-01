@@ -10,6 +10,8 @@
 
 The program route below comes from [32 CFR part 170, §§ 170.14–170.24](https://www.govinfo.gov/content/pkg/CFR-2025-title32-vol1/pdf/CFR-2025-title32-vol1-part170.pdf). The Department suspended the planned November 10, 2026 Phase II rollout and subsequent implementation milestones while maintaining Phase I self-assessments. Check the solicitation, modifications, and any newer implementation notice before scheduling formal work in 2027. [the Department’s July 13, 2026 implementation notice](https://business.defense.gov/Engage/News/Article/4542563/forging-the-arsenal-of-freedom-department-of-war-suspends-cmmc-phase-ii-require/).
 
+**Apply the Level 3 closeout rule.** The Level 3 score divided by 24 must reach 0.8. Screen every proposed deferred item against the seven prohibited identifiers in § 170.21(a)(3)(ii), including both incident-response requirements. A missing security operations center prevents conditional status even with a score of 23. DCMA DIBCAC performs the closeout on the originally deferred requirements within 180 days of the Conditional Status Date. Track the closeout affirmation and both annual status affirmations. [Governing source](https://www.govinfo.gov/content/pkg/CFR-2025-title32-vol1/pdf/CFR-2025-title32-vol1-sec170-21.pdf)
+
 ## Engagement focus
 
 Maintain a traceable, contract-aware engagement record for advanced protection activities: in-scope systems and data, accountable owners, implementation evidence, assessment preparation, changes, findings, corrective actions, and supplier dependencies.
@@ -26,6 +28,8 @@ Authorized organizational leaders set scope and risk decisions; system teams mai
 The [current program overview](https://dodcio.defense.gov/CMMC/about/) reports a Phase II implementation pause. The existence of a 2024 guide does not establish a current contractual obligation or an available assessment appointment. Contracts personnel must resolve current direction and the actual requirement before proceeding with the formal assessment route. Keep preparation work available while that decision is pending.
 
 ## Before starting
+
+**Rebuild the Level 3 asset population.** Under paragraphs (d) and (e), verify the Level 3 scope equals or is contained within the finalized Level 2 scope and that Level 2 assessment POA&M items are closed. Reclassify assets using Table 5. Assets previously treated as contractor risk-managed at Level 2 are treated as CUI assets at Level 3. Apply Table 6 to external providers and substantiate inherited functions with the service description, responsibility matrix and operational evidence. [32 CFR § 170.19](https://www.govinfo.gov/content/pkg/CFR-2025-title32-vol1/pdf/CFR-2025-title32-vol1-sec170-19.pdf)
 
 Use the [agent runbook](../agent-runbook.md). Name the contract, system, evidence and assessment owners. Record the approved boundary, source versions, handling environment and intended deliverable. Keep CUI and protected operational evidence in authorized systems; agent workpapers use permitted metadata and references. Distinguish preparation observations, human readiness decisions and official government findings.
 
@@ -74,7 +78,7 @@ Read and map the admitted evidence using the [two-pass evidence review](../two-p
 
 - **Request and owner:** Executives, contracts, and security owners provide leadership reviews, supplier assurance records, exceptions, risk decisions, status reports, and controlled drafts of assessment-related communications.
 - **Validate and limit:** Trace a selected decision or supplier record to authority, rationale, limitation, expiry, action owner, and subsequent review. This cannot accept risk, make an affirmation, submit to a government system, or certify a supplier.
-- **AI and trigger:** AI may flag stale decisions and overdue actions. Authorized humans approve risk and any external representation. Review quarterly, annually, and after a significant supplier, incident, or service-boundary change.
+- **AI and trigger:** AI may flag stale decisions and overdue actions. Authorized humans approve risk and any external representation. Review on the agreed schedule and after a significant supplier, incident, or service-boundary change.
 
 ## Cadence and renewal
 

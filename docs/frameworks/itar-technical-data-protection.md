@@ -12,6 +12,8 @@
 
 When counsel evaluates encrypted transmission or storage under §120.54(a)(5), record the basis for every applicable condition. Review the data classification, authorized recipients and key access, and the actual locations of transmission and storage against the current §126.1 references in paragraphs (iv) and (v). Retain counsel’s disposition and the architecture evidence in the approved export-control system. Recheck the version in force on the event date. [Current 22 CFR §120.54](https://www.ecfr.gov/current/title-22/chapter-I/subchapter-M/part-120/subpart-C/section-120.54)
 
+**Test the encrypted-data conditions before relying on them.** For a proposed storage or transmission route under § 120.54(a)(5), counsel checks each condition, including unclassified status, end-to-end encryption, cryptographic protections and the sending country, destination, storage locations and authorized recipients. Trace key access and any plaintext endpoint before accepting the service. Refer a proposed release of access information or decrypted technical data for its own authorization analysis. [Governing source](https://www.govinfo.gov/content/pkg/CFR-2025-title22-vol1/pdf/CFR-2025-title22-vol1-sec120-54.pdf)
+
 ## Engagement focus
 
 Maintain controlled-data assets, authorization, storage, collaboration, cloud, remote, foreign-person, third-party, travel, incident, and suspected-release evidence.
@@ -49,7 +51,7 @@ If the **Access, collaboration, and third-party package** workpaper lacks the re
 
 ## Cadence and renewal
 
-Review quarterly and annually. Confirm which dates the governing source or agreement makes binding.
+The engagement owner sets review dates from the risks, changes and commitments in scope.
 
 ## Completion and handoff
 

@@ -14,6 +14,8 @@ Publisher record checked December 1, 2026. [NIST SP 800-63B-4](https://csrc.nist
 
 **Authenticator lifecycle and recovery decision.** Trace authenticator enrollment, routine authentication, recovery and invalidation at the selected AAL. Review fallback and helpdesk evidence for any path that weakens the assurance decision.
 
+For AAL2, verify that the verifier offers a phishing-resistant option. For AAL3, test the required phishing-resistant authentication and non-exportable key against the design and validation evidence, including the recovery route. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63b-4.pdf)
+
 ## Engagement focus
 
 Identify covered identity journeys and accountable owners; govern authenticator

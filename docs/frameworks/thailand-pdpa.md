@@ -8,6 +8,10 @@
 
 **Privacy governance and breach review.** Establish controller, processor, purpose and lawful basis. Trace a cross-border transfer or breach to contractual and technical evidence and the DPO’s decision on notification.
 
+### Distinguish the Office report from high-risk notices
+
+Start from controller awareness and document whether a breach is unlikely to risk people’s rights and freedoms. Unless that exception applies, notify the Office without delay and, where feasible, within 72 hours. Where high risk is likely, the controller also informs affected people without delay with the remedy measures. Keep evidence of the evaluation, separate communications and any delay, and verify the Thai text and PDPC notification requirements. [Thailand PDPA §37(4), ETDA reference translation](https://www.etda.or.th/getattachment/e820df2c-848f-4e03-86cb-a9dad38cc713/ENG-Version.aspx)
+
 ## Engagement focus
 
 Maintain Thailand processing, purpose, product, vendor, request, incident, transfer, notice, and accountable-executive evidence.
@@ -45,7 +49,7 @@ If the **Rights, security, and breach-readiness evidence** workpaper lacks the r
 
 ## Cadence and renewal
 
-Review quarterly and annually. Confirm which dates the governing source or agreement makes binding.
+The engagement owner sets review dates from the risks, changes and commitments in scope.
 
 ## Completion and handoff
 

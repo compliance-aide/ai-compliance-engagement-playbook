@@ -10,6 +10,10 @@ The 2026 amending instrument phases in provisions on different dates. Reg. 20 an
 
 **Regulated firm AML review.** Confirm regulated activity and supervisor. Trace a risk classification through due diligence, beneficial-owner checks, ongoing monitoring and escalation to the nominated officer.
 
+### Separate retention from continuing permission to keep records
+
+For a closed relationship or completed occasional transaction, identify the relevant Regulation 40 start event and calculate the applicable five-year retention. At expiry, have the owner assess the statutory grounds for further retention or deletion. Preserve the decision and the actual disposal or lawful hold, including affected provider copies. [Source for this decision](https://www.legislation.gov.uk/uksi/2017/692/regulation/40)
+
 ## Engagement focus
 
 Maintain regulated-status, supervisor, service, risk assessment, CDD/EDD, ownership, monitoring, escalation, training, record, outsourcing, and amendment evidence.
@@ -47,7 +51,7 @@ If the **Customer due-diligence, ownership, and monitoring package** workpaper l
 
 ## Cadence and renewal
 
-Review quarterly and annually. Confirm which dates the governing source or agreement makes binding.
+The engagement owner sets review dates from the risks, changes and commitments in scope.
 
 ## Completion and handoff
 

@@ -8,6 +8,10 @@
 
 **Distribution platform review.** Separate developer and store responsibilities. Trace a published app from submission and security review through an update, issue escalation and communication to users.
 
+### Exercise a security-related app removal
+
+Trace a submitted vulnerability through the designated channel, receipt, triage and the store’s decision to restrict or remove an app. Obtain evidence of communications with the developer and affected users where the code calls for them, and verify the disposition or reinstatement. Capture store and developer responsibilities separately. [Source for this decision](https://www.gov.uk/government/publications/code-of-practice-for-app-store-operators-and-app-developers/code-of-practice-for-app-store-operators-and-app-developers-new-updated-version)
+
 ## Engagement focus
 
 Set the engagement boundary around the organisation's role in the app ecosystem: operator, app developer, platform developer, or more than one of those roles. Maintain a register of stores, apps, developer accounts, distribution channels, versions, permissions, support status, security and privacy decision points, and the customer or regulator communications that apply. Separate voluntary code readiness from binding privacy, consumer, sector, contract, and incident-notification obligations; record the owner and governing source for each separate duty.
@@ -47,7 +51,7 @@ If the **Secure build, publication, and vulnerability package** workpaper lacks 
 
 ## Cadence and renewal
 
-Review the register and material security decisions each quarter; exercise the removal, emergency-update, and vulnerable-app communication paths at least annually. Confirm which dates the governing source or agreement makes binding.
+Review the register and material security decisions under the operating plan; exercise the removal, emergency-update, and vulnerable-app communication paths on the agreed schedule.
 
 ## Completion and handoff
 

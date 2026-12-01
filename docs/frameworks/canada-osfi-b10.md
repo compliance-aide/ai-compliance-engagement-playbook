@@ -41,6 +41,10 @@ Follow the [agent runbook](../agent-runbook.md). Name the regulated entity, arra
 | 7. Monitor and remedy | Service owners compare actual performance and control evidence with expectations. Route incidents, changes and threshold breaches to risk/specialist owners; assign correction and retest. | Monitoring/finding/action trail with escalation dates. Ticket closure alone does not prove recovery or effective correction. |
 | 8. Renew, change or exit | Owners reassess changed services, ownership, subcontractors, geography and concentration before the next decision. Execute exit only under applicable approval, then verify transition and residual obligations. | Recorded decision, verified outcome and continuing records/data obligations with owners. |
 
+### Challenge a critical supplier’s exit plan
+
+Reconcile the arrangement with subcontractors and concentration exposures. Have the service owner demonstrate how the institution would maintain the critical activity if the provider failed, including access to records and transition to an alternate arrangement. Record gaps, timing and the accountable owner. Use the risk of the specific arrangement to decide which exit work is appropriate and retain that rationale. [Source for this decision](https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/third-party-risk-management-guideline)
+
 ## Evidence and test plan
 
 Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).

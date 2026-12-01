@@ -8,6 +8,10 @@
 
 **Rail operator directive review.** Confirm coverage and the directive or amendment actually served on the operator. Keep sensitive security information in its approved location and trace one required measure to evidence and the designated coordinator.
 
+### Use the operator’s served directive for the work calendar
+
+Obtain the current served directive, amendments, applicability notice and any TSA-approved alternatives using authorized access. Reconcile the operator’s implementation plan and cybersecurity assessment plan to each required deliverable and its specified deadline. Verify actual submission/approval and the annual update if required. Public redacted material cannot establish confidential or operator-specific conditions. [Source for this decision](https://www.tsa.gov/sites/default/files/tsa-security-directive-1580_82-2022-01c-and-memo-508c.pdf)
+
 ## Engagement focus
 
 Maintain an owner-approved record of covered rail operations, critical cyber-system scope, plans and exercises, evidence of operational safeguards, material changes, incidents, testing, remedial actions, and official communications.

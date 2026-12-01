@@ -4,7 +4,7 @@
 
 ## Engagement decisions for December 2026 and early 2027
 
-1. The security official and business owners identify covered-entity and business-associate activities. Trace ePHI through users, devices, vendors, backup and disposal. For each risk-analysis finding record the threat, vulnerability, potential impact, proposed safeguard and owner. For addressable specifications document the reasoned decision and any equivalent alternative. [HHS Security Rule](https://www.hhs.gov/hipaa/for-professionals/security/index.html)
+1. The security official and business owners identify covered-entity and business-associate activities. Trace ePHI through users, devices, vendors, backup and disposal. For each risk-analysis finding record the threat, vulnerability, potential impact, proposed safeguard and owner. For each addressable specification, assess whether it is reasonable and appropriate in this environment, considering its likely contribution to protecting ePHI. Implement it when it is. Otherwise, document why and implement an equivalent alternative if reasonable and appropriate. Where neither is appropriate, record how the underlying standard is met. [HHS Security Rule](https://www.hhs.gov/hipaa/for-professionals/security/index.html)
 2. Map the access policy to a terminated user's access revocation and the contingency plan to a restoration record with a usability check. Keep implementation date, failed results, remediation and retest alongside the approved policies. Distinguish ongoing risk management and periodic evaluation from a certification engagement. Link suspected unauthorized use or disclosure to the [breach packet](hitech-breach-readiness.md).
 3. Keep proposed Security Rule changes in a planning register. The November 2026 final **Privacy Rule** has a **19 January 2027** effective date and **19 July 2027** compliance date. Assign the privacy lead the access procedures, app delivery, workforce training and evidence of delivery affected by that change. [HHS regulatory initiatives](https://www.hhs.gov/hipaa/for-professionals/regulatory-initiatives/index.html) · [Published Privacy Rule and dates](https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23429.htm)
 
@@ -12,7 +12,7 @@
 
 Use the [Security Rule](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164/subpart-C) and [HHS overview](https://www.hhs.gov/hipaa/for-professionals/security/laws-regulations/index.html). The overview read 2026-09-04 explicitly distinguishes the rule currently in effect from proposed modifications. Do not silently turn a proposal into a current obligation.
 
-HHS identifies covered entities and business associates, ePHI scope, risk analysis and administrative, physical and technical safeguards. This guide does not decide entity status or replace the binding text. Full regulation, current amendments, implementation-specification treatment and organization-specific legal interpretation remain to be verified before final conclusions. Privacy and breach-notification obligations require their own applicable analysis.
+HHS identifies covered entities and business associates, ePHI scope, risk analysis and administrative, physical and technical safeguards. This guide does not decide entity status or replace the binding text. The current §164.306(d) implementation decision and selected §164.308 and §164.316 duties were checked on 1 December 2026. Reconcile the remaining provisions and amendments to the engagement’s scope before final conclusions. [HHS on addressable and required specifications](https://www.hhs.gov/hipaa/for-professionals/faq/what-is-the-difference-between-addressable-and-required-implementation-specifications/index.html) Privacy and breach-notification obligations require their own applicable analysis.
 
 ## Engagement focus
 
@@ -37,6 +37,12 @@ Follow the [agent runbook](../agent-runbook.md). Record entity/role decisions, s
 5. **Test actual practices.** Reconcile the evidence packages below with approved criteria and QA methods. Record expectation, observed outcome, period/build and gaps. Output: test results covering technical and non-technical practices without claiming untested populations passed.
 6. **Verify response and correction.** Trace incidents, contingency exercises and remediation through actual actions and retests. Preserve separate legal notification decisions. Output: findings and recovery evidence, including inaccessible data and failed handoffs.
 7. **Evaluate and hand off.** Review environmental changes, evidence completeness and unresolved disagreements. Deliver bounded conclusions to the authorized owners. Output: versioned report, next actions and review triggers; no automatic compliance certification.
+
+### Emergency operations and document retention
+
+Walk a loss-of-access scenario with clinical operations and IT. Under §164.308(a)(7), request the backup, recovery and emergency-mode procedures separately. Trace restored ePHI to a critical workflow that must continue under emergency conditions. Record how the organization evaluated the addressable plan-testing and application/data criticality specifications under §164.306(d). A failed recovery reopens the applicable plan and risk-management action.
+
+Give the records owner the policy version, approval, last-effective date and implementation record. Keep required Security Rule documentation for six years from creation or last effective date, whichever is later. Verify that implementers can retrieve the applicable version and see updates after environmental or operational changes. [45 CFR §§164.306(d), 164.308(a)(7), 164.316(b)](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164/subpart-C)
 
 ## Evidence and test plan
 

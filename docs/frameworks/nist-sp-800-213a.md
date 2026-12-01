@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 800-213A](https://csrc.nist.
 
 **IoT capability acceptance record.** Translate a chosen device or supplier capability into an observable requirement and acceptance test. Verify manufacturer support evidence against the product model, release and expected service life.
 
+Map the selected device technical and supporting capabilities to the specific acquisition use case. Record which vendor can supply evidence of updates and support after handover. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-213A.pdf)
+
 ## Engagement focus
 
 Operate a year-round evidence process for the cybersecurity capabilities expected of in-scope connected devices and their supporting parties. Start with approved organization needs and device context, then maintain an understandable relationship among the requested capabilities, device and service boundaries, responsible suppliers, verification method, deployment condition, operating evidence, known limitations, and disposition of gaps.
@@ -40,7 +42,7 @@ If the source records disagree with the ioT capability acceptance record, retain
 
 ## Cadence and renewal
 
-Reconcile device models, versions, owners, evidence coverage, and supplier support at least quarterly; reassess gaps and changed capability needs when vulnerabilities, firmware, operating context, or supplier commitments change; and perform a management review annually. Confirm which dates the governing source or agreement makes binding.
+Reconcile device models, versions, owners, evidence coverage, and supplier support under the operating plan; reassess gaps and changed capability needs when vulnerabilities, firmware, operating context, or supplier commitments change; and perform a management review on the agreed schedule.
 
 ## Completion and handoff
 

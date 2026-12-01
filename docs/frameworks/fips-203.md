@@ -8,6 +8,8 @@
 
 Publisher record checked December 1, 2026. [FIPS 203](https://csrc.nist.gov/pubs/fips/203/final), published August 13, 2024. Read the publisher’s planning note and record the disposition of any draft or errata affecting the implementation.
 
+Inspect the implementer’s validation and interoperability evidence for all three operations and the exact parameter set. Track how a consuming protocol authenticates the peer and uses the established key as separate integration decisions. [Source for this check](https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.203.pdf)
+
 ## Engagement focus
 
 Operate a governed inventory-and-migration process for in-scope key-establishment uses that may adopt FIPS 203. Connect business and data-protection needs, protocols and applications, dependencies, cryptographic-module and provider versions, migration design, interoperability and performance testing, rollout approvals, exceptions, rollback readiness, and lifecycle evidence to accountable owners. A vendor announcement, lab result, or enabled setting is evidence to assess; it does not prove a deployment is suitable, interoperable, validated, quantum-safe in context, or compliant.

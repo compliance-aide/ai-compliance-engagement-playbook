@@ -35,6 +35,10 @@ Follow the [agent runbook](../agent-runbook.md). Create a scope record and one w
 | 7. Remediate and retest | Owners implement authorized changes; reviewers test the corrected design and subsequent operation. | Retest evidence plus remaining historical-period limitations; a new control does not rewrite earlier failures. |
 | 8. Approve and renew | Management and oversight review unresolved issues, monitoring and the proposed representation. | Named decision, supported scope and limitations, next review triggers and accountable handoff. |
 
+### Decide whether components operate together
+
+For the agreed objective, map relevant principles to controls and evidence of their design and operation. Evaluate findings both individually and across the five components. Escalate a missing or nonfunctioning principle or component and demonstrate how the components operate together before management makes an effectiveness conclusion. [Source for this decision](https://www.coso.org/internal-control)
+
 ## Failure branches and decisions
 
 - **No reliable population:** record what cannot be reconciled and request source-owner correction. Do not call an available subset the full period or score missing records as successful operations.

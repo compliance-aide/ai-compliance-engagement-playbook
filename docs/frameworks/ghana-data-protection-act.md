@@ -38,6 +38,10 @@ Use the [agent runbook](../agent-runbook.md). Record entity, relevant Ghana conn
 6. **Trace security events.** Preserve discovery facts, affected population, uncertainty, authority decisions, restoration actions and notification evidence. Escalate promptly against the verified Ghana-specific trigger. Output: incident decision packet; drafting a notice is not sending it, and sending is not confirmed receipt.
 7. **Review and hand off.** Reconcile changes and remediation against every affected route. Give the independent reviewer full evidence and disagreements. Output: bounded conclusions, open actions, owners and approval requests; no blanket compliance claim.
 
+### Check controller registration and renewal against activity
+
+Reconcile the legal entity’s registered processing description, data categories, recipients and foreign destinations to current operations. Obtain the Commission’s registration record and two-year renewal date. For a newly onboarded controller or expanded processing, refer any discrepancy to the accountable officer before relying on the registration. Keep evidence of renewal acceptance and any required correction to the register. [Act 843, registration and renewal provisions](https://dataprotection.org.gh/wp-content/uploads/2025/05/Data-Protection-Act-2012-Act-843.pdf)
+
 ## Evidence and test plan
 
 Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).

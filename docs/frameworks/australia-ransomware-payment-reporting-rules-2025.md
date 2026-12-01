@@ -63,6 +63,10 @@ Follow the [agent runbook](../agent-runbook.md).
 | 6. Submit when authorised | Designated operator uses the approved reporting route and records receipt. | Submitted artifact/version and acknowledgment match; a filled form is not delivery. |
 | 7. Reconcile and improve | Owners review later facts and any follow-up obligations; readiness lead corrects process gaps and retests. | Owned follow-up queue, protected record and observed remediation. |
 
+### Test a payment made by another party
+
+For a reporting business entity, establish when it made the payment or became aware that another entity paid on its behalf. Capture evidence from the payer or insurer and start the applicable 72-hour clock. Use the government’s ransomware payment report and retain the acknowledgement. A general cyber incident report has a separate purpose and receipt. [Source for this decision](https://www.cyber.gov.au/srp/ransomware-payment)
+
 ## Evidence and test plan
 
 Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).

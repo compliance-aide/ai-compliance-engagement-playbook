@@ -8,7 +8,7 @@
 
 ### Field guide for the engagement
 
-**Qualify the route.** Confirm manual entry of one transaction at a time through a browser-based virtual terminal supplied by a validated provider. Establish the dedicated computer and isolation facts. Treat these as triage questions. Compare the environment against every eligibility condition in the current form and obtain the recipient's reporting instructions. [PCI SSC eligibility guidance](https://www.pcisecuritystandards.org/faqs/1443/) · [current forms](https://www.pcisecuritystandards.org/document_library/)
+**Qualify the route.** Confirm manual entry of one transaction at a time through a browser-based virtual terminal supplied by a validated provider. Identify the computing devices and establish their isolation. Treat these as triage questions. Compare the environment against every eligibility condition in the current form and obtain the recipient's reporting instructions. [PCI SSC eligibility guidance](https://www.pcisecuritystandards.org/faqs/1443/) · [current forms](https://www.pcisecuritystandards.org/document_library/)
 
 1. **Evidence and ownership.** Request workstation inventory, site diagrams, provider AOC and the manual-entry and paper-handling procedure. Identify browser extensions, copy/paste and other applications that could change the flow.
 2. **Verify the claim.** Compare one operator walkthrough with the approved workflow using test inputs. Batch upload, local electronic storage or another payment application triggers a new eligibility decision.
@@ -26,6 +26,8 @@ AI may organize supplied evidence, reconcile transaction and asset records, flag
 
 ## Before starting
 
+**Check the workstation boundary.** Inspect the single-location network design, attached devices and installed software. Card readers or store-and-forward software contradict this route. Multiple authorized virtual-terminal workstations can share an isolated zone under the form’s conditions. An integrated call recorder or inbound email containing card data requires the payment owner to reassess the channel. [PCI SSC instructions, printed page 19](https://dyaid2ib0e53p.cloudfront.net/wp-content/uploads/SAQ-Instructions-Guidelines-PCI-DSS-v4-0-1-r1.pdf#page=23)
+
 Confirm who owns the SAQ C-VT eligibility workpaper and channel evidence, the population it covers and where the reviewer can inspect the underlying records. Use the [agent runbook](../agent-runbook.md) to record the agreed scope.
 
 ## Evidence and test plan
@@ -40,7 +42,7 @@ If the source records disagree with the SAQ C-VT eligibility workpaper and chann
 
 ## Cadence and renewal
 
-Reconcile profile assumptions against live operations quarterly and immediately after material changes. Before the annual validation cycle, management confirms the profile with the submission recipient; an independent reviewer samples transaction activity and evidence to assess whether the stated profile is supported. Confirm which dates the governing source or agreement makes binding.
+Reconcile profile assumptions against live operations on the payment owner’s review schedule and immediately after material changes. Before the annual validation cycle, management confirms the profile with the submission recipient; an independent reviewer samples transaction activity and evidence to assess whether the stated profile is supported. Confirm which dates the governing source or agreement makes binding.
 
 ## Completion and handoff
 

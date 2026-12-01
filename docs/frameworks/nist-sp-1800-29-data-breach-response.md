@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 1800-29](https://csrc.nist.g
 
 **Breach decision chronology.** Walk a simulated confidentiality event from alert to investigation, containment and recovery. Give counsel the affected data, people, timestamps and uncertainties needed for a separate notice decision.
 
+Record what data may have left the boundary, where monitoring has blind spots, and who can approve containment and communications. Validate recovery and the subsequent handling of residual exposure. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1800-29.pdf)
+
 ## Engagement focus
 
 Manage a year-round capability for detecting, responding to, and recovering from suspected data confidentiality incidents. Connect critical data paths, detection sources, alert triage, escalation criteria, response roles, evidence preservation, containment options, recovery dependencies, external parties, lessons learned, and improvement work. A detection, alert, ticket, log, or tool output is an input to accountable investigation; it does not prove a breach, establish impact, or determine reporting obligations.
@@ -40,7 +42,7 @@ If the source records disagree with the breach decision chronology, retain the c
 
 ## Cadence and renewal
 
-Reconcile material detection and response dependencies quarterly, exercise relevant scenarios during the year, review material events promptly, and complete an annual readiness review. Confirm which dates the governing source or agreement makes binding.
+Reconcile material detection and response dependencies on the agreed schedule, exercise relevant scenarios under the approved exercise plan, review material events promptly, and complete a scheduled readiness review.
 
 ## Completion and handoff
 

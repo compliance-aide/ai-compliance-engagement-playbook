@@ -56,6 +56,10 @@ information owner; do not silently assign low impact. Use the
 
 This is an original evidence-work sequence, not a substituted prudential method.
 
+### Run two notification decisions under paragraphs 35–36
+
+From awareness of an information security incident, check actual or potential material effects and whether notification to another regulator occurred. Route a qualifying incident to APRA as soon as possible and within 72 hours. Independently, if a material control weakness cannot be remediated in a timely manner, calendar APRA notice as soon as possible and within ten business days of awareness. A weakness can trigger the second route without an incident. Keep the decision, timestamps, delivery and subsequent remediation. [Source for this decision](https://www.apra.gov.au/standards/cps-234)
+
 ## Evidence and test plan
 
 Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).

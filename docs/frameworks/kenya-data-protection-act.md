@@ -8,6 +8,10 @@
 
 **Controller and processor duties.** Determine registration and impact-assessment triggers for the activity. Trace a high-risk processing change through privacy review, implementation, notice and a rights or incident case.
 
+### Split processor, Commissioner and individual notifications
+
+Where unauthorised access or acquisition creates a real risk of harm, the controller notifies the Commissioner without delay and within 72 hours of awareness. Record reasons for a late notification and assess the written communication to affected persons within a reasonably practical period, including statutory exceptions. A processor reports to its controller without delay and, where reasonably practicable, within 48 hours. Compare first knowledge, handoffs and receipts at each entity. [Kenya Data Protection Act §43](https://www.odpc.go.ke/wp-content/uploads/2024/02/TheDataProtectionAct__No24of2019.pdf)
+
 ## Engagement focus
 
 Refresh processing and accountable-owner maps, assess changed processing and vendors, test notice, rights, breach, registration, and filing-review evidence.
@@ -45,7 +49,7 @@ If the **Rights, access, and retention-operation package** workpaper lacks the r
 
 ## Cadence and renewal
 
-Review quarterly and annually. Confirm which dates the governing source or agreement makes binding.
+The engagement owner sets review dates from the risks, changes and commitments in scope.
 
 ## Completion and handoff
 

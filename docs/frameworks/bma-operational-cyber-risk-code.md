@@ -54,6 +54,10 @@ while permitted inventory work continues. Use the [agent runbook](../agent-runbo
 | 6. Correct and retest | Operators implement approved changes; reviewer retests the same affected claim. | Finding/change/retest trail; unresolved risks remain open. |
 | 7. Review and hand off | Management reviews findings and exceptions; compliance prepares any separately authorised supervisory work. | Decisions, protected evidence and next queue; draft reporting is distinct from submission. |
 
+### Select the code by licence before calculating deadlines
+
+A group with a bank and an insurer needs a separate determination for each licensed entity. Obtain the applicable BMA sector code, incident trigger, recipient and clock for each. Exercise a single provider incident across both entities, retain each notification decision and compare them with the applicable sector instrument. A banking documents list alone cannot establish an insurer’s obligations. [Source for this decision](https://www.bma.bm/documents-centre/documents-policy-and-guidance/documents-insurance)
+
 ## Evidence and test plan
 
 Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).

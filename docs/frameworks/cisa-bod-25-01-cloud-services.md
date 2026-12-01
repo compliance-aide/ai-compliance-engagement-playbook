@@ -8,13 +8,15 @@
 
 Use the [CISA directive 25-01](https://www.cisa.gov/news-events/directives/bod-25-01-implementing-secure-practices-cloud-services) and confirm the instrument adopted by the customer.
 
+Verify that each in-scope tenant is included in the first-quarter annual inventory update. Check whether the agency integrates reporting with CISA or supplies quarterly machine-readable results of the latest SCuBA assessment tool. Record AO deviation explanations alongside each mandatory policy's result. For new tenants, verify the mandatory baselines and continuous monitoring before granting an ATO. [Source for this check](https://www.cisa.gov/news-events/directives/bod-25-01-implementing-secure-practices-cloud-services)
+
 ## Engagement focus
 
 For applicable Federal Civilian Executive Branch cloud-service use, maintain a governed security-practices engagement that connects cloud-service scope, shared-responsibility assumptions, accountable owners, security operating evidence, configuration and access reviews, monitoring, incidents, supplier commitments, exceptions, and improvement work. Preserve the distinction between documented service evidence and human decisions on authorization, architecture, risk acceptance, or production change.
 
 ## Roles
 
-Assign accountable agency or component executive, cloud, security, identity, platform, application, data, procurement, supplier-management, risk, and system-owner roles. Operators maintain cloud-service inventories, responsibility records, configuration and access evidence, monitoring and incident artifacts, supplier records, exception approvals, remediation plans, review results, and closure status. Review material cloud services, ownership, security assumptions, exceptions, and open remediation quarterly; reassess after material provider, service, data, architecture, identity, or contract changes. Before annual renewal, an independent reviewer samples service records from scope through treatment evidence; auditors test the evidence trail without selecting cloud services, authorizing operation, approving production changes, accepting risk, or attesting for management.
+Assign accountable agency or component executive, cloud, security, identity, platform, application, data, procurement, supplier-management, risk, and system-owner roles. Operators maintain cloud-service inventories, responsibility records, configuration and access evidence, monitoring and incident artifacts, supplier records, exception approvals, remediation plans, review results, and closure status. Review material cloud services, ownership, security assumptions, exceptions, and open remediation on the agreed schedule; reassess after material provider, service, data, architecture, identity, or contract changes. At the scheduled review, an independent reviewer samples service records from scope through treatment evidence; auditors test the evidence trail without selecting cloud services, authorizing operation, approving production changes, accepting risk, or attesting for management.
 
 AI may organize supplied cloud-service evidence, flag stale ownership or missing review records, relate documented services to recorded responsibilities, and draft workpapers for human review. AI cannot configure cloud services, authorize operation, approve architecture, accept risk or an exception, determine directive applicability, make a compliance conclusion, attest for management, or replace independent review.
 
@@ -61,7 +63,7 @@ Read and map the admitted evidence using the [two-pass evidence review](../two-p
 
 - **Request and owner:** Program leadership, risk, supplier-management, reporting, and independent-review owners provide service reviews, supplier assurance artifacts, metrics/source lineage, risk decisions, limitations, remediation follow-up, and reviewer workpapers.
 - **Validate and limit:** Trace a selected reported service posture or improvement action to source evidence, accountable reviewer, documented limitation, human decision, and follow-up date. This cannot certify a cloud service, accept risk, or attest for management.
-- **AI and trigger:** AI may draft evidence indexes and flag missing provenance or overdue actions. Authorized humans approve assurance conclusions, risk treatment, reporting, and external statements. Refresh before reporting, after material assurance evidence changes, and during annual independent review.
+- **AI and trigger:** AI may draft evidence indexes and flag missing provenance or overdue actions. Authorized humans approve assurance conclusions, risk treatment, reporting, and external statements. Refresh before reporting, after material assurance evidence changes, and during independent review.
 
 
 ## Failure branches and decisions

@@ -8,6 +8,8 @@
 
 Publisher record checked December 1, 2026. [FIPS 204](https://csrc.nist.gov/pubs/fips/204/final), published August 13, 2024. Read the publisher’s planning note and record the disposition of any draft or errata affecting the implementation.
 
+Compare the application's signing and verification interfaces, context string and selected ML-DSA parameter set. Record the result of a known signed message and a mismatched context from vendor or independent testing. [Source for this check](https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.204.pdf)
+
 ## Source and applicability
 
 Use the [NIST publication record](https://csrc.nist.gov/pubs/fips/204/final) and [FIPS 204](https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.204.pdf). The record identifies the August 13, 2024 standard and a July 31, 2026 potential-update notice. Check the linked errata before specifying tests; a future-correction notice is not itself a replacement edition.

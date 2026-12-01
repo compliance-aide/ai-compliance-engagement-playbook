@@ -12,6 +12,8 @@
 2. Keep two registers for a transition engagement. The contract register ties the existing SSP and implementation evidence to Rev. 2 objectives. The transition register records Rev. 3 parameters, changed responsibilities and additional evidence to collect. Carry a result across versions only after verifying its exact criterion and scope.
 3. Route a CMMC Level 2 assessment to the [program packet](cmmc-level-2-program.md). Have the contract owner authorize a baseline change before revising any signed assertion or submission. [NIST publication history](https://csrc.nist.gov/pubs/sp/800/171/r2/upd1/final).
 
+For an award that continues to use Revision 2, preserve its 110-requirement population and the scoped SSP. Maintain the Revision 3 transition as a separate plan with its own contractual trigger and evidence decisions. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-171r2.pdf)
+
 ## Engagement focus
 
 Use this guide only where a prior-year assessment, customer or federal contract, system record, or remediation plan explicitly names Revision 2. Preserve the exact cited revision/update, CUI scope, system boundary, assessment and remediation records, plan-of-action artifacts, supplier dependencies, and any contractual direction. Do not relabel prior evidence as Revision 3 or assume that a historical result proves current performance. Maintain a version-aware transition register connecting historical obligations to current requirements, accountable owners, migration actions, and unresolved customer or authority decisions.
@@ -38,7 +40,7 @@ If the source records disagree with the contract-specific Revision 2 assessment 
 
 ## Cadence and renewal
 
-Review retained Revision 2 commitments, boundary changes, transition actions, evidence currency, and open remediation quarterly and after material change. Before annual renewal, an independent reviewer samples historical artifacts and the current transition trail for traceability and accurate version labeling. Confirm which dates the governing source or agreement makes binding.
+Review retained Revision 2 commitments, boundary changes, transition actions, evidence currency, and open remediation on the agreed schedule and after material change. At the scheduled review, an independent reviewer samples historical artifacts and the current transition trail for traceability and accurate version labeling.
 
 ## Completion and handoff
 

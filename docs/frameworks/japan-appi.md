@@ -14,6 +14,10 @@ For a currently reportable leak or loss, separate prompt initial reporting to th
 
 **Collection and third-party provision review.** Follow one personal-data disclosure from the stated utilization purpose to consent or exception, recipient and retained provision records. Route overseas disclosures to the applicable APPI decision.
 
+### Test continuing safeguards for an overseas recipient
+
+Choose a transfer routed through a recipient’s equivalent protective measures rather than the individual’s foreign-transfer consent. Obtain the arrangement, records of checks that the measures continue, country-law impacts and corrective decisions if continued implementation becomes difficult. Test how the business responds when the individual requests information about these measures. Confirm the governing Japanese text and amendments effective for the transfer date. [APPI Art. 28, official reference translation](https://www.japaneselawtranslation.go.jp/ja/laws/download/4241/14/h15Aa000570305je14.0_r3A37.pdf)
+
 ## Engagement focus
 
 Maintain a data, process, vendor, purpose, notice, rights, retention, security, and overseas-transfer decision register. Exercise incident escalation and sample a live processing route through approved evidence.
@@ -51,7 +55,7 @@ If the **Principal requests, safeguards, and incident-response evidence** workpa
 
 ## Cadence and renewal
 
-Review quarterly and refresh scope annually. Confirm which dates the governing source or agreement makes binding.
+Review the scope after a material change and at the date agreed with the engagement owner.
 
 ## Completion and handoff
 

@@ -58,6 +58,10 @@ Follow the [agent runbook](../agent-runbook.md).
 This is original engagement coordination; use the governing standard and approved
 plan for actual obligations and decisions.
 
+### Review a critical-operation outsourcing agreement before signature
+
+Have internal audit review the proposed material arrangement involving outsourcing a critical operation. For an agreement providing a service relied on for a critical operation, record notice to APRA as soon as possible and within 20 business days after entry or material change. Branch earlier for a proposed material offshoring arrangement or significant change to it. Capture prior notification. Paragraph 57 requires both a listed provider category and a qualifying standardized non-negotiable arrangement or absence of a formal agreement. A written APRA exemption under paragraph 58 is a separate route. Relief covers only paragraphs 53, 54, 55(d), 59(a) and 59(c). Preserve the notification and internal-audit work. Reconcile the signed agreement with the service-provider register. [Source for this decision](https://www.apra.gov.au/standards/cps-230)
+
 ## Evidence and test plan
 
 Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).

@@ -8,19 +8,21 @@
 
 Use the [Publisher reference](https://www.cisa.gov/news-events/directives/bod-23-01-improving-asset-visibility-and-vulnerability-detection-federal-networks) and confirm the instrument adopted by the customer.
 
+**Reconcile four separate operating clocks.** For applicable FCEB systems, compare timestamped evidence to seven-day automated asset discovery across at least the agency’s entire IPv4 space, 14-day initiation of vulnerability enumeration for discovered assets including roaming devices, and signature updates within 24 hours of the vendor release. Verify dashboard ingestion starts within 72 hours of discovery completion or initiation of the next cycle if discovery is unfinished. Separately verify the capability to initiate CISA-requested work within 72 hours and provide available results within seven days of the request. Record credential coverage and applicable exclusions when evaluating enumeration. [Governing source](https://www.cisa.gov/news-events/directives/bod-23-01-improving-asset-visibility-and-vulnerability-detection-federal-networks)
+
 ## Engagement focus
 
 For applicable Federal Civilian Executive Branch environments, maintain evidence that IP-addressable asset discovery and vulnerability detection are scoped, operated, measured, and improved with accountable ownership. Connect reportable asset populations to discovery coverage, vulnerability-enumeration evidence, data quality, performance measures, gaps, remediation handoffs, and reporting records. Preserve the directive’s applicable scope and exclusions; do not treat a scanner output, dashboard, or AI-generated inventory reconciliation as proof that every asset is in scope, reachable, identified, or compliant.
 
 ## Roles
 
-Assign accountable agency or component executive, asset-management, vulnerability-management, network, cloud, security-operations, system-owner, data, reporting, and supplier-management roles. Operators maintain scope decisions, asset-discovery records, vulnerability-enumeration evidence, data-quality checks, measurement records, gaps, remediation handoffs, reporting artifacts, supplier evidence, and corrective-action status. Review material asset populations, discovery coverage, performance trends, and open gaps quarterly; reassess after material network, cloud, system, supplier, or scope changes. Before annual renewal, an independent reviewer samples records from asset scope through performance reporting; auditors test the evidence trail without determining directive applicability, directing scans, accepting risk, submitting agency reports, or attesting for management.
+Assign accountable agency or component executive, asset-management, vulnerability-management, network, cloud, security-operations, system-owner, data, reporting, and supplier-management roles. Operators maintain scope decisions, asset-discovery records, vulnerability-enumeration evidence, data-quality checks, measurement records, gaps, remediation handoffs, reporting artifacts, supplier evidence, and corrective-action status. Review material asset populations, discovery coverage, performance trends, and open gaps on the agreed schedule; reassess after material network, cloud, system, supplier, or scope changes. At the scheduled review, an independent reviewer samples records from asset scope through performance reporting; auditors test the evidence trail without determining directive applicability, directing scans, accepting risk, submitting agency reports, or attesting for management.
 
 AI may organize supplied asset and vulnerability evidence, flag stale coverage or missing ownership, correlate documented asset populations with reporting records, and draft workpapers for human review. AI cannot scan or change systems without authorization, determine federal scope, submit reports, accept risk, make a compliance conclusion, attest for management, or replace independent review.
 
 ## Source and applicability
 
-Verify the directive linked above, its implementation guidance and current agency instructions before setting scope, exclusions, measurement rules or deadlines. Direct official retrieval returned 403 during drafting. This workflow does not assert that its management cadence satisfies the directive. Record unresolved source questions and their authority owner; do not invent substitute thresholds. Discovery, vulnerability enumeration and remediation are separate activities, each requiring its own evidence.
+Verify the directive linked above, its implementation guidance and current agency instructions before setting scope, exclusions, measurement rules or deadlines. This workflow does not assert that its management cadence satisfies the directive. Record unresolved source questions and their authority owner; do not invent substitute thresholds. Discovery, vulnerability enumeration and remediation are separate activities, each requiring its own evidence.
 
 ## Before starting
 
@@ -61,7 +63,7 @@ Read and map the admitted evidence using the [two-pass evidence review](../two-p
 
 - **Request and owner:** Program/reporting, security leadership, and independent reviewers provide metric definitions, reporting-period source data, transformation/assumption records, reconciliation evidence, management decisions, reviewer samples, limitations, and corrective actions.
 - **Validate and limit:** Trace a selected metric from reported value through source population, calculation/assumption record, period, reviewer challenge, accountable response, and follow-up action. This assesses lineage for one sample; it cannot certify metric accuracy, submit a federal report, or attest for management.
-- **AI and trigger:** AI may draft lineage workpapers and flag undocumented transformations or stale reports. Authorized humans approve metrics, reports, risk decisions, and external statements. Refresh before each reporting cycle, after metric/source change, and during annual independent review.
+- **AI and trigger:** AI may draft lineage workpapers and flag undocumented transformations or stale reports. Authorized humans approve metrics, reports, risk decisions, and external statements. Refresh before each reporting cycle, after metric/source change, and during independent review.
 
 
 ## Failure branches and decisions

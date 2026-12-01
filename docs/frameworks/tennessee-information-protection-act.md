@@ -10,6 +10,10 @@ TIPA took effect July 1, 2025. Record the entity’s threshold and exemption dec
 
 **Controller privacy assessment.** Document thresholds and exemptions, then test a consumer request, processor instruction and sensitive-data consent where applicable. Tie any claimed defense to the program actually operated.
 
+### Test an appeal after a denied privacy request
+
+Verify entity coverage and exemptions under the Tennessee law, then trace a consumer request from receipt through authentication and response, ordinarily within 45 days. For a denial, inspect the appeal route, notice of the decision and the contact route to the Attorney General when required. Evaluate any affirmative defense and enforcement cure separately with counsel. [Source for this decision](https://www.tn.gov/attorneygeneral/news/2025/4/30/pr25-25.html)
+
 ## Engagement focus
 
 Maintain a current data-governance record: processing context, accountable owners, data uses, sensitive-data decisions, consumer interaction evidence, supplier dependencies, risk reviews, incidents, and change approvals.

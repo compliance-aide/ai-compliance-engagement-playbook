@@ -8,17 +8,19 @@
 2. For a covered product, request the developer's technical documentation and update history. The deployer should test its interaction notice, adverse-outcome instructions, personal-data access/correction and any applicable human-review path on a fictional case. Retain the inputs used, final decision, date and delivery evidence in the restricted case system. Assign the statutory record-retention period of at least three years to the owner. [Colorado legislative record](https://leg.colorado.gov/bills/sb26-189)
 3. The Department adopted ADMT and chatbot rules on 19 November 2026. Its notice describes further opinion, filing and publication steps before final effectiveness. Confirm the official publication and effective date before applying rule-specific requirements. The separate chatbot act calls for its own applicability determination. [Attorney General rulemaking record](https://coag.gov/ai/)
 
+4. Maintain a separate enforcement timeline. On 27 April 2026 the federal court in *X.AI LLC v. Weiser* ordered the defendant to refrain from initiating enforcement, including investigations, for alleged violations of SB24-205 or a replacement enacted that session arising from conduct on or before 14 days after its ruling on xAI’s forthcoming preliminary-injunction motion. This covers the SB26-189 replacement. Keep the statutory date, rule publication, court ruling date and date of the conduct in distinct fields. Counsel checks the current docket and any later order before advising on exposure. Continue readiness work for applicable consumer rights. [D. Colo., No. 1:26-cv-01515, ECF 24, operative ¶¶1–3](https://storage.courtlistener.com/recap/gov.uscourts.cod.253513/gov.uscourts.cod.253513.24.0.pdf)
+
 ## Engagement focus
 
 Identify consequential-decision workflows and organizational role; maintain decision-data lineage, outcome review, notices, correction/human-review, vendor, complaint, and remediation evidence; refresh after material changes.
 
 ## Roles
 
-Operators track workflow evidence; independent reviewers sample outcomes and remediation. AI may flag potential coverage and assemble case evidence, but cannot decide applicability, make or reconsider decisions, issue notices, or respond to regulators. Review quarterly and annually.
+Operators track workflow evidence; independent reviewers sample outcomes and remediation. AI may flag potential coverage and assemble case evidence, but cannot decide applicability, make or reconsider decisions, issue notices, or respond to regulators. The engagement owner sets review dates from the risks, changes and commitments in scope.
 
 ## Source and applicability
 
-The [Attorney General page](https://coag.gov/ai/), checked September 4, 2026, identifies SB26-189 as replacing the 2024 provisions with an automated decision-making technology (ADMT) law effective January 1, 2027. It identifies developer/deployer requirements and personal-data request/correction rights. The August 2026 proposal was followed by adoption on 19 November 2026. Check the adopted text and effective-date record. Do not treat proposed text as final law or reuse an old high-risk-AI checklist without reviewing the replacement.
+The [Attorney General rulemaking record](https://coag.gov/ai/) identifies SB26-189 as replacing the 2024 provisions with an automated decision-making technology (ADMT) law effective January 1, 2027. It identifies developer/deployer requirements and personal-data request/correction rights. The August 2026 proposal was followed by adoption on 19 November 2026. Check the adopted text and effective-date record. Do not treat proposed text as final law or reuse an old high-risk-AI checklist without reviewing the replacement.
 
 Use the [SB26-189 official legislative record](https://www.leg.colorado.gov/bills/SB26-189), enacted text and current rulemaking together. This guide focuses on consequential-decision workflows. Screen conversational-service features separately for the Chatbot Safety Act identified by the Attorney General; do not assume this guide covers that separate regime. Preserve distinct effective dates, source versions and applicability decisions.
 
@@ -40,6 +42,10 @@ Follow the [agent runbook](../agent-runbook.md). Name legal, product, decision-o
 | 6. Exercise consumer workflows | Authorized testers use synthetic requests to trace notices, data retrieval/correction and applicable human-review paths through all affected components. | Observed results, timing, owners and limitations; a policy promise is not working execution. |
 | 7. Correct and retest | Owners implement approved fixes; reviewers check both system changes and the resulting decision/communication workflow. | Retest evidence and unresolved findings; no automated adverse decision or reconsideration by the drafting agent. |
 | 8. Approve and monitor | Legal and accountable leaders review readiness, claims and future source changes. | Approved deployment/communication decisions where required, monitored changes and clear next actions; no automatic compliance declaration. |
+
+### Test the handoff after a consumer challenges the data
+
+Under the applicable statutory and rule dates, have the deployer trace an adverse outcome to the recorded factors and the data used. Walk a correction through receipt, verification, responsible party, any applicable human review and notice of the outcome. Match the retained decision record to the product version and developer documentation in effect on that date. [Source for this decision](https://leg.colorado.gov/bills/sb26-189)
 
 ## Enacted documentation and notice checks
 
@@ -83,7 +89,7 @@ Read and map the admitted evidence using the [two-pass evidence review](../two-p
 
 - **Request and owner:** Human-approved notice and internal/external communication records where applicable; feedback/complaint intake and de-identified case trail; vendor due-diligence, responsibility, and change notices; incident/rollback evidence; source-change watch; and management review/resolution records.
 - **Validate and limit:** Trace a selected feedback, vendor change, or material incident to the affected workflow, responsible owner, decision/escalation, communication approval, remediation or rollback, and subsequent review. This supports accountable governance; it cannot determine notice obligations, decide an individual outcome, establish a response’s legal sufficiency, or report to a regulator.
-- **AI and trigger:** AI may classify approved internal metadata for triage and flag aging cases or vendor/model changes; it cannot issue notices, respond externally, bind the organization, make a filing, or close a complaint. Authorized humans decide communications, regulatory interactions, risk acceptance, and closure. Review quarterly and on a material workflow, vendor, incident, or legal-source change.
+- **AI and trigger:** AI may classify approved internal metadata for triage and flag aging cases or vendor/model changes; it cannot issue notices, respond externally, bind the organization, make a filing, or close a complaint. Authorized humans decide communications, regulatory interactions, risk acceptance, and closure. Review on the agreed schedule and on a material workflow, vendor, incident, or legal-source change.
 
 
 ## Cadence and renewal

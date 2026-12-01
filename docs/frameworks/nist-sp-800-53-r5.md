@@ -12,7 +12,9 @@
 
 1. Obtain the governing system category, applicable baseline and privacy scope. Record the exact release of the control catalog, 53B baseline, assessment procedures and any agency overlay. NIST’s August 2025 release is 5.2.0; verify the applicable change set in the publication record. [Rev. 5 catalog and update](https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final).
 2. Tailor controls with a recorded rationale, organization-defined parameters and common, system-specific or hybrid responsibilities. Draft implementation statements and procedures with each owner. Map each assessed part to evidence of design and actual operation; separate provider inheritance from the customer’s configuration.
-3. Using 53A, test the expected outcome through examination, interview or observation. Split a mixed result when one component passes and another lacks evidence. Deliver the implemented control set, assessment report, remediation/retest work and residual risk to the RMF decision owner. [Baselines](https://csrc.nist.gov/pubs/sp/800/53/b/upd1/final) and [assessment procedures](https://csrc.nist.gov/pubs/sp/800/53/a/r5/final).
+3. Using 53A, test the expected outcome through examination, interview or test. Split a mixed result when one component passes and another lacks evidence. Deliver the implemented control set, assessment report, remediation/retest work and residual risk to the RMF decision owner. [Baselines](https://csrc.nist.gov/pubs/sp/800/53/b/upd1/final) and [assessment procedures](https://csrc.nist.gov/pubs/sp/800/53/a/r5/final).
+
+**Use the 53A determination and carry unresolved evidence.** Set assessment objects, depth and coverage in the approved plan. Apply the selected examine, interview and test methods to each determination statement. Record satisfied or other than satisfied with the specific rationale, including unavailable or insufficient evidence. Preserve design and operating observations, assessor independence and remediation/retest results for the official who decides risk. [Governing source](https://csrc.nist.gov/pubs/sp/800/53/a/r5/final)
 
 ## Engagement focus
 

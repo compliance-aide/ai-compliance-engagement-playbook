@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 800-38B](https://csrc.nist.g
 
 **CMAC message-authentication evidence.** Identify the CMAC use, tag length and authorized key purpose. Verify that the receiver checks authentication and that key lifecycle controls cover all scoped participants.
 
+Identify the tag length, verifier, sharing group and handling of failed verification for each CMAC use. Check whether stored evidence can distinguish an accepted authentic message from a discarded one. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-38B.pdf)
+
 ## Engagement focus
 
 Operate a governed lifecycle for in-scope uses of cipher-based message authentication. Connect each use case to an approved purpose and scope, protected-message context, implementation and configuration decisions, key-management and tag-handling dependencies, interfaces, access, logging, validation, supplier dependencies, changes, incidents, transition planning, and retirement. A configuration extract, implementation record, vendor statement, test result, or audit log is evidence to assess; none alone proves suitable authentication design, correct implementation, protected keying material, approved use, message integrity, secure operation, or compliance.
@@ -51,7 +53,7 @@ If the **Release and operational-observability package** workpaper lacks the req
 
 ## Cadence and renewal
 
-Reconcile uses, owners, dependencies, interfaces, and suppliers quarterly; review authentication failures, implementation changes, exceptions, incidents, transition needs, and unresolved risks at least quarterly; and complete an annual management review after material cryptographic, product, provider, threat, or publication changes. Before annual renewal, an independent reviewer samples purpose-to-implementation-to-operation-to-review traceability; auditors test supplied evidence without selecting an authentication mode or parameters, accessing keying material, changing configuration, approving exceptions, accepting risk, or attesting for management. Confirm which dates the governing source or agreement makes binding.
+Reconcile uses, owners, dependencies, interfaces, and suppliers under the operating plan; review authentication failures, implementation changes, exceptions, incidents, transition needs, and unresolved risks on the agreed schedule; and complete a management review after material cryptographic, product, provider, threat, or publication changes. At the scheduled review, an independent reviewer samples purpose-to-implementation-to-operation-to-review traceability; auditors test supplied evidence without selecting an authentication mode or parameters, accessing keying material, changing configuration, approving exceptions, accepting risk, or attesting for management.
 
 ## Completion and handoff
 

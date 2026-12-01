@@ -34,6 +34,10 @@ Follow the [agent runbook](../agent-runbook.md). Record product/version, audienc
 6. **Reconcile complaints and changes.** Link every known relevant complaint, incident and change to affected statements, data practices, decisions and corrective actions. Preserve original intake and trigger times. Output: action register with owners, deadlines from verified sources and unresolved communications decisions.
 7. **Review and verify correction.** Give the reviewer the complete packet and disagreements. Prepare changes for authorized owners, then verify approved implementation across affected surfaces and periods. Output: factual closure evidence and remaining decisions. A drafted rewrite is not a corrected live practice.
 
+### Test deception and unfairness as separate legal theories
+
+For a privacy promise, retain the exact dated representation and audience, record the consumer’s likely interpretation in context and compare actual data handling, including downstream uses. Counsel assesses likely deception and materiality. For a potential unfair practice, gather separate evidence of substantial actual or likely consumer injury, whether consumers could reasonably avoid it and any countervailing consumer or competition benefits. Recheck corrected promises against operations and affected historical periods. [FTC deception policy](https://www.ftc.gov/sites/default/files/attachments/training-materials/policy_deception.pdf) · [FTC Act §5(a), (n)](https://www.ftc.gov/legal-library/browse/statutes/federal-trade-commission-act)
+
 ## Evidence and test plan
 
 Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).

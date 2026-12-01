@@ -38,6 +38,8 @@ Follow the [agent runbook](../agent-runbook.md). Name the organization, services
 
 ## Evidence and test plan
 
+**Measure the selected safeguards.** Use the CIS Controls Assessment Specification for v8.1. For each selected safeguard, document its assumptions, prerequisite inputs, observed measures, calculation, and any required procedure review. Retain numerator, denominator, scope and measurement date where the metric uses a ratio. If several devices lack owners, show the unresolved records in the inventory measure before claiming IG1 coverage. [CIS assessment specification](https://www.cisecurity.org/controls/cis-controls-assessment-specification)
+
 Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 These original examples support the complete coverage register; they are not a substitute safeguard list. Preserve the full evidence corpus and never trim evidence supplied to a scorer.

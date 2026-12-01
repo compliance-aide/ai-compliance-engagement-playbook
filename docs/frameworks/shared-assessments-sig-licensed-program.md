@@ -12,13 +12,15 @@ The publisher announced Product Release 2027 on November 5, 2026. Record the req
 
 ## Engagement focus
 
-Verify license and version; maintain supplier scope, questionnaire custody, response provenance, evidence references, review status, exceptions, remediation, and decision records through the annual third-party lifecycle.
+Verify license and version; maintain supplier scope, questionnaire custody, response provenance, evidence references, review status, exceptions, remediation, and decision records through the risk-based third-party review cycle.
 
 ## Roles
 
 The licensee controls authorized SIG access and content; third-party risk owners set scope; suppliers provide responses; independent reviewers validate the supporting evidence. AI may organize organization-owned process evidence and track status, but cannot receive, copy, edit, map, score, or distribute licensed SIG questions or responses, or approve a supplier decision. Revalidate entitlement, scope, and supplier change triggers regularly, with human approval for supplier decisions.
 
 ## Before starting
+
+**Determine survey scope from inherent risk.** Record the vendor service, data handled and dependency if it fails. Select the licensed Lite, Core or custom assessment based on that risk and the evidence required. Preserve which domains were deliberately omitted. A reused supplier response needs an exact service and period match. For a customer-critical service, escalate unsupported responses for corroboration before the buyer accepts the residual risk. [Shared Assessments scoping guide](https://sharedassessments.org/wp-content/uploads/sa-uploads/2024/09/Which-SIG-To-Use_2023Nov29-1.pdf)
 
 Agree the population, review period and custodians for **Entitlement, supplier scope, and decision-authority package**. Record access restrictions and outstanding requests in the [agent runbook](../agent-runbook.md).
 

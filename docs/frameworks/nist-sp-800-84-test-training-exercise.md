@@ -12,13 +12,15 @@ Publisher record checked December 1, 2026. [NIST SP 800-84](https://csrc.nist.go
 
 **Exercise plan and after-action report.** Agree exercise objectives, participants, constraints and success criteria. Observe a tabletop or recovery exercise, track decisions and timing, then retest assigned improvements.
 
+Distinguish personnel training, a discussion-based exercise and an operational test. Give the exercise owner objectives, evaluation results, corrective actions and a retest for each material gap. [Source for this check](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-84.pdf)
+
 ## Engagement focus
 
 Operate a disciplined test, training, and exercise program for information-technology plans and capabilities that prepares people, validates procedures, reveals dependencies, and tracks corrective action to closure. Connect exercise objectives to material services, realistic scenarios, participants, observer independence, evidence collection, evaluation criteria, post-exercise findings, and accountable remediation. Keep an exercise result separate from a certification, a risk-acceptance decision, or an assertion that an organization will perform successfully in a real event.
 
 ## Roles
 
-Assign accountable executive, exercise-program, security, technology, business-continuity, incident-command, human-resources or training, legal, communications, supplier-management, and service-owner roles. Operators maintain plan inventories, annual exercise schedules, scope and scenario approvals, participant lists, facilitator and observer records, exercise artifacts, evaluation results, lessons learned, corrective-action records, and closure evidence.
+Assign accountable executive, exercise-program, security, technology, business-continuity, incident-command, human-resources or training, legal, communications, supplier-management, and service-owner roles. Operators maintain plan inventories, scheduled exercise schedules, scope and scenario approvals, participant lists, facilitator and observer records, exercise artifacts, evaluation results, lessons learned, corrective-action records, and closure evidence.
 
 AI may organize supplied exercise records, identify missing scenarios or closure evidence, summarize observed patterns, and draft workpapers for human review. AI cannot select final scenarios alone, direct an exercise, evaluate participant performance as a personnel decision, accept risk, approve remediation, make a compliance conclusion, attest for management, or replace independent review.
 
@@ -51,7 +53,7 @@ If the **Execution, observation, and learning package** workpaper lacks the requ
 
 ## Cadence and renewal
 
-Review schedule, scenario coverage, dependencies, and remediation status quarterly; conduct and document representative tests, training, or exercises at least annually and after material plan, service, supplier, architecture, or threat changes. Before annual renewal, an independent reviewer samples exercise evidence and corrective-action closure; auditors test the evidence trail without directing the exercise, accepting residual risk, approving remediation, or attesting for management. Confirm which dates the governing source or agreement makes binding.
+The 2006 guide describes annual federal contingency and incident-response exercises or tests in its policy context. Check current agency direction and the system’s selected CP-4 and IR-3 parameters before setting the engagement calendar. Record training, exercises, corrective actions and retests separately. [SP 800-84, federal exercise guidance](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-84.pdf#page=16)
 
 ## Completion and handoff
 

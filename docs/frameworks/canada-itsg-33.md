@@ -44,6 +44,10 @@ Follow the [agent runbook](../agent-runbook.md). Identify whether the work conce
 | 8. Monitor both levels | System owners report changed conditions and safeguard observations; organizational owners evaluate common-service and policy implications across dependent systems. | Change-impact and decision queue, preserving which systems require further assessment. |
 | 9. Retire safely | System/records owners provide the approved disposal or transition plan. Authorized implementers execute it; reviewer verifies retained records, transferred dependencies and disposal evidence. | Exit record identifying remaining obligations and owners. Turning off a system does not prove disposal of its data. |
 
+### Assemble the information-system authorisation package
+
+Select the department’s security control profile and document the system-specific tailoring rationale. Reconcile the implemented controls, assessment results, outstanding risks and planned treatments to the statement of residual risk. Give the authorizing official the complete package with a decision to accept, condition or withhold authorization. [Source for this decision](https://www.cyber.gc.ca/en/guidance/annex-2-information-system-security-risk-management-activities-itsg-33)
+
 ## Evidence and test plan
 
 Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).

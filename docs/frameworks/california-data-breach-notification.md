@@ -60,6 +60,10 @@ do not wait for this checklist to finish. Use the [agent runbook](../agent-runbo
 | 6. Deliver when authorised | Designated operator sends/submits and independently records receipt or failure. | Delivery and AG submission states remain distinct; failures escalate under the active clock. |
 | 7. Reconcile and improve | Owners address returned notices, new facts and corrective actions; reviewer retests readiness gaps. | Follow-up queue, decisions and preserved evidence/history. |
 
+### Choose a safe notice channel for compromised email credentials
+
+For a credentials-only event, have the owner identify all accounts at risk of credential reuse and prepare the statutory account-protection directions. If the affected credentials are for the email account the notifier furnished, exclude electronic notice to that same address. Record the alternative lawful method or clear conspicuous notice delivered when the resident connects from the customary IP address or online location. Keep the notice recipient and channel separate from the compromised identifier. [California Civil Code §1798.82(d)(4)–(5)](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1798.82.)
+
 ## Evidence and test plan
 
 Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).

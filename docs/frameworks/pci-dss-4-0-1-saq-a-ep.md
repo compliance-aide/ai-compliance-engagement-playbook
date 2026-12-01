@@ -26,6 +26,8 @@ AI may organize submitted records, identify evidence gaps and conflicts, link te
 
 ## Before starting
 
+**Trace where page elements originate.** Ask the web owner to trace the origins of payment-page elements and the destination of card data using a sanitized architecture record. Verify that third-party page elements and any outsourced hosting are covered by the applicable provider compliance evidence. Escalate an unknown script origin or a merchant endpoint that receives account data before selecting A-EP. [PCI SSC instructions, printed page 16](https://dyaid2ib0e53p.cloudfront.net/wp-content/uploads/SAQ-Instructions-Guidelines-PCI-DSS-v4-0-1-r1.pdf#page=20)
+
 Confirm who owns the SAQ A-EP eligibility workpaper and channel evidence, the population it covers and where the reviewer can inspect the underlying records. Use the [agent runbook](../agent-runbook.md) to record the agreed scope.
 
 ## Evidence and test plan
@@ -40,7 +42,7 @@ If the source records disagree with the SAQ A-EP eligibility workpaper and chann
 
 ## Cadence and renewal
 
-Reassess the scope record after payment-page, checkout, script, hosting, or provider changes and at least quarterly. Before annual validation, management confirms profile eligibility with the recipient; an independent reviewer tests a risk-based sample of scope statements and operating records. Confirm which dates the governing source or agreement makes binding.
+Reassess the scope record after payment-page, checkout, script, hosting, or provider changes. Before annual validation, management confirms profile eligibility with the recipient; an independent reviewer tests a risk-based sample of scope statements and operating records. Confirm which dates the governing source or agreement makes binding.
 
 ## Completion and handoff
 

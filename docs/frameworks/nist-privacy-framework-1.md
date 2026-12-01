@@ -9,6 +9,8 @@
 2. For an asserted deletion, follow a permitted request through the primary system, service provider and backup/retention exceptions. Map actual behavior to the chosen outcome and keep uncovered copies visible. Draft the operating procedure, owner escalation and retest before closing the gap.
 3. Give management the profile differences, tradeoffs and workplan. The NIST program page still labels 1.1 an initial public draft at this check. Keep any trial mapping to 1.1 versioned separately. [NIST Privacy Framework](https://www.nist.gov/privacy-framework).
 
+Map data-processing ecosystem parties to actual decisions about use and disclosure. For a processing activity that operates normally but harms individuals, assign a privacy-risk response and measure its effect in the next Profile. [Source for this check](https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.01162020.pdf)
+
 ## Source and applicability
 
 Use the [NIST Privacy Framework program page](https://www.nist.gov/privacy-framework)

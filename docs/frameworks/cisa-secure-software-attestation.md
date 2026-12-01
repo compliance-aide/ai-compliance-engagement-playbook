@@ -8,13 +8,15 @@
 2. Identify covered products, release identifiers and components. Tie each representation to build/release provenance, access approvals, supplier evidence and unresolved exceptions. Test one assertion against the shipped release and its build, then identify the untested population.
 3. Draft a claim-by-claim evidence package and route exceptions and signature to authorized officials. Capture the agency receipt and change/renewal conditions only if an actual submission was requested. [CISA common form](https://www.cisa.gov/resources-tools/resources/secure-software-development-attestation-form).
 
+Confirm whether the buying agency exercises the flexibility in M-26-05 to request an attestation or other evidence. Bind the required statement to the software, covered release and authorized producer signer and preserve any agency-specific acquisition condition. [Source for this check](https://www.whitehouse.gov/wp-content/uploads/2026/01/M-26-05-Adopting-a-Risk-based-Approach-to-Software-and-Hardware-Security.pdf)
+
 ## Engagement focus
 
 Maintain the requested-product boundary, responsible parties, development and supply-chain evidence, exception analysis, release records, supporting artifacts, and customer communication history.
 
 ## Roles
 
-Authorized organizational representatives control representations and submissions; independent reviewers challenge the evidence package. AI creates an evidence inventory and drafts gaps, but cannot complete, sign, transmit, or characterize an attestation. Reassess each request and annually.
+Authorized organizational representatives control representations and submissions; independent reviewers challenge the evidence package. AI creates an evidence inventory and drafts gaps, but cannot complete, sign, transmit, or characterize an attestation. Reassess each acquisition request and revisit the evidence when the agency changes its requirements.
 
 ## Source and applicability
 
@@ -59,7 +61,7 @@ Read and map the admitted evidence using the [two-pass evidence review](../two-p
 
 - **Request and owner:** Legal, procurement, executive, security, and independent-review owners provide exception analysis, supporting citations, unresolved-gap register, management decisions, reviewer challenge notes, proposed representation, and submission approval trail.
 - **Validate and limit:** Trace a selected exception or proposed statement to its evidence, human authority, limitation, decision date, and required follow-up. This can show whether readiness governance is documented; it cannot conclude that an exception is permitted, sign, transmit, or bind the organization.
-- **AI and trigger:** AI may draft discrepancy questions and flag stale evidence; it cannot complete forms or make representations. Humans approve legal/procurement posture, final language, signature, and transmission. Recheck before every submission and annually for baseline readiness.
+- **AI and trigger:** AI may draft discrepancy questions and flag stale evidence; it cannot complete forms or make representations. Humans approve legal/procurement posture, final language, signature, and transmission. Recheck before every submission and on the agreed schedule for baseline readiness.
 
 
 ## Failure branches and decisions

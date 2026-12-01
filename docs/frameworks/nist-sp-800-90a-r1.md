@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 800-90A Rev. 1](https://csrc
 
 **Deterministic generator implementation record.** Identify the DRBG mechanism, instantiation and reseeding assumptions. Review implementation validation and operational evidence for the deployed version and consuming application.
 
+Check the deployed DRBG mechanism, instantiation, reseeding and state handling with the relevant validation record. An algorithm result leaves the entropy source and complete RBG construction for separate assessment. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-90Ar1.pdf)
+
 ## Engagement focus
 
 Operate a governed lifecycle for in-scope deterministic random-bit generators used by applications, cryptographic modules, platforms, services, and suppliers. Maintain traceability from intended use through generator and module identity, approved version and configuration baseline, entropy and construction dependencies, test and validation evidence, operational health, change history, supplier dependencies, and standards-status review. A passing test, generated output, or vendor statement is evidence to assess; it does not prove cryptographic suitability, correct implementation, validation, or compliance.
@@ -51,7 +53,7 @@ If the **Release, health, and operational-event package** workpaper lacks the re
 
 ## Cadence and renewal
 
-Reconcile generators, components, owners, and deployed versions quarterly; review technical guidance status, health anomalies, validation status, supplier notices, configuration changes, exceptions, and unresolved risks at least quarterly; and complete an annual management review after material system, module, provider, cryptographic, or threat changes. Before annual renewal, an independent reviewer samples inventory-to-deployment-to-test traceability; auditors test the evidence trail without generating random values, accessing cryptographic material, changing production configuration, approving exceptions, accepting risk, or attesting for management. Confirm which dates the governing source or agreement makes binding.
+Reconcile generators, components, owners, and deployed versions under the operating plan; review technical guidance status, health anomalies, validation status, supplier notices, configuration changes, exceptions, and unresolved risks on the agreed schedule; and complete a management review after material system, module, provider, cryptographic, or threat changes. At the scheduled review, an independent reviewer samples inventory-to-deployment-to-test traceability; auditors test the evidence trail without generating random values, accessing cryptographic material, changing production configuration, approving exceptions, accepting risk, or attesting for management.
 
 ## Completion and handoff
 

@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 1800-25](https://csrc.nist.g
 
 **Protection coverage and recovery dependency register.** Match critical data sets with accountable owners, integrity protection and isolated backups. Confirm the backup scope includes required configurations, metadata and dependencies.
 
+Reconcile the critical asset inventory to protected files, configurations and identity dependencies. For assets outside the protected copy, assign a recovery owner and establish how trustworthy restoration would be demonstrated. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1800-25.pdf)
+
 ## Engagement focus
 
 Maintain an evidence-backed view of data, devices, applications, configurations, and dependencies whose corruption or destruction would materially affect a business service. Connect each material asset group to accountable owners, data-integrity risks, protective measures, backups, logging, vulnerability and maintenance activity, monitoring coverage, exception decisions, and recovery dependencies. Use the practice guide to structure a defensible protection program; do not treat an inventory, a tool deployment, or an AI-generated assessment as proof that risk is accepted or that an environment is protected.
@@ -51,7 +53,7 @@ If the **Protective-measure and recoverability-evidence package** workpaper lack
 
 ## Cadence and renewal
 
-Reconcile critical assets and their protection assumptions quarterly; reassess after material service, architecture, supplier, data-classification, or threat changes. Before annual renewal, an independent reviewer samples inventory-to-service links and protection evidence; auditors test the evidence trail without designing safeguards, accepting exceptions, accepting risk, approving architecture, or attesting for management. Confirm which dates the governing source or agreement makes binding.
+Reconcile critical assets and their protection assumptions on the agreed schedule; reassess after material service, architecture, supplier, data-classification, or threat changes. At the scheduled review, an independent reviewer samples inventory-to-service links and protection evidence; auditors test the evidence trail without designing safeguards, accepting exceptions, accepting risk, approving architecture, or attesting for management.
 
 ## Completion and handoff
 

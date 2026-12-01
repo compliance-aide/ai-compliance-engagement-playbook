@@ -31,6 +31,10 @@ Record legal entity, regulator, services, locations, review period, production a
 7. **Resolve findings and retest.** Assign each gap a cause, owner, action and observable closure criterion. Reconcile repeat incidents with prior corrective actions. Output before/after evidence and remaining risks. Changed documentation does not demonstrate corrected operation.
 8. **Prepare the management handoff.** Link each narrative claim to current evidence for the same service, environment and period. Carry unresolved dependencies, provider limitations and untested scenarios into the packet. Output a draft for authorized management and independent review, not an examiner acceptance claim.
 
+### Turn an architecture description into examination evidence
+
+Use a critical service with an outsourced dependency. Reconcile the process, infrastructure, owners, resilience targets and third-party responsibilities across architecture and operations records. Walk a real change or disruption through approvals, service impact, recovery and oversight. Link the resulting workpapers to the examiner’s applicable objectives. [Source for this decision](https://www.ffiec.gov/news/press-releases/2021/pr-06-30)
+
 ## Evidence and test plan
 
 Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).

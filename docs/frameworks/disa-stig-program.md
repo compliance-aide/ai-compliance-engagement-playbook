@@ -8,13 +8,15 @@
 
 Use the [DISA SRG/STIG library compilations](https://www.cyber.mil/stigs/compilations/) and confirm the instrument adopted by the customer.
 
+**Convert the existing checklist without losing its findings.** Use the applicable product and benchmark release. Where a customer brings an older Viewer checklist, retain the original, use the supported migration or import route, and compare finding IDs, applicability, status and comments against the prior file. Assign controls that require manual review even when automated checks produced findings. [Governing source](https://www.cyber.mil/stigs/srg-stig-tools)
+
 ## Engagement focus
 
 Maintain a release-aware technical-hardening engagement that connects applicable Security Technical Implementation Guides and Security Requirements Guides to owned technology, approved baselines, implementation evidence, assessment findings, exceptions, remediation, and change control. Record the actual version and scope used for each environment. Treat a benchmark result, automation output, or documented exception as evidence for accountable review—not as an authorization, risk acceptance, or confirmation that a system is suitable for its mission.
 
 ## Roles
 
-Assign accountable system-owner, security, platform, network, application, configuration-management, assessor, authorizing-official support, change-management, and supplier-management roles. Operators maintain technology inventories, applicable guidance/version decisions, baseline and implementation evidence, assessment results, exception and remediation records, test evidence, release-monitoring records, supplier evidence, and approved change records. Review published releases, material technology changes, open findings, and exceptions quarterly; reassess in scope when relevant guidance, system scope, or architecture changes. Before annual renewal, an independent reviewer samples guidance selection through closure evidence; auditors test the evidence trail without authorizing operation, approving production changes, accepting risk, or attesting for management.
+Assign accountable system-owner, security, platform, network, application, configuration-management, assessor, authorizing-official support, change-management, and supplier-management roles. Operators maintain technology inventories, applicable guidance/version decisions, baseline and implementation evidence, assessment results, exception and remediation records, test evidence, release-monitoring records, supplier evidence, and approved change records. Review published releases, material technology changes, open findings, and exceptions on the agreed schedule; reassess in scope when relevant guidance, system scope, or architecture changes. At the scheduled review, an independent reviewer samples guidance selection through closure evidence; auditors test the evidence trail without authorizing operation, approving production changes, accepting risk, or attesting for management.
 
 AI may organize supplied applicability, assessment, and remediation evidence, flag stale release reviews or missing ownership, and draft workpapers for human review. AI cannot change systems, determine an authorization decision, approve an exception, accept risk, make a compliance conclusion, attest for management, or replace independent review.
 
@@ -72,7 +74,7 @@ Read and map the admitted evidence using the [two-pass evidence review](../two-p
 
 - **Request and owner:** System, risk, change-management, security, authorization-support, and supplier-management owners provide approved exception records, compensating-measure evidence, risk/decision records, supplier evidence, production-change approvals, review dates, and independent-review workpapers.
 - **Validate and limit:** Trace one selected exception or change from source evidence through named authority, scope/expiry, approved action, and follow-up. This supports accountable governance; it cannot approve an exception, accept risk, authorize production, or issue an authorization decision.
-- **AI and trigger:** AI may flag expired exceptions, unreviewed changes, and missing decision provenance. Humans approve exceptions, risk treatment, production changes, and authorization actions; independent reviewers test the evidence trail without exercising those authorities. Review quarterly and after exception expiry, material change, source update, or incident.
+- **AI and trigger:** AI may flag expired exceptions, unreviewed changes, and missing decision provenance. Humans approve exceptions, risk treatment, production changes, and authorization actions; independent reviewers test the evidence trail without exercising those authorities. Review on the agreed schedule and after exception expiry, material change, source update, or incident.
 
 
 ## Cadence and renewal

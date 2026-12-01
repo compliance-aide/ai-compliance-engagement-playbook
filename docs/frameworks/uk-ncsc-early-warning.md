@@ -8,6 +8,10 @@
 
 **Early Warning service operation.** Reconcile registered assets and contact ownership with current inventory. Trace a received notification through validation, escalation and a recorded disposition.
 
+### Prove the alert will reach the asset owner
+
+Verify eligibility and register the organization’s actual static IP ranges or domains and monitored contacts. Reconcile a real alert, or a labeled delivery exercise, with the receiving team, triage record and escalation. Refresh registration after address or ownership changes and record assets outside the service. [Source for this decision](https://www.ncsc.gov.uk/section/active-cyber-defence/early-warning)
+
 ## Engagement focus
 
 Operate a reliable intake-to-closure process for potential-threat notifications associated with approved organizational domains and public IP addresses. Establish documented asset scope, authorized contacts, alert routing, triage criteria, investigation records, escalation paths, remediation decisions, exception handling, communications, and closure validation. A notification is a prompt to investigate; it does not establish compromise, severity, root cause, legal-reporting obligations, or that every exposure is covered.
@@ -47,7 +51,7 @@ If the **Notification triage, investigation, and closure package** workpaper lac
 
 ## Cadence and renewal
 
-Reconcile registered assets and contact paths quarterly; review unresolved and recurring alerts, escalation effectiveness, and supplier dependencies at least quarterly; and perform an annual management review after material asset, contact, service, network, or threat changes. Before annual renewal, an independent reviewer samples alerts from receipt through closure and verifies that scope, decisions, and evidence are traceable; auditors test the evidence trail without registering assets, directing incident response, deciding whether an alert is an incident, accepting risk, or attesting for management. Confirm which dates the governing source or agreement makes binding.
+Reconcile registered assets and contact paths under the operating plan; review unresolved and recurring alerts, escalation effectiveness, and supplier dependencies on the agreed schedule; and perform a management review after material asset, contact, service, network, or threat changes. At the scheduled review, an independent reviewer samples alerts from receipt through closure and verifies that scope, decisions, and evidence are traceable; auditors test the evidence trail without registering assets, directing incident response, deciding whether an alert is an incident, accepting risk, or attesting for management.
 
 ## Completion and handoff
 

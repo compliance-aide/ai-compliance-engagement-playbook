@@ -144,6 +144,10 @@ must supply the current legal criteria, deadline computation and outcome rules.
    outcomes and outstanding processor actions open or explicitly handed off.
    Dispose of working copies under the approved case-retention rule.
 
+### Follow the decision through every recipient
+
+For a correction, qualifying erasure or restriction, the controller reconciles recipients against disclosure records, sends each the action and records disposition. Document any impossibility or disproportionate effort and the underlying facts. If the person asks who received their data, provide recipient information as Article 19 requires. Before lifting a restriction, retain evidence that the individual was informed. For a processor adding a subprocessor under general written authorisation, retain prior notice of the intended change, the controller’s opportunity to object and the onward protection terms. [GDPR, Arts. 18(3), 19 and 28(2), (4)](https://eur-lex.europa.eu/eli/reg/2016/679/2016-05-04/eng/pdf)
+
 ## Evidence and test plan
 
 Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
@@ -166,7 +170,7 @@ Cover the full in-scope population in these workpapers. Every artifact needs own
 
 - **Request and owner:** Processor/subprocessor register; executed processor agreement or other binding legal act; documented processing instructions; subprocessor authorization/change-notice evidence; transfer mechanism/transfer-assessment and applicable safeguard decision records; security-assurance inputs; breach register documenting facts, effects, and remedial action; incident timeline/exercise records; DPO-designation/applicability decision where relevant; risk or impact assessments; and remediation tracking.
 - **Validate and limit:** Trace each in-scope vendor, transfer, or breach to its binding arrangement/instruction, approval, source evidence, and corrective action. Maintain a counsel-owned high-risk-change/DPIA decision record including whether prior consultation escalation is considered where residual high risk remains after measures. This supports a documented governance trail; it cannot prove processor compliance, security effectiveness, reportability, a DPIA outcome, transfer legality, or supervisory-authority notification obligations.
-- **AI and trigger:** AI may maintain a source-linked index and flag expiring or missing records. Legal/privacy and incident owners approve DPO applicability, transfers, incident decisions, risk acceptance, DPIA/prior-consultation decisions, and external communication. Refresh after a processor/subprocessor change, transfer, incident, high-risk initiative, official source change, or annual review.
+- **AI and trigger:** AI may maintain a source-linked index and flag expiring or missing records. Legal/privacy and incident owners approve DPO applicability, transfers, incident decisions, risk acceptance, DPIA/prior-consultation decisions, and external communication. Refresh after a processor/subprocessor change, transfer, incident, high-risk initiative, official source change, or scheduled review.
 
 ## Failure branches and decisions
 

@@ -26,7 +26,7 @@ Ask what the intended reader needs to establish. Where a payroll customer’s fi
 Establish service boundary and system-narrative ownership; identify customer
 commitments and relevant risk outcomes; maintain governance and risk records;
 operate and evidence applicable service practices; coordinate vendor evidence;
-plan an observation period; reconcile changes, incidents, and exceptions; and
+plan the Type 2 observation period or the Type 1 as-of date; reconcile changes, incidents, and exceptions; and
 prepare organization-owned materials for independent review.
 
 ## Roles
@@ -37,6 +37,8 @@ trace authorized evidence to organization-authored claims, draft non-authoritati
 and flag inconsistencies; it cannot determine sufficiency, select scope, issue a report, or claim certification.
 
 ## Before starting
+
+**Pin both sets of criteria.** Record the edition used to describe the system (DC 200) and the trust services criteria used to evaluate controls (TSP 100). If payroll processing falls outside the system or an infrastructure provider is carved out, mark the boundary on the system diagram. For each service commitment, trace the provider dependency, the customer control assumed, and management’s monitoring of the provider. If a carved-out provider’s report ends early, record the unexamined dates and request evidence of management’s monitoring during the gap. Give the CPA the dates and limitations before making a period-wide claim. Have the CPA check that the selected criteria and description address the intended users’ needs. [AICPA description criteria](https://www.aicpa-cima.com/resources/download/get-description-criteria-for-your-organizations-soc-2-r-report)
 
 Agree the population, review period and custodians for **System boundary and commitment record**. Record access restrictions and outstanding requests in the [agent runbook](../agent-runbook.md).
 
@@ -70,6 +72,8 @@ observation period; inspect material changes and incidents; resolve exceptions;
 support independent review; and carry findings into the next operating cycle. Confirm which dates the governing source or agreement makes binding.
 
 ## Completion and handoff
+
+**Close the examination file.** Management gives the CPA its signed assertion and the written representations requested in a separate letter. Reconcile final scope, report date or period, incidents, exceptions and subsequent events with management and the CPA before signature. For Type 2, keep the CPA’s reported tests and results linked to the covered period. Route a material exception to the CPA for its effect on the opinion. [AICPA management representation letter](https://www.aicpa-cima.com/resources/download/illustrative-management-representation-letter-soc-2-type-2)
 
 Return the indexed workpapers for **System boundary and commitment record**, **Operating-practice and exception evidence**, **Observation-period governance and audit-support record**. Include each outstanding decision, its owner and the evidence required to close it.
 

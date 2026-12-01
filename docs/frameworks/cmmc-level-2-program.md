@@ -10,13 +10,15 @@
 
 The program route below comes from [32 CFR part 170, §§ 170.14–170.24](https://www.govinfo.gov/content/pkg/CFR-2025-title32-vol1/pdf/CFR-2025-title32-vol1-part170.pdf). The Department suspended the planned November 10, 2026 Phase II rollout and subsequent implementation milestones while maintaining Phase I self-assessments. Check the solicitation, modifications, and any newer implementation notice before scheduling formal work in 2027. [the Department’s July 13, 2026 implementation notice](https://business.defense.gov/Engage/News/Article/4542563/forging-the-arsenal-of-freedom-department-of-war-suspends-cmmc-phase-ii-require/).
 
+**Decide each proposed deferral before claiming conditional status.** Calculate the § 170.21(a)(2) score threshold (at least 88 of 110), then evaluate every NOT MET requirement individually. Exclude deductions above one point, except the three-point case where 3.13.11 encryption is in use without FIPS validation. The rule also bars 3.1.20, 3.1.22, 3.12.4, 3.10.3, 3.10.4 and 3.10.5 regardless of the total. For example, a missing SSP blocks a conditional result even at a high aggregate score. The organization conducts a self-assessment closeout. An authorized or accredited C3PAO conducts certification closeout. Validate only the original deferred requirements, confirm closure within 180 days from the Conditional Status Date and obtain the closeout affirmation. [Governing source](https://www.govinfo.gov/content/pkg/CFR-2025-title32-vol1/pdf/CFR-2025-title32-vol1-sec170-21.pdf)
+
 ## Engagement focus
 
 Maintain solicitation, contract, CUI, subcontract, assessment-type, system-scope, evidence, remediation, status, and annual-affirmation records.
 
 ## Roles
 
-Operators refresh evidence and change impacts; independent reviewers perform readiness testing. AI identifies gaps and drafts questions, but cannot attest, submit to SPRS, or represent certification. Review quarterly and annually.
+Operators refresh evidence and change impacts; independent reviewers perform readiness testing. AI identifies gaps and drafts questions, but cannot attest, submit to SPRS, or represent certification. Annual affirmation follows the program rule. Quarterly evidence reviews are an internal scheduling choice.
 
 
 ## Source and applicability
@@ -26,6 +28,8 @@ The [official program overview](https://dodcio.defense.gov/CMMC/about/), checked
 The overview permits limited Level 2 assessment POA&Ms under 32 CFR 170.21, with closeout within 180 days, and states that final status validity runs from the conditional status date. Confirm the full eligibility, scoring, prohibited-item and closeout rules against the current regulation; a score alone does not establish conditional eligibility. Do not restart a status clock when remediation closes. Obtain the current assessment and scoping guides from the [official resources page](https://dodcio.defense.gov/CMMC/Resources-Documentation/) and record exact versions.
 
 ## Before starting
+
+**Build the assessment population by asset category.** Use Tables 3 and 4. Identify CUI assets, security protection assets, contractor risk-managed assets, specialized assets and justified out-of-scope assets. Document the applicable groups in the inventory, SSP and network diagram. A device capable of handling CUI but excluded by policy can be a risk-managed asset subject to SSP review and potentially a limited check. For every external service, distinguish cloud and non-cloud providers and whether they handle CUI, security protection data only, or neither. A provider with security protection data alone may still be in the assessment. [32 CFR § 170.19](https://www.govinfo.gov/content/pkg/CFR-2025-title32-vol1/pdf/CFR-2025-title32-vol1-sec170-19.pdf)
 
 Use the [agent runbook](../agent-runbook.md). Name contracts, security, control, assessment and affirming owners. Keep CUI and protected evidence in approved environments; use authorized metadata and evidence pointers in agent workpapers. Create separate fields for draft observation, human assessment determination, official status and verified submission. A prior NIST assessment score, consultant readiness report or purchased tool does not by itself establish CMMC status.
 
@@ -54,6 +58,8 @@ Use the [agent runbook](../agent-runbook.md). Name contracts, security, control,
 
 **Retain evidence by route.** For Level 2 self-assessment, the organization must retain the evidence artifacts for six years from the CMMC Status Date. For Level 2 certification, the organization must retain the hashed evidence artifacts for that period. Hash each file with a NIST-approved algorithm and provide the C3PAO a manifest of artifact filenames, hash values and the algorithm for upload to CMMC eMASS. Verify the retained files against the manifest in the controlled repository. [32 CFR §§ 170.16(c)(4) and 170.17(c)(4)](https://www.govinfo.gov/content/pkg/CFR-2025-title32-vol1/pdf/CFR-2025-title32-vol1-part170.pdf)
 
+**Adjudicate evidence and exceptions.** Under § 170.24(b), an approved final record can substantiate a determination. Keep working papers and freshly drafted policies in the preparation file until the required approval and operating evidence exist. Record the in-scope facts supporting each N/A objective. For a claimed enduring exception, check the SSP and mitigations. For a claimed temporary deficiency in a previously implemented requirement, check the operational plan, reviews and progress. Keep both distinct from an assessment POA&M for a genuinely unmet requirement. The assessor records the result and why. [32 CFR § 170.24](https://www.govinfo.gov/content/pkg/CFR-2025-title32-vol1/pdf/CFR-2025-title32-vol1-sec170-24.pdf)
+
 Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 **Source and rights snapshot.** Use the current official [DFARS CMMC rule text](https://www.acq.osd.mil/dpap/dars/dfars/html/current/204_75.htm); prior snapshot dated 2026-07-31; revalidate before use. This original operational plan does not reproduce restricted assessment content, determine assessment scope, make a certification claim, submit to SPRS, or make an annual affirmation.
@@ -74,7 +80,7 @@ Read and map the admitted evidence using the [two-pass evidence review](../two-p
 
 - **Request and owner:** Executive, contracts, and security owners provide status records, leadership review notes, subcontractor assurance records, exceptions, risk decisions, annual-review inputs, and any affirmation preparation record.
 - **Validate and limit:** Sample a status or subcontractor record for source, named owner, limitation, decision authority, expiry, and follow-up. This can demonstrate accountable governance; it cannot make an affirmation, submit to SPRS, accept contractual risk, or certify a supplier.
-- **AI and trigger:** AI may flag stale status, expiring decisions, and overdue reviews. Authorized humans make representations, affirmations, submissions, and risk decisions. Review quarterly and annually, and immediately after a material contract, CUI, supplier, or system change.
+- **AI and trigger:** AI may flag stale status, expiring decisions, and overdue reviews. Authorized humans make representations, affirmations, submissions, and risk decisions. Use the agreed internal review cycle and reopen the affected evidence when contract, CUI, supplier, or system changes alter scope or implementation.
 
 ## Cadence and renewal
 

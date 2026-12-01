@@ -24,6 +24,8 @@ Network and security owners approve architecture and changes; independent review
 
 ## Before starting
 
+**Check the scope of the work.** The referenced Part 1 provides an overview. Select the applicable design or technology part for the actual network and record that version. Evidence from one flow can support that flow’s design or operation, within the test’s limits. [ISO published scope](https://www.iso.org/standard/63461.html)
+
 Request the approved network flow, zone rule, change approval and observed enforcement. Record their owners, scope and period in the [agent runbook](../agent-runbook.md).
 
 ## Evidence and test plan
@@ -38,7 +40,7 @@ If the source records disagree with the approved flow and observed enforcement m
 
 ## Cadence and renewal
 
-Review material changes, sample quarterly, and assess annually. Confirm which dates the governing source or agreement makes binding.
+Review material changes and set sampling and reassessment dates based on the network scope and risks. Confirm which dates the governing source or agreement makes binding.
 
 ## Completion and handoff
 

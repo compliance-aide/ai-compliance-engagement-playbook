@@ -10,6 +10,10 @@ Official register identifies the framework. Obtain the adopted edition and compe
 
 **National information assurance assessment.** Identify the competent authority, entity mandate and service boundary. Reconcile a claimed implementation with system-specific records and the owner’s disposition of nonconformities.
 
+### Check designation and applicability before assessing a supplier
+
+Obtain the relevant critical-entity designation, sector directions and applicable controls. For each outsourced activity, identify what the designated entity retains and the evidence the supplier can provide. Record the basis for a control’s inclusion or exclusion and the authorized treatment or escalation of exceptions. [Source for this decision](https://assets.u.ae/api/public/content/ef3fd5b9dbd1404580560e7ca09f0d43?v=f75c086f#page=58)
+
 ## Engagement focus
 
 Maintain an information-assurance engagement record that connects entity context, information and service assets, accountable owners, risk and operational evidence, dependencies, incidents, continuity decisions, remediation, and independent review. Treat the record as support for accountable assurance decisions, never as a substitute for national, sector, or entity authority.
@@ -36,7 +40,7 @@ Read and map the admitted evidence using the [two-pass evidence review](../two-p
 - **Request and owner:** Request access and change records, monitoring/remediation evidence, supplier due-diligence and responsibility records, continuity plans and exercise outputs, exception register, and action tracking from security, procurement, continuity, and service owners.
 - **Validate and limit:** Trace a selected service, supplier, change, or exercise to dated source records, accountable review, exception decision, corrective action, and retest where appropriate. This supports evidence of an operating process; it cannot certify safeguard effectiveness, supplier adequacy, or recoverability.
 
-### Incident, assurance decision, and annual review record
+### Incident, assurance decision, and scheduled review record
 
 - **Request and owner:** Request incident and escalation records, legal/regulatory decision log, assurance-review workpapers, management-review minutes, corrective-action closure evidence, and source-change watch from incident, legal, assurance, and leadership owners.
 - **Validate and limit:** Trace a selected incident, finding, or exception to facts, authorized human authority, approved follow-up, and closure evidence. This supports accountability; it cannot determine reportability, make an assurance conclusion, or submit to a regulator.
@@ -47,11 +51,11 @@ If the **Safeguard operation, supplier, and continuity evidence** workpaper lack
 
 ## Cadence and renewal
 
-Review annually and before material entity-context, asset, supplier, incident, continuity, legal, or regulatory changes. Confirm which dates the governing source or agreement makes binding.
+Review on the agreed schedule and before material entity-context, asset, supplier, incident, continuity, legal, or regulatory changes.
 
 ## Completion and handoff
 
-Return the indexed workpapers for **Entity, information-service, and accountability boundary**, **Safeguard operation, supplier, and continuity evidence**, **Incident, assurance decision, and annual review record**. Include each outstanding decision, its owner and the evidence required to close it.
+Return the indexed workpapers for **Entity, information-service, and accountability boundary**, **Safeguard operation, supplier, and continuity evidence**, **Incident, assurance decision, and scheduled review record**. Include each outstanding decision, its owner and the evidence required to close it.
 
 ## Universal engagement contract
 

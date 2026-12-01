@@ -8,6 +8,10 @@
 
 **Insurance privacy applicability.** Find the state’s adopted text and permitted disclosures. Follow an insurance information request across carrier and producer records and inspect the actual notice or correction outcome.
 
+### Walk an adverse underwriting decision
+
+Identify the state enactment, insurer, agent and information source. Trace the adverse decision to its reasons, notice to the individual and the procedure to see or correct relevant information where applicable. Check restrictions on disclosures to third parties and requested corrections, and retain dated evidence sent to the individual. [Source for this decision](https://content.naic.org/sites/default/files/model-law-670.pdf)
+
 ## Engagement focus
 
 Maintain an evidence trail for insurance-data governance: data uses and disclosures, consumer interactions, vendor handling, retention decisions, complaints, incidents, and changes to privacy-facing practices.

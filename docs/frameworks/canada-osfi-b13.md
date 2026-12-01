@@ -33,6 +33,10 @@ Follow the [agent runbook](../agent-runbook.md). Create a bounded work item nami
 | 7. Obtain decisions | Coordinator presents open risks, exceptions, resource needs and proposed actions to the named authorities. Read back approved decisions from their system of record. | Versioned decision record with conditions, owners and dates; no inferred risk acceptance. |
 | 8. Monitor and reassess | Service/security owners monitor indicators, incidents and changes and reopen affected evidence and decisions. | Owned review queue with escalation triggers and continuing obligations. |
 
+### Carry an incident into the OSFI reporting process
+
+For an incident meeting the advisory’s reporting criteria, track notice to OSFI’s Technology Risk Division and the Lead Supervisor within 24 hours or sooner if possible. Preserve what was known at the initial notice, gaps and subsequent updates through closure. Connect the incident to the B-13 risk and recovery review. Include a third-party event affecting the institution when testing the escalation path. [Source for this decision](https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/technology-cyber-security-incident-reporting)
+
 ## Evidence and test plan
 
 Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).

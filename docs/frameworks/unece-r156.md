@@ -8,6 +8,10 @@
 
 **Software update type approval.** Separate the software update management system from the individual vehicle type. Trace one update through eligibility, version identification, safety review, delivery evidence and approval records.
 
+### Trace a software update to type-approval impact
+
+Link the affected vehicle type, software configuration and RXSWIN where applicable to the approved update. Verify compatibility, the assessment of effects on approved characteristics, conditions for safe installation or recovery, and the route to the approval authority if needed. Retain the SUMS decision and vehicle-specific installation evidence separately. [Source for this decision](https://unece.org/transport/documents/2021/03/standards/un-regulation-no-156-software-update-and-software-update)
+
 ## Engagement focus
 
 Maintain update-capable types, market scope, update decisions, validation, deployment, rollback, version identification, and post-release evidence.
@@ -45,7 +49,7 @@ If the **Update decision, validation, and release package** workpaper lacks the 
 
 ## Cadence and renewal
 
-Reconcile monthly and review annually. Confirm which dates the governing source or agreement makes binding.
+Reconcile the affected records at the interval in the approved programme and before a consequential approval decision.
 
 ## Completion and handoff
 

@@ -70,6 +70,10 @@ method can observe, including unavailable feeds and unreviewed local sources.
    decisions and remediation owners. Keep jurisdiction-level evaluation context
    separate from any claim about one organization's compliance or effectiveness.
 
+### Route a request for an AML effectiveness rating
+
+For an institution, identify the locally enacted AML/CFT obligations and the supervisor before testing customer files. For a jurisdictional mutual evaluation, open separate workpapers for technical compliance and evidence of effectiveness using the applicable FATF methodology and procedures. Preserve the authority responsible for any published rating. [Source for this decision](https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Fatf-recommendations.html)
+
 ## Failure branches and decisions
 
  absent local-law mapping leaves the legal-duty assertion
@@ -110,7 +114,7 @@ Cover the full in-scope population in these workpapers. Preserve complete eviden
 
 - **Request and owner:** Compliance leadership, legal, investigations, and designated reporting officers provide training/oversight records, escalation routes, decision logs, local reporting procedures, access controls, independent-test observations, and board or management review evidence.
 - **Validate and limit:** Trace each in-scope escalation or governance decision to its source, named authority, timing, confidentiality handling, approval trail, and improvement action. This can show controlled process operation; it cannot determine suspicion, file a report, or disclose a case.
-- **AI and trigger:** AI may flag overdue reviews, incomplete ownership, and missing evidence provenance. Designated humans decide escalation, reporting, and external communication; independent reviewers challenge evidence. Refresh after a regulatory change, material finding, reporting event, or annual review.
+- **AI and trigger:** AI may flag overdue reviews, incomplete ownership, and missing evidence provenance. Designated humans decide escalation, reporting, and external communication; independent reviewers challenge evidence. Refresh after a regulatory change, material finding, reporting event, or scheduled review.
 
 ### Monitoring and decision traceability
 

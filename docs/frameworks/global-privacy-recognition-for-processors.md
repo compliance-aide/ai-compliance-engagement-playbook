@@ -36,6 +36,10 @@ Follow the [agent runbook](../agent-runbook.md). Record applicant entity, progra
 6. **Review corrective actions.** Trace each failed test, complaint or assessment observation to its owner, decision, remedy and retest. Preserve constraints requiring controller input. Output: readiness packet and independent-review disagreements, without assuming customer risk acceptance.
 7. **Prepare the certification handoff.** Freeze the approved application package and track versions, questions, decisions and receipts. Verify the issued entity/service scope and current authoritative status before public claims. Output: separate prepared, submitted, reviewed and issued states.
 
+### Resolve a processor that also uses data independently
+
+Verify the listed participant and processor program in the directory. Map processing on customer instructions to the certified scope. Isolate independent purposes and unlisted subprocessors for a separate controller or transfer determination. Retain the customer’s instructions and the Accountability Agent’s decision. [Source for this decision](https://www.globalcbpr.org/privacy-certifications/directory/)
+
 ## Evidence and test plan
 
 Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).

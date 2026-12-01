@@ -7,8 +7,7 @@
 Use the [agent runbook](../agent-runbook.md). Source checkpoint, 2026-09-04:
 FDA's indexed QMSR resource identifies the rule as effective February 2, 2026,
 incorporating ISO 13485:2016 by reference. This is current-operation context,
-not a future transition deadline. Full Part 820, incorporated licensed standard,
-technical amendments and inspection guidance remain unverified in this pass.
+not a future transition deadline. On 1 December 2026 the inspection workflow was checked against FDA’s current FAQ and §820.45. The remaining Part 820 requirements, relevant amendments and incorporated licensed clauses still require review for the device and site.
 Use authorized access to the standard; do not reproduce protected requirements
 in this repository or assume an ISO certificate establishes FDA compliance.
 
@@ -67,6 +66,10 @@ guide-development task. Record missing sources and unobservable processes explic
    owners. Separate inspection preparation from FDA acceptance and internal
    quality approval from product release or regulatory submission.
 
+### Prepare an inspection covering the transition
+
+For records created under the former Quality System Regulation, preserve the applicable original requirement, date and site. For an inspection on or after February 2, 2026, include management reviews, internal quality audits and supplier audit records in retrieval planning. FDA identifies these as inspectable under QMSR. Check actual availability, integrity and links to corrective actions. [Source for this decision](https://www.fda.gov/medical-devices/quality-management-system-regulation-qmsr/quality-management-system-regulation-frequently-asked-questions)
+
 ## Failure branches and decisions
 
  an unavailable licensed requirement leaves its mapping
@@ -84,6 +87,8 @@ product disposition is represented.
 
 Humans approve quality and product decisions; independent reviewers maintain separate evidence ledgers. AI forecasts work queues, but cannot close CAPA, disposition product, or contact FDA. Use the approved review cadence and change triggers below.
 
+
+Trace one post-transition inspection from the per-site records index to a pre-February 2026 record still used in the manufacturer’s QMS. Preserve its historical basis and document how it supports today’s applicable QMSR requirements. FDA may inspect those earlier records. Use the current Inspection of Medical Device Manufacturers program 7382.850. For device labeling, trace the actual label version, accuracy check before release or storage where applicable, release record and mix-up prevention to §820.45 alongside the incorporated requirements. [FDA QMSR FAQ, questions 7–9](https://www.fda.gov/medical-devices/quality-management-system-regulation-qmsr/quality-management-system-regulation-frequently-asked-questions) · [21 CFR §§820.35 and 820.45](https://www.ecfr.gov/current/title-21/chapter-I/subchapter-H/part-820)
 
 ## Evidence and test plan
 

@@ -26,6 +26,8 @@ AI may organize supplied evidence, reconcile inventories and change records, fla
 
 ## Before starting
 
+**Check the PCI device class.** Match the physical model and its approval to the PCI PTS listing. SCR and SCRP readers are outside B-IP. Verify the permitted device types in the network zone, the direct IP path to the processor and that other merchant systems do not receive the data. Keep the topology and listing details for each device configuration. [PCI SSC instructions, printed page 18](https://dyaid2ib0e53p.cloudfront.net/wp-content/uploads/SAQ-Instructions-Guidelines-PCI-DSS-v4-0-1-r1.pdf#page=22)
+
 Confirm who owns the SAQ B-IP eligibility workpaper and channel evidence, the population it covers and where the reviewer can inspect the underlying records. Use the [agent runbook](../agent-runbook.md) to record the agreed scope.
 
 ## Evidence and test plan
@@ -40,7 +42,7 @@ If the source records disagree with the SAQ B-IP eligibility workpaper and chann
 
 ## Cadence and renewal
 
-Review scope and operational evidence quarterly and after a payment device, network, location, provider, or channel change. Before annual validation, management confirms profile eligibility with the submission recipient; an independent reviewer samples assets, payment paths, and evidence to assess whether the stated boundary operated. Confirm which dates the governing source or agreement makes binding.
+Review scope and operational evidence on the payment owner’s review schedule and after a payment device, network, location, provider, or channel change. Before annual validation, management confirms profile eligibility with the submission recipient; an independent reviewer samples assets, payment paths, and evidence to assess whether the stated boundary operated. Confirm which dates the governing source or agreement makes binding.
 
 ## Completion and handoff
 

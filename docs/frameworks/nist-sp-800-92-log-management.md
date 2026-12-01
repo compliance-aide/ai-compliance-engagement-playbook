@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 800-92](https://csrc.nist.go
 
 **Log coverage and retention evidence matrix.** Map security-relevant log sources to collectors, time synchronization, protection, retention and detection owners. Trace a selected event from origin to retrieval and measure any loss or delay.
 
+Check creation, transmission, storage, access, analysis and disposal of logs. Verify that a retained record can be recovered, understood using the correct clock and parser, and tied to the event being investigated. [Source for this check](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-92.pdf)
+
 ## Engagement focus
 
 Operate a log-management program that makes material security and operational records available, protected, intelligible, and usable for monitoring, investigation, recovery, and assurance. Connect material systems and services to event sources, collection paths, access controls, time integrity, retention and disposal decisions, availability assumptions, monitoring use cases, escalation paths, and evidence requests. Treat log coverage as a managed risk decision; do not treat a logging platform or an AI-generated summary as proof that records are complete, reliable, lawful to retain, or sufficient for an investigation.
@@ -51,7 +53,7 @@ If the **Collection, protection, integrity, and retrieval package** workpaper la
 
 ## Cadence and renewal
 
-Review material log coverage, access, retention assumptions, and exceptions quarterly; test representative log availability, retrieval, and evidence integrity at least annually and after material service, architecture, data, or supplier changes. Before annual renewal, an independent reviewer samples log evidence from source through retrieval; auditors test the evidence trail without changing records, directing investigations, setting retention policy, accepting risk, or attesting for management. Confirm which dates the governing source or agreement makes binding.
+Review material log coverage, access, retention assumptions, and exceptions under the operating plan; test representative log availability, retrieval, and evidence integrity on the agreed schedule and after material service, architecture, data, or supplier changes. At the scheduled review, an independent reviewer samples log evidence from source through retrieval; auditors test the evidence trail without changing records, directing investigations, setting retention policy, accepting risk, or attesting for management.
 
 ## Completion and handoff
 

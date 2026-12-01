@@ -34,6 +34,10 @@ Apply the [agent runbook](../agent-runbook.md). Obtain the signed or otherwise a
 6. **Reconcile change and remediation.** Link findings to actions, approvals and retests. Assess the effect of changed regions, data, interfaces or providers against the current boundary and verified change process. Output: finding/change register; do not assume a historical authorization covers new functionality.
 7. **Review and prepare decisions.** Give independent reviewers the full evidence and disagreements. Freeze the package for authorized submission and separately verify program status and buyer acceptance. Output: bounded decision record with remaining work, not an automatic authorization claim.
 
+### Distinguish a provisional listing from an authorization
+
+Verify the Moderate offering, status, government sponsor where required and the approval route for the product. Review the independent assessment, inherited services and unresolved conditions; reconcile deviations with the buyer’s decision. Carry the same offering boundary into continuous monitoring and annual reviews. [Source for this decision](https://govramp.org/faqs)
+
 ## Evidence and test plan
 
 Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).

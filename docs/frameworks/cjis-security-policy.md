@@ -37,6 +37,10 @@ Maintain one work item per requirement and applicable system or population: sour
 | 7. Correct and retest | Operational owners perform authorized changes, preserve recovery options and collect evidence; reviewers retest the affected requirements and related systems. | Closure rationale based on observed correction. Ticket closure and internal risk acceptance do not by themselves satisfy an external requirement. |
 | 8. Review and hand off | Independent reviewer challenges scope, applicability, evidence and exceptions; designated authority controls formal audit and disclosure decisions. | Draft package with current and future-version results separated, open items, decision owners and next review dates. |
 
+### Audit the right agreement and version
+
+Ask the CSA for the applicable policy, state supplement, signed agreement, in-scope entities and audit period. Trace a contracted administrator’s access to CJI through personnel authorization, required agreements, training and actual access records. Route missing evidence to the CSA-designated owner. Retain distinct findings for the current audit and modernization baseline. [Source for this decision](https://le.fbi.gov/cjis-division/cjis-security-policy-resource-center/requirement-companion-document-pdf)
+
 ## Failure branches and decisions
 
 - **Wrong version or companion mismatch:** preserve prior results, identify changed requirements and obtain the applicable baseline. Do not relabel old evidence as satisfying new controls without comparison.
@@ -67,7 +71,7 @@ Read and map the admitted evidence using the [two-pass evidence review](../two-p
 
 - **Request and owner:** CJIS governance, security, system, and incident owners provide authorized exception or variance records, compensating-action evidence, incident/escalation references, corrective-action plans, target dates, retest records, state/CJIS communications where releasable, and independent-review workpapers.
 - **Validate and limit:** Trace a selected exception or incident follow-up from authorized source reference through accountable assignment, human decision, corrective action, retest, and remaining limitation. This supports accountable oversight; it cannot accept risk, determine reportability, close an incident, or represent an official CJIS audit result.
-- **AI and trigger:** AI may flag overdue actions or expiry dates from approved metadata and prepare a non-authoritative packet within the authorized environment. Humans approve risk, reportability, disclosure, corrective-action closure, and external statements; independent reviewers sample records without directing operational fixes. Refresh after a material incident, exception expiry, missed review, source/state change, quarterly check, and annual review.
+- **AI and trigger:** AI may flag overdue actions or expiry dates from approved metadata and prepare a non-authoritative packet within the authorized environment. Humans approve risk, reportability, disclosure, corrective-action closure, and external statements; independent reviewers sample records without directing operational fixes. Refresh after a material incident, exception expiry, missed review, source/state change, scheduled check, and scheduled review.
 
 
 ## Cadence and renewal

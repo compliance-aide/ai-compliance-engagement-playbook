@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 1302](https://csrc.nist.gov/
 
 **Tier rationale and improvement priorities.** Agree on the scope and evidence that describe governance rigor. Compare leadership decisions, repeatability and integration to the selected Tier characterization and record mixed evidence.
 
+Have management identify evidence of consistent risk governance at the agreed scope and explain its target Tier. Use differences to prioritize changes and revisit them after implementation. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1302.pdf#page=3)
+
 ## Engagement focus
 
 Manage a year-round engagement for using organizational cybersecurity risk-governance characteristics to inform improvement planning. Connect the relevant organizational profile, risk context, management practices, evidence, accountable owners, strengths, gaps, dependencies, improvement actions, and review decisions. Use tier-oriented discussion to create shared context about the rigor and integration of cybersecurity risk management, not to assign an unsupported maturity label or compare organizations without understanding their missions and exposures.
@@ -40,7 +42,7 @@ If the source records disagree with the tier rationale and improvement prioritie
 
 ## Cadence and renewal
 
-Reconcile the profile context, material risks, ownership, evidence freshness, and improvement progress at least quarterly; revisit after material incidents, strategy changes, acquisitions, supplier shifts, or regulatory developments; and conduct an annual governance review. Confirm which dates the governing source or agreement makes binding.
+Reconcile the profile context, material risks, ownership, evidence freshness, and improvement progress on the agreed schedule; revisit after material incidents, strategy changes, acquisitions, supplier shifts, or regulatory developments; and conduct a governance review.
 
 ## Completion and handoff
 

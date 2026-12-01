@@ -8,6 +8,10 @@
 
 **Regulated financial-entity assessment.** Confirm the SAMA-supervised entity and assessment requirements. Compare a claimed maturity outcome with risk committee decisions and operating proof across the scoped business units.
 
+### Check the evidence behind a Level 3 maturity claim
+
+For a member organization, select an applicable control and compare its definition, approval and implementation with evidence of operation. Document any gap between formal policy and actual performance. Use the framework’s maturity criteria for higher claims and map improvements to a named control owner. [Source for this decision](https://www.sama.gov.sa/en-US/Laws/BankingRules/SAMA%20Cyber%20Security%20Framework.pdf#page=10)
+
 ## Engagement focus
 
 Maintain an evidence-backed cybersecurity operating record for the regulated financial organization: scope and legal-entity determination, accountable leadership, information assets and services, risk and governance decisions, operational safeguards, suppliers, incidents, maturity evidence, remediation, and periodic review. Preserve the boundaries between internal self-assessment, independent assurance, management decisions, and SAMA’s regulatory authority.
@@ -45,7 +49,7 @@ If the **Financial-service operations, access, and resilience-evidence package**
 
 ## Cadence and renewal
 
-Review continuously through material changes and perform a documented annual engagement review. Confirm which dates the governing source or agreement makes binding.
+Review continuously through material changes and perform a documented annual engagement review.
 
 ## Completion and handoff
 

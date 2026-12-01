@@ -26,6 +26,8 @@ AI may organize supplied records, reconcile inventory and change evidence, flag 
 
 ## Before starting
 
+**Walk the transaction and the retained copy.** Have a branch employee show how a dummy transaction reaches the processor and where any copy goes. Confirm the dial-out terminal uses a phone line, has no internet or other merchant-system connection, and retained account data arrived on paper. Escalate an emailed receipt or an IP fallback to the channel owner for rerouting. [PCI SSC instructions, printed page 17](https://dyaid2ib0e53p.cloudfront.net/wp-content/uploads/SAQ-Instructions-Guidelines-PCI-DSS-v4-0-1-r1.pdf#page=21)
+
 Confirm who owns the SAQ B eligibility workpaper and channel evidence, the population it covers and where the reviewer can inspect the underlying records. Use the [agent runbook](../agent-runbook.md) to record the agreed scope.
 
 ## Evidence and test plan
@@ -40,7 +42,7 @@ If the source records disagree with the SAQ B eligibility workpaper and channel 
 
 ## Cadence and renewal
 
-Reconcile the payment inventory and profile assumptions quarterly and after a new channel, device, provider, site, or connectivity change. Before annual submission, management confirms eligibility with the receiving entity; an independent reviewer samples payment operations and evidence for consistency with the stated profile. Confirm which dates the governing source or agreement makes binding.
+Reconcile the payment inventory and profile assumptions on the payment owner’s review schedule and after a new channel, device, provider, site, or connectivity change. Before annual submission, management confirms eligibility with the receiving entity; an independent reviewer samples payment operations and evidence for consistency with the stated profile. Confirm which dates the governing source or agreement makes binding.
 
 ## Completion and handoff
 

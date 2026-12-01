@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 800-137A](https://csrc.nist.
 
 **ISCM program assessment and improvements.** Assess the monitoring program itself, including strategy, governance, coverage, metrics and response. Trace a reported measure back to original telemetry and management use.
 
+Select assessment elements, participants, coverage and scoring method before scoring the monitoring program. Keep disagreements across organizational tiers in the findings and management action plan. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-137A.pdf)
+
 ## Engagement focus
 
 Assess the monitoring program as a program, not only the alerts it produces. Maintain a review record that connects monitoring strategy and objectives, asset and risk coverage, data sources, collection and analysis operations, governance, evidence quality, known blind spots, assessment questions, sampled evidence, observations, management responses, corrective actions, and review dates. Preserve assessor method, source, scope, limitations, and exceptions so the resulting record distinguishes a program-design observation from a conclusion about a specific safeguard.
@@ -38,7 +40,7 @@ If the source records disagree with the ISCM program assessment and improvements
 
 ## Cadence and renewal
 
-Reassess after material monitoring, risk, asset, data, technology, supplier, incident, or organizational changes; review program health routinely and conduct an annual independent readiness review. Confirm which dates the governing source or agreement makes binding.
+Reassess after material monitoring, risk, asset, data, technology, supplier, incident, or organizational changes; review program health routinely and conduct an independent readiness review.
 
 ## Completion and handoff
 

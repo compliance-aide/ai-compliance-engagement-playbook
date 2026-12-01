@@ -8,6 +8,10 @@
 
 **Consumer connectable product compliance.** Establish manufacturer, importer or distributor role and covered product. Reconcile the release’s statement of compliance and support-period disclosure with evidence for the product supplied.
 
+### Check the statement at the point of supply
+
+Match the product, manufacturer, defined support period and statement of compliance to the actual unit offered in the UK. Check that the statement accompanies the product and verify who must retain a copy. For a failure identified after supply, open the responsible economic operator’s investigation, corrective action and notification workflow. Retain actual action and communications. [Source for this decision](https://www.gov.uk/government/publications/the-uk-product-security-and-telecommunications-infrastructure-product-security-regime)
+
 ## Engagement focus
 
 Maintain a UK consumer-connectable product catalogue, role map, release and support ownership, product decisions, vulnerability handling, support-period, contact, supply-chain, and statement-distribution evidence by model/version.
@@ -45,7 +49,7 @@ If the **Vulnerability, support, and release-evidence package** workpaper lacks 
 
 ## Cadence and renewal
 
-Review releases continuously and catalogue annually. Confirm which dates the governing source or agreement makes binding.
+Track releases as they occur and reconcile the catalogue before a material product or market decision.
 
 ## Completion and handoff
 

@@ -12,6 +12,8 @@
 
 Use the [DCSA NISPOM rule and implementing guidance](https://www.dcsa.mil/Industrial-Security/National-Industrial-Security-Program-Oversight/32-CFR-Part-117-NISPOM-Rule/) and confirm the instrument adopted by the customer.
 
+**Route a report to the required recipient.** For each event in § 117.8, record the relevant CSA instructions, trigger, deadline, destination and FSO owner. Exercise a suspected loss or compromise using synthetic case facts. Verify that personnel know whom to tell, that the authorized reporting route matches the event, and that classified reports remain appropriately marked and protected. [Governing source](https://www.govinfo.gov/content/pkg/CFR-2025-title32-vol1/pdf/CFR-2025-title32-vol1-sec117-8.pdf)
+
 ## Engagement focus
 
 Maintain facility and contract scope, personnel and system boundaries, security roles, training records, classified-information handling evidence, incident records, subcontractor dependencies, approvals, and inspection readiness.
@@ -51,7 +53,7 @@ If the **Safeguarding, training, and security-operation record** workpaper lacks
 
 For a cleared contractor, conduct the formal self-inspection at least annually. Prepare the formal report of findings and resolution and retain it through completion of the next cognizant security agency review. The senior management official annually certifies in writing to that agency the inspection, briefing of other key management personnel, appropriate corrective action and management support. Record the signed decision, transmission and report custody. [32 CFR §117.7(h)(2)](https://www.ecfr.gov/current/title-32/subtitle-A/chapter-I/subchapter-D/part-117/section-117.7)
 
-Review continuously and annually. Confirm which dates the governing source or agreement makes binding.
+
 
 ## Completion and handoff
 

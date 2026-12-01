@@ -8,6 +8,8 @@
 
 Publisher record checked December 1, 2026. [FIPS 197](https://csrc.nist.gov/pubs/fips/197/final), published November 26, 2001; Updated May 9, 2023.
 
+Record whether the application uses AES-128, AES-192 or AES-256 and obtain the applicable mode specification. A successful block-cipher vector alone leaves mode, key custody and application message integrity untested. [Source for this check](https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.197-upd1.pdf)
+
 ## Engagement focus
 
 Operate a governed lifecycle for in-scope implementations of the Advanced Encryption Standard. Connect each use case to an approved purpose and scope, protected data and system context, implementation and configuration decisions, key-management dependencies, mode and protocol interfaces, access, logging, validation, supplier dependencies, changes, incidents, transition planning, and retirement. A configuration extract, implementation record, vendor statement, test result, or audit log is evidence to assess; none alone proves suitable algorithm use, correct implementation, protected keying material, approved use, secure operation, or compliance.

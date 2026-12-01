@@ -8,13 +8,15 @@
 2. Distinguish the contractor’s Basic self-assessment from government Medium and High assessments. For a Basic assessment, build a private requirement-by-requirement worksheet against the scoped SSP. Link each deduction to the applicable method and unresolved implementation. For government review, prepare the document trail and owner interviews, and make demonstrations available under government direction.
 3. Reconcile the result to the SSP boundary, completion target, actual SPRS entry and its date. Keep an unsupported implementation open even when the contractor has an approved future action. A CMMC assessment type or affirmation requires its own basis. [DoD assessment methodology resources](https://www.acq.osd.mil/asda/dpc/cp/cyber/safeguarding.html).
 
+**Handle disputed findings before posting.** For an award incorporating 252.204-7020 (NOV 2023), open the 14-business-day response window on completion of a Medium or High Assessment under paragraph (e). Tie each rebuttal to the observed finding, pre-existing evidence and accountable submitter, then reconcile adjudication and the posted summary score per SSP. Under (g), procurement separately verifies current Basic-or-higher assessment coverage before awarding a qualifying subcontract. Read the terms of any incorporated deviation before setting these clocks. [Governing source](https://www.acquisition.gov/dfars/252.204-7020-nist-sp-800-171dod-assessment-requirements.)
+
 ## Engagement focus
 
 Confirm contract clauses and assessment need; maintain SSP, implementation evidence, POA&M governance, score history, supplier flow-down, scope, provenance, and timestamp records.
 
 ## Roles
 
-Authorized humans approve scores and submissions; independent reviewers test evidence quality. AI builds read-only readiness ledgers, but cannot calculate or submit official scores. Reconcile quarterly and prepare annually.
+Authorized humans approve scores and submissions; independent reviewers test evidence quality. AI builds read-only readiness ledgers, but cannot calculate or submit official scores. Prepare for the assessment route, recency requirement and due date in the applicable award.
 
 ## Source and applicability
 
@@ -70,7 +72,7 @@ Read and map the admitted evidence using the [two-pass evidence review](../two-p
 
 - **Request and owner:** Executive, security, contracts, supplier-management, and authorized submission owners provide score-history inputs, review/approval records, representation-preparation records, supplier assurance/status records, exceptions, risk decisions, and annual-review evidence.
 - **Validate and limit:** Trace one selected score input, supplier record, or status statement to its source, accountable reviewer, limitation, decision authority, date, and follow-up. This supports accountable governance; it cannot generate or approve an official score, submit to SPRS, accept contractual risk, or certify a supplier.
-- **AI and trigger:** AI may flag stale status, expiring decisions, and incomplete review trails. Authorized humans approve scores, submissions, affirmations, risk decisions, and external statements; independent reviewers challenge assumptions and source traceability. Review quarterly, annually, and after material contract, supplier, system, or remediation change.
+- **AI and trigger:** AI may flag stale status, expiring decisions, and incomplete review trails. Authorized humans approve scores, submissions, affirmations, risk decisions, and external statements; independent reviewers challenge assumptions and source traceability. Review on the agreed schedule and after material contract, supplier, system, or remediation change.
 
 
 ## Cadence and renewal

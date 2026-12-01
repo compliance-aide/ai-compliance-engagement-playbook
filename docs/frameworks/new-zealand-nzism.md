@@ -14,6 +14,10 @@ For estates previously assessed on v3.8, reopen the sections changed in v3.9. Fo
 
 **Agency system risk and assurance.** Pin the NZISM edition, system classification and accountable authority. Trace a documented exception or inherited cloud control to approval, observed configuration and ongoing review.
 
+### Route an exception to the proper accreditation authority
+
+Distinguish a control open to local risk treatment from a mandatory control on classified systems that the agency cannot waive itself. Trace the classification and requirement to the applicable exception or authority route. Give the accreditor the certification report, residual risk, conditions and scope of any decision. [Source for this decision](https://nzism.gcsb.govt.nz/ism-document)
+
 ## Engagement focus
 
 Maintain agency and service scope, information and system inventory, risk decisions, identity and access evidence, logging, incident records, suppliers, vulnerabilities, exceptions, assurance results, and improvement plans.
@@ -51,7 +55,7 @@ If the **Operating security, supplier, and incident package** workpaper lacks th
 
 ## Cadence and renewal
 
-Review quarterly and perform an annual engagement assessment. Confirm which dates the governing source or agreement makes binding.
+Set the assessment cycle with the system owner and reopen affected evidence when the system or direction changes.
 
 ## Completion and handoff
 

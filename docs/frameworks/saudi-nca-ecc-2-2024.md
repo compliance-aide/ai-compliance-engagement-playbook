@@ -8,6 +8,10 @@
 
 **Essential cybersecurity assessment.** Confirm entity coverage and applicable NCA overlays. Map one requirement from governance direction to implementation, operating evidence, exceptions and independent review.
 
+### Establish who is subject to ECC and its overlays
+
+Record the public entity or critical national infrastructure role, including ownership, operation or hosting. Confirm each applicable obligation and any additional sector, cloud, data or critical-system controls. Map overlapping objectives separately to owners and evidence and distinguish adoption by an otherwise out-of-scope organization. [Source for this decision](https://nca.gov.sa/en/regulatory-documents/controls-list/ecc/)
+
 ## Engagement focus
 
 Maintain a scoped cybersecurity engagement record for the national entity: applicability decisions, accountable leadership, information and technology assets, service dependencies, operating evidence, incidents, assessment evidence, remediation, and material changes. Keep the current ECC edition, related NCA extensions, and any sector-specific regime separately identified; do not treat a broad control inventory as proof of implementation.
@@ -45,7 +49,7 @@ If the **Cybersecurity-operation and third-party evidence package** workpaper la
 
 ## Cadence and renewal
 
-Review the engagement annually and before material asset, service, supplier, operating-model, or incident changes. Confirm which dates the governing source or agreement makes binding.
+Review the engagement on the agreed schedule and before material asset, service, supplier, operating-model, or incident changes.
 
 ## Completion and handoff
 

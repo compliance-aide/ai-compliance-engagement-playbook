@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 1800-32](https://csrc.nist.g
 
 **DER interface and resilience workpaper.** Trace a distributed energy resource from operator console through communications gateway to a field asset. Review authorization, telemetry and safe operating fallback with the utility operator.
 
+Assign responsibility across the utility, DER operator and communications service for each trusted connection. Review how operations detect a broken trust relationship and retain safe local control during disconnection. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1800-32.pdf)
+
 ## Engagement focus
 
 Manage a year-round cybersecurity engagement for distributed energy resources and their information exchanges with distribution-grid operations. Connect the DER assets, operational purpose, owners, communications paths, data flows, identities, network boundaries, cloud or analytics dependencies, vendor responsibilities, monitoring, protective safeguards, incidents, and recovery dependencies. Treat reference architectures and technical evidence as inputs to local engineering and safety decisions, not as automatically deployable solutions.
@@ -40,7 +42,7 @@ If the source records disagree with the DER interface and resilience workpaper, 
 
 ## Cadence and renewal
 
-Reconcile material DER assets, owners, connectivity, and supplier dependencies quarterly; review changes and anomalies promptly; exercise contingency scenarios during the year; and conduct an annual safety-aware governance review. Confirm which dates the governing source or agreement makes binding.
+Reconcile material DER assets, owners, connectivity, and supplier dependencies on the agreed schedule; review changes and anomalies promptly; exercise contingency scenarios under the approved exercise plan; and conduct an annual safety-aware governance review.
 
 ## Completion and handoff
 

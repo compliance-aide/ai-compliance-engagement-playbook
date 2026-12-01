@@ -8,6 +8,10 @@
 
 **Consumer health-data processing review.** Trace inferred as well as collected health data through collection, sharing, sale and deletion. Reconcile each purpose with the published policy, applicable consent or authorization, and processor execution.
 
+### Separate sale authorisation from collection, sharing and deletion
+
+For a proposed sale, obtain the consumer’s separate signed authorisation, verify its one-year expiry, give the consumer a copy, and reconcile retention by both seller and purchaser to six years from signature or last effective date, whichever is later. For an authenticated deletion, identify every affiliate, processor, contractor and other third party that received the data and send the required instruction. Flag archived or backup copies still present and verify deletion within the permitted delay of at most six months after authentication. [RCW 19.373.030, .040 and .070](https://app.leg.wa.gov/RCW/default.aspx?cite=19.373&full=true)
+
 ## Engagement focus
 
 Maintain a defensible, Washington-specific operating record for consumer-health-data activities. Connect data categories, collection points, purposes, notices, consent or authorization decisions, disclosures, consumer requests, processors, security measures, retention, geofencing features, incidents, and exceptions to accountable owners and evidence. Treat a data map, notice publication, consent record, or technical test as evidence to evaluate—not proof of legal applicability, lawful processing, valid authorization, or complete coverage.
@@ -47,7 +51,7 @@ If the **Consent, authorization, disclosure, and request package** workpaper lac
 
 ## Cadence and renewal
 
-Reconcile in-scope data flows and suppliers quarterly; review notices, consumer requests, permissions, access, processors, geofencing, and unresolved risks at least quarterly; and complete an annual management review after material product, data, vendor, marketing, security, or legal changes. Before annual renewal, an independent reviewer samples data flows through notice, purpose, decision, processor, and request evidence; auditors test the evidence trail without making legal determinations, changing product collection, sending communications, approving a disclosure, accepting risk, or attesting for management. Confirm which dates the governing source or agreement makes binding.
+Reconcile in-scope data flows and suppliers under the operating plan; review notices, consumer requests, permissions, access, processors, geofencing, and unresolved risks on the agreed schedule; and complete a management review after material product, data, vendor, marketing, security, or legal changes. At the scheduled review, an independent reviewer samples data flows through notice, purpose, decision, processor, and request evidence; auditors test the evidence trail without making legal determinations, changing product collection, sending communications, approving a disclosure, accepting risk, or attesting for management.
 
 ## Completion and handoff
 

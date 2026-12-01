@@ -8,6 +8,10 @@
 
 **Voluntary AI governance review.** Choose the relevant edition and system type. Link a deployment decision to risk and human oversight, then trace a complaint or intervention to product changes and monitoring.
 
+### Choose human involvement for the specific decision
+
+Assess the probability and severity of harm for the use case and affected people. Record who can intervene, which signals prompt intervention and whether the person can access adequate information. Exercise an appeal or incorrect outcome and use the result to review oversight, deployment and communication. [Source for this decision](https://www.pdpc.gov.sg/-/media/Files/PDPC/PDF-Files/Resource-for-Organisation/AI/Primer-for-2nd-edition-of-AI-Gov-Framework.pdf?la=en#page=2)
+
 ## Engagement focus
 
 Govern lifecycle from problem framing and human decision design through data/model evaluation, deployment communication, feedback, correction, and retirement; retain test results and owner decisions.
@@ -45,7 +49,7 @@ If the **Data, model, evaluation, and communication evidence** workpaper lacks t
 
 ## Cadence and renewal
 
-Review quarterly and annually. Confirm which dates the governing source or agreement makes binding.
+The engagement owner sets review dates from the risks, changes and commitments in scope.
 
 ## Completion and handoff
 

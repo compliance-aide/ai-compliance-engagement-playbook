@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 800-70 Rev. 5](https://csrc.
 
 **Checklist selection and validation record.** Pin product version, checklist authority and local tailoring. Compare the implemented configuration with the approved profile and manually validate exceptions. Check NIST’s 2026 planning note before citing FAR 39.101(c) as an acquisition duty.
 
+Match the checklist product, release and operating environment to the deployed system. Document local tailoring and its approval before interpreting results obtained with departing values or manual checks. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-70r5.pdf)
+
 ## Engagement focus
 
 Operate a security-configuration checklist program that selects, tailors, validates, and maintains authoritative checklists and machine-readable content for owned technology. Connect each checklist to the relevant product, environment, version, owner, approved baseline, deployment and validation evidence, exceptions, change records, and refresh cycle. Treat checklist content and automated results as technical inputs; actual configuration, tailoring, approval, and production deployment remain accountable human decisions.
@@ -51,7 +53,7 @@ If the **Tailoring, approval, and deployment package** workpaper lacks the reque
 
 ## Cadence and renewal
 
-Review material checklist coverage, baseline assumptions, exceptions, and content updates quarterly; test representative selection, tailoring, deployment, validation, and rollback paths at least annually and after material product, service, provider, or architecture changes. Before annual renewal, an independent reviewer samples records from checklist selection through validation; auditors test the evidence trail without authoring technical baselines, changing systems, approving production changes, accepting risk, or attesting for management. Confirm which dates the governing source or agreement makes binding.
+Review material checklist coverage, baseline assumptions, exceptions, and content updates under the operating plan; test representative selection, tailoring, deployment, validation, and rollback paths on the agreed schedule and after material product, service, provider, or architecture changes. At the scheduled review, an independent reviewer samples records from checklist selection through validation; auditors test the evidence trail without authoring technical baselines, changing systems, approving production changes, accepting risk, or attesting for management.
 
 ## Completion and handoff
 

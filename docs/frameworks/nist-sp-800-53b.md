@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 800-53B](https://csrc.nist.g
 
 **Approved baseline selection and tailoring worksheet.** Reconcile information-system impact with the selected security baseline and evaluate the privacy baseline for applicable systems. Obtain rationale for tailoring, overlays, compensations and inheritance.
 
+Select the system security baseline from the approved impact category. Evaluate the privacy baseline for a system processing PII regardless of impact level, and preserve the separate security and privacy tailoring records. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53B.pdf)
+
 ## Engagement focus
 
 Maintain a decision record for system-impact assumptions, baseline-selection rationale, tailoring or overlay decisions, privacy considerations, implementation evidence, assessment results, conditions, and change history.

@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 800-90B](https://csrc.nist.g
 
 **Entropy source evaluation and limits.** Document the entropy source, noise model, conditioning and health-test environment. Review test population, operational assumptions and observed failures with the evaluator.
 
+Document the noise source and conditioning component separately. Check the entropy estimate, startup and continuous health tests, and the operational response to a detected failure. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-90B.pdf#page=32)
+
 ## Engagement focus
 
 Operate a governed inventory and assurance cycle for in-scope entropy sources used by cryptographic random-bit generation. Maintain traceability from product or system use through source and module identity, version, approved design and deployment baseline, health and validation evidence, operational monitoring, changes, incidents, supplier dependencies, and lifecycle review. A vendor assertion, test result, or health signal is evidence to assess; it does not prove sufficient entropy in a deployed context, correct implementation, validation status, or compliance.
@@ -51,7 +53,7 @@ If the **Deployment change, health, and anomaly package** workpaper lacks the re
 
 ## Cadence and renewal
 
-Reconcile sources, owners, modules, and deployed versions quarterly; review health anomalies, validation status, supplier notices, configuration changes, exceptions, and unresolved risks at least quarterly; and complete an annual management review after material system, module, provider, cryptographic, or threat changes. Before annual renewal, an independent reviewer samples inventory-to-deployment-to-test traceability; auditors test the evidence trail without generating random values, accessing cryptographic material, changing entropy-source configuration, approving exceptions, accepting risk, or attesting for management. Confirm which dates the governing source or agreement makes binding.
+Reconcile sources, owners, modules, and deployed versions under the operating plan; review health anomalies, validation status, supplier notices, configuration changes, exceptions, and unresolved risks on the agreed schedule; and complete a management review after material system, module, provider, cryptographic, or threat changes. At the scheduled review, an independent reviewer samples inventory-to-deployment-to-test traceability; auditors test the evidence trail without generating random values, accessing cryptographic material, changing entropy-source configuration, approving exceptions, accepting risk, or attesting for management.
 
 ## Completion and handoff
 

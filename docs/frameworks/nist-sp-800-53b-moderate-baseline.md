@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 800-53B](https://csrc.nist.g
 
 **Moderate-impact tailoring and accountability record.** Start with the signed moderate-impact category. Review the moderate baseline against system dependencies and an agency overlay, then map a hybrid control to both parties’ evidence.
 
+For a control the system cannot implement as specified, document the tailoring rationale, proposed compensating control and approval. Assess the local and common portions of any hybrid control. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53B.pdf#page=26)
+
 ## Engagement focus
 
 Use the moderate-impact baseline only after an accountable organization has documented the system-impact determination and authority context. Maintain a controlled engagement boundary for systems, data, people, services, shared and inherited capabilities, suppliers, locations, and material changes. Record the baseline-selection source, tailoring and overlay rationale, inherited-control dependencies, deviations, risk decisions, and evidence owners. A moderate-impact label is not proof of authorization, effective implementation, or acceptable risk; maintain those decisions as distinct human records.
@@ -38,7 +40,7 @@ If the source records disagree with the moderate-impact tailoring and accountabi
 
 ## Cadence and renewal
 
-Review categorization, scope, tailoring, inherited claims, exceptions, and open findings at least quarterly and after material changes. Before annual renewal, an independent reviewer samples the baseline-selection rationale and operating evidence; auditors test decision support and evidence without selecting the baseline, tailoring controls, accepting risk, or granting authorization. Confirm which dates the governing source or agreement makes binding.
+Review categorization, scope, tailoring, inherited claims, exceptions, and open findings on the agreed schedule and after material changes. At the scheduled review, an independent reviewer samples the baseline-selection rationale and operating evidence; auditors test decision support and evidence without selecting the baseline, tailoring controls, accepting risk, or granting authorization.
 
 ## Completion and handoff
 

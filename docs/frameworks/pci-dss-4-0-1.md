@@ -43,6 +43,10 @@ select a validation route, approve a scope or compensating-control decision, or 
 
 ## Before starting
 
+**Decide how to report multiple payment channels.** Ask the acquirer or brand whether it accepts separate assessments or requires a single assessment covering the combined environment. For separate SAQs, verify eligibility for each channel and demonstrate adequate network segmentation between them. Identify the environment covered in Part 2 of each AOC. If a ROC is required, obtain the accepting entity’s express agreement before using an SAQ to guide applicability. [PCI SSC FAQ 1082](https://www.pcisecuritystandards.org/faqs/1082/) · [FAQ 1331, August 2026](https://www.pcisecuritystandards.org/faqs/1331/)
+
+**Screen an attended mobile payment channel.** For SAQ SPoC, verify the listed SPoC solution, matching PCI-approved SCRP reader, merchant mobile device, supplier instructions and attended card-present use. Verify the channel’s isolation from other merchant systems and networks, implementation of the provider’s SPoC user-guide controls, paper retention conditions, and absence of clear-text access or other electronic account-data handling. Check any magnetic-stripe reader against the permitted SCRP class. The merchant’s mobile device can have other permitted uses under the solution instructions. An unattended kiosk, telephone order, ecommerce flow, or a different mobile acceptance technology needs its own eligibility decision. Capture the listing expiry, verification date and acquirer’s decision. [PCI SSC SAQ SPoC, printed page 22](https://dyaid2ib0e53p.cloudfront.net/wp-content/uploads/SAQ-Instructions-Guidelines-PCI-DSS-v4-0-1-r1.pdf#page=26)
+
 Agree the population, review period and custodians for **Payment-data boundary and responsibility evidence**. Record access restrictions and outstanding requests in the [agent runbook](../agent-runbook.md).
 
 ## Evidence and test plan
@@ -65,6 +69,8 @@ Read and map the admitted evidence using the [two-pass evidence review](../two-p
 - **Validate and limit:** Trace a selected exception to owner, approval authority, expiry, evidence, and retest. This can support readiness governance; it cannot create an attestation, bind an acquirer, or replace qualified-assessor work.
 
 ## Failure branches and decisions
+
+**Handle alternative controls and incomplete coverage.** A team proposing its own way to meet an objective must first agree the reporting route with its acquirer or brand. A customized approach is documented through the ROC process. For a compensating control under a defined approach, retain the applicable worksheet, constraint, rationale and test. On a limited assessment, get the recipient’s instructions, mark untested items on the form and hand off the resulting partial assessment. [PCI SSC reporting guidance](https://www.pcisecuritystandards.org/faqs/1473/) · [PCI SSC SAQ completion instructions on the customized approach](https://www.pcisecuritystandards.org/documents/PCI-DSS-v4-0-SAQ-A-EP.pdf#page=7)
 
 If the **Security-operation evidence for the declared card-data environment** workpaper lacks the requested record or contradicts another source, identify the affected assertion, request the missing evidence from its custodian and retain both observations for review.
 

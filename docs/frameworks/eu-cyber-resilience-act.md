@@ -13,7 +13,7 @@ Maintain a product-cybersecurity engagement record that connects products with d
 
 ## Roles
 
-Executive, product, engineering, security, legal, privacy, and quality authorities retain accountable decisions; product and supplier owners preserve lifecycle evidence; independent reviewers test traceability and readiness. AI may organize authorized records, identify incomplete evidence, correlate known product dependencies, and draft questions or workpapers, but cannot determine legal scope, make a conformity or market-access determination, approve a release, accept risk, decide a reporting obligation, alter production systems, or claim compliance. Review annually and before material product, software, vulnerability, supplier, incident, market, or regulatory changes.
+Executive, product, engineering, security, legal, privacy, and quality authorities retain accountable decisions; product and supplier owners preserve lifecycle evidence; independent reviewers test traceability and readiness. AI may organize authorized records, identify incomplete evidence, correlate known product dependencies, and draft questions or workpapers, but cannot determine legal scope, make a conformity or market-access determination, approve a release, accept risk, decide a reporting obligation, alter production systems, or claim compliance. Review on the agreed schedule and before material product, software, vulnerability, supplier, incident, market, or regulatory changes.
 
 
 ## Source and applicability
@@ -36,6 +36,10 @@ Follow the [agent runbook](../agent-runbook.md). Obtain the full product/version
 | 6. Retest changes | Engineering verifies the fix and affected behavior under the approved method. | Fixed-build evidence and remaining deployed-version coverage; merge is not distribution. |
 | 7. Prepare conformity package | Quality/legal assemble the required route's documentation and decisions. | Reviewable version-bound package; no AI signature, CE claim or release approval. |
 | 8. Maintain support | Product/security track updates, new signals and support commitments. | Current ownership, action queue and source/change review triggers. |
+
+### Distinguish steward and manufacturer reporting dates
+
+Determine whether the entity supports a project as an open-source software steward, places a product on the market as its manufacturer, or performs both roles for different products. Record the entity, product/version, role and evidence. Manufacturers follow the September 2026 Article 14 route, including covered products placed on the market before the December 2027 general application date under Article 69(3). A steward’s Article 24(3) reporting obligations begin 11 December 2027. Preserve an existing manufacturer case even if the affected component came from an open-source project. [European Commission on CRA reporting and open-source software stewards](https://digital-strategy.ec.europa.eu/en/policies/cra-reporting)
 
 ## Failure branches and decisions
 
@@ -70,7 +74,7 @@ Read and map the admitted evidence using the [two-pass evidence review](../two-p
 
 - **Request and owner:** Legal, quality, product, security, compliance, and independent-review owners provide controlled evidence indexes, declarations/assessment artifacts only where authorized, post-market monitoring records, incident/reporting decision logs, authority-contact records, limitation statements, corrective-action tracking, and reviewer workpapers.
 - **Validate and limit:** Trace a selected readiness statement, event, or corrective action to controlled source evidence, accountable human decision, limitation, follow-up owner, and review date. This cannot establish technical-documentation completeness, make a conformity declaration, determine reportability, or attest for management.
-- **AI and trigger:** AI may organize authorized evidence references and flag stale source or overdue action links; it cannot prepare or submit an authoritative declaration or report. Humans approve documentation, reporting, corrective action, and external statements. Refresh before formal milestones, after an event or regulatory change, and at annual independent review.
+- **AI and trigger:** AI may organize authorized evidence references and flag stale source or overdue action links; it cannot prepare or submit an authoritative declaration or report. Humans approve documentation, reporting, corrective action, and external statements. Refresh before formal milestones, after an event or regulatory change, and at independent review.
 
 
 ## Cadence and renewal

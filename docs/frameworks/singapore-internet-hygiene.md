@@ -8,6 +8,10 @@
 
 **External service posture review.** Confirm asset ownership and authorized observation scope. Compare published service settings and hygiene observations to the intended domain and time, then retest after the owner’s correction.
 
+### Check what a domain rating covered
+
+Record the exact domain, email/web services, assessment date and tests used for the Internet Hygiene Rating. Verify any fix on the affected service and rerun the relevant external check. A rating for a marketing domain leaves other sending domains, internal systems and untested services outside the result. [Source for this decision](https://www.csa.gov.sg/resources/internet-hygiene-portal/internet-hygiene-rating/)
+
 ## Engagement focus
 
 Maintain an evidence record for internet-facing services: approved domains and services, accountable owners, permitted assessment results, remediation, configuration changes, supplier dependencies, retests, and communications.

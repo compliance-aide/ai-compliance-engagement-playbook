@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 800-207A](https://csrc.nist.
 
 **Cloud-native access decision trace.** Map a multi-cloud service identity and protected resource to the policy decision and enforcement points. Verify consistent decisions and evidence on both sides of the provider boundary.
 
+Check how workload and user identity remain bound to a request across ingress, gateways and services in different clouds. A passing perimeter authentication alone leaves inter-service access unresolved. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207A.pdf)
+
 ## Engagement focus
 
 Operate a governed engagement for application-level zero-trust access control across in-scope cloud-native, hybrid, or multi-cloud environments. Connect service, identity, resource, and location scope to approved architecture and policy decisions, identity and enforcement dependencies, network and application interfaces, deployment and configuration evidence, access, monitoring, tests, supplier dependencies, changes, incidents, and retirement. An architecture diagram, policy extract, configuration record, test result, or audit log is evidence to assess; none alone proves access is appropriately authorized, identity assertions are reliable, a deployment is safe, or compliance.
@@ -38,7 +40,7 @@ If the source records disagree with the cloud-native access decision trace, reta
 
 ## Cadence and renewal
 
-Reconcile services, identities, resources, enforcement points, owners, environments, and suppliers quarterly; review authorization failures, policy or configuration changes, exceptions, incidents, and unresolved risks at least quarterly; and complete an annual management review after material architecture, identity, provider, threat, or publication changes. Before annual renewal, an independent reviewer samples scope-to-policy-to-enforcement-to-review traceability; auditors test supplied evidence without granting access, changing authorization policy, deploying workloads, approving exceptions, accepting risk, or attesting for management. Confirm which dates the governing source or agreement makes binding.
+Reconcile services, identities, resources, enforcement points, owners, environments, and suppliers under the operating plan; review authorization failures, policy or configuration changes, exceptions, incidents, and unresolved risks on the agreed schedule; and complete a management review after material architecture, identity, provider, threat, or publication changes. At the scheduled review, an independent reviewer samples scope-to-policy-to-enforcement-to-review traceability; auditors test supplied evidence without granting access, changing authorization policy, deploying workloads, approving exceptions, accepting risk, or attesting for management.
 
 ## Completion and handoff
 

@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 800-204C](https://csrc.nist.
 
 **Mesh policy pipeline evidence.** Trace a service-mesh policy change through version control, build, review, rollout and rollback evidence. Check the policy installed in each scoped environment.
 
+Compare the approved infrastructure or policy-as-code change to its built and deployed versions. Record where a manual change made the running state diverge and who reconciled it. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-204C.pdf)
+
 ## Engagement focus
 
 Operate a governed engagement for DevSecOps implementation in an in-scope microservices and service-mesh environment. Connect service and code-type inventory to approved pipeline, infrastructure, policy, and observability decisions; source and build provenance; deployment and runtime evidence; access; monitoring; tests; supplier components; changes; incidents; and retirement. A pipeline record, code or policy extract, deployment artifact, test result, or audit log is evidence to assess; none alone proves a pipeline is secure, code is trustworthy, policies are enforced, a deployment is authorized, or compliance.
@@ -38,7 +40,7 @@ If the source records disagree with the mesh policy pipeline evidence, retain th
 
 ## Cadence and renewal
 
-Reconcile services, code types, pipelines, owners, policies, dependencies, and suppliers quarterly; review build, test, policy, deployment, or runtime failures, exceptions, incidents, and unresolved risks at least quarterly; and complete an annual management review after material architecture, pipeline, provider, threat, or publication changes. Before annual renewal, an independent reviewer samples source-to-build-to-deployment-to-runtime-review traceability; auditors test supplied evidence without changing pipelines, granting access, deploying workloads, approving exceptions, accepting risk, or attesting for management. Confirm which dates the governing source or agreement makes binding.
+Reconcile services, code types, pipelines, owners, policies, dependencies, and suppliers under the operating plan; review build, test, policy, deployment, or runtime failures, exceptions, incidents, and unresolved risks on the agreed schedule; and complete a management review after material architecture, pipeline, provider, threat, or publication changes. At the scheduled review, an independent reviewer samples source-to-build-to-deployment-to-runtime-review traceability; auditors test supplied evidence without changing pipelines, granting access, deploying workloads, approving exceptions, accepting risk, or attesting for management.
 
 ## Completion and handoff
 

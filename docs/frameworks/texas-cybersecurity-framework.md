@@ -8,6 +8,10 @@
 
 **State cyber capability assessment.** Identify agency scope and the applicable state reporting instructions. Trace a reported capability to an implemented practice, an example of operation and the risk owner reviewing the gap.
 
+### Verify the agency’s maturity submission
+
+Obtain the agency-specific assessment and reporting instructions for the cycle. Map each stated functional objective to the responsible service owner and dated implementation evidence. Compare the reported maturity with uncovered entities and inconsistent units. Retain the approved submission, exceptions and agency improvement plan. [Source for this decision](https://dir.texas.gov/information-security/security-policy-and-planning/texas-cybersecurity-framework)
+
 ## Engagement focus
 
 Maintain a cybersecurity engagement record that connects organization scope, accountable leaders, asset and service inventories, risk decisions, operating evidence, incident and recovery evidence, training records, supplier dependencies, remediation, and maturity-review inputs. Preserve distinctions among voluntary framework use, agency-specific obligations, independent assessment, and an organization’s own risk decisions.
@@ -45,7 +49,7 @@ If the **Cybersecurity operation and resilience package** workpaper lacks the re
 
 ## Cadence and renewal
 
-Review at least annually and after material system, service, supplier, incident, or organizational changes. Confirm which dates the governing source or agreement makes binding.
+Review on the agreed schedule and after material system, service, supplier, incident, or organizational changes.
 
 ## Completion and handoff
 

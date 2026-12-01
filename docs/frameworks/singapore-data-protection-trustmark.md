@@ -8,6 +8,10 @@
 
 **Privacy certification preparation.** Define the certified entity and activities. Trace a personal-data flow and a rights or incident case through the privacy program, remediation and external certification-body assessment.
 
+### Scope certification under SS 714:2025
+
+Agree the legal entity, activities, relevant edition and certification body. Map collection through disposal and test one request or incident across a supplier. Track nonconformities to independent verification and obtain the actual scope and term of award before using the trustmark. [Source for this decision](https://www.imda.gov.sg/seniorsgodigital/-/media/Imda/Files/Programme/DPTM/DPTM-Information-Kit.pdf#page=4)
+
 ## Engagement focus
 
 Maintain an accountable data-protection engagement record that connects personal-data processing context, accountable privacy and business owners, data and service-provider inventories, approved policies and operating evidence, incidents, remediation, cross-border considerations, and independent review. Keep evidence preparation separate from decisions about privacy law, certification, and the appropriate handling of affected individuals' information.
@@ -45,7 +49,7 @@ If the **Rights operation, safeguards, and incident package** workpaper lacks th
 
 ## Cadence and renewal
 
-Review annually and before material personal-data, supplier, cross-border, incident, policy, or certification-scope changes. Confirm which dates the governing source or agreement makes binding.
+Review on the agreed schedule and before material personal-data, supplier, cross-border, incident, policy, or certification-scope changes.
 
 ## Completion and handoff
 

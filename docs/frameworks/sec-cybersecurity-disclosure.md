@@ -23,8 +23,12 @@ Obtain the issuer's disclosure controls, legal escalation policy, board oversigh
 
 1. Security records detection, impacted assets or suppliers, actual disruption, recovery and uncertainties. Finance and business owners quantify known and reasonably likely effects. Link source evidence and revisions to each materiality input.
 2. The issuer determines materiality without unreasonable delay after discovery. For a domestic registrant, calendar Form 8-K Item 1.05 within **four business days after the materiality determination**. Preserve both timestamps and applicable exceptions. A pending investigation or law-enforcement contact alone does not authorize delay. Refer any qualifying delay to counsel. [SEC Form 8-K interpretations](https://www.sec.gov/rules-regulations/staff-guidance/corporation-finance-interpretations-cfis/exchange-act-form-8-k)
-3. Route FPIs through the applicable Form 6-K trigger involving information disclosed, or required to be disclosed, overseas, to an exchange or to security holders. For annual reporting, reconcile Form 10-K Item 106 or Form 20-F Item 16K to actual board oversight, management roles and risk processes. [SEC rule and issuer forms](https://www.sec.gov/rules-regulations/2023/07/s7-09-22)
+3. Route FPIs through the applicable Form 6-K trigger involving information disclosed, or required to be disclosed, overseas, to an exchange or to security holders. For annual reporting, reconcile Form 10-K Item 1C (Regulation S-K Item 106) or Form 20-F Item 16K to actual board oversight, management roles and risk processes. [SEC rule and issuer forms](https://www.sec.gov/rules-regulations/2023/07/s7-09-22)
 4. The disclosure committee and counsel review the supported facts and unresolved items. Authorized filers preserve the filed text and EDGAR acceptance. Set a review date for amendments where the initial filing omitted required information not yet determined or available.
+
+### Follow an incomplete Item 1.05 filing
+
+If required information was unavailable or undetermined when a domestic issuer filed, identify it in the initial filing. Assign an owner to obtain it without unreasonable delay. Calendar the Form 8-K amendment within four business days after the information is determined or becomes available, as applicable. Preserve the second trigger, filing and EDGAR receipt. A material estimate that changes later requires its own legal assessment. [Source for this decision](https://www.sec.gov/files/rules/final/2023/33-11216.pdf)
 
 ## Evidence and test plan
 

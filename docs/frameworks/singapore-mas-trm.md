@@ -10,6 +10,10 @@ MAS authority index located. Reconfirm the actual guideline and binding sector n
 
 **Financial technology risk review.** Map the financial institution’s critical service and applicable MAS notices alongside the guidance. Trace a material technology change or incident through controls, risk decisions and follow-up.
 
+### Open a separate reporting work item under the applicable MAS Notice
+
+Look up the legal entity and licence in the [MAS notice-to-entity table](https://www.mas.gov.sg/-/media/mas-media-library/regulation/faqs/trpd/faqs---notice-on-technology-risk-management/faqs---notice-on-trm/faq---notice-on-technology-risk-management.pdf). For example, FSM-N23 is for licensed financial advisers and FSM-N05 is for banks. Under FSM-N23, test whether a malfunction or IT security incident has a severe and widespread operational impact or a material impact on customer service. Notify MAS as soon as possible and within one hour of discovery when reportable. The root-cause and impact report is due within 14 days of that same discovery unless MAS grants more time. Reconcile both clocks to the licensed entity and preserve receipts. [Source for this decision](https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n23/mas-notice-fsm-n23.pdf?hash=96AE448978368B8A83C5645617B411BD&sc_lang=en#page=2)
+
 ## Engagement focus
 
 Maintain technology inventory, governance decisions, risk and resilience evidence, service-provider records, cyber operations, change controls, incident decisions, testing results, exceptions, and management reporting.
@@ -47,7 +51,7 @@ If the **Resilience, cyber-operation, and third-party package** workpaper lacks 
 
 ## Cadence and renewal
 
-Review quarterly and annually. Confirm which dates the governing source or agreement makes binding.
+The engagement owner sets review dates from the risks, changes and commitments in scope.
 
 ## Completion and handoff
 

@@ -10,6 +10,8 @@ Use the [CISA directive 26-04](https://www.cisa.gov/news-events/directives/bod-2
 
 For an in-scope agency, BOD 26-04 Phase III is due within 180 days of June 10, 2026 (December 7). Use the directive’s Table 1 to verify applicable remediation deadlines and reconcile exposure tags to the asset population. Where CDM reporting is not fully automated, check that the prescribed reports were delivered every seven days. [CISA BOD 26-04](https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk)
 
+For a current BOD 26-04 case, apply Appendix A at the asset level. Start the clock at the earlier of CISA's KEV addition or agency identification/enumeration and dashboard update. Recalculate the applicable table row if exposure or KEV status changes. For rows requiring forensic triage, retain evidence of that separate response. [Source for this check](https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk)
+
 ## Source and applicability
 
 Read the [original directive](https://www.cisa.gov/sites/default/files/bod-19-02.pdf), [directive page](https://www.cisa.gov/news-events/directives/bod-19-02-vulnerability-remediation-requirements-internet-accessible-systems) and current agency direction. **Historical directive:** [BOD 26-04, issued June 10, 2026](https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk), explicitly revoked BOD 19-02 and BOD 22-01. Use this guide to reconcile historical records and migrate ongoing work to current authority, not to apply BOD 19-02 as a current mandate. Verify BOD 26-04 phase applicability, implementation guidance and agency instructions before assigning current deadlines. Preserve historical records under their original source version.
@@ -57,7 +59,7 @@ Read and map the admitted evidence using the [two-pass evidence review](../two-p
 
 - **Request and owner:** Asset, network, cloud, application, and vulnerability-management owners provide approved internet-accessible asset inventories, discovery-source descriptions, owner/service links, exposure-review records, timestamps, known gaps, and scope decisions.
 - **Validate and limit:** Independently trace a selected recorded asset from inventory through discovery source, public-service/dependency record, accountable owner, last review, and documented inclusion or exclusion rationale. This cannot prove complete external discovery, determine exposure, or authorize scanning.
-- **AI and trigger:** AI may reconcile supplied asset records and flag missing owners, stale discovery, or unexplained population variance. Authorized humans decide scope and authorize technical activity. Refresh after new exposure, acquisition, decommissioning, provider or network change, and quarterly review.
+- **AI and trigger:** AI may reconcile supplied asset records and flag missing owners, stale discovery, or unexplained population variance. Authorized humans decide scope and authorize technical activity. Refresh after new exposure, acquisition, decommissioning, provider or network change, and scheduled review.
 
 ### 2. Vulnerability prioritization and controlled-remediation package
 
@@ -69,7 +71,7 @@ Read and map the admitted evidence using the [two-pass evidence review](../two-p
 
 - **Request and owner:** Risk, security governance, reporting, and supplier-management owners provide exception requests, compensating actions, human approvals, expiry/review dates, validation or retest evidence, reporting inputs, supplier dependencies, and escalation records.
 - **Validate and limit:** Trace a selected exception or claimed closure from decision basis through approval, limitation, compensating action, review/retest record, accountable owner, and present status. This cannot accept risk, certify remediation effectiveness, or submit an agency report.
-- **AI and trigger:** AI may flag expiring exceptions and reconcile supplied report values to source references. Authorized humans approve exceptions, reports, and external statements. Refresh after exception expiry, failed retest, report-period close, or annual independent review.
+- **AI and trigger:** AI may flag expiring exceptions and reconcile supplied report values to source references. Authorized humans approve exceptions, reports, and external statements. Refresh after exception expiry, failed retest, report-period close, or independent review.
 
 
 ## Failure branches and decisions

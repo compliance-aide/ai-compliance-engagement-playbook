@@ -10,6 +10,10 @@ OWASP describes the 2025 Top 10 as an awareness document. Convert selected risks
 
 **Risk awareness and prioritization.** Map the application’s exposure and incident history to the relevant awareness categories, then turn priorities into specific verification objectives. Keep a separate coverage register for untested application behavior.
 
+### Translate awareness categories into verifiable work
+
+Identify a category relevant to a named application and the risk decision it informs. Use a verification standard such as ASVS to define the applicable acceptance criteria and evidence, and retain important application risks beyond the Top 10. A category count alone cannot close a verification objective. [Source for this decision](https://top10.owasp.org/2025/0x03_2025-Establishing_a_Modern_Application_Security_Program/)
+
 ## Engagement focus
 
 Inventory in-scope web applications, APIs, releases, and owners. Use an authorized edition to set a risk-led testing and remediation plan, while preserving design, release, configuration, test, and exception evidence. Perform post-release checks and refresh priorities from meaningful findings.
@@ -47,7 +51,7 @@ If the **Secure delivery, verification, and remediation evidence** workpaper lac
 
 ## Cadence and renewal
 
-Review releases continuously, risks quarterly, and scope annually. Confirm which dates the governing source or agreement makes binding.
+Track releases as they occur, prioritize unresolved risks and revisit the scope after material application changes.
 
 ## Completion and handoff
 

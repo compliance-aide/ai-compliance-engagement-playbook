@@ -39,6 +39,10 @@ Require the contract or recorded authority direction, information categories, sy
 | 7. Record the authorized result | After explicit submission approval, the authorized operator follows the current official route. Save the actual result, expiry and any required supplier-profile record; independently read back the destination. | Distinguish prepared, submitted, acknowledged and any official status. A lost response is unconfirmed until checked, not permission to submit twice. |
 | 8. Maintain readiness | Program owner schedules renewal from the retained result and monitors contract, source, system, supplier and incident changes. Reopen affected scope/objectives when facts change. | Renewal calendar and change log with accountable owners; an old receipt is not evidence for a new boundary. |
 
+### Test annual supplier self-assessment
+
+Match the legal entity, contract and information-system boundary to all 13 Level 1 requirements. Save the annual self-assessment results and expiry date. Where required, provide the proof of self-attestation and expiry through the CanadaBuys supplier profile and with the bid. For a proposed CMMC substitution, provide scoped evidence to the contract technical authority and retain Canada’s case-specific decision. [Source for this decision](https://www.canada.ca/en/public-services-procurement/services/industrial-security/security-requirements-contracting/cyber-security-certification-defence-suppliers-canada/meet-level1-certification-requirements.html)
+
 ## Evidence and test plan
 
 Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).

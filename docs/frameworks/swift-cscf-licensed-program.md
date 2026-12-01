@@ -34,7 +34,7 @@ Read and map the admitted evidence using the [two-pass evidence review](../two-p
 ### Implementation-evidence, test, and finding package
 
 - **Request and owner:** Security, platform, network, endpoint, identity, application, and operations owners provide organization-owned implementation evidence index, configuration/change approvals, access-review records, vulnerability/remediation records, test or exercise records, finding register, and retest evidence.
-- **Validate and limit:** Trace a selected declared practice or finding to a dated evidence reference, accountable system owner, approved change/test record, stated limitation, corrective action, and retest or management review. This can support internal readiness; it cannot assess against CSCSF criteria, prove continuous effectiveness, or assert compliance.
+- **Validate and limit:** Trace a selected declared practice or finding to a dated evidence reference, accountable system owner, approved change/test record, stated limitation, corrective action, and retest or management review. This can support internal readiness; it cannot assess against CSCF criteria, prove continuous effectiveness, or assert compliance.
 
 ### Independent review, attestation-readiness, and lifecycle package
 
@@ -46,6 +46,8 @@ Read and map the admitted evidence using the [two-pass evidence review](../two-p
 If the **Implementation-evidence, test, and finding package** workpaper lacks the requested record or contradicts another source, identify the affected assertion, request the missing evidence from its custodian and retain both observations for review.
 
 ## Cadence and renewal
+
+**Check whether the prior independent assessment can be reused.** Record the prior cycle, the assessor’s agreement, significant changes to the Swift footprint and new or changed mandatory requirements. Swift permits reliance on the immediately preceding assessment only when the conditions are met, and only once. If the 2025 assessment supported 2026 through reliance, budget and schedule a full assessment for 2027. Retain the assessor’s decision with the attestation record. [Swift independent assessment FAQ](https://www.swift.com/myswift/customer-security-programme/perform-independent-assessment)
 
 Review continuously and annually. Confirm which dates the governing source or agreement makes binding.
 

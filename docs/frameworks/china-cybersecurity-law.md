@@ -37,6 +37,10 @@ Follow the [agent runbook](../agent-runbook.md). Name the entity, network/servic
 | 7. Record decisions | Coordinator prepares the exact review packet for management/legal owners and reads back authorized decisions from the system of record. | Decision scope, conditions and dates distinguish preparation from actual approval or submission. |
 | 8. Maintain coverage | Owners monitor service, location, supplier, incident and legal changes and reopen affected obligations. | Owned change/review queue with historical source versions retained. |
 
+### Test network operating and event logs against the amended law
+
+Confirm the organization’s network-operator role under the applicable Chinese text. Obtain a retention configuration and dated records from representative systems to test the minimum six-month network-log period. Examine the response to missing logs and recheck separately which duties follow from a critical information infrastructure designation. [Source for this decision](https://www.cac.gov.cn/2025-12/29/c_1768735112911946.htm)
+
 ## Evidence and test plan
 
 Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).

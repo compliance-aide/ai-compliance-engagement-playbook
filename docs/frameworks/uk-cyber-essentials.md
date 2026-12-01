@@ -38,7 +38,7 @@ Read and map the admitted evidence using the [two-pass evidence review](../two-p
 ### Applicant scope and responsibility ledger
 
 - **Request and owner:** The applicant's scope statement, business-unit, network and location boundary, asset/service inventory (including end-user devices and cloud services), and provider or inherited-service responsibility record, maintained by the technical scope owner. Where a provider implements a practice, request the relevant contract, incorporated security statement, or trust-centre record and identify which party operates each planned theme.
-- **Validate and limit:** Independently reconcile a selected in-scope service and endpoint to the ledger, network/service inventory, and responsible party; record omissions and access limits. This can support a bounded readiness scope. It cannot prove that a certification body will accept the scope or that every relevant asset is included. A human must obtain the certification body's agreement before using a separately managed subset; cloud services must be explicitly considered rather than silently excluded.
+- **Validate and limit:** Independently reconcile a selected in-scope service and endpoint to the ledger, network/service inventory, and responsible party; record omissions and access limits. This can support a bounded readiness scope. It cannot prove that a certification body will accept the scope or that every relevant asset is included. A human must obtain the certification body's agreement before using a separately managed subset; cloud services used within the defined scope must be included under v3.3.
 
 ### Configuration and supported-software operating record
 
@@ -56,6 +56,8 @@ Read and map the admitted evidence using the [two-pass evidence review](../two-p
 - **Validate and limit:** An independent reviewer traces each proposed response to current evidence and records unsupported statements. The workpaper can support a human readiness decision; it cannot be submitted by AI or treated as a declaration, certificate, or formal assessment result.
 
 ## Failure branches and decisions
+
+**Resolve a failed Plus test.** Give the certification body the public-IP inventory, operating-system populations, in-scope cloud services and MFA records it needs for the technical audit. Assign a failed control to its operator. A high or critical finding requires correction and a rescan of the affected system before a pass. Verify the body’s actual result for every required test and track the time remaining in the Plus window. [IASME Plus process](https://ce-knowledge-hub.iasme.co.uk/space/CEKH/4412801084)
 
 If the **Configuration and supported-software operating record** workpaper lacks the requested record or contradicts another source, identify the affected assertion, request the missing evidence from its custodian and retain both observations for review.
 

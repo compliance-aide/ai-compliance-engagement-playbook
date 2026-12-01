@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 800-61 Rev. 3](https://csrc.
 
 **Incident chronology and improvement plan.** Trace an incident from preparation and detection through triage, response, recovery and improvement. Reconstruct decision times and compare the playbook with actual ownership across CSF functions.
 
+Integrate preparation and improvement across Govern, Identify and Protect with Detect, Respond and Recover. Check who turns incident lessons into changed controls and how implementation is verified. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-61r3.pdf)
+
 ## Engagement focus
 
 Maintain incident preparation, detection sources, triage records, authority matrix, containment and recovery evidence, communications, lessons, risk integration, and improvement ownership.
@@ -36,7 +38,7 @@ If the source records disagree with the incident chronology and improvement plan
 
 ## Cadence and renewal
 
-Exercise quarterly and review annually. Confirm which dates the governing source or agreement makes binding.
+Schedule exercises and follow-up with the incident owner against the approved risk and response plans.
 
 ## Completion and handoff
 

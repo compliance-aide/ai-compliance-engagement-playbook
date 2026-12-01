@@ -44,6 +44,10 @@ Follow the [agent runbook](../agent-runbook.md). Name the governance sponsor, ma
 | 7. Verify outcomes | Reviewers trace decisions through implementation, measured effect and escalation where targets are missed. | Comparable evidence against the baseline, unresolved findings and corrective actions. |
 | 8. Sustain and redesign | Governance leadership reviews benefits, risks, resources and changed context. | Recorded decisions, next review dates and assigned follow-up; redesign is triggered when assumptions no longer hold. |
 
+### Turn design factors into an agreed governance system
+
+Record the enterprise priorities, risk profile and design-factor results used to select objectives. Assign governance decisions and management execution to their respective roles. Compare the target capability for selected objectives with observed practices and improvement responsibilities. Obtain authorized access to the model for a formal capability assessment. [Source for this decision](https://www.isaca.org/resources/news-and-trends/industry-news/2020/achieving-operational-excellence-using-cobit-2019)
+
 ## Failure branches and decisions
 
 - **Metrics disagree:** preserve their definitions, populations, dates and sources; reconcile before presenting a single outcome. Missing data is not zero risk.
@@ -74,7 +78,7 @@ Read and map the admitted evidence using the [two-pass evidence review](../two-p
 
 - **Request and owner:** Meeting packs/minutes, exception and escalation records, corrective-action status, independent challenge notes, and annual design-refresh decisions from governance leadership and independent reviewers.
 - **Validate and limit:** Trace a selected escalation or exception to its decision authority, rationale, expiry or follow-up, and independent challenge. This supports accountable review; it cannot issue an assurance conclusion or substitute for a licensed assessment.
-- **AI and trigger:** AI may prepare source-linked, non-authoritative workpapers and flag unlinked decisions. Humans approve external statements, residual-risk decisions, and closure. Review quarterly and complete a human-approved annual governance refresh.
+- **AI and trigger:** AI may prepare source-linked, non-authoritative workpapers and flag unlinked decisions. Humans approve external statements, residual-risk decisions, and closure. Review on the agreed schedule and complete a human-approved scheduled governance refresh.
 
 
 ## Cadence and renewal

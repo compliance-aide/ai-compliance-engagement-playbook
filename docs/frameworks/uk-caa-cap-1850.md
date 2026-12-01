@@ -8,6 +8,10 @@
 
 **Aviation cyber oversight preparation.** Map the regulated aviation activity, critical service and CAA oversight scope. Reconcile board accountability, operational safety dependencies and evidence for a material risk or exercise.
 
+### Convert a CAF for Aviation audit into an accepted action plan
+
+Use the profile assigned to the aviation organization and the scope agreed with the CAA. Reconcile the ASSURE assessment results with the relevant CAP1850 corrective action plan, assign owners and dates and track evidence that closes each gap. Record the regulator’s response separately from internal completion. [Source for this decision](https://www.caa.co.uk/publication/download/17540#page=15)
+
 ## Engagement focus
 
 Maintain an aviation cyber-assurance record that connects critical-system scope, safety and operational context, accountable aviation and technology owners, evidence of operating safeguards, supplier dependencies, security events, corrective work, and independently reviewable readiness. Preserve the distinction between cyber-assurance support and decisions that affect aviation safety, security, airworthiness, or operations.
@@ -45,7 +49,7 @@ If the **Protective operation, resilience, and incident package** workpaper lack
 
 ## Cadence and renewal
 
-Review annually and before a material aviation-system, service, supplier, safety, security, incident, or regulatory change. Confirm which dates the governing source or agreement makes binding.
+Review on the agreed schedule and before a material aviation-system, service, supplier, safety, security, incident, or regulatory change.
 
 ## Completion and handoff
 

@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 800-53 Rev. 4](https://csrc.
 
 **Legacy authorization package transition register.** Preserve the Rev. 4 assessment and its scope. Compare applicable current controls, parameters and responsibilities with the old baseline and retest material differences before carrying evidence forward.
 
+For a legacy authorization, preserve the original controls and signed applicability decisions. Reconcile moved, withdrawn, incorporated and new content against the adopted current baseline before reusing earlier results. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r4.pdf)
+
 ## Engagement focus
 
 Use this guide only for a prior-year authorization package, contract, customer request, or historical record that expressly names Revision 4. Preserve the exact cited edition or update, system boundary, control-selection rationale, assessment evidence, risk decisions, authorization artifacts, and remediation record. Do not rename the result as Revision 5 or a current baseline. Maintain a transition register identifying the historical obligation, target current requirement, accountable owner, evidence disposition, change decision, and unresolved authority question; keep historical evidence separate from current-year assertions.
@@ -38,7 +40,7 @@ If the source records disagree with the legacy authorization package transition 
 
 ## Cadence and renewal
 
-Review retained Revision 4 dependencies and the transition register at least quarterly and whenever an authorization, boundary, or cited requirement changes. Before annual renewal, an independent reviewer samples historical artifacts and current transition evidence for traceability and appropriate version labeling. Confirm which dates the governing source or agreement makes binding.
+Review retained Revision 4 dependencies and the transition register on the agreed schedule and whenever an authorization, boundary, or cited requirement changes. At the scheduled review, an independent reviewer samples historical artifacts and current transition evidence for traceability and appropriate version labeling.
 
 ## Completion and handoff
 

@@ -8,6 +8,10 @@
 
 **Service selection and enrollment.** Determine eligibility and the asset owner for each selected ACD service. Reconcile enrollment and coverage with actual receipt of a service output and ownership of the follow-up.
 
+### Establish the service boundary before seeking monitoring evidence
+
+For each desired ACD service, verify current eligibility, enrollment path, owned assets, delivery contacts and accepted enrollment. Reconcile the monitored set against the organization’s live inventory. Track assets that cannot be enrolled to a separate control or owner. [Source for this decision](https://www.ncsc.gov.uk/section/active-cyber-defence/services)
+
 ## Engagement focus
 
 Operate a governed adoption and assurance cycle for suitable Active Cyber Defence services that helps reduce exposure to common, high-volume cyber harm. Keep service scope, eligibility, organizational assets, accountable owners, onboarding records, alerts, outcomes, exceptions, service changes, supplier dependencies, and remediation decisions traceable. Treat a service notification or a successful check as useful operational evidence, not proof that all risk is managed, that a service is applicable, or that any organization is compliant.
@@ -47,7 +51,7 @@ If the **Alert, protective-action, and remediation package** workpaper lacks the
 
 ## Cadence and renewal
 
-Reconcile asset and service coverage quarterly; review alerts, unresolved remediations, eligibility changes, and operating procedures at least quarterly; and complete an annual management review after material service, supplier, domain, network, or threat changes. Before annual renewal, an independent reviewer samples coverage, alert handling, changes, and closure evidence; auditors test the evidence trail without enrolling the organization, changing DNS, email, web, endpoint, or network protections, accepting risk, or attesting for management. Confirm which dates the governing source or agreement makes binding.
+Reconcile asset and service coverage under the operating plan; review alerts, unresolved remediations, eligibility changes, and operating procedures on the agreed schedule; and complete a management review after material service, supplier, domain, network, or threat changes. At the scheduled review, an independent reviewer samples coverage, alert handling, changes, and closure evidence; auditors test the evidence trail without enrolling the organization, changing DNS, email, web, endpoint, or network protections, accepting risk, or attesting for management.
 
 ## Completion and handoff
 

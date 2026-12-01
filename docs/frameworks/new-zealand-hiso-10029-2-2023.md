@@ -10,6 +10,10 @@ Use the listed micro-to-small organization guidance, HISO 10029.2:2023. Where a 
 
 **Small health-provider security review.** Map one care pathway through the practice’s own systems and managed IT. Check who can revoke access, who holds the backups and when the practice last observed recovery.
 
+### Test what the practice can do when its IT supplier is unavailable
+
+Match the micro/small organization guidance to the clinic’s workflows. Establish who controls access, backups and incident communications under the supplier agreement. Ask clinic staff to demonstrate emergency access and obtain restore evidence for critical health records. Leave supplier-only assurances open until corroborated. [Source for this decision](https://www.healthnz.govt.nz/health-professionals/guidance-standards/topic/data-and-standards/health-information-standards/approved-health-information-standards/information-governance)
+
 ## Engagement focus
 
 Maintain a proportionate health-information security record that connects the small organization’s services, health-information assets, accountable owners, essential operating evidence, suppliers, security events, corrective work, and an independently reviewable annual record. Keep the engagement usable for small teams without pretending that a simplified evidence process resolves clinical, safety, privacy, or legal decisions.
@@ -34,7 +38,7 @@ If the source records disagree with the care pathway and managed-service depende
 
 ## Cadence and renewal
 
-Review annually and before a material service, patient-data, supplier, system, incident, or regulatory change. Confirm which dates the governing source or agreement makes binding.
+Review on the agreed schedule and before a material service, patient-data, supplier, system, incident, or regulatory change.
 
 ## Completion and handoff
 

@@ -8,6 +8,10 @@
 
 **Cybersecurity Act applicability and reporting.** Identify the designation or regulated class and operative commencement notices. Apply the correct reporting trigger to a timed incident and preserve the authorized filing receipt.
 
+### Test reporting beyond a directly owned CII
+
+Read the designation, covered class and commencement provisions. For an owner covered by the amended CII duties, assess relevant supply-chain, interconnected-system and suspected advanced persistent threat incidents using the applicable reporting rules. Preserve awareness, initial notification and follow-up information even when evidence must come from a provider. [Source for this decision](https://www.csa.gov.sg/news-events/press-releases/provisions-in-the-cybersecurity--amendment--act-to-come-into-force-on-31-october-2025/)
+
 ## Engagement focus
 
 Determine regulated-system status, accountable contacts, security-operations, testing, supplier, material-change, and incident-escalation evidence; reconcile actual systems to any designations.
@@ -45,7 +49,7 @@ If the **Operational assurance and event-readiness package** workpaper lacks the
 
 ## Cadence and renewal
 
-Review quarterly and scope annually. Confirm which dates the governing source or agreement makes binding.
+Review scope when covered systems or obligations change and at the owner’s next scheduled check.
 
 ## Completion and handoff
 

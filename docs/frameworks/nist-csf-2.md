@@ -9,6 +9,8 @@
 2. Build a Current Profile claim by claim from scoped evidence. Trace a backup-recovery claim to a restore result with representative data, dependencies, measured time and owner acceptance. If only a policy exists, record the design evidence and request the operating result.
 3. Define a Target Profile with management, compare the two, assign actions and success measures, draft missing policies, and retest. Use Tiers to describe the rigor of governance/risk practices when useful. The owner approves the profile and investment priorities. [NIST profile guidance](https://www.nist.gov/cyberframework/profiles) and [SP 1302 on Tiers](https://csrc.nist.gov/pubs/sp/1302/final).
 
+**Close the Organizational Profile cycle.** Use SP 1301 section 3 to establish purpose and scope, gather the organization’s inputs, create the profile, analyze gaps and plan actions, then implement and update the profile. For an outcome omitted from a Current Profile, distinguish a deliberate scope decision from an outcome for which implementation is unknown. Reassess the affected Target/Profile gap after the owner completes the action. Profiles and Tiers provide no certification result. [Governing source](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1301.pdf)
+
 ## Source and applicability
 
 Use [NIST's CSF resource center](https://www.nist.gov/cyberframework) and

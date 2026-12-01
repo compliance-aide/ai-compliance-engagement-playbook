@@ -14,9 +14,13 @@ For an incident, document volume, sensitive data, number affected and harm. If A
 
 **Processing and data-bank review.** Identify the current regulation, responsible data bank and privacy notice. Trace an ARCO or transfer case to its evidence and check the applicable registration, incident and timing requirements.
 
+### Track digital incidents and the complete incident log
+
+For an incident in or through a digital environment, route the applicable additional notice to the Centro Nacional de Seguridad Digital and obtain its receipt. Record whether the incident harmed the individual’s rights and whether the Article 34.4 conditions for omitting individual notice are met. Under Article 35 document all security incidents, their facts, effects and actions, including events without an external notification. Reconcile the log to authority submissions and the recorded exceptions. [Supreme Decree 016-2024-JUS, Arts. 34.3–34.5 and 35](https://www.congreso.gob.pe/Docs/DGP/DIDP/files/ds_016-2024-jus.pdf)
+
 ## Engagement focus
 
-Maintain data handling, rights, notice, consent, security-event, marketing, processor, transfer, and accountable-role evidence. Reassess workflows annually and refresh evidence quarterly after service or guidance change.
+Maintain data handling, rights, notice, consent, security-event, marketing, processor, transfer, and accountable-role evidence. Reassess workflows and refresh evidence after service or guidance change.
 
 ## Roles
 
@@ -40,7 +44,7 @@ Read and map the admitted evidence using the [two-pass evidence review](../two-p
 - **Request and owner:** Redacted rights/complaint log, identity-check procedure, correction/deletion evidence, access/security operations, incident/exercise timeline, remediation, and training record from service, privacy, and security owners.
 - **Validate and limit:** Sample an individual case and an incident exercise to source system, authorized decision maker, action, escalation, and closure. This cannot decide a rights request, authenticate an individual, assess security adequacy, or determine notification.
 
-### Processor, transfer, and annual governance record
+### Processor, transfer, and scheduled governance record
 
 - **Request and owner:** Processor/vendor register, contract/instruction evidence, sharing and transfer review, exception/risk decisions, corrective-action/retest, management review, and regulatory-change watch.
 - **Validate and limit:** Trace a sampled processor or transfer route to evidence, human authority, instruction/contract, expiry, and corrective action. This supports review; it cannot authorize a processor, transfer, or exception, or attest compliance.
@@ -55,7 +59,7 @@ Revisit the processing and data-bank review workpaper when its governing source,
 
 ## Completion and handoff
 
-Return the indexed workpapers for **Data-use, notice, and consent record**, **Rights, security, and event record**, **Processor, transfer, and annual governance record**. Include each outstanding decision, its owner and the evidence required to close it.
+Return the indexed workpapers for **Data-use, notice, and consent record**, **Rights, security, and event record**, **Processor, transfer, and scheduled governance record**. Include each outstanding decision, its owner and the evidence required to close it.
 
 ## Universal engagement contract
 

@@ -8,13 +8,15 @@
 
 Use the [Publisher reference](https://www.cisa.gov/sites/default/files/2023-04/CISA_Zero_Trust_Maturity_Model_Version_2_508c.pdf) and confirm the instrument adopted by the customer.
 
+Assess dependencies across the five pillars and cross-cutting governance, visibility/analytics and automation/orchestration capabilities. Preserve mixed progress so a single advanced pillar cannot stand in for organization-wide maturity. [Source for this check](https://www.cisa.gov/sites/default/files/2023-04/CISA_Zero_Trust_Maturity_Model_Version_2_508c.pdf)
+
 ## Engagement focus
 
 Maintain a zero-trust transformation record that connects mission and service context, identity and access decisions, device and workload ownership, data and network dependencies, telemetry, implementation evidence, exceptions, remediation, and independent review. Treat the engagement as a governed operating change rather than a checklist or an automated declaration that an architecture is safe.
 
 ## Roles
 
-Mission executives, architecture, identity, security, privacy, and operations authorities retain accountable decisions; platform and service owners preserve evidence; independent reviewers test traceability and readiness. AI may organize authorized records, identify evidence gaps, correlate approved inventories, and draft questions or workpapers, but cannot determine an agency’s target state, assign a maturity rating, approve an architecture or exception, accept risk, modify production access or services, or claim compliance. Review annually and before material identity, data, device, workload, network, supplier, incident, or mission changes.
+Mission executives, architecture, identity, security, privacy, and operations authorities retain accountable decisions; platform and service owners preserve evidence; independent reviewers test traceability and readiness. AI may organize authorized records, identify evidence gaps, correlate approved inventories, and draft questions or workpapers, but cannot determine an agency’s target state, assign a maturity rating, approve an architecture or exception, accept risk, modify production access or services, or claim compliance. Review on the agreed schedule and before material identity, data, device, workload, network, supplier, incident, or mission changes.
 
 ## Source and applicability
 
@@ -68,7 +70,7 @@ Read and map the admitted evidence using the [two-pass evidence review](../two-p
 
 - **Request and owner:** Governance, risk, service, and program owners provide approved exception records, compensating measures, measurement definitions and results, remediation portfolio, retest evidence, management reviews, source-change watch, and independent-review workpapers.
 - **Validate and limit:** Trace a selected exception, metric, or gap from source evidence through accountable interpretation, human decision, action plan, review date, and unresolved limitation. This supports a readiness discussion; it cannot accept risk, issue a maturity rating, claim compliance, or replace independent review.
-- **AI and trigger:** AI may flag expired exceptions or missing measurement inputs and prepare a non-authoritative review packet. Humans approve risk treatment, external statements, target changes, closure, and authorization; independent reviewers challenge evidence and assumptions without operating systems. Refresh after a failed test, material metric change, exception expiry, source update, or annual review.
+- **AI and trigger:** AI may flag expired exceptions or missing measurement inputs and prepare a non-authoritative review packet. Humans approve risk treatment, external statements, target changes, closure, and authorization; independent reviewers challenge evidence and assumptions without operating systems. Refresh after a failed test, material metric change, exception expiry, source update, or scheduled review.
 
 
 ## Cadence and renewal

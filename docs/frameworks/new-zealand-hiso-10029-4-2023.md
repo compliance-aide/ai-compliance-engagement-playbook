@@ -10,6 +10,10 @@ Health New Zealand now lists supplier guidance as HISO 10029.4:2025. Use that li
 
 **Supplier assurance and edition transition.** Pin the supplier guidance used by the contract. Map each health-data service to a shared responsibility, subprocessor, incident contact and exit obligation. Request dated evidence for a disputed responsibility.
 
+### Review the supplier beyond initial onboarding
+
+Match the contracted service, hosting and subcontractors with the applicable supplier guidance and edition. Test the handoff for incident notice, access revocation, recovery, and return or deletion of health information on exit. Obtain evidence that the provider and health organization can each perform their assigned steps. [Source for this decision](https://www.healthnz.govt.nz/health-professionals/guidance-standards/topic/digital-technologies/cyber-security-hub/cyber-security-resources-for-suppliers)
+
 ## Engagement focus
 
 Maintain a supplier-facing health-information security record that connects contracted services, health-information and system boundaries, accountable health-service and supplier owners, due-diligence and operating evidence, incidents, remediation, and independent assurance. Preserve the distinction between collecting engagement evidence and deciding whether a supplier is fit to support care, patient privacy, or service continuity.
@@ -34,7 +38,7 @@ If the source records disagree with the supplier responsibility and exit matrix,
 
 ## Cadence and renewal
 
-Review annually and before material supplier, patient-data, service, system, incident, contract, or regulatory changes. Confirm which dates the governing source or agreement makes binding.
+Review on the agreed schedule and before material supplier, patient-data, service, system, incident, contract, or regulatory changes.
 
 ## Completion and handoff
 

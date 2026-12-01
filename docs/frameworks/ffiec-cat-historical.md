@@ -32,6 +32,10 @@ Record institution, business scope, legacy assessment periods, repositories, app
 6. **Update the active workflow.** Prepare revised instructions, dashboards, evidence requests and scheduled jobs. Owners approve changes and verify the artifact used by operators. Keep draft, deployed and observed behavior separate; editing a source document does not prove an automated report stopped using CAT.
 7. **Reconcile findings and close migration gaps.** Transfer every open legacy finding to an owned successor action or documented disposition. Preserve adverse facts and original deadlines. Retest changed workflows and collect readback. Output a closure packet with unresolved items, not a blanket certification.
 
+### Retire recurring CAT claims
+
+Locate the final CAT assessment and each dashboard, committee paper and contractual reference that still consumes its score. After the August 31, 2025 sunset, require management to identify the successor method, scope and evidence period. Record any still-binding historical contract separately and reconcile every open legacy finding to an owned disposition. [Source for this decision](https://www.ffiec.gov/press/pdf/CAT_Sunset_Statement_FFIEC_Letterhead.pdf#page=1)
+
 ## Evidence and test plan
 
 Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).

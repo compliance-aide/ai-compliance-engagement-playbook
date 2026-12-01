@@ -10,9 +10,13 @@ Official Journal publication supports the CSMS and vehicle-type routes. Confirm 
 
 **Vehicle cybersecurity type approval.** Confirm contracting-party applicability and vehicle type. Connect CSMS evidence and type-specific risk treatment to technical-service assessment, approval-authority decision and post-production monitoring.
 
+### Track the CSMS certificate and the individual vehicle type
+
+Check the applicable amendment series and contracting party. Obtain the manufacturer’s CSMS certificate, validity and scope, followed by the type-specific risk and mitigation evidence for the vehicle. Reconcile in-service monitoring and reports required by the approval authority. Calendar CSMS renewal and review of type changes separately. [Source for this decision](https://eur-lex.europa.eu/eli/reg/2021/387/oj/eng)
+
 ## Engagement focus
 
-Maintain vehicle type, market, governance, risk, field-monitoring, release, and type-approval evidence; reassess post-production issues quarterly.
+Maintain vehicle type, market, governance, risk, field-monitoring, release, and type-approval evidence; reassess post-production issues on the agreed schedule.
 
 ## Roles
 

@@ -7,7 +7,7 @@
 
 1. Build one row per legal entity and service. Record establishment, sector, size and group, essential/important basis, national transposition citation, supervisor/CSIRT, and any registration or sector-equivalence decision. Obtain local confirmation for unresolved rows before assigning regulatory deadlines. [NIS2 and national transposition](https://digital-strategy.ec.europa.eu/en/policies/nis2-directive)
 2. Pair management approval and training records with operational evidence. For a critical supplier, trace contract security terms through an actual service dependency, continuity exercise and remediation. Check whether the entity falls within the digital providers covered by Implementing Regulation 2024/2690. [Risk management and significant incidents for specified providers](https://eur-lex.europa.eu/eli/reg_impl/2024/2690/oj/eng)
-3. Rehearse an incident scoped to the applicable national threshold. Timestamp awareness, early warning (24 hours), incident notification (generally 72 hours, 24 for a trust service provider), and the final report one month after notification. If still ongoing, route a progress report and the final report within one month after handling. Record approved sender, destination, acknowledgement and any overlapping reporting duty. [Directive, Arts. 4, 20–23](https://eur-lex.europa.eu/eli/dir/2022/2555/oj/eng)
+3. Rehearse an incident scoped to the applicable national threshold. Timestamp awareness, early warning (24 hours), incident notification (generally 72 hours, reduced to 24 for a significant incident affecting the provision of the provider’s trust services), and the final report one month after notification. If still ongoing, route a progress report and the final report within one month after handling. Record approved sender, destination, acknowledgement and any overlapping reporting duty. [Directive, Arts. 4, 20–23](https://eur-lex.europa.eu/eli/dir/2022/2555/oj/eng)
 
 ## Source and applicability
 
@@ -23,15 +23,12 @@ Source check, 2026-09-04: read operative Articles 20, 21(1)–(3) and 23(3)–(4
 Article 20 addresses management approval, oversight and training. Article 21
 sets risk-management expectations. Article 23 provides staged significant-incident
 reporting: early warning within 24 hours and notification within 72 hours of
-awareness, both without undue delay. The trust-service notification exception is
-24 hours. Final reporting normally follows within one month after notification;
+awareness, both without undue delay. The 24-hour notification exception applies when a significant incident affects provision of the trust services themselves. Final reporting normally follows within one month after notification;
 an ongoing incident uses a progress report and a final report within one month
 of handling. Confirm exact national application and all conditions before use.
 
 Also check [Implementing Regulation 2024/2690](https://eur-lex.europa.eu/eli/reg_impl/2024/2690/oj/eng)
-for covered digital/service-provider categories. Its indexed official scope was
-identified; its full requirements and significance tests were not read in this
-pass. Full directive applicability, current amendments, national laws and authority
+for covered digital/service-provider categories. The recurring-incident rule and its relationship to the general and service-specific significance criteria were checked on 1 December 2026. Apply the specific service article and Annex requirements to the scoped provider. Full directive applicability, current amendments, national laws and authority
 procedures still need scope-specific verification. Do not apply one provider's
 thresholds across all sectors or treat a proposed amendment as adopted law.
 
@@ -128,6 +125,12 @@ applicable significance criteria, clock interpretation and authorized routing.
 7. Reconcile every reporting obligation, including any separate service-recipient
    communications. Preserve missing receipts and overdue actions with a named
    owner; do not close the reporting record simply because service recovered.
+
+### Classify recurring events and notify affected service users
+
+For providers subject to Implementing Regulation 2024/2690, test a pair of individually subthreshold incidents. Article 4 aggregates incidents occurring at least twice in six months with the same apparent root cause when together they meet the Article 3(1)(a) financial-loss criterion. Retain event dates, root-cause evidence, estimated direct loss and the grounding for the classification. Also test each incident under the general and its service-specific criteria. [Implementing Regulation 2024/2690, Arts. 3–14](https://eur-lex.europa.eu/eli/reg_impl/2024/2690/oj/eng)
+
+Alongside the authority report, decide whether recipients need notice without undue delay of a significant incident likely to harm service delivery. Where applicable, communicate practical measures to recipients potentially affected by a significant cyber threat. Keep the approved audience, instructions, delivery and follow-up as a separate work item. [NIS2, Art. 23(1)–(2)](https://eur-lex.europa.eu/eli/dir/2022/2555/oj/eng)
 
 ## Evidence and test plan
 

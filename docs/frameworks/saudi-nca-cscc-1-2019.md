@@ -10,6 +10,10 @@ Authority-issued English document corroborates the 2019 critical-systems supplem
 
 **Critical-systems security assessment.** Confirm the formal critical-system designation and relationship to ECC. Trace an additional safeguard from the critical service into a tested recovery or access-control record.
 
+### Determine which systems receive the critical-system overlay
+
+Use the regulator’s criticality criteria and the organization’s approved classification to justify included and excluded systems. Map CSCC additions to the ECC baseline and the actual critical service, then obtain operational evidence for a dependency that crosses the boundary. Refer uncertain classifications to the designated authority. [Source for this decision](https://cdn.nca.gov.sa/ar/cscc-en.pdf)
+
 ## Engagement focus
 
 Maintain a critical-system engagement record: authoritative system scope, service and process dependencies, accountable operational and safety owners, privileged-access evidence, configuration and change history, detection and incident evidence, resilience and recovery proof, supplier support, and remediation decisions. Treat criticality and any relationship with general NCA controls as accountable human scope decisions, not an inference an AI can make from asset labels.
@@ -47,7 +51,7 @@ If the **Privileged operation, engineering-change, and detection package** workp
 
 ## Cadence and renewal
 
-Review whenever system, service, supplier, or incident risk materially changes and complete an accountable annual review. Confirm which dates the governing source or agreement makes binding.
+Review whenever system, service, supplier, or incident risk materially changes and complete an accountable scheduled review.
 
 ## Completion and handoff
 

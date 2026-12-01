@@ -34,6 +34,10 @@ Apply the [agent runbook](../agent-runbook.md). Record organization/services, lo
 6. **Reconcile improvements.** Track findings through accountable decisions, funding, action and retest. Preserve blocked remediation and compensating measures without changing failures to passes. Output: current improvement register.
 7. **Review and hand off.** Give the reviewer full results and disagreements. Route clinical, incident, legal and resource decisions to their designated owners. Output: bounded readiness report with next actions and evidence limits.
 
+### Select practices appropriate to the care setting
+
+Use the technical volume for the organization’s size to map a relevant threat to the practices, clinical dependencies and accountable operator. For a medical-device dependency, trace a protection decision to actual coordination with clinical engineering and response evidence. For an engagement seeking a HIPAA decision, map the evidence separately to the governing HIPAA duties. [Source for this decision](https://405d.hhs.gov/Documents/HICP-Main-508.pdf#page=40)
+
 ## Evidence and test plan
 
 Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).

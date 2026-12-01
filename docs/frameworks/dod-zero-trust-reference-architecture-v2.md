@@ -8,13 +8,15 @@
 
 Use the [DoD Zero Trust Reference Architecture v2.0](https://dodcio.defense.gov/Portals/0/Documents/Library/%28U%29ZT_RA_v2.0%28U%29_Sep22.pdf) and confirm the instrument adopted by the customer.
 
+**Separate architecture from authorization.** Trace a mission request to the protected data, identity, policy decision and enforcement capabilities in the reference architecture. Identify the component that supplies each capability and any dependencies across pillars. Transfer the resulting gap to the component owner with its applicable implementation direction and approval authority. [Governing source](https://dodcio.defense.gov/Portals/0/Documents/Library/%28U%29ZT_RA_v2.0%28U%29_Sep22.pdf)
+
 ## Engagement focus
 
 Maintain mission and system scope, data and access decisions, identity and device evidence, service dependencies, architecture roadmap, implementation records, exceptions, testing results, and accountable approvals.
 
 ## Roles
 
-DoD and component authorities determine architecture, mission risk, and deployment decisions; independent reviewers assess evidence. AI organizes approved evidence and detects inconsistencies, but cannot grant access, change configurations, or authorize systems. Review quarterly and annually.
+DoD and component authorities determine architecture, mission risk, and deployment decisions; independent reviewers assess evidence. AI organizes approved evidence and detects inconsistencies, but cannot grant access, change configurations, or authorize systems. The engagement owner sets review dates from the risks, changes and commitments in scope.
 
 ## Source and applicability
 
@@ -70,7 +72,7 @@ Read and map the admitted evidence using the [two-pass evidence review](../two-p
 
 - **Request and owner:** Governance, risk, system, authorization-support, service, and program owners provide approved exceptions, compensating-measure evidence, measurement definitions/results, remediation portfolio, retest records, management reviews, source-change watch, and independent-review workpapers.
 - **Validate and limit:** Trace one selected exception, metric, or gap from source evidence through accountable interpretation, named decision authority, action/expiry, and follow-up. This supports readiness and governance discussion; it cannot accept risk, make an authorization decision, issue a maturity rating, or replace independent review.
-- **AI and trigger:** AI may flag expired exceptions, missing measurement inputs, and unresolved evidence conflicts and prepare non-authoritative workpapers. Humans approve risk treatment, authorization actions, external statements, and closure; independent reviewers challenge evidence without operating systems. Refresh after failed testing, metric changes, exception expiry, source update, or annual review.
+- **AI and trigger:** AI may flag expired exceptions, missing measurement inputs, and unresolved evidence conflicts and prepare non-authoritative workpapers. Humans approve risk treatment, authorization actions, external statements, and closure; independent reviewers challenge evidence without operating systems. Refresh after failed testing, metric changes, exception expiry, source update, or scheduled review.
 
 
 ## Cadence and renewal

@@ -10,6 +10,10 @@ The framework listing routes hospitals, micro-to-small organizations, medium-to-
 
 **Health-sector framework scoping.** Select the relevant organization segment and service. Trace a clinical dependency across security, privacy and continuity owners and record the recovery outcome and any unresolved patient-care risk.
 
+### Route an organization to the applicable HISO implementation guidance
+
+Document the health organization’s size, functions, information and service providers. Select the relevant HISO parts and current Health New Zealand implementation resources. Map a clinical service across organization and supplier boundaries, identify responsibility for each applicable control and obtain evidence from both sides. [Source for this decision](https://www.healthnz.govt.nz/health-professionals/guidance-standards/topic/data-and-standards/health-information-standards/approved-health-information-standards/information-governance)
+
 ## Engagement focus
 
 Maintain a health-information security record that connects care and service context, information assets and data flows, accountable health and technology owners, suppliers, operational evidence, privacy and security incidents, patient-facing communication decisions, remediation, and independent assurance. Preserve clinical safety, patient privacy, and service continuity boundaries rather than treating evidence completeness as authority to change a health service.
@@ -34,7 +38,7 @@ If the source records disagree with the health service boundary and continuity f
 
 ## Cadence and renewal
 
-Review annually and before material care-service, patient-data, supplier, platform, incident, or regulatory changes. Confirm which dates the governing source or agreement makes binding.
+Review on the agreed schedule and before material care-service, patient-data, supplier, platform, incident, or regulatory changes.
 
 ## Completion and handoff
 

@@ -8,13 +8,15 @@
 
 Use the [Publisher reference](https://www.cisa.gov/sites/default/files/publications/cdm-program-overview-fact-sheet-012022-508.pdf) and confirm the instrument adopted by the customer.
 
+Compare agency and federal dashboard reporting to the participating asset and sensor populations. Escalate silent, stale or disconnected feeds before deriving performance claims from a zero finding count. [Source for this check](https://www.cisa.gov/sites/default/files/publications/cdm-program-overview-fact-sheet-012022-508.pdf)
+
 ## Engagement focus
 
 For participating or aligned government environments, operate continuous diagnostics and mitigation as an evidence-driven capability that connects asset, identity, network, and data-protection visibility to accountable risk treatment. Maintain records for data sources, quality controls, dashboard assumptions, prioritization, remediation handoffs, exceptions, and improvements. Treat a sensor, dashboard, or score as decision support—not as proof of complete coverage, a vulnerability finding, or an authorization to change a system.
 
 ## Roles
 
-Assign accountable executive, program, security-operations, asset-management, identity, network, data, platform, application, risk, reporting, and supplier-management roles. Operators maintain capability scope, data-source inventories, collection and quality evidence, dashboard and prioritization records, remediation handoffs, exception approvals, reporting artifacts, supplier evidence, and closure status. Review material data coverage, quality trends, priority-risk handling, and exceptions quarterly; reassess after material system, sensor, identity, network, data, provider, or reporting changes. Before annual renewal, an independent reviewer samples records from source through risk-treatment evidence; auditors test the evidence trail without changing systems, setting risk scores, accepting risk, submitting authoritative reports, or attesting for management.
+Assign accountable executive, program, security-operations, asset-management, identity, network, data, platform, application, risk, reporting, and supplier-management roles. Operators maintain capability scope, data-source inventories, collection and quality evidence, dashboard and prioritization records, remediation handoffs, exception approvals, reporting artifacts, supplier evidence, and closure status. Review material data coverage, quality trends, priority-risk handling, and exceptions on the agreed schedule; reassess after material system, sensor, identity, network, data, provider, or reporting changes. At the scheduled review, an independent reviewer samples records from source through risk-treatment evidence; auditors test the evidence trail without changing systems, setting risk scores, accepting risk, submitting authoritative reports, or attesting for management.
 
 AI may organize supplied program evidence, flag missing ownership or stale data-quality records, correlate documented findings with recorded assets and treatments, and draft workpapers for human review. AI cannot change systems, determine risk scores, approve remediation, accept risk or an exception, make a compliance conclusion, attest for management, or replace independent review.
 
@@ -61,7 +63,7 @@ Read and map the admitted evidence using the [two-pass evidence review](../two-p
 
 - **Request and owner:** Program reporting and security leadership provide dashboard definitions, metric lineage, reporting periods, source-to-report reconciliation records, reviewer samples, management decisions, supplier evidence where applicable, and improvement actions.
 - **Validate and limit:** Trace a selected dashboard metric from report value through source population, transformation/assumption record, period, reviewer challenge, and accountable owner’s response. This assesses lineage for the sample; it cannot certify dashboard accuracy or submit authoritative reporting.
-- **AI and trigger:** AI may draft lineage workpapers and flag undocumented transformations or stale reports. Humans approve metric definitions, management decisions, and external reporting. Refresh before each reporting cycle, after metric logic/source change, and during annual independent review.
+- **AI and trigger:** AI may draft lineage workpapers and flag undocumented transformations or stale reports. Humans approve metric definitions, management decisions, and external reporting. Refresh before each reporting cycle, after metric logic/source change, and during independent review.
 
 
 ## Failure branches and decisions

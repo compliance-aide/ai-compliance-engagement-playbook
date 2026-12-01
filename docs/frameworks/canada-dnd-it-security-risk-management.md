@@ -35,6 +35,10 @@ Follow the [agent runbook](../agent-runbook.md). Open a bounded work item with t
 | 7. Record and verify | Authorized owner records the actual decision, conditions and scope, and follows required reporting/registry procedures. Coordinator reads back the permitted destination record. | Decision and registry evidence are linked; a draft or attempted write is not a recorded authorization. |
 | 8. Monitor and reopen | Assigned owners track control observations, incidents, changes and decision conditions. Route changed risk to the relevant authorities and reassess affected requirements and dependencies. | Change-to-decision trail and next review date. An old authorization is not extended by this workflow. |
 
+### Distinguish system delivery from authorisation
+
+Identify the senior official able to accept the residual risk. Trace the system security evidence and exceptions into that official's decision, its period, conditions and expiry. At a new release or boundary change, check whether continued operation is covered and record any additional assessment. [Source for this decision](https://www.canada.ca/en/department-national-defence/corporate/policies-standards/defence-administrative-orders-directives/6000-series/6003/6003-2-information-technology-security-risk-management.html)
+
 ## Evidence and test plan
 
 Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).

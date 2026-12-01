@@ -14,6 +14,8 @@
 2. Implement and document the selected controls in approved plans. The assessor establishes assessment scope and methods, tests the implementation and issues assessment results. Reconcile a material inherited control to its provider, authorization boundary, current evidence, customer configuration and unresolved findings.
 3. Deliver the current plans, assessment reports, POA&M and executive summary to the authorizing official for a documented risk decision. Schedule monitoring and re-evaluation when changes affect the boundary or accepted risk. [RMF lifecycle and authorization roles](https://csrc.nist.gov/pubs/sp/800/37/r2/final).
 
+**Record what the authorizing official actually decided.** At R-1 through R-5, identify whether the request is for system operation, use of an already authorized system, or common controls. After risk analysis and response, keep the signed decision, scope, terms and conditions, and termination date or time-driven review condition. Communicate it to relying parties. On a significant change, evaluate the security and privacy impact and route an event-driven reauthorization decision per Appendix F. At disposal, perform Monitor task M-7 and update dependent systems and inventories. [Governing source](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-37r2.pdf)
+
 ## Engagement focus
 
 Connect organizational risk decisions to system work, independent evaluation,

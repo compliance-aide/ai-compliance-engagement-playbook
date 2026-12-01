@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 800-40 Rev. 4](https://csrc.
 
 **Patch coverage and exception ledger.** Reconcile software inventory, update applicability, business maintenance windows and actual installation verification. Treat excluded, unavailable and failed assets as separate work items.
 
+Differentiate routine patching, emergency patching and nonpatchable assets. Confirm deployment on the intended version and population and record compensating measures and expiry for devices that remain exposed. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-40r4.pdf)
+
 ## Engagement focus
 
 Maintain technology inventory, update sources, prioritization criteria, test evidence, deployment approvals, exceptions, rollout status, verification records, recovery plans, and risk decisions.
@@ -36,7 +38,7 @@ If the source records disagree with the patch coverage and exception ledger, ret
 
 ## Cadence and renewal
 
-Track continuously, test quarterly, and review annually. Confirm which dates the governing source or agreement makes binding.
+Track continuously, test and review under the patch management plan.
 
 ## Completion and handoff
 

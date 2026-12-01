@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 800-172](https://csrc.nist.g
 
 **Enhanced CUI baseline transition register.** Verify the February 2021 edition named by the governing agreement or program. Preserve existing enhanced requirements and evidence while checking whether a formal change adopts Rev. 3.
 
+Where the original enhanced requirements are incorporated, identify exactly which enhancements the agency selected and the underlying CUI requirements. Refer any proposed edition change to the contracting authority. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-172.pdf)
+
 ## Engagement focus
 
 Use this guide only when an earlier assessment, plan, contract, customer request, or remediation record expressly cites the withdrawn SP 800-172 publication. Preserve the exact edition, enhanced-security scope, CUI boundary, system and supplier context, assessment evidence, risk and remediation records, and contractual reporting context. Do not present prior outcomes as Revision 3 results. Maintain a version-aware transition register linking historical obligations and evidence to the current edition, named owners, migration actions, and unresolved authority or customer decisions.
@@ -38,7 +40,7 @@ If the source records disagree with the enhanced CUI baseline transition registe
 
 ## Cadence and renewal
 
-Review retained obligations, boundaries, supplier changes, evidence age, open remediation, and transition actions quarterly and after material change. Before annual renewal, an independent reviewer samples historical artifacts and the transition register for traceability and accurate version labeling. Confirm which dates the governing source or agreement makes binding.
+Review retained obligations, boundaries, supplier changes, evidence age, open remediation, and transition actions on the agreed schedule and after material change. At the scheduled review, an independent reviewer samples historical artifacts and the transition register for traceability and accurate version labeling.
 
 ## Completion and handoff
 

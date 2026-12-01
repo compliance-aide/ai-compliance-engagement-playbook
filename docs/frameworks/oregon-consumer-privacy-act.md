@@ -28,6 +28,10 @@ Obtain the consumer population, actual sale and advertising revenue, SDK/recipie
 3. Test a consumer request, including the right to a list of specific third parties where applicable. Record receipt, authentication, systems searched, the 45-day response clock, any permitted extension notice and a separately reviewable appeal. [Statutory request procedures, ORS 646A.574–576](https://www.oregonlegislature.gov/bills_laws/ors/ors646A.html)
 4. Have privacy and product owners review processor confirmations, update vendor language and retention schedules, and record operating retests after each remediation.
 
+### Check the written appeal handoff
+
+Test a denial using the contact path in the privacy notice. Reconcile the controller’s 45-day rights response and any justified extension with the separate 45-day appeals response. If the appeal is denied, verify the explanation and a way to complain to Oregon DOJ. For a list-of-third-parties request, check the names supplied against the controller’s documented choice of the statutory population and its actual disclosure records. [Oregon DOJ rights, third-party list and appeal guidance](https://www.doj.state.or.us/consumer-protection/id-theft-data-breaches/privacy/privacy-law-faqs-for-consumers/)
+
 ## Evidence and test plan
 
 Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).

@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 800-56A Rev. 3](https://csrc
 
 **Discrete-log key-establishment review.** Identify the discrete-logarithm key establishment scheme, group, key validation and confirmation responsibilities. Reconcile the chosen implementation with protocol and interoperable test evidence.
 
+Check the selected discrete-log scheme, assurance of key validity, claimed security strength and any key-confirmation requirements. A successful shared-secret test alone leaves peer authentication and parameter assurance unresolved. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-56Ar3.pdf)
+
 ## Engagement focus
 
 Operate a controlled engagement for in-scope pair-wise key-establishment services using discrete-logarithm cryptography. Connect documented protocol purpose and scope to approved design decisions, participating systems and identities, parameter and implementation dependencies, key-confirmation and derivation dependencies, interfaces, access, logging, test evidence, supplier dependencies, change control, incidents, transition planning, and retirement. A protocol configuration, source or build record, supplier statement, test result, or audit log is evidence to assess; none alone proves a correctly implemented protocol, authenticated peer, protected keying material, approved use, secure operation, or compliance.
@@ -51,7 +53,7 @@ If the **Implementation, release, and operational-event package** workpaper lack
 
 ## Cadence and renewal
 
-Reconcile services, owners, dependencies, integrations, and suppliers quarterly; review protocol alerts, implementation changes, exceptions, incidents, transition needs, and unresolved risks at least quarterly; and complete an annual management review after material cryptographic, product, provider, threat, or publication changes. Before annual renewal, an independent reviewer samples purpose-to-implementation-to-operation-to-review traceability; auditors test supplied evidence without establishing keys, accessing protected material, changing configuration, approving exceptions, accepting risk, or attesting for management. Confirm which dates the governing source or agreement makes binding.
+Reconcile services, owners, dependencies, integrations, and suppliers under the operating plan; review protocol alerts, implementation changes, exceptions, incidents, transition needs, and unresolved risks on the agreed schedule; and complete a management review after material cryptographic, product, provider, threat, or publication changes. At the scheduled review, an independent reviewer samples purpose-to-implementation-to-operation-to-review traceability; auditors test supplied evidence without establishing keys, accessing protected material, changing configuration, approving exceptions, accepting risk, or attesting for management.
 
 ## Completion and handoff
 

@@ -12,6 +12,8 @@
 
 Use the [Publisher reference](https://www.archives.gov/cui/registry/policy-guidance) and confirm the instrument adopted by the customer.
 
+Before a holder changes a CUI marking, identify the category, registry authority, designating agency and its decontrol instruction. Distinguish approved decontrol from authority to release a record publicly and ask the agency when the decision is unclear. [Source for this check](https://www.archives.gov/cui/registry/decontrol)
+
 ## Engagement focus
 
 Maintain a controlled-information lifecycle record that connects authorized category and handling determinations, accountable owners, sources of authority, systems and locations, approved recipients, access and dissemination boundaries, markings or notices as determined by authorized personnel, incident records, decontrol or disposition decisions, training evidence, exceptions, and review dates. Treat the Registry and governing authority as authoritative; do not let an AI model infer a category, marking, or dissemination permission from a document’s contents.
@@ -51,7 +53,7 @@ If the **Handling, access, training, and supplier operation** workpaper lacks th
 
 ## Cadence and renewal
 
-Reassess before material authority, category, system, recipient, contract, incident, or lifecycle changes; conduct periodic self-inspection and an annual independent readiness review. Confirm which dates the governing source or agreement makes binding.
+Reassess before material authority, category, system, recipient, contract, incident, or lifecycle changes; conduct periodic self-inspection and an independent readiness review.
 
 ## Completion and handoff
 

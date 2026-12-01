@@ -55,6 +55,15 @@ class RefreshCoverageTests(unittest.TestCase):
         self.guide.unlink()
         self.assertTrue(any("absent from disk" in e for e in self.check()))
 
+    def test_workflow_snapshot_requires_decision_and_sources_for_each_packet(self):
+        self.catalog["workflow_snapshot"] = "2026-12-01"
+        self.assertTrue(any("missing workflow check" in e for e in self.check()))
+        self.row["workflow_check"] = dict(basis="public_scope", decision="", sources=[])
+        self.assertTrue(any("decision and authority" in e for e in self.check()))
+        self.row["workflow_check"].update(decision="Scope of supplier assessment", sources=["https://www.iso.org/"])
+        self.assertEqual(self.check(), [])
+        self.assertTrue(any("incomplete" in e for e in self.check(True)))
+
     def test_dropped_row_still_counted_by_baseline(self):
         self.catalog["guides"] = []
         self.assertTrue(any("Baseline guide dropped" in e for e in self.check()))

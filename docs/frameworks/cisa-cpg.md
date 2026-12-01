@@ -10,19 +10,21 @@
 
 Use the [Publisher reference](https://www.cisa.gov/cybersecurity-performance-goals) and confirm the instrument adopted by the customer. Use the edition CISA identifies as CPG 2.0 when refreshing a current profile. Retain the original goal/version on historical findings. [CISA CPG 2.0 bulletin](https://content.govdelivery.com/accounts/USDHSCISA/bulletins/3ff7850).
 
+Record which voluntary cross-sector and sector-specific goals management adopted. For an unimplemented goal, retain the relevant service, risk-based priority and responsible operator, then review the gap after the improvement work. [Source for this check](https://www.cisa.gov/cybersecurity-performance-goals)
+
 ## Engagement focus
 
 Define business and operational scope, executive ownership, risk appetite, and
 the voluntary-use purpose. Build a risk-ranked improvement backlog from factual
 service, recovery, access, and exposure evidence; execute with owners and
-dates; and independently validate claims quarterly.
+dates; and independently validate claims on the agreed schedule.
 
 ## Roles
 
 Operators describe current reality and retain evidence. Independent reviewers
 sample claims and test whether exceptions remain acceptable. AI may keep the source
 register, evidence requests, and stale-claim log and draft risk narratives, but
-cannot decide risk, accept an exception, alter systems, or make a certification or endorsement claim. Re-rank the roadmap annually and after material change.
+cannot decide risk, accept an exception, alter systems, or make a certification or endorsement claim. Re-rank the roadmap on the agreed schedule and after material change.
 
 
 ## Source and applicability
@@ -68,7 +70,7 @@ Read and map the admitted evidence using the [two-pass evidence review](../two-p
 
 - **Request and owner:** Program owner supplies deviations, compensating actions, due dates, resource decisions, status reports, independent review notes, and annual roadmap re-ranking evidence.
 - **Validate and limit:** Sample exceptions and completed backlog items for human authority, measurable evidence, remaining limitation, due date, and independent challenge. This can show governance discipline; it cannot accept risk or certify progress.
-- **AI and trigger:** AI may flag overdue actions and assemble a redacted review packet. Humans approve exceptions, resource tradeoffs, and external statements. Review quarterly and re-rank annually and after material change.
+- **AI and trigger:** AI may flag overdue actions and assemble a redacted review packet. Humans approve exceptions, resource tradeoffs, and external statements. Re-rank priorities on the agreed schedule and after material change.
 
 ## Failure branches and decisions
 

@@ -34,6 +34,10 @@ Use the [agent runbook](../agent-runbook.md). Record the exact source using Low+
 6. **Resolve findings and review.** Track each failure, exception, correction and retest without deleting original observations. An independent reviewer checks that the clarification was applied throughout the package and that no required addition disappeared. Output: disagreements, remediation and decision packet.
 7. **Verify final representations.** Compare the actual program decision and buyer acceptance with the proposal and service catalog. Preserve the official status/level wording and describe contractual additions separately when appropriate. Output: approved claim record backed by authoritative evidence, not a fabricated Low+ badge.
 
+### Resolve a procurement that still says Low+
+
+The July 2026 assessment framework describes Low, Moderate and High categories. Preserve the historic requirement and have the buyer/program office identify the active baseline, any additional controls and the status it accepts. An old StateRAMP Low+ handout provides historical context. Record written resolution before scheduling a 3PAO or claiming the offering meets the procurement. [Source for this decision](https://govramp.org/hubfs/GovRAMP%20Security%20Assessment%20Framework%20%28July%202026%29.pdf)
+
 ## Evidence and test plan
 
 Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).

@@ -57,6 +57,10 @@ its factual inputs and list affected steps as pending. Use the
 This is an original evidence-work sequence. The Act, Rules and approved legal
 register supply the binding duties, not this table.
 
+### Close the risk-management program year
+
+Have the responsible entity identify the covered asset, hazard set and governing body. After year end, reconcile material risks and impacts to the maintained program, obtain governing-body approval of the annual report and preserve proof of lodgement with the relevant regulator within 90 days of the end of the Australian financial year. Record subsequent changes and the separate incident-reporting duties that may arise during the year. [Source for this decision](https://www.cisc.gov.au/resources-subsite/Documents/critical-infrastructure-risk-management-program-guidance.pdf#page=13)
+
 ## Evidence and test plan
 
 Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).

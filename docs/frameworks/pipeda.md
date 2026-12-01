@@ -16,12 +16,16 @@ For every breach of security safeguards involving information under the organiza
 
 **Commercial handling and breach decision.** Identify the business activity, province, cross-border flows and any substantially similar provincial law. Reconstruct a safeguards breach, document sensitivity and probability of misuse, and reconcile records, reporting and notification.
 
+### Work an individual access request through refusal or delivery
+
+Calculate 30 calendar days from receipt. If relying on a statutory extension, retain the specific ground, length, notice within the original period and complaint information. Reconcile the supplied information, its uses and disclosures with the records searched. For a refusal, preserve reasons and complaint rights and decide whether the particular statutory ground also requires notifying the Commissioner. [OPC on responding to access requests under PIPEDA](https://www.priv.gc.ca/en/privacy-topics/accessing-personal-information/obligations-for-organizations/02_05_d_54_ati_02/)
+
 ## Engagement focus
 
 Determine federal and provincial footprint, name an accountable privacy owner,
 maintain purpose/consent, data-flow, vendor, and safeguard evidence; validate
 rights, complaint, retention, and training operations; keep an incident log; and
-annually review vendor accountability and remediation trends.
+review vendor accountability and remediation trends on the agreed schedule.
 
 ## Roles
 

@@ -43,6 +43,10 @@ A text-only agent requests exact records and describes expected observations. A 
 | 7. Prepare assessment/handoff | Sponsor assembles the approved assessment package or customer due-diligence record. | Exact outstanding questions and owner decisions; prepared is not submitted or verified. |
 | 8. Monitor changes | Service/compliance owners track renewals, incidents and scope changes. | Next review triggers and current status evidence; material changes reopen affected assertions. |
 
+### Check code adherence and international transfers separately
+
+Identify the declared processor service, current adherence entry, assessment level and monitoring body. Trace the customer’s transfer to its destination and the actual Chapter V instrument or other lawful route. Where that transfer basis is missing, keep the transfer question open even if the service has a valid code declaration. [Source for this decision](https://www.edpb.europa.eu/system/files/2024-02/eucloudcoc.pdf)
+
 ## Failure branches and decisions
 
 - Register lists a different service: request a scope match or separate verification. Do not extend a provider-wide logo to an unlisted variant.
@@ -81,7 +85,7 @@ Read and map the admitted evidence using the [two-pass evidence review](../two-p
 
 - **Request and owner:** Privacy/compliance leadership, legal, service management, supplier management, and independent-review owners provide training/awareness records, internal review workpapers, service or supplier assurance references, issue logs, corrective actions, and any monitoring-body correspondence retained under approved controls.
 - **Validate and limit:** Trace one declared operational posture or corrective action to its source, owner, limitation, review result, human decision, and renewal date. This cannot make an adherence statement, replace monitoring, or attest for management.
-- **AI and trigger:** AI may flag stale source versions, overdue actions, and incomplete provenance. Qualified humans approve conclusions, communications, risk treatment, and renewal decisions. Refresh before renewal, after material code/program updates, and during annual independent review.
+- **AI and trigger:** AI may flag stale source versions, overdue actions, and incomplete provenance. Qualified humans approve conclusions, communications, risk treatment, and renewal decisions. Refresh before renewal, after material code/program updates, and during independent review.
 
 
 ## Cadence and renewal

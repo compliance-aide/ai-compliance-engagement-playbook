@@ -41,6 +41,8 @@ Apply the [agent runbook](../agent-runbook.md). Obtain the authorized v8.1 sourc
 
 ## Evidence and test plan
 
+**Measure the selected safeguards.** Use the CIS Controls Assessment Specification for v8.1. For each selected safeguard, document its assumptions, prerequisite inputs, observed measures, calculation, and any required procedure review. Retain numerator, denominator, scope and measurement date where the metric uses a ratio. If inventory systems disagree, resolve the denominator before reporting coverage to management. [CIS assessment specification](https://www.cisecurity.org/controls/cis-controls-assessment-specification)
+
 Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 Maintain three connected packages:
@@ -72,6 +74,8 @@ Use source and engagement-approved criteria for each test; these examples are no
 </details>
 
 ## Failure branches and decisions
+
+**Check what a safeguard metric actually measures.** For safeguard 6.2, the Assessment Specification evaluates the documented revocation process. Verify it addresses a departure, removal of rights and change of role. Then inspect actual events from each relevant population. If the written procedure covers a transfer but the old privileges remain active, retain both the documentation result and the operational failure. Assign and retest the residual access. [CIS v8.1 assessment specification, 6.2](https://cas.docs.cisecurity.org/en/latest/source/Controls6/#62-establish-an-access-revoking-process)
 
 An inaccessible source blocks its detailed interpretation, not unrelated authorized inventory work. Missing owners or stale evidence remain open work items. Conflicting versions require source-owner resolution before reusing conclusions. Failed collection retains the exact error and affected population; no result is not a pass. Missing provider evidence remains a customer/provider responsibility gap. Escalate overdue actions and expired exceptions without silently renewing them. If work stops, save source versions, completed observations, unresolved decisions and the next safe action.
 

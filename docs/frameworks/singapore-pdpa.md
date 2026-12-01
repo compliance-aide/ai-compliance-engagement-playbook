@@ -14,6 +14,10 @@ Timestamp determination of notifiability. Notify the PDPC as soon as practicable
 
 **Privacy accountability and breach review.** Map the purpose, consent or exception, outsourced handling and DPO. Reconstruct one access, correction or incident decision with the relevant PDPC clock and evidence of follow-through.
 
+### Work an access or correction request held by an intermediary
+
+Route a request to the organisation controlling the data and obtain the necessary records from its data intermediary. For access, reconcile data held and how it was used or disclosed within the year before the request, subject to applicable exceptions. Respond as soon as reasonably possible. If unable to complete access or correction within 30 days, advise the individual in writing within that period when it will be completed. Trace corrections to the applicable past recipients and retain any exception. [PDPC Advisory Guidelines on Key Concepts, chapter 15](https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/ag-on-key-concepts/chapter-15-9-oct-2019.pdf)
+
 ## Engagement focus
 
 Maintain a DPO-owned inventory and test consent, purpose, notice, supplier-transfer, security, retention, request, and relevant DNC processes. Rehearse incident triage and independently trace collection through disposal.
@@ -40,9 +44,9 @@ Read and map the admitted evidence using the [two-pass evidence review](../two-p
 - **Request and owner:** Retention/disposal rules and execution evidence, access/correction request log, security/access/change records, incident/exercise records, and remediation actions from privacy, records, and security owners.
 - **Validate and limit:** Trace an approved selection to source, timing, owner, limitation, and follow-up while minimizing personal data. This can support observable workflow evidence; it cannot decide an individual's outcome, prove all data was disposed, or determine notification.
 
-### Vendor, exception, and annual review record
+### Vendor, exception, and scheduled review record
 
-- **Request and owner:** Vendor oversight/change evidence, privacy exceptions, management decisions, remediation/retest, DPO annual review, and source-change watch.
+- **Request and owner:** Vendor oversight/change evidence, privacy exceptions, management decisions, remediation/retest, DPO scheduled review, and source-change watch.
 - **Validate and limit:** Trace a selected exception or vendor change to human authority, evidence, expiry, and retest. This can support accountable governance; it cannot accept risk or provide an attestation.
 
 ## Failure branches and decisions
@@ -51,11 +55,11 @@ If the **Retention, request, and security-operation evidence** workpaper lacks t
 
 ## Cadence and renewal
 
-Review quarterly and renew scope annually. Confirm which dates the governing source or agreement makes binding.
+Revisit the scope when the processing, services or governing commitments change and at the review date set by the owner.
 
 ## Completion and handoff
 
-Return the indexed workpapers for **DPO-owned collection, purpose, and transfer record**, **Retention, request, and security-operation evidence**, **Vendor, exception, and annual review record**. Include each outstanding decision, its owner and the evidence required to close it.
+Return the indexed workpapers for **DPO-owned collection, purpose, and transfer record**, **Retention, request, and security-operation evidence**, **Vendor, exception, and scheduled review record**. Include each outstanding decision, its owner and the evidence required to close it.
 
 ## Universal engagement contract
 

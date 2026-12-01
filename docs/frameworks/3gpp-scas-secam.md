@@ -9,10 +9,7 @@ Use the [3GPP specification portal](https://portal.3gpp.org/Specifications.aspx)
 to identify the applicable product-class specification and release. The
 [virtualized-product work item](https://portal.3gpp.org/Specifications.aspx?WiUid=810037&q=1)
 was accessible on 2026-09-04 and lists distinct SCAS and SECAM documents. It is
-an example catalog entry, not a universal specification selection. The former
-[SCAS overview](https://www.3gpp.org/technologies/scas-cert) returned HTTP 403 in
-this author check. A link failure does not establish that a specification is
-withdrawn.
+an example catalog entry, not a universal specification selection. For example, [ETSI’s Release 16 publication of 3GPP TR 33.916](https://www.etsi.org/deliver/etsi_TR/133900_133999/133916/16.01.00_60/tr_133916v160100p.pdf) describes the evaluation methodology. Check the specific product class and selected release in the portal before using a SCAS.
 
 Record the selected document numbers, release/version, publication status and
 customer/lab acceptance criteria. Obtain authorized access and rights confirmation
@@ -61,6 +58,10 @@ requirements. Execute work items with the [agent runbook](../agent-runbook.md).
 
 This is an original coordination sequence; the selected evaluation method governs
 actual testing and any scheme-specific decisions.
+
+### Identify the product-class specification
+
+At intake, distinguish the cross-product threat and asset catalogue in TS 33.926 from the security assurance specification applicable to the exact network product class and release. Trace each proposed test case to the governing SCAS version and supplied build. Return unmatched functions to the laboratory or scheme owner before accepting a product assurance claim. [Source for this decision](https://portal.3gpp.org/desktopmodules/Specifications/SpecificationDetails.aspx?specificationId=3002)
 
 ## Evidence and test plan
 

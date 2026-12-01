@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 1326](https://csrc.nist.gov/
 
 **Due-diligence disposition and monitoring triggers.** Tier a supplier by mission reliance, then collect ownership, provenance and supply-chain evidence relevant to the purchase. Resolve contradictory supplier disclosures before making an award recommendation.
 
+Build the supplier file across five areas. Cover foreign ownership or influence, provenance, resilience, foundational cyber practices and supply-chain tiers. Identify uncorroborated data separately for the award decision. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1326.pdf#page=7)
+
 ## Engagement focus
 
 Manage a year-round evidence process for cybersecurity supply-chain due diligence involving in-scope technology suppliers and products. Tie each assessment to the proposed or existing relationship, critical services and dependencies, ownership and control considerations, provenance, resilience, foundational cybersecurity evidence, supply-chain tiers, known limitations, and decisions about follow-up. Keep the assessment evidence distinct from the separate human decisions to select, contract with, accept, renew, or discontinue a supplier.
@@ -40,7 +42,7 @@ If the source records disagree with the due-diligence disposition and monitoring
 
 ## Cadence and renewal
 
-Reconcile critical suppliers, material dependencies, assessment currency, and open actions at least quarterly; reassess before material acquisition, renewal, architecture, ownership, or service changes; and conduct annual management review. Confirm which dates the governing source or agreement makes binding.
+Reconcile critical suppliers, material dependencies, assessment currency, and open actions on the agreed schedule; reassess before material acquisition, renewal, architecture, ownership, or service changes; and conduct management review.
 
 ## Completion and handoff
 

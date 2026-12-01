@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 800-204B](https://csrc.nist.
 
 **ABAC decision provenance record.** Select an attribute-based service access policy. Reconcile the identity, attribute source and evaluation point with a dated allow/deny decision and inspect handling of stale attributes.
 
+Trace the origin, integrity and freshness of attributes used in an authorization decision. Review both allowed and denied operating records and how a missing attribute was handled. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-204B.pdf)
+
 ## Engagement focus
 
 Operate a governed engagement for in-scope attribute-based access control in a service-mesh-supported microservices environment. Connect service, identity, attribute, and resource scope to approved authentication and authorization policy decisions, policy-enforcement dependencies, deployment and configuration evidence, access, monitoring, tests, supplier dependencies, changes, incidents, and retirement. A policy extract, architecture diagram, deployment record, test result, or audit log is evidence to assess; none alone proves access is authorized correctly, attributes are accurate, communication is protected, a deployment is safe, or compliance.
@@ -38,7 +40,7 @@ If the source records disagree with the ABAC decision provenance record, retain 
 
 ## Cadence and renewal
 
-Reconcile services, identities, attributes, owners, policies, interfaces, and suppliers quarterly; review authorization failures, policy or configuration changes, exceptions, incidents, and unresolved risks at least quarterly; and complete an annual management review after material architecture, identity, platform, provider, threat, or publication changes. Before annual renewal, an independent reviewer samples scope-to-policy-to-enforcement-to-review traceability; auditors test supplied evidence without granting access, changing authorization policy, deploying workloads, approving exceptions, accepting risk, or attesting for management. Confirm which dates the governing source or agreement makes binding.
+Reconcile services, identities, attributes, owners, policies, interfaces, and suppliers under the operating plan; review authorization failures, policy or configuration changes, exceptions, incidents, and unresolved risks on the agreed schedule; and complete a management review after material architecture, identity, platform, provider, threat, or publication changes. At the scheduled review, an independent reviewer samples scope-to-policy-to-enforcement-to-review traceability; auditors test supplied evidence without granting access, changing authorization policy, deploying workloads, approving exceptions, accepting risk, or attesting for management.
 
 ## Completion and handoff
 

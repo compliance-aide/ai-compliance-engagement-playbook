@@ -63,6 +63,10 @@ or method, record it. Use the [agent runbook](../agent-runbook.md).
 This is an original execution plan, not a reproduction of ASD's model or an
 alternative scoring algorithm.
 
+### Reconcile a legacy maturity claim
+
+When a contract still requires the Essential Eight, adjudicate every control for each strategy at the claimed level. An alternate control needs evidence that it meets the objective. Record lack of visibility and ineffective controls distinctly. An accepted risk alone cannot establish the target maturity. Trace the overall result to the weakest unresolved strategy. Use ASD’s transition route above when the sponsor adopts the successor. [Source for this decision](https://www.cyber.gov.au/publication/essential-eight-assessment-process-guide)
+
 ## Evidence and test plan
 
 Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).

@@ -10,6 +10,12 @@ DIR describes Level 2 for confidential agency data determined to be a moderate o
 
 **Texas public-sector cloud procurement.** Record the agency’s decision on confidential and moderate/high-impact data. Compare the exact cloud service and evidence package with the required Level 2 scope and the active DIR listing.
 
+### Test the Level 2 procurement decision
+
+For a moderate- or high-impact service, compare the agency classification and actual dependencies with the certified offering. Verify DIR’s approval of the Acknowledgment and Inventory and Level 2 questionnaires or its recognized equivalent. Record an outstanding provisional or transition condition against the agency’s contract date. After award, assign monitoring, material change and recertification work to the CSP and retain the agency’s review of the listed service. [Source for this decision](https://dir.texas.gov/sites/default/files/2026-02/TX-RAMP%20Program%20Manual%204.0.pdf)
+
+For direct Level 2 certification, retain the CSP’s quarterly SPECTRIM vulnerability report, the agency’s risk-based review and any extra contract conditions. For equivalent acceptance through FedRAMP or GovRAMP, §17.1 relieves the CSP of sending continuous-monitoring artifacts to TX-RAMP. Verify continued eligibility against the matching offering and track any agency contractual reporting. Retain change-request and DIR decision records when an external status changes. [DIR Manual 4.0, §§9, 17.1–17.2](https://dir.texas.gov/sites/default/files/2026-02/TX-RAMP%20Program%20Manual%204.0.pdf)
+
 ## Engagement focus
 
 Maintain a cloud-service engagement record for the approved tier: agency and provider boundaries, data and system context, evidence custodians, assessment artifacts, material changes, supplier dependencies, monitoring, conditions, and remediation.

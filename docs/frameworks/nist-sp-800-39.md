@@ -13,6 +13,8 @@ Publisher record checked December 1, 2026. [NIST SP 800-39](https://csrc.nist.go
 
 **Cross-tier risk decision record.** Trace one system exposure across mission/business process and organization-level risk owners. Reconcile the chosen response with risk appetite, resources and the review date.
 
+Record the organization’s risk frame before selecting a response. Reconcile a system-level exception to its business impact, enterprise tolerance and the recipient responsible for monitoring it. [Source for this check](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-39.pdf)
+
 ## Engagement focus
 
 Establish organizational risk context and decision rights; align mission and
@@ -40,7 +42,7 @@ If the source records disagree with the cross-tier risk decision record, retain 
 
 ## Cadence and renewal
 
-Review material risk events as they arise and renew priorities annually. Confirm which dates the governing source or agreement makes binding.
+Review material risk events as they arise and renew priorities on the agreed schedule.
 
 ## Completion and handoff
 

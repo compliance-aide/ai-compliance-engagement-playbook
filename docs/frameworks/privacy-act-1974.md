@@ -10,6 +10,10 @@ Apply 5 U.S.C. §552a to federal agency systems of records using the actual retr
 
 **Federal system-of-records review.** Identify how records are actually retrieved. Reconcile the system with its published SORN and authorized routine uses; trace a disclosure or access/amendment request to consent, an exception or a reasoned decision.
 
+### Account for a covered disclosure
+
+Match the disclosure to its § 552a(b) basis and decide whether § 552a(c) requires an accounting. When required, retain the disclosure date, nature, purpose and recipient, and keep the accounting for at least five years or the life of the record, whichever is longer. Apply the statutory exceptions to access and account for corrections communicated to recipients where required. [Source for this decision](https://www.justice.gov/opcl/overview-privacy-act-1974-2020-edition)
+
 ## Engagement focus
 
 Inventory candidate systems of records; map collection, purpose, retrieval, use, recipient, notice, disclosure, request, correction, matching, and retention evidence.
@@ -34,7 +38,7 @@ If the source records disagree with the system-of-records scope and disclosure f
 
 ## Cadence and renewal
 
-Review quarterly and annually. Confirm which dates the governing source or agreement makes binding.
+The engagement owner sets review dates from the risks, changes and commitments in scope.
 
 ## Completion and handoff
 

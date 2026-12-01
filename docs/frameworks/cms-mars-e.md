@@ -37,6 +37,10 @@ Apply the [agent runbook](../agent-runbook.md). Identify the entity/module, data
 | 7. Review the package | Independent reviewers challenge scope, evidence, privacy coverage, remediation and decision readiness. | Reviewed package with unresolved limitations and the correct CMS route; an assessment report is not authorization. |
 | 8. Obtain and maintain decisions | Named authority makes authorization/risk decisions; approved submitter uses the designated repository. | Verify receipt and actual decision separately. Track conditions and future reviews from authoritative instructions. |
 
+### Convert a legacy control into an ARC-AMPE review item
+
+For the assigned Administering Entity, verify the applicable CMS volume, inherited parties and system boundary. Map the old implementation statement to the current requirement and SSPP location, obtain evidence from the current operating period and identify changed or uncovered responsibilities. An old MARS-E assessment alone cannot establish the current result. [Source for this decision](https://www.cms.gov/files/document/arc-ampe-vol-1-v102-508-5cr-04112025.pdf)
+
 ## Failure branches and decisions
 
 - **Legacy template presented as current:** preserve it as historical input, obtain the successor sources and assign the applicability decision before current conclusions.
@@ -67,7 +71,7 @@ Read and map the admitted evidence using the [two-pass evidence review](../two-p
 
 - **Request and owner:** System, security, change-management, executive, and authorization-support owners provide assessment workpapers, open-item/remediation records, exception and risk-decision records, significant-change analyses, management reviews, source-change watch, and independent-review observations.
 - **Validate and limit:** Trace one selected finding, change, or exception from source evidence through accountable review, named decision authority, action/expiry, and follow-up. This supports a governed readiness discussion; it cannot accept risk, close an authorization action, submit an official package, or replace independent review.
-- **AI and trigger:** AI may flag overdue actions, expiring decisions, or incomplete review trails and prepare non-authoritative workpapers. Humans approve risk treatment, package content, external communications, and authorization actions; independent reviewers challenge evidence without making those decisions. Review quarterly, annually, and after material change or source update.
+- **AI and trigger:** AI may flag overdue actions, expiring decisions, or incomplete review trails and prepare non-authoritative workpapers. Humans approve risk treatment, package content, external communications, and authorization actions; independent reviewers challenge evidence without making those decisions. Review on the agreed schedule and after material change or source update.
 
 
 ## Cadence and renewal

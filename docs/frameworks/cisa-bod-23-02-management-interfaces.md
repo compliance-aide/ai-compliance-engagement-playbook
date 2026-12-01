@@ -8,19 +8,21 @@
 
 Use the [CISA’s directive announcement](https://content.govdelivery.com/accounts/USDHSCISA/bulletins/35fc39d) and confirm the instrument adopted by the customer.
 
+From agency discovery or CISA notification, verify the 14-day action window. For an internet-accessible interface retained under the permitted zero-trust route, establish that a separate policy enforcement point mediates access to that interface and that new devices receive the same protection. [Source for this check](https://www.cisa.gov/news-events/directives/binding-operational-directive-23-02)
+
 ## Engagement focus
 
 For applicable Federal Civilian Executive Branch environments, maintain a governed program for identifying and reducing risk from internet-exposed networked management interfaces. Connect interface inventories to ownership, exposure assessment, approved access architecture, protective measures, validation evidence, exceptions, remediation, and reporting records. Preserve the boundary between an observed interface and a decision to remove exposure, change access design, or approve an alternative protection.
 
 ## Roles
 
-Assign accountable agency or component executive, network, platform, cloud, security, zero-trust, system-owner, change-management, risk, and supplier-management roles. Operators maintain interface inventories, exposure and scope records, access-architecture evidence, protection and validation records, exception approvals, remediation plans, reporting artifacts, supplier evidence, and closure status. Review material interface populations, exposure findings, protection assumptions, and exceptions quarterly; reassess after material network, cloud, system, supplier, or access-architecture changes. Before annual renewal, an independent reviewer samples interface records through validated treatment; auditors test the evidence trail without deciding scope, authorizing production changes, accepting risk, or attesting for management.
+Assign accountable agency or component executive, network, platform, cloud, security, zero-trust, system-owner, change-management, risk, and supplier-management roles. Operators maintain interface inventories, exposure and scope records, access-architecture evidence, protection and validation records, exception approvals, remediation plans, reporting artifacts, supplier evidence, and closure status. Review material interface populations, exposure findings, protection assumptions, and exceptions on the agreed schedule; reassess after material network, cloud, system, supplier, or access-architecture changes. At the scheduled review, an independent reviewer samples interface records through validated treatment; auditors test the evidence trail without deciding scope, authorizing production changes, accepting risk, or attesting for management.
 
 AI may organize supplied inventory and treatment evidence, flag stale validation or missing ownership, relate interfaces to recorded services, and draft workpapers for human review. AI cannot scan or alter systems without authorization, determine exposure disposition, authorize access architecture, approve an exception, accept risk, make a compliance conclusion, attest for management, or replace independent review.
 
 ## Source and applicability
 
-CISA's [official announcement](https://content.govdelivery.com/accounts/USDHSCISA/bulletins/35fc39d) describes removal of covered public management interfaces or qualifying zero-trust access protection within 14 days of discovery. Its [public implementation issue](https://github.com/cisagov/cyhy-system/issues/89) identifies a policy enforcement point separate from the interface. A product marketed as zero trust, or the interface's own login prompt, is not evidence that this condition is met. Verify the full directive, implementation guidance, exact scope, trigger and current agency reporting instructions before final conclusions; direct directive retrieval was unavailable during drafting.
+CISA's [official announcement](https://content.govdelivery.com/accounts/USDHSCISA/bulletins/35fc39d) describes removal of covered public management interfaces or qualifying zero-trust access protection within 14 days of discovery. Its [public implementation issue](https://github.com/cisagov/cyhy-system/issues/89) identifies a policy enforcement point separate from the interface. A product marketed as zero trust, or the interface's own login prompt, is not evidence that this condition is met. Verify the full directive, implementation guidance, exact scope, trigger and current agency reporting instructions before final conclusions.
 
 ## Before starting
 
@@ -61,7 +63,7 @@ Read and map the admitted evidence using the [two-pass evidence review](../two-p
 
 - **Request and owner:** Program, security-operations, risk, reporting, and independent-review owners provide authorized validation records, issue/remediation tickets, retest evidence, escalation decisions, report lineage, limitations, and follow-up actions.
 - **Validate and limit:** Trace a selected finding or reported measure from source record through interface linkage, owner assignment, treatment/retest, escalation where applicable, and current status. This cannot certify protection effectiveness, submit a federal report, or attest for management.
-- **AI and trigger:** AI may prepare lineage workpapers and flag overdue retests or incomplete report provenance. Authorized humans approve reports, closure, risk decisions, and external representations. Refresh before reporting, after failed validation or a material exposure change, and during annual independent review.
+- **AI and trigger:** AI may prepare lineage workpapers and flag overdue retests or incomplete report provenance. Authorized humans approve reports, closure, risk decisions, and external representations. Refresh before reporting, after failed validation or a material exposure change, and during independent review.
 
 
 ## Failure branches and decisions

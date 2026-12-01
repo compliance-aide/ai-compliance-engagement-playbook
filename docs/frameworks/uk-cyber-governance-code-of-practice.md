@@ -8,6 +8,10 @@
 
 **Board governance review.** Take one cyber-risk statement reported to the board and trace it back to service dependencies and operational measures. Check that a board decision had an owner, resources and follow-through.
 
+### Test the board’s ability to act on a cyber risk
+
+Select a risk outside appetite. Trace what the board learned, the decision it made, resources assigned and when management reported back on the result. Use an exercise to test directors’ responsibilities during a material incident. Tie recurrence to the adopted code and governance calendar. [Source for this decision](https://www.gov.uk/government/publications/cyber-governance-code-of-practice/cyber-governance-code-of-practice)
+
 ## Engagement focus
 
 Maintain a board-ready cyber-governance record that connects material digital risks, critical technology and services, accountable leadership, risk appetite and tolerances approved by accountable people, strategic decisions, supplier oversight, reporting metrics, assurance activity, material incidents, management actions, and review dates. Keep management reporting distinguishable from independent assurance. Record metric definitions, source limitations, scope, and decision use so leadership can challenge a report rather than merely receive it.
@@ -47,7 +51,7 @@ If the **Management information, resilience, and incident-oversight package** wo
 
 ## Cadence and renewal
 
-Reassess before material business, technology, supplier, threat, incident, regulatory, or leadership changes; provide routine management reporting and conduct an annual independent readiness review. Confirm which dates the governing source or agreement makes binding.
+Reassess before material business, technology, supplier, threat, incident, regulatory, or leadership changes; provide routine management reporting and conduct an independent readiness review.
 
 ## Completion and handoff
 

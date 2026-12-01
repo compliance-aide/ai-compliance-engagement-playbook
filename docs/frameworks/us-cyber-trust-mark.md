@@ -10,6 +10,10 @@ The FCC selected ioXt Alliance as lead administrator in April 2026. Verify curre
 
 **Consumer IoT labeling intake.** Verify current FCC program operation and the authorized route before promising a label. Match the product, firmware and conformity records to an actual authorization, listing and permitted claim.
 
+### Verify the grant for the complete consumer IoT product
+
+Separate designation of an administrator from designation of the actual lab and approval of the applicant’s product. Reconcile the components, version, test report, grant and registry entry to the model and label claim being marketed. If applications or authorizations cannot be verified, retain preparation records and keep permission to use the mark open. [Source for this decision](https://docs.fcc.gov/public/attachments/DA-26-354A1.pdf)
+
 ## Engagement focus
 
 Maintain a consumer IoT product assurance record that connects product identity and scope, accountable manufacturer and service owners, component and supplier dependencies, security lifecycle evidence, vulnerability handling, authorized label program interactions, remediation, and independent review. Keep readiness support separate from testing, label authorization, product safety, market representation, and regulatory decisions.
@@ -38,7 +42,7 @@ Read and map the admitted evidence using the [two-pass evidence review](../two-p
 
 ### Label interaction and annual assurance package
 
-- **Request and owner:** Program, legal, quality, product, and independent-review owners provide authorized test/assessment references, submission or correspondence logs, label-use approvals, marketing-review records, exceptions, corrective actions, and annual reviewer workpapers.
+- **Request and owner:** Program, legal, quality, product, and independent-review owners provide authorized test/assessment references, submission or correspondence logs, label-use approvals, marketing-review records, exceptions, corrective actions, and scheduled reviewer workpapers.
 - **Validate and limit:** Trace one proposed label or public product statement to authorized program evidence, product/version boundary, human approval, stated limitation, and follow-up action. This cannot authorize use of a label, make a certification claim, or transmit a submission.
 
 ## Failure branches and decisions
@@ -47,7 +51,7 @@ If the **Lifecycle-security and vulnerability-response package** workpaper lacks
 
 ## Cadence and renewal
 
-Review annually and before material product, software, vulnerability, supplier, label-program, incident, or regulatory changes. Confirm which dates the governing source or agreement makes binding.
+Review on the agreed schedule and before material product, software, vulnerability, supplier, label-program, incident, or regulatory changes.
 
 ## Completion and handoff
 

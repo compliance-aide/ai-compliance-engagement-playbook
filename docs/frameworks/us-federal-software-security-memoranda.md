@@ -10,6 +10,10 @@ OMB M-26-05 rescinded M-22-18 and M-23-16 in January 2026. Agencies set risk-bas
 
 **Federal software and hardware assurance.** Read the actual agency procurement terms and risk-based policy. Identify any specifically requested attestation, SBOM or alternative evidence and trace it to the product version and accountable signer.
 
+### Review the agency requirement after M-26-05
+
+Identify any continuing solicitation, contract or agency requirement for a particular attestation or supply-chain evidence. Record which former government-wide directions M-26-05 rescinded and the agency’s risk-based approach to present software and hardware acquisitions. Verify the decision for the individual product and retain evidence required by the actual procurement. [Source for this decision](https://www.whitehouse.gov/wp-content/uploads/2026/01/M-26-05-Adopting-a-Risk-Based-Approach-to-Software-and-Hardware-Security.pdf#page=1)
+
 ## Engagement focus
 
 Maintain covered-offering scope, customer requirements, software lifecycle evidence, supplier and component records, exceptions, representation support, response owners, and date-sensitive change history.
@@ -38,7 +42,7 @@ Read and map the admitted evidence using the [two-pass evidence review](../two-p
 
 ### Representation-readiness and renewal package
 
-- **Request and owner:** Legal, procurement, executive, security, and independent-review owners provide proposed response language, evidence cross-reference, exception analysis, decision/approval trail, unresolved-gap register, and annual reviewer workpapers.
+- **Request and owner:** Legal, procurement, executive, security, and independent-review owners provide proposed response language, evidence cross-reference, exception analysis, decision/approval trail, unresolved-gap register, and scheduled reviewer workpapers.
 - **Validate and limit:** Trace one planned statement or exception to supporting evidence, authority, limitation, decision date, and action owner. This cannot bind the organization, sign, submit, or approve a supplier.
 
 ## Failure branches and decisions
@@ -47,7 +51,7 @@ If the **Development, release, and supply-chain evidence package** workpaper lac
 
 ## Cadence and renewal
 
-Review on requirement changes and annually. Confirm which dates the governing source or agreement makes binding.
+Review on requirement changes and on the agreed schedule.
 
 ## Completion and handoff
 

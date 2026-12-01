@@ -41,6 +41,8 @@ Use the [agent runbook](../agent-runbook.md). Record the authorized services, bu
 
 ## Evidence and test plan
 
+**Measure the selected safeguards.** Use the CIS Controls Assessment Specification for v8.1. For each selected safeguard, document its assumptions, prerequisite inputs, observed measures, calculation, and any required procedure review. Retain numerator, denominator, scope and measurement date where the metric uses a ratio. For a scope that adds a subsidiary, show the baseline and the additional IG2 measures for that population before rolling it into the enterprise result. [CIS assessment specification](https://www.cisecurity.org/controls/cis-controls-assessment-specification)
+
 Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
 
 Maintain three connected packages:

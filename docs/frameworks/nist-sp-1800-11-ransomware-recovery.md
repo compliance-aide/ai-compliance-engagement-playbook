@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 1800-11](https://csrc.nist.g
 
 **Recovery exercise and acceptance record.** Observe a recovery exercise for a protected data set. Match the selected clean recovery point to integrity checks, service dependencies, elapsed recovery time and business validation.
 
+Compare restored content with trustworthy integrity information and business transaction records. Record how the recovery team selected a clean point before releasing recovered data to its owner. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1800-11.pdf)
+
 ## Engagement focus
 
 Maintain recovery evidence for critical data, applications, configurations, business services, and dependencies that could be altered or destroyed by ransomware or another destructive event. Connect recovery objectives to known-good restore points, integrity checks, recovery sequencing, access records, investigation handoffs, service-restoration acceptance, communications, and lessons learned. Treat the practice guide as a way to organize a tested recovery capability rather than as a substitute for incident command, business decisions, or authority-specific notification and payment requirements.
@@ -38,7 +40,7 @@ If the source records disagree with the recovery exercise and acceptance record,
 
 ## Cadence and renewal
 
-Review recovery assumptions and critical-service changes quarterly; test representative recovery paths at least annually and after material architecture, provider, or threat changes. Before annual renewal, an independent reviewer samples restore evidence, integrity validation, and recovery-test records; auditors test the evidence trail without directing recovery, accepting restored services, deciding notification or payment, or attesting for management. Confirm which dates the governing source or agreement makes binding.
+Review recovery assumptions and critical-service changes under the operating plan; test representative recovery paths on the agreed schedule and after material architecture, provider, or threat changes. At the scheduled review, an independent reviewer samples restore evidence, integrity validation, and recovery-test records; auditors test the evidence trail without directing recovery, accepting restored services, deciding notification or payment, or attesting for management.
 
 ## Completion and handoff
 

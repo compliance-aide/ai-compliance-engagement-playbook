@@ -8,6 +8,10 @@
 
 **AI product security lifecycle review.** Identify developer, operator and supply-chain responsibilities for one model-backed service. Trace a release through risk review, approved evidence, deployment and post-release monitoring.
 
+### Trace one system with multiple AI supply-chain roles
+
+Identify which party develops the model, integrates it, operates the service and provides data. Where one party has several roles, inspect its evidence for each. Test the handoff for model updates or withdrawal, security reporting and communication to downstream operators. Mark the adopted code and any binding obligations separately. [Source for this decision](https://www.gov.uk/government/publications/ai-cyber-security-code-of-practice/code-of-practice-for-the-cyber-security-of-ai)
+
 ## Engagement focus
 
 Maintain an AI-system security lifecycle record that connects intended use, accountable owners, model and data dependencies, environments, supplier and component context, security risks, design and operating evidence, monitoring, incidents, vulnerability handling, changes, retirement decisions, and review dates. Keep model behavior, product claims, and security evidence separate. Record sources, scope, limitations, and human decisions so an assessment can test the system’s security posture without treating an AI-generated analysis as authoritative.
@@ -47,7 +51,7 @@ If the **Secure lifecycle and response package** workpaper lacks the requested r
 
 ## Cadence and renewal
 
-Reassess before material model, data, component, supplier, deployment, incident, threat, or legal changes; monitor relevant evidence routinely and conduct an annual independent readiness review. Confirm which dates the governing source or agreement makes binding.
+Reassess before material model, data, component, supplier, deployment, incident, threat, or legal changes; monitor relevant evidence routinely and conduct an independent readiness review.
 
 ## Completion and handoff
 

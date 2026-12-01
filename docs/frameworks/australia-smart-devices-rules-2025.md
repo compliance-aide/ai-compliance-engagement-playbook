@@ -54,6 +54,10 @@ blocks the affected scope conclusion. Follow the [agent runbook](../agent-runboo
 | 6. Decide and verify delivery | Signatory/legal approve the exact statement and supply method; authorised operator performs permitted distribution. | Approval and readback reference the same artifact; preparation alone is not delivery. |
 | 7. Maintain and correct | Owners assess changes/failures, obtain applicable decisions and retest affected claims. | Updated evidence and statements with prior versions retained. |
 
+### Release a model manufactured on either side of commencement
+
+Match the manufactured unit, its intended consumer use and any exclusion to the commencement test for devices manufactured from 4 March 2026. Verify passwords, the public vulnerability-reporting channel and the published security-update period for the particular model. Obtain the manufacturer's statement of compliance and verify that it accompanies the supplied product. Preserve model and batch traceability. [Source for this decision](https://www.homeaffairs.gov.au/about-us/our-portfolios/cyber-security/security-standards-for-smart-devices)
+
 ## Evidence and test plan
 
 Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).

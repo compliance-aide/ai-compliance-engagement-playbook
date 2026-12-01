@@ -54,6 +54,10 @@ storage and fictional records are used for QA.
 | 6. Correct gaps | Owners resolve adverse results through approved changes; reviewer retests. | Finding/change/retest chain retains failed observations. |
 | 7. Handoff and renew | Privacy assembles evidence and decisions; counsel resolves open legal questions. | Review packet and next queue explicitly distinguish draft from approved conclusions. |
 
+### Calculate a current-law access request before switching the workflow
+
+For a written access request governed by Chapter 324A, document when the section 8 conditions were met, including reasonably required identity or location information. Calculate 40 working days from satisfaction of the conditions and reconcile the search to intelligible data supplied or a supported restriction. Before changing that clock, identify a Gazette instrument commencing the relevant replacement provision for the date of the request. [Chapter 324A, §§2, 8–9](https://laws.bahamas.gov.bs/cms/images/LEGISLATION/PRINCIPAL/2003/2003-0003/2003-0003.pdf)
+
 ## Evidence and test plan
 
 Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).

@@ -38,6 +38,10 @@ Follow the [agent runbook](../agent-runbook.md). Record applicant legal entity, 
 6. **Resolve and review gaps.** Assign each contradiction to an owner, remedy, approved decision and retest. Give the independent reviewer the complete packet and disagreements. Output: readiness findings that remain separate from the Accountability Agent's assessment.
 7. **Prepare the handoff.** Freeze the exact package for authorized application submission. Track questions, revisions, decisions and receipts. Verify issued scope and current official status before preparing any public claim. Output: state-specific record, never an inferred certification.
 
+### Verify a controller’s certification claim
+
+Look up the legal entity, scheme, jurisdiction, Accountability Agent, validity and scope in the Global CBPR directory. Compare the actual controller and transfers to the listing. Route missing affiliates, services or transfer permissions for separate legal analysis and retain the applicable complaint and recourse route. [Source for this decision](https://www.globalcbpr.org/privacy-certifications/directory/)
+
 ## Evidence and test plan
 
 Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).

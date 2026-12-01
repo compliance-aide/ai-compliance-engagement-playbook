@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 800-63C-4](https://csrc.nist
 
 **Federation trust and assertion evidence record.** Map each IdP–relying-party relationship, federation assurance level, intended audience and attributes. Trace authorized metadata and assertions across trust establishment, session use and termination.
 
+Confirm assertions are accepted only by the intended relying party, with the applicable replay protections and trust agreement. Trace subscriber account linking, termination and redress across both organizations. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63c-4.pdf#page=56)
+
 ## Engagement focus
 
 Maintain CSP, relying party, trust link, assertion, attribute release, metadata, key, certificate, login, deprovisioning, incident, and offboarding evidence.
@@ -36,7 +38,7 @@ If the source records disagree with the federation trust and assertion evidence 
 
 ## Cadence and renewal
 
-Review quarterly and annually. Confirm which dates the governing source or agreement makes binding.
+The engagement owner sets review dates from the risks, changes and commitments in scope.
 
 ## Completion and handoff
 

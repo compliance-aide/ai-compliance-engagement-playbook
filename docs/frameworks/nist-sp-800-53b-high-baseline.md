@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 800-53B](https://csrc.nist.g
 
 **High-impact baseline tailoring and inheritance matrix.** Confirm the signed high-impact categorization and version of the high baseline. Trace an inherited high-impact control to provider evidence, local responsibility and unresolved mission impact.
 
+Check whether high-impact baseline requirements assigned to common-control providers are covered at the needed level. Carry provider limitations and the system owner’s compensations into assessment and authorization. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53B.pdf#page=24)
+
 ## Engagement focus
 
 Use the high-impact baseline only after an accountable organization documents the system-impact determination and authority context. Define a controlled engagement boundary for systems, data, people, services, common and inherited capabilities, suppliers, locations, interconnections, and material changes. Maintain the basis for baseline selection, tailoring and overlay rationale, inherited-control dependencies, deviations, risk decisions, evidence ownership, and remediation status. A high-impact designation does not itself select controls, authorize a system, or settle risk; retain those distinct decisions and their approvers.
@@ -38,7 +40,7 @@ If the source records disagree with the high-impact baseline tailoring and inher
 
 ## Cadence and renewal
 
-Review scope, categorization, tailoring, inherited claims, exceptions, dependencies, and open findings quarterly and after material change. Before annual renewal, an independent reviewer samples the selection rationale and critical evidence; auditors test decision support and the evidence trail without selecting the baseline, tailoring controls, accepting risk, or granting authorization. Confirm which dates the governing source or agreement makes binding.
+Review scope, categorization, tailoring, inherited claims, exceptions, dependencies, and open findings on the agreed schedule and after material change. At the scheduled review, an independent reviewer samples the selection rationale and critical evidence; auditors test decision support and the evidence trail without selecting the baseline, tailoring controls, accepting risk, or granting authorization.
 
 ## Completion and handoff
 

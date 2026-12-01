@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 800-184](https://csrc.nist.g
 
 **Event recovery playbook and exercise findings.** Define recovery roles and critical dependencies. Time a safe service-recovery exercise against agreed recovery objectives and carry observed gaps into plan revisions.
 
+Use the exercise results to update both tactical recovery steps and longer-term resilience priorities. Track business acceptance of restored service, communication dependencies and validated recovery metrics. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-184.pdf)
+
 ## Engagement focus
 
 Maintain a cyber-event recovery capability that prioritizes essential services, translates recovery objectives into tested playbooks, records recovery metrics and dependencies, and turns exercises and events into controlled improvement work. Connect recovery plans to accountable owners, business impact, resource assumptions, communications, restoration acceptance, incident handoffs, and corrective actions. Keep recovery planning distinct from real-time incident command, service-restoration acceptance, and legal, contractual, notification, or payment decisions.
@@ -38,7 +40,7 @@ If the source records disagree with the event recovery playbook and exercise fin
 
 ## Cadence and renewal
 
-Review service priorities, recovery assumptions, and open corrective actions quarterly; exercise representative cyber-event recovery scenarios at least annually and after material service, architecture, supplier, or threat changes. Before annual renewal, an independent reviewer samples recovery plans, exercises, and corrective actions; auditors test the evidence trail without directing recovery, accepting restored services, accepting risk, or attesting for management. Confirm which dates the governing source or agreement makes binding.
+Review service priorities, recovery assumptions, and open corrective actions under the operating plan; exercise representative cyber-event recovery scenarios on the agreed schedule and after material service, architecture, supplier, or threat changes. At the scheduled review, an independent reviewer samples recovery plans, exercises, and corrective actions; auditors test the evidence trail without directing recovery, accepting restored services, accepting risk, or attesting for management.
 
 ## Completion and handoff
 

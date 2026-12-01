@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 800-57 Part 2 Rev. 1](https:
 
 **Key-management governance workpaper.** Reconcile institutional key-management policy, practices statement, delegated custodians and operational procedures. Walk one custody transfer or recovery approval against separation-of-duty rules.
 
+Reconcile the key management policy with the practice statement and actual custody roles. Identify which organizational owner can authorize recovery, suspension or destruction and test one approval trail. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-57pt2r1.pdf)
+
 ## Engagement focus
 
 Operate a governed organizational key-management engagement that connects accountability, policy, planning, specifications, practice statements, key-management services, technical dependencies, supplier arrangements, operations, incidents, change, and evidence retention. Maintain traceability from organization-level decisions through service and system execution. A policy, planning record, architecture diagram, supplier statement, configuration extract, test result, or audit log is evidence to assess; none alone proves effective key management, secure operation, approved use, or compliance.
@@ -51,7 +53,7 @@ If the **Service operation, change, and access-evidence package** workpaper lack
 
 ## Cadence and renewal
 
-Reconcile services, owners, dependencies, interfaces, and suppliers quarterly; review key-management operations, policy or practice changes, exceptions, incidents, and unresolved risks at least quarterly; and complete an annual management review after material organization, system, provider, cryptographic, threat, or publication changes. Before annual renewal, an independent reviewer samples policy-to-practice-to-operation-to-review traceability; auditors test supplied evidence without accessing keys, operating services, changing configuration, approving exceptions, accepting risk, or attesting for management. Confirm which dates the governing source or agreement makes binding.
+Reconcile services, owners, dependencies, interfaces, and suppliers under the operating plan; review key-management operations, policy or practice changes, exceptions, incidents, and unresolved risks on the agreed schedule; and complete a management review after material organization, system, provider, cryptographic, threat, or publication changes. At the scheduled review, an independent reviewer samples policy-to-practice-to-operation-to-review traceability; auditors test supplied evidence without accessing keys, operating services, changing configuration, approving exceptions, accepting risk, or attesting for management.
 
 ## Completion and handoff
 

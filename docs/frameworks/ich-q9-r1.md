@@ -32,6 +32,10 @@ Record product, process, site, lifecycle stage, patient-related concern, decisio
 6. **Verify implementation and effectiveness.** Read back actual change records and test against the preapproved effectiveness objective. Distinguish installation, successful test execution and sustained effect. Keep failed observations and unresolved deviations visible; a signed action closure alone does not prove risk reduction.
 7. **Communicate and review.** Provide the approved decision and its limits to responsible functions. Record receipt where an operational handoff is necessary. Reassess after new evidence, changes or failed controls, and at the approved review interval. Preserve earlier decisions and explain why conclusions changed.
 
+### Calibrate formality and check subjective assumptions
+
+For a quality risk decision, record the patient or availability impact, uncertainty, complexity, expert inputs and rationale for the chosen level of formality. Challenge conflicting estimates, document assumptions and reopen the decision when material new data arrives. Link risk acceptance to the quality-system owner and risk review. [Source for this decision](https://database.ich.org/sites/default/files/ICH_Q9%28R1%29_Guideline_Step4_2025_0115_0.pdf#page=11)
+
 ## Evidence and test plan
 
 Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).

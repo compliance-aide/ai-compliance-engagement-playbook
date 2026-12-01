@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST IR 8374 Rev. 1](https://csrc.ni
 
 **Ransomware Current/Target Profile and recovery actions.** Select ransomware profile outcomes for the mission. Trace a protected business service to an isolated backup and measured recovery exercise, then reconcile leadership priorities with outstanding dependencies.
 
+Include governance, supplier dependencies, response communications and recovery in the ransomware profile. Ask the business owner to decide what can resume when service is restored but data integrity is still uncertain. [Source for this check](https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8374r1.pdf)
+
 ## Engagement focus
 
 Maintain a ransomware-readiness record that connects critical services and data, recovery objectives, protective capabilities, detection and escalation paths, incident roles, supplier dependencies, communication plans, exercises, recovery evidence, post-event improvements, and material changes. Keep the risk-management program distinct from emergency incident command and from any decision about notification, insurer engagement, law enforcement, or payment. Treat the profile as an organizing resource; preserve human decision records, operational constraints, and authority-specific requirements.
@@ -38,7 +40,7 @@ If the source records disagree with the ransomware Current/Target Profile and re
 
 ## Cadence and renewal
 
-Review critical-service changes, recovery assumptions, supplier dependencies, scenario coverage, and open improvements quarterly; run and document a cross-functional exercise at least annually. Before annual renewal, an independent reviewer samples readiness and recovery evidence; auditors test the evidence trail without directing incident response, making notification or payment decisions, accepting risk, or attesting for management. Confirm which dates the governing source or agreement makes binding.
+Review critical-service changes, recovery assumptions, supplier dependencies, scenario coverage, and open improvements under the operating plan; run and document a cross-functional exercise on the agreed schedule. At the scheduled review, an independent reviewer samples readiness and recovery evidence; auditors test the evidence trail without directing incident response, making notification or payment decisions, accepting risk, or attesting for management.
 
 ## Completion and handoff
 

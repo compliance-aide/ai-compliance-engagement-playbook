@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 800-66 Rev. 2](https://csrc.
 
 **HIPAA safeguard evidence and risk register.** Start with the applicable HHS Security Rule and actual ePHI flows. Use NIST’s guide to plan evidence and review representative safeguards, while preserving the separate HIPAA risk analysis and management decisions.
 
+Treat the mapping and sample questions as planning aids. For an addressable implementation specification, document the regulated entity’s assessment, selected implementation or alternative, and rationale against the HHS rule. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-66r2.pdf)
+
 ## Engagement focus
 
 Maintain ePHI scope, risk decisions, workforce and system evidence, safeguards operations, incident records, business-associate dependencies, remediation, and the evidence needed for a HIPAA security review.
@@ -36,7 +38,7 @@ If the source records disagree with the HIPAA safeguard evidence and risk regist
 
 ## Cadence and renewal
 
-Review quarterly and annually. Confirm which dates the governing source or agreement makes binding.
+The engagement owner sets review dates from the risks, changes and commitments in scope.
 
 ## Completion and handoff
 

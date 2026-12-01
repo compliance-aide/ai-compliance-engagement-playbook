@@ -36,6 +36,10 @@ Follow the [agent runbook](../agent-runbook.md). Name the department, service, t
 | 8. Verify the recorded decision | Authorized owner records the actual decision and conditions in the departmental system. Coordinator reads back the scope, approved version, conditions and dates. | Decision receipt distinct from assessment completion. Production connection or deployment follows its own approved release process. |
 | 9. Maintain and exit | Service owner monitors changes, incidents, evidence expiry and decision conditions. Reassess affected requirements. For retirement, obtain the approved export, retention and disposal plan and verify resulting records. | Monitoring/renewal queue or verified exit record, with unresolved dependencies and next owners. |
 
+### Resolve an Appendix A procurement against the successor profile
+
+Read the profile named in the contract and the government’s transition direction for the CCCS Medium Cloud Control Profile. Record the edition governing the provider versus the department, reconcile individual responsibility assignments and request the authority’s comparison if needed. Recheck the department’s tenant configuration and risk decision under the chosen version. [Source for this decision](https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/cloud-services/government-canada-security-control-profile-cloud-based-it-services.html)
+
 ## Evidence and test plan
 
 Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).

@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 800-90C](https://csrc.nist.g
 
 **Random-bit-generator construction assurance review.** Identify the RBG construction and how it combines a source and generation mechanism. Trace evidence from each component through integration, health handling and consuming service.
 
+Identify the actual RBG construction and the assurance evidence required for its entropy and deterministic components. Verify the integrated behavior on startup and health-test failure before accepting service-level randomness claims. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-90C.pdf#page=27)
+
 ## Engagement focus
 
 Operate a governed lifecycle for in-scope random-bit-generator constructions and their dependency on approved deterministic mechanisms, entropy sources, modules, providers, and applications. Maintain traceability from intended use through component identity and version, approved construction baseline, test and validation evidence, health and monitoring records, deployment and change history, incidents, supplier dependencies, and retirement decisions. A passing test, generated output, or provider assertion is evidence to assess; it does not prove construction suitability, cryptographic strength in context, validation, or compliance.
@@ -38,7 +40,7 @@ If the source records disagree with the random-bit-generator construction assura
 
 ## Cadence and renewal
 
-Reconcile constructions, components, owners, and deployed versions quarterly; review health anomalies, validation status, supplier notices, configuration changes, exceptions, and unresolved risks at least quarterly; and complete an annual management review after material system, module, provider, cryptographic, or threat changes. Before annual renewal, an independent reviewer samples inventory-to-deployment-to-test traceability; auditors test the evidence trail without generating random values, accessing cryptographic material, changing production configuration, approving exceptions, accepting risk, or attesting for management. Confirm which dates the governing source or agreement makes binding.
+Reconcile constructions, components, owners, and deployed versions under the operating plan; review health anomalies, validation status, supplier notices, configuration changes, exceptions, and unresolved risks on the agreed schedule; and complete a management review after material system, module, provider, cryptographic, or threat changes. At the scheduled review, an independent reviewer samples inventory-to-deployment-to-test traceability; auditors test the evidence trail without generating random values, accessing cryptographic material, changing production configuration, approving exceptions, accepting risk, or attesting for management.
 
 ## Completion and handoff
 

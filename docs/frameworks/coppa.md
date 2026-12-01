@@ -56,6 +56,10 @@ Follow the [agent runbook](../agent-runbook.md). Identify legal, product, parent
 | 7. Remediate and retest | Operational owners correct approved failures and review affected historical collection or disclosure with counsel. | Retest plus separate incident/legal follow-up; fixing the interface does not resolve prior data handling automatically. |
 | 8. Review and sustain | Independent reviewers challenge coverage and execution; accountable leaders approve representations and changes. | Complete evidence package, open decisions and renewal triggers; no automatic certification claim. |
 
+### Exercise the parent’s split choice and the security-policy review
+
+Run a parent journey that permits internal use and declines non-integral third-party disclosures. Compare the approved service design with actual outgoing SDK/advertising events and the child’s continued access. Ask the operator to explain each claimed integral disclosure. Obtain its written information security program, the annual risk assessment and the written retention policy. Trace one child’s data, including third-party copies, through the purpose-specific deletion schedule and record any unresolved recipient. [COPPA rule, §312.8(b)](https://www.govinfo.gov/content/pkg/FR-2025-04-22/html/2025-05904.htm) · [FTC COPPA FAQs on separate consent, security and retention](https://www.ftc.gov/business-guidance/resources/complying-coppa-frequently-asked-questions)
+
 ## Failure branches and decisions
 
 - **SDK sends data before permission:** record the actual recipient, fields and timing; assign blocking/configuration remediation through authorized change control and legal review of prior events.

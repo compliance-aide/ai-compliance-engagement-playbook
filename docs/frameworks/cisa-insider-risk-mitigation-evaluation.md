@@ -8,13 +8,15 @@
 
 Use the [Publisher reference](https://www.cisa.gov/insider-risk-self-assessment-tool) and confirm the instrument adopted by the customer.
 
+Use the IRMPE assessment with program, HR, security and privacy owners. Reconcile the program's reported capability to the actual approved procedure and an appropriately minimized operating record before prioritizing improvement. [Source for this check](https://www.cisa.gov/insider-risk-self-assessment-tool)
+
 ## Engagement focus
 
 Operate a privacy-aware insider-risk readiness program that connects governance, workforce processes, data handling, reporting channels, security operations, case-management boundaries, training, and improvement work. Use a maturity evaluation as a structured self-assessment rather than as a score that identifies a person, proves misconduct, or authorizes monitoring, investigation, discipline, or disclosure.
 
 ## Roles
 
-Assign accountable executive, insider-risk program, security, legal, privacy, human-resources, ethics, physical security, records-management, communications, and service-owner roles. Operators maintain program scope, approved data-use and access records, training evidence, reporting and escalation records, self-assessment artifacts, exercise results, privacy and legal approvals, corrective actions, and closure status. Review governance, data handling, reporting pathways, and open improvements quarterly; conduct and document an approved readiness evaluation at least annually and after material workforce, legal, privacy, technology, or threat changes. Before annual renewal, an independent reviewer samples governance and self-assessment evidence; auditors test the evidence trail without identifying individuals, conducting investigations, making personnel decisions, accepting risk, or attesting for management.
+Assign accountable executive, insider-risk program, security, legal, privacy, human-resources, ethics, physical security, records-management, communications, and service-owner roles. Operators maintain program scope, approved data-use and access records, training evidence, reporting and escalation records, self-assessment artifacts, exercise results, privacy and legal approvals, corrective actions, and closure status. Review governance, data handling, reporting pathways, and open improvements under the operating plan; conduct and document an approved readiness evaluation on the agreed schedule and after material workforce, legal, privacy, technology, or threat changes. At the scheduled review, an independent reviewer samples governance and self-assessment evidence; auditors test the evidence trail without identifying individuals, conducting investigations, making personnel decisions, accepting risk, or attesting for management.
 
 AI may organize supplied program evidence, flag missing ownership or stale review artifacts, summarize approved self-assessment results, and draft workpapers for human review. AI cannot profile people, access restricted workforce data, make a threat or misconduct finding, initiate an investigation, recommend discipline, determine legal obligations, make a compliance conclusion, attest for management, or replace independent review.
 
@@ -61,7 +63,7 @@ Read and map the admitted evidence using the [two-pass evidence review](../two-p
 
 - **Request and owner:** Program leadership, privacy/legal, independent-review, and executive owners provide approved self-assessment records, scoring/maturity rationale, evidence references, reviewer challenges, management decisions, remediation plans, and closure/retest evidence.
 - **Validate and limit:** Trace a selected self-assessment observation from cited program evidence through limitation, independent challenge, accountable human decision, and corrective-action status. This cannot validate a maturity score, make a threat determination, or attest for management.
-- **AI and trigger:** AI may organize evidence references and flag unsupported rationale or overdue follow-up. Authorized humans approve self-assessment conclusions, risk decisions, and external representations. Refresh annually and after material program, legal, privacy, workforce, or threat changes.
+- **AI and trigger:** AI may organize evidence references and flag unsupported rationale or overdue follow-up. Authorized humans approve self-assessment conclusions, risk decisions, and external representations. Refresh on the agreed schedule and after material program, legal, privacy, workforce, or threat changes.
 
 
 ## Failure branches and decisions

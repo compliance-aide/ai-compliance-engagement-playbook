@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 1800-23](https://csrc.nist.g
 
 **Reconciled operational-asset register.** Compare the electric utility or energy operator’s asset register to trusted engineering and passive inventory records. Resolve duplicate identities and missing ownership before calculating coverage.
 
+Compare the example's asset collection and management functions with the actual energy operator's architecture. Resolve stale or duplicate components with engineering before using the asset list for operational prioritization. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1800-23.pdf)
+
 ## Engagement focus
 
 Manage a year-round, safety-aware asset-management engagement for energy-sector industrial control and operational-technology environments. Connect each material asset, function, owner, location or logical zone, communications path, software or firmware state, supplier, monitoring source, criticality rationale, maintenance status, incident record, and lifecycle disposition. Treat discovery and monitoring results as evidence for review, not automatic proof of completeness or authorization to change operating systems.
@@ -51,7 +53,7 @@ If the **Discovery, baseline, and maintenance package** workpaper lacks the requ
 
 ## Cadence and renewal
 
-Reconcile material assets, ownership, connectivity, and monitoring coverage quarterly; review anomalies and changes promptly; and conduct an annual governance and safety review. Confirm which dates the governing source or agreement makes binding.
+Reconcile material assets, ownership, connectivity, and monitoring coverage on the agreed schedule; review anomalies and changes promptly; and conduct a scheduled governance and safety review.
 
 ## Completion and handoff
 

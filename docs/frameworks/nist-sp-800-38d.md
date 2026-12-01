@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 800-38D](https://csrc.nist.g
 
 **GCM/GMAC nonce and authentication workpaper.** Review GCM or GMAC configuration, IV allocation, invocation limits and tag verification in the scoped deployment. Require evidence that multi-instance operation and restores preserve the design assumption.
 
+Review IV construction and uniqueness across all devices sharing the key. Check a recovery or rollover record and document the application's treatment of authentication failure before relying on the deployment. [Source for this check](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-38d.pdf)
+
 ## Engagement focus
 
 Operate a governed lifecycle for in-scope uses of GCM authenticated encryption and GMAC message authentication. Connect each use case to an approved purpose and scope, protected data and associated-data context, implementation and configuration decisions, key-management and input-handling dependencies, interfaces, access, logging, validation, supplier dependencies, changes, incidents, transition planning, and retirement. A configuration extract, implementation record, vendor statement, test result, or audit log is evidence to assess; none alone proves suitable mode selection, correct implementation, protected keying material, approved use, confidentiality or integrity, secure operation, or compliance.
@@ -51,7 +53,7 @@ If the **Change and operational-evidence package** workpaper lacks the requested
 
 ## Cadence and renewal
 
-Reconcile uses, owners, dependencies, interfaces, and suppliers quarterly; review authentication or decryption failures, implementation changes, exceptions, incidents, transition needs, and unresolved risks at least quarterly; and complete an annual management review after material cryptographic, product, provider, threat, or publication changes. Before annual renewal, an independent reviewer samples purpose-to-implementation-to-operation-to-review traceability; auditors test supplied evidence without selecting a mode or parameters, accessing keying material, changing configuration, approving exceptions, accepting risk, or attesting for management. Confirm which dates the governing source or agreement makes binding.
+Reconcile uses, owners, dependencies, interfaces, and suppliers under the operating plan; review authentication or decryption failures, implementation changes, exceptions, incidents, transition needs, and unresolved risks on the agreed schedule; and complete a management review after material cryptographic, product, provider, threat, or publication changes. At the scheduled review, an independent reviewer samples purpose-to-implementation-to-operation-to-review traceability; auditors test supplied evidence without selecting a mode or parameters, accessing keying material, changing configuration, approving exceptions, accepting risk, or attesting for management.
 
 ## Completion and handoff
 

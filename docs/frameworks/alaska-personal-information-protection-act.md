@@ -11,12 +11,7 @@ breach notification, restrictions involving Social Security numbers, disposal,
 credit freezes and identity-theft relief. These subjects have different actors
 and triggers; do not treat them as one universal privacy-request workflow.
 
-Author check on 2026-09-04: the overview was readable with site-template errors,
-but its legislative link and the statute lookup could not be retrieved through
-the web tool. Current section-level requirements remain unverified in this draft.
-Counsel must confirm the applicable current statute, roles, definitions, exceptions
-and timing before adopting legal decision rules. Do not substitute a proposed
-bill or a third-party historical code for enacted current law.
+The legislature’s [enacted Chapter 92, SLA 2008](https://www.akleg.gov/pdf/billfiles/SLAs/sl08pdfs/CH092.pdf#page=4) supplies the original AS 45.48 breach provisions. Use the incident date to check the current codification and later amendments before setting an external notice or withholding notice.
 
 Rights: original instructions and official links only; no copied statutory text
 or personal information. See the [review record](../refresh-reviews/alaska-personal-information-protection-act.md).
@@ -63,6 +58,10 @@ invent a notice clock or declare legal coverage. Follow the
 
 This is an original evidence-management sequence, not a legal determination or
 complete reproduction of the Act's procedures.
+
+### Require a receipt for a no-harm decision
+
+When an information collector proposes withholding resident disclosure because harm is unlikely, route the investigation, written notification to the Alaska Attorney General and written determination to counsel. Retain the determination for five years. Track the information recipient’s separate immediate notice to the collector and its factual cooperation. A supplier’s verbal assurance about misuse cannot close the run. Recheck the current codification before the incident decision. [Alaska session law establishing AS 45.48.010(c), .020 and .070](https://www.akleg.gov/pdf/billfiles/SLAs/sl08pdfs/CH092.pdf)
 
 ## Evidence and test plan
 

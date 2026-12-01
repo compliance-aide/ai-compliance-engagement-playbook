@@ -122,6 +122,10 @@ approves the assertions and methods appropriate to the intended use.
    original criterion. Preserve both pre-correction and post-correction evidence,
    and verify cleanup of synthetic test residue under the approved plan.
 
+### Verify recovery of a regulated record
+
+Select one critical record and a recent backup. Under quality-unit oversight, demonstrate restoration of its data, associated metadata and audit trail into a readable form. Compare the result with the approved record and record discrepancies. For a system failure affecting a critical process, exercise the validated alternative and reconcile records entered during downtime. Use the operative Annex for the product and site. [Source for this decision](https://health.ec.europa.eu/system/files/2016-11/annex11_01-2011_en_0.pdf#page=4)
+
 ## Evidence and test plan
 
 Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).

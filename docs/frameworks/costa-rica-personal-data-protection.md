@@ -35,6 +35,10 @@ Follow the [agent runbook](../agent-runbook.md). Assign Costa Rican legal, priva
 | 7. Resolve failures | Owners remediate approved gaps and reviewers retest; counsel considers historical consequences and incident duties. | Corrective action evidence, remaining affected records and unresolved decisions; a repaired workflow does not erase prior processing. |
 | 8. Review and renew | Independent reviewers challenge coverage; management approves representations and the monitoring plan. | Complete handoff with named owners, open decisions and change triggers; no automated legal conclusion or filing. |
 
+### Verify the response using the local business-day clock
+
+For an access or rectification request, the database owner records receipt, appropriate identity verification and the local five-working-day response deadline. Verify the free response and any correction in the live record. For a proposed transfer, retrieve evidence of express and valid authorisation and assess the applicable legal conditions before the recipient receives the information. [Law 8968, Arts. 7 and 14](https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?nValor1=1&nValor2=70975&param1=NRTC)
+
 ## Failure branches and decisions
 
 - **Request entered late:** retain the actual receipt time and queue-entry time separately; escalate against the approved clock instead of substituting today's date.
@@ -66,7 +70,7 @@ Read and map the admitted evidence using the [two-pass evidence review](../two-p
 
 - **Request and owner:** Procurement, legal, privacy, security, and leadership owners provide provider/data-recipient records, contract/instruction references, assurance inputs, exception and remediation logs, source-change watch, legal-review record, management decisions, and retest evidence.
 - **Validate and limit:** Trace a selected provider change, exception, or remediation item to the factual record, accountable human authority, limitation, due date, and retest/follow-up. This supports reviewable governance; it cannot prove provider performance, accept risk, determine legal sufficiency, or issue an audit conclusion.
-- **AI and trigger:** AI may prepare a non-authoritative evidence packet and flag stale approvals. Human legal, privacy, security, and executive authorities approve contracts, risk treatment, registrations, filings, external statements, and closure. Refresh after a provider change, incident, legal-source update, or annual review.
+- **AI and trigger:** AI may prepare a non-authoritative evidence packet and flag stale approvals. Human legal, privacy, security, and executive authorities approve contracts, risk treatment, registrations, filings, external statements, and closure. Refresh after a provider change, incident, legal-source update, or scheduled review.
 
 ## Cadence and renewal
 

@@ -28,6 +28,8 @@ AI may organize the supplied evidence, compare records for missing ownership or 
 
 ## Before starting
 
+**Check every intake route.** Compare the processor’s validated services with the merchant’s payment links, mail/phone scripts and customer-service inbox. If staff routinely receive card details as email attachments and print them, document the electronic receipt and return the channel to scope review. Retaining paper received electronically does not satisfy the paper-only eligibility condition. [PCI SSC instructions, printed page 15](https://dyaid2ib0e53p.cloudfront.net/wp-content/uploads/SAQ-Instructions-Guidelines-PCI-DSS-v4-0-1-r1.pdf#page=19)
+
 Confirm who owns the SAQ A eligibility workpaper and channel evidence, the population it covers and where the reviewer can inspect the underlying records. Use the [agent runbook](../agent-runbook.md) to record the agreed scope.
 
 ## Evidence and test plan
@@ -44,7 +46,7 @@ If the source records disagree with the SAQ A eligibility workpaper and channel 
 
 ## Cadence and renewal
 
-Reconcile the scope record after any payment integration, webpage, provider, hosting, or commerce-channel change and at least quarterly. Before the annual validation cycle, management reviews eligibility with the receiving entity; an independent reviewer samples evidence and tests whether the documented scope and operational records agree. Confirm which dates the governing source or agreement makes binding.
+Reconcile the scope record after any payment integration, webpage, provider, hosting, or commerce-channel change. Before the annual validation cycle, management reviews eligibility with the receiving entity; an independent reviewer samples evidence and tests whether the documented scope and operational records agree. Confirm which dates the governing source or agreement makes binding.
 
 ## Completion and handoff
 

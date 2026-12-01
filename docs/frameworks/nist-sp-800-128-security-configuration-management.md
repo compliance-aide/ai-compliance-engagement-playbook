@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 800-128](https://csrc.nist.g
 
 **Configuration baseline deviation register.** Trace an approved baseline change through review, authorized deployment, observed configuration and rollback readiness. Identify assets missing from drift reporting before accepting coverage.
 
+Validate that a baseline change was assessed for security impact, authorized, implemented and monitored. Reconcile emergency deviations to a decision and an updated baseline or rollback. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-128.pdf#page=31)
+
 ## Engagement focus
 
 Operate security-focused configuration management that connects material systems to secure baselines, configuration ownership, approved change paths, monitoring, variance analysis, exceptions, remediation, and service impacts. Treat configuration evidence as a managed assurance record, not as proof that every instance is secure or that a proposed, emergency, or automated change is approved.
@@ -51,7 +53,7 @@ If the **Change, variance, and rollback package** workpaper lacks the requested 
 
 ## Cadence and renewal
 
-Review material baselines, variance assumptions, exceptions, and high-impact changes quarterly; test representative baseline deployment, change, detection, and rollback paths at least annually and after material architecture, service, supplier, or tooling changes. Before annual renewal, an independent reviewer samples baselines through approved change evidence; auditors test the evidence trail without authorizing production changes, setting technical baselines, accepting risk, or attesting for management. Confirm which dates the governing source or agreement makes binding.
+Review material baselines, variance assumptions, exceptions, and high-impact changes under the operating plan; test representative baseline deployment, change, detection, and rollback paths on the agreed schedule and after material architecture, service, supplier, or tooling changes. At the scheduled review, an independent reviewer samples baselines through approved change evidence; auditors test the evidence trail without authorizing production changes, setting technical baselines, accepting risk, or attesting for management.
 
 ## Completion and handoff
 

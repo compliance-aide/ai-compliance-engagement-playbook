@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 1800-36](https://csrc.nist.g
 
 **IoT onboarding and retirement workpaper.** Trace onboarding of an IoT device from identity and ownership verification through network authorization, credential renewal and revocation. Check how a retired device loses access.
 
+Trace device identity, ownership authority and network admission separately, including transfer of ownership and decommissioning. Record what happens to old credentials when the device is reassigned. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1800-36.pdf)
+
 ## Engagement focus
 
 Manage a controlled lifecycle for network-layer onboarding and operation of internet-protocol IoT devices. Connect each in-scope device type, manufacturer, model, software or firmware version, intended use, owner, network segment, identity and posture evidence, onboarding path, credential lifecycle, permitted operations, supplier dependency, monitoring, change, and retirement record. Treat device or network attestation evidence as an input to accountable authorization—not an automatic grant of network access or assurance of safe behavior.
@@ -40,7 +42,7 @@ If the source records disagree with the ioT onboarding and retirement workpaper,
 
 ## Cadence and renewal
 
-Reconcile device inventory, ownership, onboarding status, and high-risk dependencies quarterly; review material vulnerabilities, supplier notices, and network changes promptly; and conduct an annual lifecycle governance review. Confirm which dates the governing source or agreement makes binding.
+Reconcile device inventory, ownership, onboarding status, and high-risk dependencies on the agreed schedule; review material vulnerabilities, supplier notices, and network changes promptly; and conduct an annual lifecycle governance review.
 
 ## Completion and handoff
 

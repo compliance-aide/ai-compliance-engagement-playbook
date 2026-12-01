@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 1271](https://csrc.nist.gov/
 
 **Migration checklist for legacy workpapers.** Identify which existing workflows rely on the 1.1 quick-start guide. Map each to a named 2.0 resource and verify the revised Profile includes relevant Govern outcomes before retiring old references.
 
+Use the 1.1 quick-start only to reconstruct the original profile and decisions for the covered period. For new work, refer the owner to the CSF 2.0 profile method before reusing legacy outcome mappings. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1271.pdf)
+
 ## Engagement focus
 
 Use this guide only to manage a traceable legacy-to-current transition where an organization still holds CSF 1.1-era records, plans, assessments, contractual references, or training. Inventory the legacy artifacts, their intended scope, owners, cited outcomes or practices, evidence links, dependencies, and retention needs. Establish a human-approved transition plan that identifies what remains authoritative, what needs revision, what can be retired, and where current CSF material must be consulted.
@@ -40,7 +42,7 @@ If the source records disagree with the migration checklist for legacy workpaper
 
 ## Cadence and renewal
 
-Review transition progress quarterly until the approved scope is resolved, and trigger targeted review after a material contractual, regulatory, architectural, supplier, or organizational change. Conduct an annual legacy-material review that confirms which records are retained for history, which are active, which are superseded, and which unresolved dependencies require leadership attention. Confirm which dates the governing source or agreement makes binding.
+Review transition progress on the agreed schedule until the approved scope is resolved, and trigger targeted review after a material contractual, regulatory, architectural, supplier, or organizational change. Conduct an annual legacy-material review that confirms which records are retained for history, which are active, which are superseded, and which unresolved dependencies require leadership attention.
 
 ## Completion and handoff
 

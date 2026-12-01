@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 800-204A](https://csrc.nist.
 
 **Service mesh coverage workpaper.** Review the service-mesh trust boundary and workload identity issuance. Trace a policy change to observed service-to-service enforcement and note workloads outside the mesh.
 
+Distinguish the mesh control plane and data plane. Compare the policies declared centrally to those actually applied across workloads, including services or paths outside the mesh. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-204A.pdf)
+
 ## Engagement focus
 
 Operate a governed engagement for in-scope service-mesh deployments supporting microservices. Connect service and workload inventory to approved architecture, identity and communication decisions, mesh components and policy dependencies, deployment and configuration evidence, access, monitoring, resilience, testing, third-party components, changes, incidents, and retirement. An architecture diagram, policy extract, deployment record, test result, or audit log is evidence to assess; none alone proves service communication is protected, policies are correctly enforced, a deployment is safe, or compliance.
@@ -38,7 +40,7 @@ If the source records disagree with the service mesh coverage workpaper, retain 
 
 ## Cadence and renewal
 
-Reconcile services, mesh components, owners, policies, interfaces, and suppliers quarterly; review policy or configuration changes, communication failures, exceptions, incidents, and unresolved risks at least quarterly; and complete an annual management review after material architecture, platform, provider, threat, or publication changes. Before annual renewal, an independent reviewer samples service-to-policy-to-deployment-to-review traceability; auditors test supplied evidence without changing mesh policy, granting access, deploying workloads, approving exceptions, accepting risk, or attesting for management. Confirm which dates the governing source or agreement makes binding.
+Reconcile services, mesh components, owners, policies, interfaces, and suppliers under the operating plan; review policy or configuration changes, communication failures, exceptions, incidents, and unresolved risks on the agreed schedule; and complete a management review after material architecture, platform, provider, threat, or publication changes. At the scheduled review, an independent reviewer samples service-to-policy-to-deployment-to-review traceability; auditors test supplied evidence without changing mesh policy, granting access, deploying workloads, approving exceptions, accepting risk, or attesting for management.
 
 ## Completion and handoff
 

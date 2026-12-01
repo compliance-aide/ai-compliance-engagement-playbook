@@ -10,6 +10,10 @@ Vermont publishes two versions of §2435. Preserve the event date and select the
 
 **Breach timeline and regulator notice.** Distinguish the owner/licensee from the maintainer. Reconstruct discovery and incident facts, then check regulator and individual notices, applicable exceptions and delivery evidence separately.
 
+### Exercise a December breach and a January breach
+
+For a qualifying event under the applicable version, calendar prompt resident notice with the 45-day outer limit from discovery or notification, subject to the stated conditions. Route the preliminary notice to the Attorney General or Department of Financial Regulation as applicable, within 14 business days of discovery or when consumer notice occurs, whichever is sooner. If invoking the advance written assurance exception, preserve the assurance submitted before the breach and perform the statutory alternative notice. Archive both the notice version and the version of the definitions in force for the event. [9 V.S.A. §§2430 and 2435, including both dated versions](https://legislature.vermont.gov/statutes/fullchapter/09/062)
+
 ## Engagement focus
 
 Maintain an incident-readiness record that connects data systems and owners, event intake, investigation scope, evidence preservation, consumer and regulator decision paths, authorized communications, recovery actions, exceptions, and review dates. Record facts, sources, timing, uncertainty, and accountable decisions in a durable timeline. Use the record to make an incident reviewable; it cannot by itself decide whether an event triggers duties, whether an exception applies, or when a notice should be sent.
@@ -49,7 +53,7 @@ If the **Incident fact collection, scope, and preservation package** workpaper l
 
 ## Cadence and renewal
 
-Reassess before material data, system, provider, incident, contact, or legal changes; exercise incident readiness periodically and conduct an annual independent readiness review. Confirm which dates the governing source or agreement makes binding.
+Reassess before material data, system, provider, incident, contact, or legal changes; exercise incident readiness periodically and conduct an independent readiness review.
 
 ## Completion and handoff
 

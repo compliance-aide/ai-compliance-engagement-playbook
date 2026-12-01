@@ -43,6 +43,10 @@ For every assertion record its source, owner, service, dependency, period, evide
 | 7. Prepare escalation | Liaison/legal validate reporting triggers, contacts and approval paths against current local rules. | Tested internal routing and reviewable notification packet; no unauthorized external send. |
 | 8. Handoff and renew | Sponsor reviews gaps and the next operating cycle. | Named decisions, remediation owners, deadlines and change triggers. |
 
+### Test a cross-border incident under Article 15
+
+For a notified critical entity and an incident meeting the national reporting threshold, preserve the awareness time, affected services, users and duration. Route the initial notification to the competent authority without undue delay and normally within 24 hours of awareness, followed where relevant by a detailed report within one month. Flag actual or potential cross-border impact and record national requirements and any operationally justified exception. [Source for this decision](https://eur-lex.europa.eu/eli/dir/2022/2557/oj/eng)
+
 ## Failure branches and decisions
 
 - Notice receipt date is missing: retrieve the authority record and obtain legal calculation; do not guess from the EU identification deadline.
@@ -74,13 +78,13 @@ Read and map the admitted evidence using the [two-pass evidence review](../two-p
 
 - **Request and owner:** Resilience, security, safety, facilities, operations, and service owners provide approved risk assessments, continuity and recovery plans, crisis roles/contact records, exercise scenarios and observations, restoration/dependency evidence, corrective actions, and exception records.
 - **Validate and limit:** Sample an exercise or disruption scenario from approved scope through participating owners, dependency assumptions, observed result, recovery decision, action owner, and retest evidence. This does not prove operational resilience, establish a required protection level, or approve a crisis decision.
-- **AI and trigger:** AI may assemble scenario packets and identify stale contact, test, or action records. Humans approve scenarios, risk treatment, service-restoration priorities, and exceptions. Refresh after an exercise, significant disruption, supply interruption, material facility/technology change, or quarterly review.
+- **AI and trigger:** AI may assemble scenario packets and identify stale contact, test, or action records. Humans approve scenarios, risk treatment, service-restoration priorities, and exceptions. Refresh after an exercise, significant disruption, supply interruption, material facility/technology change, or scheduled review.
 
 ### 3. Liaison, incident, and improvement-readiness package
 
 - **Request and owner:** Legal, liaison, incident, communications, resilience, and independent-review owners provide authority-contact records, notification decision logs, incident/cross-border coordination records, communications approvals, lessons learned, metrics sources, and remediation follow-up.
 - **Validate and limit:** Trace a selected incident or reporting exercise to source evidence, accountable liaison, escalation/decision record, communication approval, limitation, and corrective action. This cannot decide reportability, notification timing/content, or make an authority representation.
-- **AI and trigger:** AI may track action dates, draft internal workpapers, and flag missing provenance; it cannot submit reports or contact authorities. Humans decide reporting, external communications, risk acceptance, and closure. Refresh after an incident, authority change, significant exercise outcome, or annual independent review.
+- **AI and trigger:** AI may track action dates, draft internal workpapers, and flag missing provenance; it cannot submit reports or contact authorities. Humans decide reporting, external communications, risk acceptance, and closure. Refresh after an incident, authority change, significant exercise outcome, or independent review.
 
 
 ## Cadence and renewal

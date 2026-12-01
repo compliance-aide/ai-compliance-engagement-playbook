@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 1318](https://csrc.nist.gov/
 
 **Small-business CUI boundary and action list.** Identify the CUI agreement and revision before applying the Rev. 3 primer. Trace a CUI item into a scoped system and turn an implementation gap into an SSP update and assigned work item.
 
+For a nonfederal organization, identify the federal agreement and ask which components handle CUI or protect those components. Record each service-provider dependency in the system security plan before claiming the implementation is covered. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1318.pdf)
+
 ## Engagement focus
 
 Use this guide to organize a small organization’s evidence and decision process when it needs to understand and operationalize CUI protection expectations. Maintain a clear scope record for contracts and customer direction, CUI flows, systems, people, suppliers, shared services, evidence owners, implementation decisions, open gaps, and escalation history. Use the primer as an orientation resource; do not treat it as a substitute for the current governing requirement, customer terms, CUI markings, or an assessment method.
@@ -38,7 +40,7 @@ If the source records disagree with the small-business CUI boundary and action l
 
 ## Cadence and renewal
 
-Review CUI boundary changes, contracts, suppliers, evidence currency, open gaps, and resource decisions quarterly and after material change. Before annual renewal, an independent reviewer samples evidence and the scope record for traceability; auditors test the engagement trail without deciding CUI scope, interpreting contracts, accepting risk, or attesting for management. Confirm which dates the governing source or agreement makes binding.
+Review CUI boundary changes, contracts, suppliers, evidence currency, open gaps, and resource decisions on the agreed schedule and after material change. At the scheduled review, an independent reviewer samples evidence and the scope record for traceability; auditors test the engagement trail without deciding CUI scope, interpreting contracts, accepting risk, or attesting for management.
 
 ## Completion and handoff
 

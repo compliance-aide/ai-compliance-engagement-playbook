@@ -8,6 +8,10 @@
 
 **State insurance data-security review.** Locate the state enactment, covered licensee and dates. Trace a material third-party risk or incident into the insurer’s security program, governance and state-specific notification decision.
 
+### Test the notice decision against the state’s enactment
+
+Use Model 668 to identify candidate branches, then obtain the actual domiciliary and affected jurisdictions’ laws. Record when a cybersecurity event was determined, the licensee’s relationship to each jurisdiction, consumer count and other notification or harm triggers. Apply each enacted clock independently and retain separate notices, follow-ups and certification evidence. [Source for this decision](https://content.naic.org/sites/default/files/model-law-668.pdf)
+
 ## Engagement focus
 
 Maintain a year-round insurer record of information-security governance, data and system context, risk assessment, supplier oversight, cybersecurity-event handling, investigations, notices, decisions, and remediation.

@@ -8,6 +8,8 @@
 
 Use the [CISA HVA guidance](https://www.cisa.gov/sites/default/files/publications/CISAInsights-Cyber-SecureHighValueAssets_S508C.pdf) and confirm the instrument adopted by the customer.
 
+Review the HVA list quarterly and recertify or update contacts at least annually. On receipt of an RVA or SAR identifying a major or critical weakness, calendar the 30-day remediation and notification or SAORM-determined remediation-plan route. Track unresolved major or critical weaknesses every 30 days and preserve signed notifications for plan timeline changes and full remediation. [Source for this check](https://www.cisa.gov/news-events/directives/bod-18-02-securing-high-value-assets)
+
 ## Source and applicability
 
 Read the [CISA guidance derived from the directive](https://www.cisa.gov/sites/default/files/publications/CISAInsights-Cyber-SecureHighValueAssets_S508C.pdf), [CISA directive index](https://www.cisa.gov/news-events/directives) and current agency instructions. BOD 18-02 replaced BOD 16-01. Its first two actions cover agency coordination and inventory; additional actions concern agencies selected for assessments. Authority must verify applicability, current selection criteria, reporting channels and any later direction before execution. Do not infer formal HVA designation from an AI criticality score.

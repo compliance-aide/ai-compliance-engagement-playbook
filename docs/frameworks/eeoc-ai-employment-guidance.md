@@ -8,7 +8,7 @@ Maintain recruiting, selection, monitoring, productivity, pay, promotion, termin
 
 ## Roles
 
-HR, counsel, accessibility, and qualified reviewers make employment decisions; independent reviewers test evidence. AI cannot make employment decisions, determine discrimination, or replace expert review. Review quarterly and annually.
+HR, counsel, accessibility, and qualified reviewers make employment decisions; independent reviewers test evidence. AI cannot make employment decisions, determine discrimination, or replace expert review. The engagement owner sets review dates from the risks, changes and commitments in scope.
 
 ## Source and applicability
 
@@ -34,6 +34,10 @@ Follow the [agent runbook](../agent-runbook.md). Name HR, employment counsel, ac
 | 6. Investigate concerns | HR/counsel trace complaints, overrides and vendor changes with appropriate confidentiality. | Human decisions and evidence of affected uses, including historical cases requiring review. |
 | 7. Remediate and retest | Owners implement authorized changes and specialists repeat affected evaluation and accessibility checks. | Version-specific results and unresolved limitations; changed thresholds require fresh review. |
 | 8. Approve and monitor | Independent reviewers challenge evidence; responsible leaders approve continued use. | Scoped approval and monitoring triggers, with employment decisions retained by authorized humans. |
+
+### Walk an accommodation request through a vendor tool
+
+Use an applicant who cannot use the default assessment because of a disability. Verify the employer’s notice, accessible request channel, human response, alternative evaluation and lack of an automatic adverse disposition while review proceeds. Obtain evidence from the vendor and employer and send the facts to the employment decision owner. [Source for this decision](https://www.ada.gov/assets/pdfs/ai-guidance.pdf#page=4)
 
 ## Failure branches and decisions
 
@@ -64,9 +68,9 @@ Read and map the admitted evidence using the [two-pass evidence review](../two-p
 
 ### 3. Concern, remediation, and governance review record
 
-- **Request and owner:** Complaint/concern intake references, investigation and escalation records under appropriate privilege/access controls, vendor issue records, remediation/retest evidence, training/oversight records, exception decisions, and quarterly/annual governance review from HR, counsel, accessibility, and independent reviewers.
+- **Request and owner:** Complaint/concern intake references, investigation and escalation records under appropriate privilege/access controls, vendor issue records, remediation/retest evidence, training/oversight records, exception decisions, and governance reviews from HR, counsel, accessibility, and independent reviewers.
 - **Validate and limit:** Trace a selected concern to protected handling, accountable reviewer, decision authority, remediation or rationale, follow-up, and governance oversight. This supports accountable response tracking; it cannot resolve a complaint, determine discrimination, waive rights, or substitute for legal or expert review.
-- **AI and trigger:** AI may prepare restricted, non-authoritative evidence indexes and flag overdue follow-up; it cannot access protected records without authorization, contact individuals, make employment decisions, approve settlements, or publish conclusions. Humans approve investigations, communications, risk decisions, and closure. Review quarterly and annually, and after a material allegation, enforcement development, or tool/process change.
+- **AI and trigger:** AI may prepare restricted, non-authoritative evidence indexes and flag overdue follow-up; it cannot access protected records without authorization, contact individuals, make employment decisions, approve settlements, or publish conclusions. Humans approve investigations, communications, risk decisions, and closure. Review on the agreed schedule and after a material allegation, enforcement development, or tool/process change.
 
 
 ## Worked example: inaccessible assessment

@@ -8,6 +8,10 @@
 
 **Space-system defensive review.** Select a mission and subsystem, dependency and operating phase. Compare the assumed defense with architecture and existing exercise records. Assign remaining uncertainty to the mission owner.
 
+### Validate a mission countermeasure claim
+
+For a selected vehicle, ground segment and mission phase, trace a proposed defensive measure to feasible design evidence, ownership and an approved verification result. Record power, mass, timing or lifecycle constraints and unverified assumptions. Reference any mandatory mission assurance requirement separately from the SPARTA taxonomy. [Source for this decision](https://sparta.aerospace.org/countermeasures/SPARTA)
+
 ## Engagement focus
 
 Maintain a mission-aware cybersecurity record for spacecraft and associated ground, development, supply-chain, and operational environments: mission objectives, system and interface inventories, threats and risk decisions, security architecture evidence, software and hardware provenance, communications dependencies, test evidence, anomaly and incident records, mission changes, and retirement plans. Preserve the separation between mission assurance, safety, flight authorization, and cybersecurity review.

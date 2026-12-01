@@ -8,6 +8,10 @@
 
 **Cloud cybersecurity assessment.** Separate cloud provider duties from tenant duties. Match a scoped cloud service to residency and responsibility decisions, provider assurance and tenant-side operating evidence.
 
+### Split the cloud control by provider and tenant
+
+Classify the organization as cloud provider, tenant or both for the specific service. Reconcile applicable ECC requirements with the additional CCC provider and tenant subcontrols. Follow an access, data-location or exit obligation across the contract and actual service configuration. Identify any unassigned customer responsibility. [Source for this decision](https://nca.gov.sa/en/regulatory-documents/controls-list/ccc/)
+
 ## Engagement focus
 
 Maintain a service-by-service cloud evidence record: provider or tenant role, legal-entity and service boundary, data locations and flows, shared-responsibility decisions, administrative access, supplier commitments, change evidence, monitoring and incidents, recovery readiness, and remediation. Keep provider and tenant responsibilities distinct and treat localization and regulatory scope questions as accountable human legal decisions.
@@ -45,7 +49,7 @@ If the **Cloud configuration, access, and operational-evidence package** workpap
 
 ## Cadence and renewal
 
-Review at least annually and before material service, region, data-flow, provider, access, or incident changes. Confirm which dates the governing source or agreement makes binding.
+Review on the agreed schedule and before material service, region, data-flow, provider, access, or incident changes.
 
 ## Completion and handoff
 

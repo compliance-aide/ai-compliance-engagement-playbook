@@ -62,6 +62,10 @@ the [agent runbook](../agent-runbook.md); keep private evidence outside this rep
 | 6. Exercise incident reporting | Incident/privacy owners use a fictional event to test awareness capture, relevance review and timely draft preparation. | Separate incident clock, legal decision and submission authority records; no live filing. |
 | 7. Correct and renew | Owners implement approved fixes; reviewer retests; governance reviews residual issues and changes. | Finding/change/retest chain and next queue with accountable decisions. |
 
+### Complete a provisional incident submission
+
+If all facts are unavailable within the applicable notification period, submit the justified preliminary communication through the authorised operator. Track the separate deadline to supplement within 20 working days after the initial communication, subject to applicable regulatory treatment. Keep the original case identifier, updated facts and evidence of communication to the affected individuals. A regulator receipt alone leaves the individual route open. [ANPD incident submission and supplementary communication instructions](https://www.gov.br/anpd/pt-br/canais_atendimento/agente-de-tratamento/comunicado-de-incidente-de-seguranca-cis)
+
 ## Evidence and test plan
 
 Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
@@ -86,7 +90,7 @@ Read and map the admitted evidence using the [two-pass evidence review](../two-p
 - **Request and owner:** Notice/version records, rights intake/response records, safeguards evidence, access/change records, vendor instructions, incident exercise/timeline, and remediation records from operational owners.
 - **Validate and limit:** Trace a human-approved selection to source, timing, owner, limitation, and follow-up while excluding personal data from the workpaper. This can support that declared workflows produce records; it cannot establish rights outcomes, security effectiveness, or notification duty.
 
-### Impact, exception, and annual governance record
+### Impact, exception, and scheduled governance record
 
 - **Request and owner:** Human-approved impact/risk inputs where warranted, exceptions and remediation/retest records, management-review decisions, source-change watch, and annual scope review from privacy and leadership owners.
 - **Validate and limit:** Trace a selected exception or assessment input to authority, evidence, expiry, and retest. This can support accountable governance; it cannot make a legal conclusion or accept risk.

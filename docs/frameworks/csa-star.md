@@ -14,7 +14,7 @@ Confirm service scope and target assurance route; maintain service inventory, sy
 
 ## Roles
 
-Operators maintain evidence; independent auditors/assessors validate eligible paths. AI reconciles evidence and gaps, but cannot answer questionnaires, represent providers, attest, submit, or publish. Review quarterly and annually.
+Operators maintain evidence; independent auditors/assessors validate eligible paths. AI reconciles evidence and gaps, but cannot answer questionnaires, represent providers, attest, submit, or publish. Schedule internal evidence review around the listing and assessment milestones.
 
 ## Source and applicability
 
@@ -23,6 +23,8 @@ Use the [current STAR program](https://cloudsecurityalliance.org/star/) and [sub
 STAR for AI is a separate route using AI-specific materials; do not substitute an AI-CAIQ for a cloud questionnaire or transfer a designation between services. Verify current scheme requirements, assessor eligibility, forms, fees, prerequisites, coverage periods and renewal rules before booking or submission. Record authoritative versions and unresolved requirements rather than relying on an old scheme diagram.
 
 ## Before starting
+
+**Check the prerequisite listing.** For cloud STAR Level 2, verify the current Level 1 self-assessment is posted and matches the service. Check whether the customer needs ISO-based certification, SOC-based attestation or C-STAR under GB/T 22080 plus CCM. If the buyer wants Valid-AI-ted at Level 1, verify its submission and badge. Keep the self-disclosure update on a twelve-month calendar. [CSA programme routes and prerequisites](https://cloudsecurityalliance.org/star/about-star) · [registry disclosure update terms](https://cloudsecurityalliance.org/legal/website-terms-and-conditions)
 
 Follow the [agent runbook](../agent-runbook.md). Name the service owner, evidence owners, route decision-maker, independent assessor where applicable and authorized signatory. Define the exact legal entity, service, region, assessment period and intended public claim. Store confidential evidence separately from the public submission package. AI may organize evidence and draft questions for owners; final questionnaire answers and representations remain accountable human decisions.
 
@@ -64,18 +66,18 @@ Read and map the admitted evidence using the [two-pass evidence review](../two-p
 
 - **Request and owner:** Time-bounded policy/procedure references, access/change/security-operation records, monitoring or incident summaries, technical evidence pointers, and evidence handling/provenance metadata from service, security, and platform owners.
 - **Validate and limit:** Independently trace a selected operational assertion to source, period, system scope, responsible owner, and documented exception. This can support a reviewable evidence package; it cannot establish continuous effectiveness, complete control coverage, or a successful assessment result.
-- **AI and trigger:** AI may create a non-destructive index and identify missing time/scope fields; it may not alter cloud resources or choose evidence to obtain a desired result. Humans approve evidence sufficiency and remediation. Refresh quarterly and after material operational, incident, or architecture changes.
+- **AI and trigger:** AI may create a non-destructive index and identify missing time/scope fields; it may not alter cloud resources or choose evidence to obtain a desired result. Humans approve evidence sufficiency and remediation. Refresh at the engagement’s agreed intervals and after material operational, incident or architecture changes.
 
 ### 3. STAR route, assessor, and remediation governance workpaper
 
 - **Request and owner:** Human-selected STAR route inputs, assessor/auditor engagement records where applicable, questionnaire or assessment workpapers retained under their terms, findings, remediation/retest evidence, and management/exception decisions from the engagement lead and executive owner.
 - **Validate and limit:** Trace a selected finding or exception to authority, evidence, remediation owner, due date, retest, and external-submission boundary. This can support readiness governance; it cannot select a route, answer a questionnaire, attest, submit, or publish on behalf of the provider.
-- **AI and trigger:** AI may draft traceability and escalate unresolved gaps. Humans approve assessor engagement, risk treatment, submission, and external statements. Review before an assessment, at least annually, and after program or provider changes.
+- **AI and trigger:** AI may draft traceability and escalate unresolved gaps. Humans approve assessor engagement, risk treatment, submission, and external statements. Review before each assessment and after programme or provider changes. Keep the published disclosure current under the registry terms.
 
 
 ## Cadence and renewal
 
-Quarterly and annual internal reviews are engagement conventions. Track the actual selected scheme's renewal, surveillance and artifact-refresh requirements separately. Reopen scope and claims after service, ownership, architecture, assurance-period or program changes. An old listing is not evidence that a changed service remains covered.
+Agree the internal review schedule with the provider and assign the registry disclosure update required at least every twelve months. Track the actual selected scheme's renewal, surveillance and artifact-refresh requirements separately. Reopen scope and claims after service, ownership, architecture, assurance-period or program changes. An old listing is not evidence that a changed service remains covered.
 
 ## Completion and handoff
 

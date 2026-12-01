@@ -8,6 +8,10 @@
 
 **Processing registration and breach readiness.** Inventory controller and processor roles and check current registration details. In a redacted breach case record processor escalation, controller awareness, the decision under section 25 and the notification or reason for delay.
 
+### Trace the incident from processor to Commissioner to individual
+
+Record processor awareness and its prompt handoff. The controller notifies the Commissioner without undue delay and, where feasible, within 72 hours of awareness. Preserve reasons for a later submission and the facts, effects and remedial action. If likely high risk to individuals is established, follow with individual communication without undue delay unless a section 26 exception applies. Retain the evidence for any exception, including the actual protective measures applied to affected data. [Mauritius Data Protection Act 2017, §§25–26](https://dataprotection.govmu.org/Documents/The%20Law/Act%20No.%2020%20-%20The%20Data%20Protection%20Act%202017.pdf)
+
 ## Engagement focus
 
 Refresh data, service, processor, access, incident, registration-lifecycle, automated-processing, transfer, and exception evidence; exercise requests and incidents.
@@ -32,7 +36,7 @@ If the source records disagree with the registration and breach decision registe
 
 ## Cadence and renewal
 
-Review quarterly and annually. Confirm which dates the governing source or agreement makes binding.
+The engagement owner sets review dates from the risks, changes and commitments in scope.
 
 ## Completion and handoff
 

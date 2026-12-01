@@ -37,6 +37,10 @@ Record institution, funding/applicability decision, programs, systems, custodian
 6. **Test the implemented route.** In an authorized QA environment, use synthetic records to check permitted access, prohibited access, wrong recipient, missing authority and failed delivery. Record expected and actual behavior. A login success does not prove the user can access only the approved records.
 7. **Verify action and closure separately.** Distinguish a prepared response, approved response, actual authorized delivery and unresolved follow-up. Retest corrections against the failed behavior. Preserve amendment/hearing follow-up as a separate tracked outcome instead of closing it when an access request completes.
 
+### Work an education-record access request to completion
+
+Log receipt from the parent or eligible student, locate responsive records across custodians, verify identity and arrange inspection within a reasonable time and no more than 45 days. Preserve records subject to an outstanding request, document access provided and route disputed accuracy through the applicable amendment and hearing procedure. Review disclosures and their exceptions separately. [Source for this decision](https://studentprivacy.ed.gov/faq/how-long-does-educational-agency-or-institution-have-comply-request-view-records)
+
 ## Evidence and test plan
 
 Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).

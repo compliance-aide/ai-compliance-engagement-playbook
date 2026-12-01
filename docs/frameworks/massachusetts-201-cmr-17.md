@@ -10,6 +10,10 @@ Written information security program duty corroborated in the published regulati
 
 **Written information security program review.** Map Massachusetts residents’ information to its holders. Read the written information security program and verify a service-provider safeguard and access revocation against actual operating records.
 
+### Tie the written program to the annual and change reviews
+
+Ask the designated program owner for the last security-measures scope review, performed at least annually and when a material change in business practices may reasonably affect covered records. Reconcile a newly engaged service provider to selection evidence and written safeguard requirements, and a departing user to revoked access. Trace an incident to responsive action and a documented post-incident review of changes needed in business practices. [201 CMR 17.03(2) and 17.04](https://www.mass.gov/doc/201-cmr-17-standards-for-the-protection-of-personal-information-of-residents-of-the-commonwealth/download)
+
 ## Engagement focus
 
 Maintain personal-information scope, written-security-program evidence, asset and access records, vendor safeguards, workforce training, incident records, encryption and lifecycle decisions, exceptions, and remediation history.
@@ -47,7 +51,7 @@ If the **Access, safeguard, and service-provider decision trail** workpaper lack
 
 ## Cadence and renewal
 
-Review quarterly and annually. Confirm which dates the governing source or agreement makes binding.
+Calendar the scope review under 201 CMR 17.03(2)(i) at least annually and whenever a material change in business practices may reasonably affect the security or integrity of records containing personal information. Record who approved any resulting WISP changes.
 
 ## Completion and handoff
 

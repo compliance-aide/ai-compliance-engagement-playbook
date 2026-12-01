@@ -38,6 +38,10 @@ Record the receiving agency, statutory/agreement authority, purpose, systems, si
 6. **Build the correct report and notification package.** Use the accepted SSR returned with the agency's previous acceptance letter; new-agency onboarding uses the IRS process. Verify the reporting period and agency-specific deadline from the current IRS table. Reconcile every assertion with evidence and unresolved deficiencies, map attachments clearly and obtain the required agency-head certification. SSR submission does not replace a separate notification. New-agency access requires the applicable approved SSR, SAR and ATO evidence before FTI receipt, as described by IRS guidance.
 7. **Verify outcomes and retain open work.** Read back report and notification receipts through the approved channel and distinguish submitted, accepted, approved and unresolved states. Track IRS questions, findings, corrective actions and retests. Verify recovery and continued protection before closure; a restored service or closed ticket does not establish remediation. Deliver an accountable handoff with remaining gaps and next decisions.
 
+### Escalate a possible FTI disclosure immediately
+
+Trigger the incident process when federal tax information may have been involved. Report immediately to both TIGTA and IRS Office of Safeguards and no later than 24 hours after identifying the possible issue. Record detection, notifications and follow-up separately. Do not wait for confirmation or include actual FTI in the public workpapers. [Source for this decision](https://www.irs.gov/privacy-disclosure/reporting-unauthorized-accesses-disclosures-or-data-breaches)
+
 ## Evidence and test plan
 
 Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).

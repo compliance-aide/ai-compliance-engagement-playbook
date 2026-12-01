@@ -8,6 +8,10 @@
 
 **Defensive architecture design review.** Select a specific defensive design claim. Link the referenced technique to an implemented component and existing validation evidence, then report assumptions and untested dependencies.
 
+### Verify a mapped countermeasure in the deployed architecture
+
+Trace the defensive technique and relevant digital artifact to a configuration or operating record for the assessed system. Mark inferred relationships as inferred. A graph relationship can suggest where to look; only deployment evidence and a scoped defensive test can support the claimed behavior. [Source for this decision](https://d3fend.mitre.org/faq/)
+
 ## Engagement focus
 
 Define architecture and defense questions, approved data, selected defensive patterns, and supporting evidence. Preserve system context and version history; use engineering tests or tabletops to determine whether intended protective behavior occurs; track gaps, dependencies, and design decisions.
@@ -45,7 +49,7 @@ If the **Defensive implementation and engineering-test trace** workpaper lacks t
 
 ## Cadence and renewal
 
-Review changes continuously and evidence annually. Confirm which dates the governing source or agreement makes binding.
+Review changes as they occur and set an evidence-refresh interval that fits the defensive use case.
 
 ## Completion and handoff
 

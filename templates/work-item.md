@@ -8,6 +8,8 @@ repository. Use one record per check or action. All examples must be fictional.
 - Work-item ID and human-readable title:
 - Engagement, selected guide and guide revision:
 - Governing publisher source, section, edition/status and retrieval date:
+- Authority for this task (law, contract, scheme, voluntary guidance or local instruction), dependencies, and applicable form:
+- Source conditions or exclusions, facts that decide them, surviving duties and unresolved branches:
 - Parent request/coverage record and linked checks, if split:
 - Objective/assertion to evaluate (one observable claim):
 - Scope: entity, system/process, environment, population and period:
@@ -22,6 +24,7 @@ repository. Use one record per check or action. All examples must be fictional.
 - Exact observation or action, tool/query/version and target:
 - Expected result and decision rule, specified before execution (unit, required property, boundary and evidence method):
 - Time-based criterion, if any: triggering event, timezone, clock source and approved calculation rule:
+- Initial and follow-up recipients, signer, separate clock triggers, and required delivery receipts:
 - Population, coverage method and any approved sampling rationale:
 - Preconditions, operational risks and stop condition:
 - Expected artifact and independent readback method:

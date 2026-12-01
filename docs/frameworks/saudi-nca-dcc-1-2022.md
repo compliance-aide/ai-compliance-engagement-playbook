@@ -8,6 +8,10 @@
 
 **Data cybersecurity assessment.** Follow classified information through creation, transfer, storage, archival and disposal. Verify that the safeguards and deletion evidence match the specific classification and custodian.
 
+### Test the review cycle for the information class
+
+Classify a dataset and document the DCC controls and review frequency that follow from that classification. Trace copies at creation, sharing, backup and deletion, including third parties. Compare the required checks with executed reviews and retain both missing locations and unresolved classification decisions. [Source for this decision](https://cdn.nca.gov.sa/api/public/cms/files/b4295258-70a4-4317-a176-70044e04a1f3_DCC_Implementation-Guideline_en.pdf#page=7)
+
 ## Engagement focus
 
 Maintain a data-lifecycle cybersecurity engagement record that connects data categories and accountable owners, system and supplier dependencies, authorized handling decisions, operating evidence, security events, corrective work, and independently reviewable assurance. Maintain a clear boundary between evidence coordination and accountable decisions about data handling, regulatory applicability, risk, or system operation.
@@ -45,7 +49,7 @@ If the **Data-platform access, change, and event-evidence package** workpaper la
 
 ## Cadence and renewal
 
-Review annually and before a material data, system, supplier, incident, regulatory, or service change. Confirm which dates the governing source or agreement makes binding.
+Review on the agreed schedule and before a material data, system, supplier, incident, regulatory, or service change.
 
 ## Completion and handoff
 

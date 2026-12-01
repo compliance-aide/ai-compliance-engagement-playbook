@@ -10,6 +10,10 @@ Pin the October 2026 v20 release or the older release that applied to the report
 
 **Threat-informed defensive coverage review.** Pin the ATT&CK release, platforms and threat rationale. For a claimed detection, inspect authorized telemetry and its response record. Record unobserved behavior and version changes separately in the coverage map.
 
+### Review a detection record after an ATT&CK version change
+
+For a detection mapped to a legacy data-source identifier, check deprecation and the current detection strategy or analytic and platform relationship in the selected release. Confirm that relevant telemetry was actually available in the assessed environment. Preserve old identifiers for historical records and the limitations of any claim about detection coverage. [Source for this decision](https://attack.mitre.org/datasources/)
+
 ## Engagement focus
 
 Select relevant platforms and threat scenarios with stakeholders. Maintain a bounded analytic record linking observed threats, detection evidence, exercises, and defensive decisions. Preserve source provenance and version context; test detection and response in authorized exercises; track gaps, false positives, owners, and remediation.
@@ -47,7 +51,7 @@ If the **Detection-and-telemetry engineering trace** workpaper lacks the request
 
 ## Cadence and renewal
 
-Review threats quarterly and scope annually. Confirm which dates the governing source or agreement makes binding.
+Reassess the threat mapping when the threat context or assessment scope changes.
 
 ## Completion and handoff
 

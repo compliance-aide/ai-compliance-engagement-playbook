@@ -8,6 +8,10 @@
 
 **Media workflow and partner assurance.** Trace one unreleased title through ingest, editing, transfer and disposal. Reconcile each custodian and approval against the release window and supplier scope.
 
+### Check what a TPN assessment actually covers
+
+Match the vendor, facility, workflow, cloud service or application to its assessment record. Examine the assessor’s findings, exceptions and remediation status with the content owner. Retain the buyer’s decision about sharing unreleased media, including any restrictions on sites or downstream vendors. [Source for this decision](https://www.ttpn.org/2024/07/tpn-assessment-what-you-need-to-know/)
+
 ## Engagement focus
 
 Maintain a defensible content-protection operating record for each production, post-production, localization, marketing, distribution, and cloud service workflow. Tie content classification, authorized people and partners, physical and digital locations, transfer paths, access decisions, vendor commitments, incidents, change decisions, and content-return or destruction actions to the specific engagement and release window.

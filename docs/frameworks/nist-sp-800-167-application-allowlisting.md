@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 800-167](https://csrc.nist.g
 
 **Allowlisting coverage and exception report.** Compare the approved application list to software actually running on the scoped endpoints. Walk an exception from owner request through validation, expiration and removal.
 
+Reconcile publisher, hash or other rule attributes to the applications and updates they permit. Review how the team tested a policy update, handled exceptions and unwound unintended blocks. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-167.pdf)
+
 ## Engagement focus
 
 Operate application allowlisting as a controlled endpoint safeguard that connects authorized software scope, ownership, validation, deployment, exception handling, monitoring, change control, and recovery considerations. Maintain a defensible record of what is authorized and why, while treating actual software approval, emergency changes, and production enforcement as accountable human decisions rather than an automated or AI conclusion.
@@ -38,7 +40,7 @@ If the source records disagree with the allowlisting coverage and exception repo
 
 ## Cadence and renewal
 
-Review material application scope, exception assumptions, and enforcement coverage quarterly; test representative authorization, exception, rollback, and recovery paths at least annually and after material endpoint, application, supplier, or architecture changes. Before annual renewal, an independent reviewer samples authorization and exception evidence; auditors test the evidence trail without approving software, authorizing production changes, accepting risk, directing enforcement, or attesting for management. Confirm which dates the governing source or agreement makes binding.
+Review material application scope, exception assumptions, and enforcement coverage under the operating plan; test representative authorization, exception, rollback, and recovery paths on the agreed schedule and after material endpoint, application, supplier, or architecture changes. At the scheduled review, an independent reviewer samples authorization and exception evidence; auditors test the evidence trail without approving software, authorizing production changes, accepting risk, directing enforcement, or attesting for management.
 
 ## Completion and handoff
 

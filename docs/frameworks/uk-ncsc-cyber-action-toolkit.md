@@ -8,6 +8,10 @@
 
 **Small-business action planning.** Map the business account or service to its responsible person. Choose an action, preserve the before/after evidence, and check the actual user or recovery outcome before closing it.
 
+### Use a business-owned action plan
+
+Choose a task relevant to how the organization actually works. Assign it to the person who controls that system, verify the resulting change using allowed evidence and update the toolkit’s action status. Identify delegated tasks where a supplier must supply evidence before the owner can mark the action done. [Source for this decision](https://www.ncsc.gov.uk/cyber-action-toolkit)
+
 ## Engagement focus
 
 For sole traders, micro businesses, and small organizations, maintain a practical cyber-resilience record that turns prioritized actions into owned, verifiable work. Connect the organization’s services, accounts, devices, data, suppliers, and people to selected actions, completion evidence, exceptions, recovery readiness, and follow-up work. Treat toolkit progress as a learning and improvement aid, not as proof of security, certification, or a substitute for accountable risk decisions.
@@ -47,7 +51,7 @@ If the **Account, device, and service-protection package** workpaper lacks the r
 
 ## Cadence and renewal
 
-Review priority actions and open exceptions monthly; exercise account recovery, incident contact, and essential-service continuity at least annually and after material device, service, provider, staffing, or threat changes. Before annual renewal, an independent reviewer samples completed actions and recovery evidence; auditors test the evidence trail without configuring systems, accepting risk, deciding legal obligations, or attesting for management. Confirm which dates the governing source or agreement makes binding.
+Review priority actions and open exceptions under the operating plan; exercise account recovery, incident contact, and essential-service continuity on the agreed schedule and after material device, service, provider, staffing, or threat changes. At the scheduled review, an independent reviewer samples completed actions and recovery evidence; auditors test the evidence trail without configuring systems, accepting risk, deciding legal obligations, or attesting for management.
 
 ## Completion and handoff
 

@@ -10,7 +10,7 @@
 
 ## Source and applicability
 
-Use [16 CFR Part 314](https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-314) and the [FTC business guide](https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know). The FTC guide was read; current eCFR text returned an access challenge. Full regulation and entity-specific interpretation remain unverified.
+Use [16 CFR Part 314](https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-314) and the [FTC business guide](https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know). Use the [official 2026 CFR text](https://www.govinfo.gov/content/pkg/CFR-2026-title16-vol1/xhtml/CFR-2026-title16-vol1-part314.html) for the provisions tested below. Check subsequent amendments and entity-specific applicability before setting the due dates.
 
 The FTC guide ties coverage to activities and regulator jurisdiction. Its fewer-than-5,000-consumer exception concerns specified provisions, not the whole rule. Confirm each exception separately. It describes a Qualified Individual and a written security program. For applicable notification events, it describes FTC reporting as soon as possible and within 30 days of discovery, covering unauthorized acquisition involving at least 500 consumers' unencrypted information. Compromised encryption keys and the access/acquisition presumption matter. Counsel must verify definitions, discovery attribution and other reporting duties before deciding; this paragraph is not a complete incident test.
 
@@ -39,6 +39,10 @@ Follow the [agent runbook](../agent-runbook.md). Record entity activities, custo
 5. **Verify provider oversight.** Match data/integration scope to provider selection, contracts, responsibilities, monitoring and reassessment evidence. Output: provider matrix; a contract or assurance report cannot establish every customer-side configuration.
 6. **Reconcile incidents and oversight.** Preserve discovery chronology, affected-consumer accounting, encryption/key facts, uncertainties, decision authority and notification state. Connect program issues and tests to the required governance report and action owners. Output: separate incident decision packet and management-report packet.
 7. **Review and verify remediation.** Supply complete evidence to the independent reviewer, retain disagreements and route final decisions to the authorized officials. Retest affected implementation and reconcile every downstream report. Output: bounded results, open work and verified decision/receipt references.
+
+### Test the monitoring and reporting branches in §§ 314.4 and 314.6
+
+Where § 314.4(d)(2) applies, establish whether effective continuous monitoring or other systems detect relevant changes on an ongoing basis. Inspect evidence of that capability. Institutions below 5,000 consumers still have the regular testing or monitoring duty in (d)(1). Otherwise request the annual penetration-test report specified in (d)(2)(i), vulnerability assessments at least every six months and the additional assessments triggered by material changes or circumstances. Compare the systems covered against the inventory and track fixes to retest. Where (i) applies, obtain the Qualified Individual’s written report to the governing body at least annually. A qualifying smaller institution documents which of these duties the express exception affects. [Source for this decision](https://www.govinfo.gov/content/pkg/CFR-2026-title16-vol1/xhtml/CFR-2026-title16-vol1-part314.html)
 
 ## Evidence and test plan
 

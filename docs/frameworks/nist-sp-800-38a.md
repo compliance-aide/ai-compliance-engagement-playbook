@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 800-38A](https://csrc.nist.g
 
 **Block-cipher-mode usage review.** Identify where a confidentiality-only mode is used. Reconcile mode, implementation and initialization assumptions with the design, and identify independent integrity protection where the claim requires it.
 
+Verify the selected mode's own initialization or counter requirements and any independent integrity protection. A test that AES itself works cannot resolve whether the application used the mode correctly. [Source for this check](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-38a.pdf)
+
 ## Engagement focus
 
 Operate a governed lifecycle for in-scope uses of block-cipher modes that provide confidentiality. Connect each use case to an approved purpose and scope, data and system context, implementation and configuration decisions, initialization and input-handling dependencies, key-management interfaces, access, logging, validation, supplier dependencies, changes, incidents, transition planning, and retirement. A configuration extract, source or build record, vendor statement, test result, or audit log is evidence to assess; none alone proves suitable mode selection, correct implementation, protected keying material, approved use, secure operation, or compliance.
@@ -51,7 +53,7 @@ If the **Deployment and input-handling evidence package** workpaper lacks the re
 
 ## Cadence and renewal
 
-Reconcile uses, owners, dependencies, interfaces, and suppliers quarterly; review cryptographic alerts, implementation changes, exceptions, incidents, transition needs, and unresolved risks at least quarterly; and complete an annual management review after material cryptographic, product, provider, threat, or publication changes. Before annual renewal, an independent reviewer samples purpose-to-implementation-to-operation-to-review traceability; auditors test supplied evidence without selecting a mode, accessing keying material, changing configuration, approving exceptions, accepting risk, or attesting for management. Confirm which dates the governing source or agreement makes binding.
+Reconcile uses, owners, dependencies, interfaces, and suppliers under the operating plan; review cryptographic alerts, implementation changes, exceptions, incidents, transition needs, and unresolved risks on the agreed schedule; and complete a management review after material cryptographic, product, provider, threat, or publication changes. At the scheduled review, an independent reviewer samples purpose-to-implementation-to-operation-to-review traceability; auditors test supplied evidence without selecting a mode, accessing keying material, changing configuration, approving exceptions, accepting risk, or attesting for management.
 
 ## Completion and handoff
 

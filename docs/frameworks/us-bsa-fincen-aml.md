@@ -8,6 +8,10 @@
 
 **Institution-specific BSA program review.** Identify the institution, activity and applicable FinCEN rule. Trace a risk indicator through customer diligence, monitoring and independent testing while protecting confidential reporting decisions.
 
+### Test the SAR clock for the institution and facts
+
+Identify the institution-specific rule and facts that start the filing clock. For an applicable 30-day SAR rule, record initial detection of facts constituting a basis for filing. Apply any extra time to identify a suspect only when permitted and within the 60-day outside limit. Verify authorized filing and retention in the restricted BSA system and protect SAR confidentiality. [Source for this decision](https://www.fincen.gov/system/files/2025-10/SAR-FAQs-October-2025.pdf#page=3)
+
 ## Engagement focus
 
 Maintain entity, product, geography, regulator, risk, program, data, case, filing/record calendar, training, third-party, exception, and remediation evidence.
@@ -45,7 +49,7 @@ If the **Monitoring, investigation, and record-retention evidence** workpaper la
 
 ## Cadence and renewal
 
-Review quarterly and annually. Confirm which dates the governing source or agreement makes binding.
+The engagement owner sets review dates from the risks, changes and commitments in scope.
 
 ## Completion and handoff
 

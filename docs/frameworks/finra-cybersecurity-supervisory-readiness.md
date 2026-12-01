@@ -31,6 +31,10 @@ Record legal entity, business activities, branches, systems, providers, review p
 7. **Correct and retest.** Assign failures a cause, owner, action and predefined closure criterion. Verify changed behavior on the relevant branch/system/version. Output before/after evidence while preserving the original failure and any continuing customer impact.
 8. **Prepare supervisory review.** Reconcile all in-scope checks and open actions, including untested branches and unavailable records. Link each narrative claim to its evidence and limitation. Output a draft for compliance and independent review; do not describe the packet as FINRA approval.
 
+### Follow a provider incident under Regulation S-P
+
+For an in-scope broker-dealer, compare its supervisory procedures with the incident response program and controls over providers. Test whether the provider can give notice within the rule’s 72-hour outside limit after becoming aware of a covered breach. The firm investigates and records its own customer-notification determination, any supported exception, who must receive notice, and the generally applicable 30-day outside limit after the firm’s awareness. Retain delivery evidence. Evaluate FINRA reporting separately using the applicable FINRA rule and facts. [Source for this decision](https://www.sec.gov/files/rules/final/2024/34-100155.pdf)
+
 ## Evidence and test plan
 
 Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).

@@ -8,6 +8,10 @@
 
 **Federal agency AI governance.** Identify the use case, agency, decision impact and applicable current OMB instructions. Reconcile inventory and high-impact classification with documented testing, oversight, exceptions and review.
 
+### Work a noncompliant high-impact AI use case
+
+Check the federal agency’s actual use case, impact classification and applicable OMB directions. For high-impact use, document the minimum risk practices, evidence before deployment and ongoing monitoring. Where a required practice is missing, obtain any valid scoped waiver from the proper authority or route safe discontinuation. Update the inventory and keep the decision with the specific use. [Source for this decision](https://www.whitehouse.gov/wp-content/uploads/2025/02/M-25-21-Accelerating-Federal-Use-of-AI-through-Innovation-Governance-and-Public-Trust.pdf)
+
 ## Engagement focus
 
 Maintain agency AI portfolio, executive governance, reporting calendar, impact reviews, acquisition/data safeguards, approvals, evaluations, exceptions, and material-deployment revalidation evidence.
@@ -45,7 +49,7 @@ If the **Impact, safeguard, and acquisition package** workpaper lacks the reques
 
 ## Cadence and renewal
 
-Review quarterly and annually. Confirm which dates the governing source or agreement makes binding.
+The engagement owner sets review dates from the risks, changes and commitments in scope.
 
 ## Completion and handoff
 

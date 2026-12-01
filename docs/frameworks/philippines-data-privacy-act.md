@@ -8,6 +8,10 @@
 
 **Privacy governance and incident handling.** Map the personal information controller, processors and DPO. Trace a data-sharing or breach decision to the affected records, criteria, timeline and authorized notice or disposition.
 
+### Test the required breach threshold and five-day follow-up
+
+Assess whether the data involves sensitive information or can enable identity fraud, whether unauthorised acquisition is reasonably believed, and whether this poses a real risk of serious harm. For a reportable breach, assign Commission and affected-person notices within 72 hours of knowledge or reasonable belief, subject to the specified delay provisions. Send the available facts and diary the full report within five days of notification unless the Commission grants more time. Retain delivery and any authorised postponement. [National Privacy Commission reporting instructions and Circular 16-03](https://privacy.gov.ph/5-pillars-of-compliance-5/)
+
 ## Engagement focus
 
 Maintain processing system, controller/processor, notice, rights, security, breach, sharing, vendor, and privacy-program evidence.
@@ -36,7 +40,7 @@ Read and map the admitted evidence using the [two-pass evidence review](../two-p
 
 ### Sharing, processor, and renewal record
 
-- **Request and owner:** Sharing/processor register, contract and instruction evidence, third-party review, transfer context, exception/risk decisions, corrective-action/retest, annual management review, and regulatory-change watch.
+- **Request and owner:** Sharing/processor register, contract and instruction evidence, third-party review, transfer context, exception/risk decisions, corrective-action/retest, management review, and regulatory-change watch.
 - **Validate and limit:** Trace a selected processor or sharing route to owner approval, contract/instruction, current operating evidence, expiry, and corrective action. This can support a human review; it cannot approve sharing, transfers, exceptions, or attest compliance.
 
 ## Failure branches and decisions
@@ -45,7 +49,7 @@ If the **Rights, security, and breach-readiness evidence** workpaper lacks the r
 
 ## Cadence and renewal
 
-Review quarterly and annually. Confirm which dates the governing source or agreement makes binding.
+The engagement owner sets review dates from the risks, changes and commitments in scope.
 
 ## Completion and handoff
 

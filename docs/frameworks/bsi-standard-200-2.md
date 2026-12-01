@@ -5,12 +5,8 @@
 ## Source and applicability
 
 Use the [official BSI 200-2 publication](https://www.bsi.bund.de/SharedDocs/Downloads/EN/BSI/Grundschutz/International/bsi-standard-2002_en_pdf.pdf?__blob=publicationFile&v=2).
-Checked 2026-09-04: indexed official material identifies methodology version 1.0
-and describes Core Protection as focused on critical assets, with structural
-analysis, protection needs, modelling, checks and additional risk treatment.
-Direct retrieval returned 403; full source and current-edition verification remain
-pending. Obtain the applicable methodology and Compendium editions before detailed
-requirement mapping. See the [author record](../refresh-reviews/bsi-standard-200-2.md).
+BSI section 3.3 distinguishes basic, core and standard protection and calls for a management decision on approach and scope. Obtain the applicable methodology and Compendium editions before detailed requirement mapping. [BSI Standard 200-2](https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Grundschutz/BSI_Standards/standard_200_2.pdf?__blob=publicationFile&v=2#page=3)
+See the [author record](../refresh-reviews/bsi-standard-200-2.md).
 
 Record the selected approach and its actual boundary. A focused critical-asset
 engagement cannot establish protection of the entire organisation. Management and
@@ -55,6 +51,10 @@ while keeping requirement conclusions pending. Follow the [agent runbook](../age
 
 The exact method depends on the approved approach and source. This coordination
 sequence does not replace approach-specific instructions or a certification audit.
+
+### Apply the selected Grundschutz approach to the information domain
+
+For Standard Protection, build the structural analysis and protection-needs determination, model the domain against applicable building blocks and compare implementation with the model. Route elevated protection needs or unmapped target objects for supplementary risk analysis. If management chose Basic or Core Protection, record the narrower coverage and intended next stage. [Source for this decision](https://www.bsi.bund.de/SharedDocs/Downloads/EN/BSI/Grundschutz/International/bsi-standard-2002_en_pdf.pdf?__blob=publicationFile&v=2#page=65)
 
 ## Evidence and test plan
 

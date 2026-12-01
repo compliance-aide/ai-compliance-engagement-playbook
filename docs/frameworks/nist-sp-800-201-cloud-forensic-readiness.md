@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 800-201](https://csrc.nist.g
 
 **Cloud forensic readiness plan.** Map cloud evidence sources to owners, tenants, regions, retention and lawful access. Trace a synthetic incident request from preservation through export integrity and chain of custody.
 
+Map a foreseeable investigation need to cloud forensic challenges, available capabilities and the party controlling them. Where the customer cannot acquire a required record, evaluate provider cooperation and preservation before an incident. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-201.pdf#page=19)
+
 ## Engagement focus
 
 Maintain cloud forensic readiness that connects material cloud services, shared-responsibility assumptions, data and evidence sources, provider capabilities, access paths, preservation methods, investigation handoffs, and known gaps. Use the reference architecture to structure evidence planning across cloud environments, not to assume that a tenant has access to provider-held evidence or that technical artifacts settle legal, contractual, or investigative questions.
@@ -51,7 +53,7 @@ If the **Preservation, access, and provider-handoff package** workpaper lacks th
 
 ## Cadence and renewal
 
-Review material cloud services, provider capabilities, evidence assumptions, and access paths quarterly; test representative preservation and provider-handoff scenarios at least annually and after material provider, architecture, data, or contract changes. Before annual renewal, an independent reviewer samples readiness and exercise artifacts; auditors test the evidence trail without accessing data outside authority, directing an investigation, approving provider arrangements, accepting risk, or attesting for management. Confirm which dates the governing source or agreement makes binding.
+Review material cloud services, provider capabilities, evidence assumptions, and access paths under the operating plan; test representative preservation and provider-handoff scenarios on the agreed schedule and after material provider, architecture, data, or contract changes. At the scheduled review, an independent reviewer samples readiness and exercise artifacts; auditors test the evidence trail without accessing data outside authority, directing an investigation, approving provider arrangements, accepting risk, or attesting for management.
 
 ## Completion and handoff
 

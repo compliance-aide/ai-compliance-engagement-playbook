@@ -8,7 +8,7 @@ Maintain jurisdiction, role, legal effect, service, provider, certificate, signa
 
 ## Roles
 
-Counsel and competent authorities determine qualified status; independent reviewers test lifecycle evidence. AI cannot make legal or qualified-status claims. Review quarterly and annually.
+Counsel and competent authorities determine qualified status; independent reviewers test lifecycle evidence. AI cannot make legal or qualified-status claims. The engagement owner sets review dates from the risks, changes and commitments in scope.
 
 ## Source and applicability
 
@@ -34,6 +34,10 @@ Follow the [agent runbook](../agent-runbook.md). Name trust-service operations, 
 | 6. Test failure handling | Authorized QA testers exercise invalid, unavailable and indeterminate evidence scenarios. | Observed handling of rejected or unknown results; transport success does not become successful validation. |
 | 7. Remediate and retest | Owners correct approved operational gaps and specialists evaluate affected historical events. | Retest evidence and separate historical-reliance decisions; replacing a certificate does not repair all prior events. |
 | 8. Approve reliance and sustain | Accountable specialists review service claims and preservation needs. | Scoped approved statement, source-change watch and named handoff; no automatic legal or qualified-status conclusion. |
+
+### Verify qualified status at the time of the transaction
+
+Resolve the national trusted list through the Commission list of trusted lists. Match provider, service type, historical status and dates to the signature or seal under review. If the current listing or provider brand is the only evidence, request the applicable historical service record and record the limitation. [Source for this decision](https://ec.europa.eu/digital-building-blocks/sites/spaces/DIGITAL/pages/880312429/eSignature%2BFAQ)
 
 ## Failure branches and decisions
 
@@ -70,7 +74,7 @@ Read and map the admitted evidence using the [two-pass evidence review](../two-p
 
 - **Request and owner:** Legal, compliance, customer/relying-party, security, records, and supplier owners provide reliance-context records, customer communication and disclosure references, incident/escalation playbooks, audit-log retention/access records, third-party dependency notices, corrective actions, and approved exception decisions.
 - **Validate and limit:** Trace a selected reliance inquiry, incident, or exercise to its source record, accountable owner, escalation decision, communication path, corrective action, and retention reference. This cannot determine liability, reporting duty, legal reliance, sufficiency of notice, or regulator-facing conclusions.
-- **AI and trigger:** AI may correlate approved, minimized records and flag overdue actions or absent owners. Humans decide notification, legal advice, risk acceptance, external statements, and retention changes. Review quarterly and after a material incident, reliance dispute, provider notice, or legal/source update.
+- **AI and trigger:** AI may correlate approved, minimized records and flag overdue actions or absent owners. Humans decide notification, legal advice, risk acceptance, external statements, and retention changes. Review on the agreed schedule and after a material incident, reliance dispute, provider notice, or legal/source update.
 
 
 ## Cadence and renewal

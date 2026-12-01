@@ -5,10 +5,7 @@
 ## Source and applicability
 
 Use the [BSI 200-4 publication](https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Grundschutz/BSI_Standards/standard_200_4.pdf?__blob=publicationFile&v=8).
-Checked 2026-09-04: indexed official material identifies version 1.0, May 2023,
-replacing 100-4, and distinguishes the final version from community drafts. Direct
-PDF retrieval returned 403; full source/current-edition verification remains
-pending. Do not treat older 100-4 training pages as verified 200-4 instructions.
+Confirm the adopted 200-4 edition and whether the organisation is building a reactive, developing or standard BCMS. Apply the steps marked for its stage in the standard. Keep procedures inherited from 100-4 identifiable until evaluated against the selected stage. [BSI Standard 200-4, § 2.6](https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Grundschutz/BSI_Standards/standard_200_4.pdf?__blob=publicationFile&v=8#page=39)
 See the [author record](../refresh-reviews/bsi-standard-200-4.md).
 
 Pin the source and approved continuity scope before using detailed definitions,
@@ -53,6 +50,10 @@ authority and are never sent as an unmarked exercise.
 | 6. Observe execution | Authorised operators run approved exercises; AI records permitted observations and timestamps. | Actual outcomes, failed paths and untested assumptions retained. |
 | 7. Correct and retest | Owners resolve findings through approved work; reviewer repeats affected scenarios. | Finding/change/retest trail with residual gaps. |
 | 8. Review and renew | Leadership reviews capability, unresolved risks and changes; continuity updates the next queue. | Approved decisions and current plans, with prior versions preserved. |
+
+### Prove recovery of a critical process end to end
+
+Choose the BCM development stage and identify its deliverables. Reconcile process priorities, maximum tolerable disruption, recovery targets and dependencies in the impact analysis. Supply an exercise that loses a dependency, compare achieved recovery with the approved target and assign corrective actions and a repeat exercise. Label any measures deferred to a later stage. [Source for this decision](https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Grundschutz/BSI_Standards/standard_200_4.pdf?__blob=publicationFile&v=8)
 
 ## Evidence and test plan
 

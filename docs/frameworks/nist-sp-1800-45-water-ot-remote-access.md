@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 1800-45](https://csrc.nist.g
 
 **Water OT remote-access decision and exercise record.** Trace one approved vendor remote-maintenance session to authorization, session evidence, expiration and operator oversight. Confirm emergency shutdown and local fallback with water operations.
 
+Have the treatment operator verify how local operation and safety controls remain available when remote access or its identity service fails. Retain the recovery decision and the procedure for re-enabling access. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1800-45.pdf)
+
 ## Engagement focus
 
 Manage a year-round engagement for remote access to water and wastewater operational technology that protects service continuity and safety while retaining clear accountability. Connect the operational environment, facilities, processes, remote-access paths, identities, vendors, communications links, architecture decisions, safeguards, monitoring, emergency procedures, maintenance, and evidence. Treat representative architectures and technical configurations as inputs to local engineering and risk decisions, not as automatically deployable designs.
@@ -40,7 +42,7 @@ If the source records disagree with the water OT remote-access decision and exer
 
 ## Cadence and renewal
 
-Reconcile material remote-access paths and owners quarterly, review changes and anomalies promptly, exercise contingency access during the year, and conduct an annual governance and safety review. Confirm which dates the governing source or agreement makes binding.
+Reconcile material remote-access paths and owners on the agreed schedule, review changes and anomalies promptly, exercise contingency access under the approved exercise plan, and conduct a scheduled governance and safety review.
 
 ## Completion and handoff
 

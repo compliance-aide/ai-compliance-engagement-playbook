@@ -8,6 +8,10 @@
 
 **Operational-technology security assessment.** Identify the control-system boundary and critical process. Reconcile approved change or access records with asset ownership and operating evidence under plant safety restrictions.
 
+### Apply the OT overlay to the actual industrial boundary
+
+Start with the OTCC source and its referenced edition of ECC. If current governance cites a newer ECC edition, reconcile the references before assessing either baseline. Trace a representative supplier access or maintenance record through the operator’s authorization, safety constraints and review. Record limitations for restricted equipment. [Source for this decision](https://nca.gov.sa/en/regulatory-documents/controls-list/otcc/)
+
 ## Engagement focus
 
 Maintain an industrial-control-system evidence record: asset and network boundaries, process and safety ownership, authorized access paths, service and supplier dependencies, change and maintenance decisions, monitoring and incident records, recovery readiness, and remediation evidence. Treat OT availability and safety constraints as design inputs that require accountable operational review; do not direct changes based only on an evidence gap.
@@ -45,7 +49,7 @@ If the **Access, maintenance-change, and monitoring package** workpaper lacks th
 
 ## Cadence and renewal
 
-Review continuously across material changes and conduct a documented annual engagement review. Confirm which dates the governing source or agreement makes binding.
+Review continuously across material changes and conduct a documented annual engagement review.
 
 ## Completion and handoff
 

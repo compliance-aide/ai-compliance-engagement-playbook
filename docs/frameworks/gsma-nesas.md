@@ -36,6 +36,10 @@ Use the [agent runbook](../agent-runbook.md). Record vendor/legal entity, produc
 6. **Resolve changes and findings.** Track remediation, changed binaries/components, process deviations and retests with evaluator decisions on scope where required. Output: change lineage; do not assume a patch inherits an earlier result or automatically invalidates it without the applicable decision.
 7. **Review and hand off.** Reconcile final release claims with authoritative process and product records. Give reviewers full gaps/disagreements and route market/release decisions to their owners. Output: approved claim and decision packet with exact limits.
 
+### Reconcile product evaluation with the audited development process
+
+Obtain the vendor process audit scope and the accredited laboratory’s product evaluation against the relevant 3GPP security assurance specification. Compare product class, release and build with the procured equipment. Record any later change requiring the scheme owner or laboratory to decide whether the existing assessment can be reused. [Source for this decision](https://www.gsma.com/solutions-and-impact/technologies/security/wp-content/uploads/2021/02/FS.14-NESAS-Security-Test-Laboratory-Accreditation-v2.0.pdf#page=11)
+
 ## Evidence and test plan
 
 Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).

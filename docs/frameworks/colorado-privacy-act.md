@@ -8,7 +8,7 @@ Maintain processing and vendor maps, rights, notices, consent, universal-opt-out
 
 ## Roles
 
-Counsel validates scope; independent reviewers test user outcomes and evidence. AI compares releases and tags to inventories, but cannot make coverage or signal conclusions or approve assessments. Review quarterly and annually.
+Counsel validates scope; independent reviewers test user outcomes and evidence. AI compares releases and tags to inventories, but cannot make coverage or signal conclusions or approve assessments. The engagement owner sets review dates from the risks, changes and commitments in scope.
 
 ## Source and applicability
 
@@ -34,6 +34,10 @@ Follow the [agent runbook](../agent-runbook.md). Name privacy, legal, product, e
 | 6. Evaluate elevated-risk processing | Owners assemble assessment inputs and amended-law facts; qualified reviewers decide required assessments and treatment. | Source-linked decisions and approved actions; an assessment template alone is not a completed assessment. |
 | 7. Remediate and retest | Operational owners correct approved issues and obtain processor evidence; reviewers repeat affected journeys. | Observed correction across the affected systems, with remaining copies or recipients disclosed. |
 | 8. Review and maintain | Privacy leadership approves responses and claims, preserves receipts and assigns future checks. | Reviewable package with open issues, current source versions and change triggers. |
+
+### Check a new purpose introduced after collection
+
+Select a new secondary use of an existing dataset. Compare it with the specific purpose communicated at collection, and obtain the controller’s compatibility analysis. Where consent is required, verify an affirmative choice before the new use starts and test how withdrawal affects recipients. For a website that sells data or uses targeted advertising, test a recognised opt-out signal before and after a logged-in session and reconcile subsequent transfers. [Colorado Attorney General on controller duties, consent and universal opt-outs](https://coag.gov/resources/colorado-privacy-act/)
 
 ## Failure branches and decisions
 
@@ -65,7 +69,7 @@ Read and map the admitted evidence using the [two-pass evidence review](../two-p
 
 - **Request and owner:** Human-approved assessment/risk inputs for relevant processing; processor diligence and instruction records; security-operation references; exception and remediation decisions; management review; source-change watch; and retest results.
 - **Validate and limit:** Trace a selected assessment input, processor change, or remediation item to factual basis, accountable authority, limitation, action owner, due date, and retest. This supports a reviewable governance record; it cannot decide assessment obligations, accept risk, determine cure/enforcement posture, or make a compliance conclusion.
-- **AI and trigger:** AI may assemble source-linked packets and flag stale approvals. Legal, privacy, security, and leadership humans approve risk, contracts, representations, and closure. Review quarterly and renew scope annually.
+- **AI and trigger:** AI may assemble source-linked packets and flag stale approvals. Legal, privacy, security, and leadership humans approve risk, contracts, representations, and closure. Revisit the scope when the processing, services or governing commitments change and at the review date set by the owner.
 
 
 ## Cadence and renewal

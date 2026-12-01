@@ -45,6 +45,8 @@ If the **Secure design, verification, and vulnerability-response package** workp
 
 ## Cadence and renewal
 
+**Maintain an issued certification.** Have the manufacturer match any requirement-change announcement in myUL to the file, product and standard. Obtain UL’s status letter, record whether re-evaluation is needed and calendar its sample or information cutoff and effective date. Retain the resulting status for the specific product before repeating its prior claim. [UL certification requirement changes](https://www.ul.com/resources/apps/certification-requirement-changes)
+
 Reassess at design and release changes and retain human approvals for every product statement. Confirm which dates the governing source or agreement makes binding.
 
 ## Completion and handoff

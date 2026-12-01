@@ -24,6 +24,8 @@ Product, engineering, and security owners approve application decisions; indepen
 
 ## Before starting
 
+**Check the scope of the work.** Identify whether each application was developed internally, bought or outsourced. For an externally built application, allocate development evidence to the supplier and verify the organization’s own acceptance, release and operating responsibilities. [ISO published scope](https://www.iso.org/standard/44378.html)
+
 Request the application requirements, security controls, build and release evidence. Record their owners, scope and period in the [agent runbook](../agent-runbook.md).
 
 ## Evidence and test plan
@@ -38,7 +40,7 @@ If the source records disagree with the release control and verification workpap
 
 ## Cadence and renewal
 
-Review each release cycle and annually. Confirm which dates the governing source or agreement makes binding.
+Review each material release and schedule follow-up against the application risk. Confirm which dates the governing source or agreement makes binding.
 
 ## Completion and handoff
 

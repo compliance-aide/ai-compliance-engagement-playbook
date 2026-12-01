@@ -10,6 +10,10 @@ ASVS 5.0.0 is the published stable baseline checked here. Include the version pr
 
 **Application verification planning.** Pin the ASVS version, verification level, application release and applicable requirement identifiers. Match an observed control to the correct version and environment; assign unsupported or failed assertions for remediation and retest.
 
+### Keep the verification claim reproducible
+
+Identify the release and agreed ASVS level, select each applicable requirement with a version-qualified identifier, and retain evidence or a reasoned exclusion. Scope the claim to the assessed application build and dependencies. Where the assessor lacks a needed source or test result, retain an unverified requirement in the report. [Source for this decision](https://asvs.owasp.org/)
+
 ## Engagement focus
 
 Have a human select assurance scope and version-pin the authorized source. Link locally approved verification work to components and releases, preserve evidence provenance and change impact, retest meaningful changes, and govern exceptions through accountable risk decisions.
@@ -38,7 +42,7 @@ Read and map the admitted evidence using the [two-pass evidence review](../two-p
 
 ### Exception, release, and recurring-assurance record
 
-- **Request and owner:** Time-bound exception/risk decisions, compensating-design rationale, release approval evidence, dependency/security-monitoring inputs, and annual program review from accountable security, engineering, and risk owners.
+- **Request and owner:** Time-bound exception/risk decisions, compensating-design rationale, release approval evidence, dependency/security-monitoring inputs, and scheduled program review from accountable security, engineering, and risk owners.
 - **Validate and limit:** Inspect a selection for expiry, approver, affected scope, follow-up, and release linkage. This supports accountable exception handling; it cannot endorse compensating measures or show continuing security.
 
 ## Failure branches and decisions
@@ -47,7 +51,7 @@ If the **Authorized verification and remediation chain** workpaper lacks the req
 
 ## Cadence and renewal
 
-Review each material release and refresh annually. Confirm which dates the governing source or agreement makes binding.
+Review each material release and refresh on the agreed schedule.
 
 ## Completion and handoff
 

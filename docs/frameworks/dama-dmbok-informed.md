@@ -8,7 +8,7 @@ Maintain enterprise data domains, authoritative sources, governance decisions, s
 
 ## Roles
 
-Data owners approve definitions and corrections; independent reviewers test stewardship evidence. AI enriches catalogs and flags duplicates, but cannot ingest restricted DMBOK material, accept risk, or certify. Review quarterly and annually.
+Data owners approve definitions and corrections; independent reviewers test stewardship evidence. AI enriches catalogs and flags duplicates, but cannot ingest restricted DMBOK material, accept risk, or certify. The engagement owner sets review dates from the risks, changes and commitments in scope.
 
 ## Source and applicability
 
@@ -34,6 +34,10 @@ Follow the [agent runbook](../agent-runbook.md). Identify business data owners, 
 | 6. Correct the cause | Owners approve source/process changes and downstream repair plans. | Impact analysis, change authorization and affected consumers; no silent overwriting of authoritative records. |
 | 7. Verify the result | Reviewers repeat the approved rules and trace corrected data through downstream uses. | Before/after evidence using comparable populations and rules, plus unresolved historical effects. |
 | 8. Govern and sustain | Owners review outcomes, sharing/retention decisions and recurring issues. | Approved stewardship handoff, monitoring owners and renewal triggers; maturity claims require separate supported methodology. |
+
+### Decide whether the requested outcome is an organizational assessment or an individual credential
+
+For an organizational review, name the data domain, owner, steward, decisions and measure of improvement. Use the body of knowledge to plan the work and require independent operating evidence. If the request is for an individual CDMP credential, route the individual to DAMA’s examination and certification program. [Source for this decision](https://dama.org/certification/about-cdmp-certification/)
 
 ## Failure branches and decisions
 
@@ -62,11 +66,11 @@ Read and map the admitted evidence using the [two-pass evidence review](../two-p
 - **Validate and limit:** Inspect a selected data issue from detection through impact assessment, assigned steward, correction/change record, and retest or documented exception. This supports a bounded account of issue handling; it cannot prove data accuracy, complete lineage, or compliant retention.
 - **AI and trigger:** AI may index sanitized quality metadata and flag unresolved ownership or aged issues; it cannot change data, select thresholds, authorize deletion, or approve a correction. Humans approve remediation and lifecycle decisions. Refresh after a quality failure, source/interface change, privacy/security event, or retention-rule change.
 
-### 3. Governance, sharing, and annual stewardship review
+### 3. Governance, sharing, and scheduled stewardship review
 
-- **Request and owner:** Governance meeting records, access/sharing decision references, supplier or consumer data agreements where authorized, metrics, unresolved exceptions, and quarterly/annual stewardship reviews from governance, privacy, security, and business owners.
+- **Request and owner:** Governance meeting records, access/sharing decision references, supplier or consumer data agreements where authorized, metrics, unresolved exceptions, and stewardship reviews from governance, privacy, security, and business owners.
 - **Validate and limit:** Trace a selected sharing or stewardship exception to approved purpose, authority, conditions, review date, and resulting action. This can support accountable oversight; it cannot determine legal permission, contractual sufficiency, or certify data management maturity.
-- **AI and trigger:** AI may prepare a source-linked review packet and flag stale approvals. Legal and human governance authorities approve sharing, exceptions, risk acceptance, and external claims. Review quarterly and renew the stewardship record annually.
+- **AI and trigger:** AI may prepare a source-linked review packet and flag stale approvals. Legal and huma governance authorities approve sharing, exceptions, risk acceptance, and external claims. Review and refresh the stewardship record under the approved plan.
 
 
 ## Cadence and renewal

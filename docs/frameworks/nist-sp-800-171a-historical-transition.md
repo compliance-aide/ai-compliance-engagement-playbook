@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 800-171A](https://csrc.nist.
 
 **Version-aware assessment history and retest plan.** Check the contract method and revision before reusing an old determination. Map legacy assessment objects to the exact requirement, evidence period and actual system, then flag differences needing new tests.
 
+For an active agreement invoking the June 2018 procedure, use that edition’s determination statements. For a move to Revision 3, reconcile objective changes and evidence limitations before accepting a prior result. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-171a.pdf)
+
 ## Engagement focus
 
 Use this guide only where prior assessment workpapers, a customer request, a contract, or a remediation record expressly cites the withdrawn assessment publication. Preserve the cited edition, scope and CUI boundary, assessment objectives and evidence, assessor identity and independence information, findings, remediation history, and any contractual reporting context. Do not recast historical results as current Revision 3 assessment results. Maintain a transition register linking prior assessment artifacts to the current method, accountable owners, evidence refresh actions, and unresolved authority or customer decisions.
@@ -38,7 +40,7 @@ If the source records disagree with the version-aware assessment history and ret
 
 ## Cadence and renewal
 
-Review retained assessment dependencies, scope changes, evidence age, remediation, and transition actions quarterly and after material change. Before annual renewal, an independent reviewer samples the historical assessment trail and transition record for traceability and accurate version labels. Confirm which dates the governing source or agreement makes binding.
+Review retained assessment dependencies, scope changes, evidence age, remediation, and transition actions on the agreed schedule and after material change. At the scheduled review, an independent reviewer samples the historical assessment trail and transition record for traceability and accurate version labels.
 
 ## Completion and handoff
 

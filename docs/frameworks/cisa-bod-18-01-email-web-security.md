@@ -8,11 +8,13 @@
 
 Use the [CISA directive 18-01](https://www.cisa.gov/sites/default/files/bod-18-01.pdf) and confirm the instrument adopted by the customer.
 
+Check all second-level agency domains, including non-sending domains, and verify the final DMARC policy after the historical rollout. Reconcile mail STARTTLS, SPF/DMARC, aggregate report delivery and public HTTPS/HSTS obligations to separate populations and exceptions. [Source for this check](https://www.cisa.gov/sites/default/files/bod-18-01.pdf#page=3)
+
 ## Source and applicability
 
 Start with [CISA's directive index](https://www.cisa.gov/news-events/directives), the [original BOD 18-01](https://www.cisa.gov/sites/default/files/bod-18-01.pdf), its [published exception](https://www.cisa.gov/sites/default/files/18-01-exception.pdf), and current agency direction. The original directive was issued October 16, 2017 and addresses federal email and publicly accessible web services. Its implementation clocks ran from issuance or specified events; starting this engagement does not restart them. Agency authority must resolve applicability, amendments, exceptions and current reporting channels. Do not assume a private provider is directly subject merely because it hosts a federal service; record its contractual responsibilities separately.
 
-The original required-action areas include mail transport protection, domain authentication and reporting, and HTTPS/HSTS and protocol/cipher treatment for web services. The original DMARC rollout progressed from monitoring to rejection; monitoring alone is not the final target. Exact technical criteria and any exception must be verified from current authorized direction before judging or changing a service. Full source and exception retrieval was unavailable during drafting; do not treat this guide as a verified configuration baseline.
+The original required-action areas include mail transport protection, domain authentication and reporting, and HTTPS/HSTS and protocol/cipher treatment for web services. The original DMARC rollout progressed from monitoring to rejection; monitoring alone is not the final target. Exact technical criteria and any exception must be verified from current authorized direction before judging or changing a service. For each claimed exception, obtain the applicable approval and its scope before treating the service as exempt.
 
 ## Engagement focus
 

@@ -13,7 +13,7 @@ Track legal changes, collection, sharing, sensitive/minor-data, automated-decisi
 
 ## Roles
 
-Operators maintain the record; independent reviewers test end-to-end experiences and evidence. AI flags declared-versus-observed drift, but cannot judge coverage, minors’ status, or compliance. Review quarterly and annually.
+Operators maintain the record; independent reviewers test end-to-end experiences and evidence. AI flags declared-versus-observed drift, but cannot judge coverage, minors’ status, or compliance. The engagement owner sets review dates from the risks, changes and commitments in scope.
 
 ## Source and applicability
 
@@ -39,6 +39,10 @@ Follow the [agent runbook](../agent-runbook.md). Name the legal, privacy, produc
 | 6. Evaluate profiling and assessments | Qualified owners review decision use, consumer-review routes and assessment triggers using current law. | Human-approved assessment and workflow decisions supported by evidence; a model card is not a completed assessment. |
 | 7. Remediate and retest | Owners implement approved fixes and verify processor actions and downstream data effects. | Retest evidence with incomplete recipients or channels retained as gaps. |
 | 8. Review and sustain | Independent reviewers challenge scope and closure; authorized humans approve responses and representations. | Reviewed package, verified delivery where authorized, open decisions and source-watch dates. |
+
+### Retire obsolete scope exemptions in the workpaper
+
+For a small-volume company, inspect whether it processes covered sensitive data or offers consumers’ personal data for sale in trade or commerce. Preserve the preceding calendar year, the payment-transaction exclusion applicable to the volume calculation, exemptions and the effective text for the entity. Keep a separate dated determination for each statutory route. Review the preceding-year workpaper when processing scope or the legal definition changes. [Connecticut General Statutes §§42-516–42-518](https://www.cga.ct.gov/2026/sup/chap_743jj.htm)
 
 ## Failure branches and decisions
 

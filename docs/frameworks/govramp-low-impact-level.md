@@ -34,6 +34,10 @@ Apply the [agent runbook](../agent-runbook.md). Obtain the level decision, gover
 6. **Reconcile findings and changes.** Connect each observation to remediation, authorized decisions and retests on affected components. Reopen categorization when new data or service consequences challenge the approved Low decision. Output: finding/change register without automatic promotion or demotion by AI.
 7. **Review and hand off.** Provide full evidence, source gaps and disagreements to the reviewer and designated program authorities. Output: decision packet with separate assessment, submission, status and buyer-acceptance records.
 
+### Compare the buyer’s Low determination with the offering
+
+Reconcile data types, customer responsibilities, interconnections and the actual listing for the purchased service. If the buyer introduces a higher-impact workload, reopen the impact decision before relying on the Low package. Preserve the status-specific independent review and monitoring evidence. [Source for this decision](https://govramp.org/faqs)
+
 ## Evidence and test plan
 
 Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).

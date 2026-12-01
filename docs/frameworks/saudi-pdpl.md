@@ -10,6 +10,10 @@ Article 24 of the Implementing Regulation ties the authority’s 72-hour notific
 
 **Controller privacy and breach assessment.** Map purposes, legal basis, controllers and cross-border transfers. Document awareness, potential harm and the Article 24 reporting decision from a redacted event, plus any affected-person communication.
 
+### Preserve incomplete and parallel breach notices
+
+When a qualifying initial report lacks details, record what the controller knew, outstanding facts and reasons for delay, and send the remaining information as soon as possible. Preserve a copy of the report and corrective measures. Assess without-undue-delay plain-language notice to the data subject under its distinct harm or rights condition. Check separate National Cybersecurity Authority or sector reporting so one authority receipt cannot close the other duty. [Implementing Regulation, Art. 24](https://sdaia.gov.sa/en/SDAIA/about/Documents/ImplementingRegulation.pdf)
+
 ## Engagement focus
 
 Maintain a data map and controller/processor roles, plus evidence for notices, purpose, minimization, security, rights, retention, sharing, foreign transfers, and incident handling. Test selected routes and vendors independently.
@@ -34,7 +38,7 @@ If the source records disagree with the incident awareness and reporting decisio
 
 ## Cadence and renewal
 
-Review quarterly and renew scope annually. Confirm which dates the governing source or agreement makes binding.
+Revisit the scope when the processing, services or governing commitments change and at the review date set by the owner.
 
 ## Completion and handoff
 

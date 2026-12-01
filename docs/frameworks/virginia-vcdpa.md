@@ -8,6 +8,10 @@
 
 **Consumer privacy program.** Scope the controller and exemptions and select a processing activity requiring an assessment. Trace a rights request, opt-out or appeal through the processor and response record.
 
+### Trace refusal to the appeal decision
+
+Calculate the first response within 45 days, preserving any reasonably necessary extension notice and reason issued in that initial period. Link a refusal to accessible instructions for appeal. The appeal owner has 60 days from its receipt for the written outcome and explanation. On denial give the consumer the available online or alternative means to contact the Attorney General. Test that shutting the initial ticket leaves the appeal route usable. [Virginia Code §59.1-577(B)–(C)](https://law.lis.virginia.gov/vacode/title59.1/chapter53/section59.1-577/)
+
 ## Engagement focus
 
 Counsel records changes; operators refresh data, purpose, recipient, retention, sensitive-data, rights, appeals, notices, consent, opt-out, assessment, and processor evidence.
@@ -45,7 +49,7 @@ If the **Consent, rights, and appeal-operation package** workpaper lacks the req
 
 ## Cadence and renewal
 
-Review quarterly and annually. Confirm which dates the governing source or agreement makes binding.
+The engagement owner sets review dates from the risks, changes and commitments in scope.
 
 ## Completion and handoff
 

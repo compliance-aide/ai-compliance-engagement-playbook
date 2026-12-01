@@ -8,6 +8,8 @@
 
 Publisher record checked December 1, 2026. [FIPS 198-1](https://csrc.nist.gov/pubs/fips/198-1/final), published July 2008. NIST’s published notice describes a proposed withdrawal and transfer of material to SP 800-224. Confirm final disposition before treating the change as effective.
 
+Reconcile which parties share the authentication key and what a verified tag proves about that group. Document key exposure, replacement and verification of messages spanning rotation. [Source for this check](https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.198-1.pdf)
+
 ## Engagement focus
 
 Manage the approved use of keyed-hash message authentication across in-scope applications, interfaces, APIs, services, devices, and suppliers. Maintain traceability from business purpose and protected message flow to owner, implementation or module, key lifecycle reference, verification behavior, deployment environment, change history, exceptions, and current standards-status review. A passing test, successful verification, or provider statement is evidence to assess; it does not prove secure implementation, correct key handling, complete coverage, validation, or compliance.

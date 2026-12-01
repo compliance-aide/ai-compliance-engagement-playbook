@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 800-30 Rev. 1](https://csrc.
 
 **Risk assessment and uncertainty register.** Define the scenario, assessment level, threat events, predisposing conditions, likelihood and impact assumptions. Challenge an unsupported estimate and link the residual risk to the decision owner.
 
+Maintain the full risk-assessment cycle from preparation through conduct, communication and maintenance. Set a trigger for revising a reported likelihood or impact when the environment or available evidence changes. [Source for this check](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-30r1.pdf)
+
 ## Engagement focus
 
 Maintain assessment purpose, scope, assets, assumptions, threat and weakness inputs, impact rationale, uncertainty, treatment decisions, residual-risk approvals, and update triggers.
@@ -36,7 +38,7 @@ If the source records disagree with the risk assessment and uncertainty register
 
 ## Cadence and renewal
 
-Refresh on material change and review annually. Confirm which dates the governing source or agreement makes binding.
+Refresh on material change and review on the agreed schedule.
 
 ## Completion and handoff
 

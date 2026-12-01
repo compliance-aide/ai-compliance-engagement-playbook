@@ -50,6 +50,12 @@ A text-only agent drafts exact evidence requests and expected observations. A to
 | 7. Remediate and retest | Owners address defects and verify affected behavior. | Retest receipts, unchanged unresolved findings and explicit risk decisions. |
 | 8. Report and renew | Management reviews the bounded outcome and next actions. | Approved internal report and separately authorized external reporting where applicable. |
 
+### Reconcile the annual test population and client notices
+
+For entities within Article 24(6), excluding microenterprises, list every ICT system and application supporting a critical or important function and reconcile that list to appropriate dated tests at least yearly. Trace uncovered systems, deficiencies and corrective retests to the accountable owner. Separately check Article 11(6) continuity and response/recovery plan exercises, including substantive changes to systems supporting critical or important functions. Distinguish any Article 16 simplified-framework route at scoping.
+
+When a major ICT incident affects clients’ financial interests, the financial entity informs clients without undue delay once aware, including mitigation measures taken. Track affected clients and delivery in parallel with the competent-authority reports. An outsourced reporting arrangement still needs evidence of both routes. [DORA, Arts. 11(6), 16, 19(3) and 24(6)](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022R2554)
+
 ## Incident work record
 
 Capture detection, awareness, classification and reporting events separately, with timestamp, timezone, source and decision owner. Legal/incident owners supply the applicable classification method and reporting clocks. Evaluate the actual event facts against that method; do not equate an internal severity label with regulatory classification.
@@ -89,7 +95,7 @@ Read and map the admitted evidence using the [two-pass evidence review](../two-p
 
 - **Request and owner:** Procurement, legal, ICT risk, and executive owners provide third-party inventories, due-diligence and contract-governance records, concentration considerations, exit/continuity plans, exceptions, leadership reporting, and action tracking.
 - **Validate and limit:** Trace a selected provider relationship to owner, service dependency, review cadence, limitation, decision authority, and follow-up. This does not approve a provider, interpret regulatory duties, or accept residual risk.
-- **AI and trigger:** AI may flag expiring reviews, missing owners, and overdue actions. Authorized humans approve provider decisions, risk acceptance, and regulatory representations. Review quarterly and before material outsourcing or renewal decisions.
+- **AI and trigger:** AI may flag expiring reviews, missing owners, and overdue actions. Authorized humans approve provider decisions, risk acceptance, and regulatory representations. Review on the agreed schedule and before material outsourcing or renewal decisions.
 
 ## Cadence and renewal
 

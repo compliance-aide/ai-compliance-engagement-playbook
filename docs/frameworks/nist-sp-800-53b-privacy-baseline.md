@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 800-53B](https://csrc.nist.g
 
 **Privacy baseline and disposition register.** Identify PII processing and privacy risks with the privacy official. Review the privacy baseline independently of the security impact level and trace the applicable controls to processing evidence.
 
+For systems that process PII, start with the cross-impact privacy baseline and document tailoring with the privacy official. Compare against security selections to assign common evidence and identify privacy duties still uncovered. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53B.pdf)
+
 ## Engagement focus
 
 Maintain an accountable privacy-baseline engagement for systems and activities that process personally identifiable information within the organization’s applicable authority context. Keep a controlled record of processing purposes, system and data boundaries, privacy roles, shared and inherited capabilities, suppliers, notices and external commitments, impact and risk artifacts, tailoring or overlay decisions, and material changes. Treat the baseline as a structured starting point: legal applicability, privacy risk, authorization, and acceptance decisions remain separate human decisions.
@@ -38,7 +40,7 @@ If the source records disagree with the privacy baseline and disposition registe
 
 ## Cadence and renewal
 
-Review the processing boundary, baseline rationale, inherited claims, tailoring, exceptions, and open findings quarterly and after material change. Before annual renewal, an independent reviewer samples the applicability record and evidence trail; auditors test support for decisions without determining legal obligations, selecting the baseline, accepting risk, or attesting for management. Confirm which dates the governing source or agreement makes binding.
+Review the processing boundary, baseline rationale, inherited claims, tailoring, exceptions, and open findings on the agreed schedule and after material change. At the scheduled review, an independent reviewer samples the applicability record and evidence trail; auditors test support for decisions without determining legal obligations, selecting the baseline, accepting risk, or attesting for management.
 
 ## Completion and handoff
 

@@ -14,6 +14,8 @@ Publisher record checked December 1, 2026. [NIST SP 800-82 Rev. 3](https://csrc.
 
 **OT risk, safety and control assessment.** Map physical process, safety constraints and dependencies to OT zones, responsible operators and approved safeguards. Review evidence of safe maintenance, response and recovery without changing a live process.
 
+Obtain operator approval for assessing a safeguard in a safety-critical process. Use vendor evidence, safe demonstrations or maintenance-window observations and record where evidence does not cover live operation. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-82r3.pdf)
+
 ## Engagement focus
 
 Start with safety, physical-process, and operating constraints. Maintain an
@@ -42,7 +44,7 @@ If the source records disagree with the OT risk, safety and control assessment, 
 
 ## Cadence and renewal
 
-Review throughout the year with annual operations-and-safety signoff. Confirm which dates the governing source or agreement makes binding.
+Review throughout the year with annual operations-and-safety signoff.
 
 ## Completion and handoff
 

@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 1800-24](https://csrc.nist.g
 
 **PACS data-flow and clinical continuity record.** Trace a representative imaging study through modality, PACS, archive and clinical access paths. Validate access records, emergency availability and downtime recovery with clinical owners.
 
+Check which imaging dependencies must operate during clinical downtime and who restores them. Ask clinical staff to verify both retrieval of a prior image and access by the intended clinician in a recovery exercise. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1800-24.pdf)
+
 ## Engagement focus
 
 Manage a year-round cybersecurity engagement for picture archiving and communication systems and their connected imaging ecosystem. Connect clinical workflows, patient-image data, PACS components, image modalities, archives, cloud or vendor services, identities, interfaces, data flows, access, configuration, monitoring, continuity dependencies, incidents, and evidence. Treat a reference architecture, scan result, log, or vendor statement as assessment input—not proof of safe clinical operation, adequate privacy protection, or compliance.
@@ -53,7 +55,7 @@ If the **Access, configuration, and continuity package** workpaper lacks the req
 
 ## Cadence and renewal
 
-Reconcile material components, interfaces, owners, and vendors quarterly; review safety-relevant changes promptly; exercise downtime or recovery scenarios during the year; and conduct an annual governance review. Confirm which dates the governing source or agreement makes binding.
+Reconcile material components, interfaces, owners, and vendors on the agreed schedule; review safety-relevant changes promptly; exercise downtime or recovery scenarios under the approved exercise plan; and conduct a governance review.
 
 ## Completion and handoff
 

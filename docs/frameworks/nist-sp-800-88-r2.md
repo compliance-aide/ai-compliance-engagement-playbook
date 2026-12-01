@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 800-88 Rev. 2](https://csrc.
 
 **Media sanitization decision and certificate.** For each retired media type, match data sensitivity and reuse/disposal destination to the chosen sanitization method. Independently review validation and inventory disposition before release.
 
+Separate verification that sanitization ran from validation that the outcome is adequate for the data sensitivity and destination. Before release, document the method, both determinations and disposition or reprocessing on the certificate. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r2.pdf#page=33)
+
 ## Engagement focus
 
 Operate a governed media-sanitization program for in-scope storage, devices, removable media, cloud or supplier media responsibilities, and disposition channels. Maintain traceability from asset and data sensitivity through custody, approved disposition decision, authorized technique, execution evidence, verification, certificate or record of completion, exceptions, supplier handoff, and retention. An asset ticket, erase log, destruction certificate, or vendor statement is evidence to assess; it does not prove the target data is unrecoverable, every copy was in scope, lawful retention obligations were met, or compliance.
@@ -51,7 +53,7 @@ If the **Authorized execution and verification package** workpaper lacks the req
 
 ## Cadence and renewal
 
-Reconcile retiring assets, media, and supplier responsibilities quarterly; review incomplete dispositions, exceptions, verification failures, legal holds, supplier performance, and unresolved risks at least quarterly; and complete an annual management review after material technology, supplier, data-classification, retention, or regulatory changes. Before annual renewal, an independent reviewer samples assets from custody through approved disposition and verification evidence; auditors test the evidence trail without erasing or destroying media, releasing legal holds, approving disposal, accepting risk, or attesting for management. Confirm which dates the governing source or agreement makes binding.
+Reconcile retiring assets, media, and supplier responsibilities under the operating plan; review incomplete dispositions, exceptions, verification failures, legal holds, supplier performance, and unresolved risks on the agreed schedule; and complete a management review after material technology, supplier, data-classification, retention, or regulatory changes. At the scheduled review, an independent reviewer samples assets from custody through approved disposition and verification evidence; auditors test the evidence trail without erasing or destroying media, releasing legal holds, approving disposal, accepting risk, or attesting for management.
 
 ## Completion and handoff
 

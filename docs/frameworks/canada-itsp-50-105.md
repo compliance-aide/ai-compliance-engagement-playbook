@@ -35,6 +35,10 @@ Follow the [agent runbook](../agent-runbook.md). Create bounded work items with 
 | 7. Verify the decision | Authorized owner records the actual decision; coordinator reads back scope, conditions, dates and version from the permitted destination. | Separate prepared, decided and recorded states. Operational deployment still follows its own release approval. |
 | 8. Maintain authorization inputs | Service owner tracks changes, incidents, provider reports and decision conditions; assessor identifies affected requirements and needed reassessment. | Owned monitoring and decision queue; no automatic renewal from an unchanged dashboard. |
 
+### Split cloud assessment evidence by responsibility
+
+Obtain the vendor’s assessment results for the exact service and region. Separately test the department’s configuration, integration and monitoring. Reconcile the residual risks for both before the authorizing official decides whether and on what conditions the configured service can operate. [Source for this decision](https://www.cyber.gc.ca/sites/default/files/cyber/publications/ITSP.50.105-e.pdf#page=32)
+
 ## Evidence and test plan
 
 Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).

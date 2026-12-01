@@ -34,6 +34,10 @@ Record entity, processing scope, systems, channels, locations, recipients, proce
 6. **Handle failures and incidents.** Preserve chronology and evidence, contain only within authorization, and escalate suspected unlawful disclosure, doxxing, complaints and failed controls. The privacy/legal owner decides notification or other legal actions using current rules. Record prepared, approved, sent and received states separately.
 7. **Retest and hand off.** Assign each defect an owner, due date and required closure evidence. Retest actual behavior and affected downstream paths. Record residual uncertainty and approved next steps; a task marked closed does not establish compliance.
 
+### Calendar a data access request under §§ 19–21
+
+Record when the data user received the request, identity verification, locating the data and any applicable refusal ground. Ordinarily supply access within 40 days. If timely compliance is impossible, check the required written explanation within that period and complete the response as soon as practicable. Keep refusal reasons, dates and communications. [Source for this decision](https://www.pcpd.org.hk/english/data_privacy_law/code_of_practices/files/hrdesp_e.pdf#page=50)
+
 ## Evidence and test plan
 
 Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).
@@ -56,7 +60,7 @@ Maintain complete population accounting for collection routes, purposes, request
 
 - **Request and owner:** Procurement, security, privacy, legal, and leadership owners provide processor/due-diligence records, instructions, access-security references, change reviews, incident/exercise timelines, communications approvals, remediation/retest evidence, and management decisions.
 - **Validate and limit:** Inventory all scoped processors, changes, security events and remediation items; trace each applicable record to source evidence, human authority, action owner, and retest. This supports accountable oversight; it cannot prove processor performance, determine notification, accept risk, or conclude compliance.
-- **AI and trigger:** AI may flag expired assurance or unresolved actions in approved metadata. Humans approve contracts, communications, risk decisions, and closure. Refresh after a processor change, incident, failed test, or annual review.
+- **AI and trigger:** AI may flag expired assurance or unresolved actions in approved metadata. Humans approve contracts, communications, risk decisions, and closure. Refresh after a processor change, incident, failed test, or scheduled review.
 
 
 ## Failure branches and decisions

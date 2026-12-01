@@ -8,7 +8,7 @@ Maintain product scope, intended use, development and lifecycle evidence, config
 
 ## Roles
 
-Product and security leaders validate evidence; certification bodies and independent reviewers make scheme decisions and test readiness. AI may link authorized artifacts and flag stale claims, but cannot certify, select an assurance level, issue a declaration, approve a release, or submit a certification artifact. Review before material releases and annually.
+Product and security leaders validate evidence; certification bodies and independent reviewers make scheme decisions and test readiness. AI may link authorized artifacts and flag stale claims, but cannot certify, select an assurance level, issue a declaration, approve a release, or submit a certification artifact. Review before material releases and on the agreed schedule.
 
 
 ## Source and applicability
@@ -35,6 +35,10 @@ Use the [agent runbook](../agent-runbook.md). Identify the product and target-of
 | 6. Resolve findings | Engineering addresses defects; evaluators review affected evidence and tests. | Fresh retest and impact records; the author does not approve their own certification conclusion. |
 | 7. Prepare decision package | Sponsor reconciles scope, evidence and outstanding questions. | Reviewable package for the proper decision maker; no inferred certificate issuance. |
 | 8. Maintain and verify claims | Product owner tracks versions, vulnerabilities and certificate status. | Dated authoritative references and change/renewal actions. |
+
+### Handle a vulnerability after an EUCC certificate is issued
+
+Match the affected build to the target of evaluation, security target, certificate scope and assurance level. Have the holder prepare its impact analysis and notify the certification body under the applicable maintenance rules. Track the body’s disposition, certificate status and customer communications against the actual corrected product version. [Source for this decision](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02024R0482-20251229)
 
 ## Evidence and test plan
 

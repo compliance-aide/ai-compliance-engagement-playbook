@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 800-55 Vol. 1](https://csrc.
 
 **Measurement specification and quality assessment.** Choose a decision that a security measure must inform. Define its numerator, denominator, source and cadence, then recompute it on scoped raw records including missing data.
 
+Select measures for a named management decision, including their repeatability, feasibility and uncertainty. Verify what an apparent improvement means when the measured population or data source changes. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-55v1.pdf)
+
 ## Engagement focus
 
 Operate a measurement program that turns security questions into traceable, decision-useful evidence. Maintain a measure register that connects decision purpose, accountable owner, scope, source data, collection method, definitions, quality checks, baseline, target or threshold, limitations, reporting audience, decision use, corrective actions, and review date. Do not let a dashboard metric stand in for a conclusion about overall security or a specific control unless its limitations and supporting evidence are clear.
@@ -51,7 +53,7 @@ If the **Data-lineage and quality package** workpaper lacks the requested record
 
 ## Cadence and renewal
 
-Reassess measures after material objectives, systems, threats, services, or data changes; review the portfolio quarterly and conduct an annual independent readiness review. Confirm which dates the governing source or agreement makes binding.
+Reassess measures after material objectives, systems, threats, services, or data changes; review the portfolio on the agreed schedule and conduct an independent readiness review.
 
 ## Completion and handoff
 

@@ -31,6 +31,8 @@ completion even when that command passes.
 
 ## December 1, 2026 review
 
+The [requirements and engagement walkthroughs](2026-12-01-workflow-walkthroughs.md) record the follow-up decision tested for every packet. In the catalog, `source_check` describes the earlier source check and `workflow_check` describes the follow-up. A check of public scope is identified separately for standards and programs with restricted materials.
+
 The [catalog-wide author record](2026-12-01-catalog-refresh.md) covers all 537 updated packets. Look up a guide by its filename in [catalog.json](catalog.json) for the source, depth of review and content hash. The September records describe earlier revisions. The [two-pass evidence example](../two-pass-worked-audit.md) includes actual extraction and synthesis outputs and a bounded model retest.
 
 ## Earlier draft work

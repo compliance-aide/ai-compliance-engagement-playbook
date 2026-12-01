@@ -63,6 +63,10 @@ permitted metadata and prepare questions. Follow the
 These are original engagement steps, not a replacement for regulatory provisions
 or a complete legal decision tree.
 
+### Test a downstream request involving proceedings
+
+Take an actual or fictional demand for records previously shared under a treatment, payment and operations consent. Record the requester, use against the patient, proposed testimony or record, and any separate consent or qualifying court order with its conditions. Have the records custodian route the case to counsel and document what was withheld or disclosed. Test the separate counseling-notes consent path and evidence of revocation at the point of use. [Source for this decision](https://www.hhs.gov/hipaa/for-professionals/regulatory-initiatives/fact-sheet-42-cfr-part-2-final-rule/index.html)
+
 ## Evidence and test plan
 
 Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).

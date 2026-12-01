@@ -8,6 +8,8 @@
 
 Publisher record checked December 1, 2026. [FIPS 199](https://csrc.nist.gov/pubs/fips/199/final), published February 2004.
 
+For a service hosting several information types, assign confidentiality, integrity and availability impacts to each type. Compute the highest applicable value separately for each objective and preserve the signed rationale for adjustments. [Source for this check](https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.199.pdf#page=8)
+
 ## Engagement focus
 
 Maintain system boundary, information types, impact rationale, mission dependencies, categorization decisions, accountable approvals, inherited-service assumptions, changes, and review evidence.

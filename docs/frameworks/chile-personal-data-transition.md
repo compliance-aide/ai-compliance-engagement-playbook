@@ -37,6 +37,10 @@ Follow the [agent runbook](../agent-runbook.md). Record the entity, processing a
 | 7. Correct and authorize transition | Owners implement separately approved changes and reviewers retest. Leadership/legal owners decide readiness and effective activation against the exact packet. | Recorded decision with conditions and readback; no automatic declaration of compliance. |
 | 8. Monitor after change | Privacy owner checks deployed versions and ongoing requests, incidents and legal updates; reopens affected obligations. | Owned monitoring queue and retained historical evidence. |
 
+### Apply today’s downstream correction rule
+
+For a correction or cancellation during the current-law period, reconstruct recipients. Promptly inform identifiable previous recipients of the change. If recipients cannot be determined, assign the statutory general notice for database users and retain its content and publication evidence. Record the provision and processing date so the future transition does not displace an existing duty. [Law 19.628, Art. 12](https://www.bcn.cl/leychile/navegar?idNorma=141599&idParte=8642694)
+
 ## Evidence and test plan
 
 Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).

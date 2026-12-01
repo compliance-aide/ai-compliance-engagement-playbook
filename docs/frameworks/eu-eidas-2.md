@@ -14,7 +14,7 @@ Determine declared organizational role, identity and data flows, accountable own
 
 ## Roles
 
-Identity owners operate the service; independent reviewers test flow diagrams and sample access and incident handling. AI maps evidence and identifies stale integrations, but cannot approve assurance, assert legal trust status, or alter credentialing decisions. Review changes quarterly and scope annually.
+Identity owners operate the service; independent reviewers test flow diagrams and sample access and incident handling. AI maps evidence and identifies stale integrations, but cannot approve assurance, assert legal trust status, or alter credentialing decisions. Recheck scope and open evidence when the service, relying parties or applicable direction change.
 
 
 ## Source and applicability
@@ -39,6 +39,10 @@ Follow the [agent runbook](../agent-runbook.md). Obtain the actor inventory, app
 | 6. Remediate and retest | Engineering corrects defects and checks affected flows. | Fresh evidence tied to the changed build/profile and remaining limitations. |
 | 7. Review claims and decisions | Authorized owners assess trust/certification and deployment prerequisites. | Reviewable decision package; no inferred legal status from interoperability success. |
 | 8. Maintain and hand off | Service owners track incidents, dependencies and source changes. | Exact next checks, status evidence and remediation owners. |
+
+### Test a relying party’s wallet request
+
+For each attribute the relying party requests, verify its identity, registration, declared purpose, authorized attributes and the request actually presented to the wallet user. Reconcile excessive or unexpected requests with the wallet and relying-party owners. Document applicable implementing acts and dates before treating a planned integration as an operational duty. [Source for this decision](https://eur-lex.europa.eu/eli/reg/2024/1183/oj/eng)
 
 ## Evidence and test plan
 

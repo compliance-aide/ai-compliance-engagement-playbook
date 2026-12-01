@@ -2,11 +2,15 @@
 
 ## Source and applicability
 
-> Original operational guidance, not statutory text, legal advice, an incident-notification determination, or a compliance claim. Confirm current requirements through the [Texas Business & Commerce Code, Chapter 521](https://statutes.capitol.texas.gov/Docs/BC/htm/BC.521.htm).
+> Original operational guidance, not statutory text, legal advice, an incident-notification determination, or a compliance claim. Confirm current requirements through the [Texas Business & Commerce Code, Chapter 521](https://statutes.capitol.texas.gov/docs/bc/pdf/bc.521.pdf).
 
 ## Ordered workflow
 
 **Texas breach and disposal review.** Map sensitive personal information and record ownership. Reconstruct discovery, affected residents, notification decisions and disposal or retention, preserving the appropriate statutory clock.
+
+### Split the resident and Attorney General clocks
+
+Capture when the owner or licensee determined that a qualifying breach occurred. Send affected individuals notice without unreasonable delay, no later than 60 days after that determination, subject to statutory delay. At 250 or more Texas residents, open a separate electronic Attorney General report as soon as practicable and within 30 days of determination. A maintainer alerts the owner or licensee immediately following discovery. Retain discovery and determination timestamps, deduplicated Texas population and submission receipt. [Texas Business and Commerce Code §521.053(b), (c), (i)](https://statutes.capitol.texas.gov/docs/bc/pdf/bc.521.pdf)
 
 ## Engagement focus
 
@@ -45,7 +49,7 @@ If the **Incident investigation and notification-decision package** workpaper la
 
 ## Cadence and renewal
 
-Review annually and before a material personal-information, system, service-provider, incident, legal, or regulatory change. Confirm which dates the governing source or agreement makes binding.
+Review on the agreed schedule and before a material personal-information, system, service-provider, incident, legal, or regulatory change.
 
 ## Completion and handoff
 

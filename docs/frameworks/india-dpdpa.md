@@ -36,6 +36,10 @@ Identify entities, services, processing purposes, data subjects, territorial fac
 6. **Prepare incident and rights execution.** Record clocks, escalation contacts, approval owners, draft contents and delivery channels using the applicable source version. For rule 7 readiness, distinguish notification without delay to affected people, initial Board information without delay and detailed Board information within 72 hours of awareness or an allowed extension. A 72-hour detail deadline is not permission to postpone initial notices. Verify commencement and other applicable reporting regimes separately; AI does not send notices.
 7. **Verify, remediate and hand off.** Use authorized synthetic cases against exact configurations. Define expected behavior before execution and retain observed results, deviations, owners and retest links. Reconcile the complete scope with completed, failed, unknown and untested assertions. Hand off a readiness package with effective-date assumptions and explicit unresolved decisions, not a claim of compliance.
 
+### Test the operating record of a registered Consent Manager
+
+For a Consent Manager, trace an individual’s grant, refusal or withdrawal through the platform, the corresponding notice and any record of sharing with the transferee fiduciary. Verify the individual can access the record and obtain the prescribed machine-readable information on request. Preserve those records for at least seven years, or longer where agreed or required. Limit this test to the registered role and the provision’s operative period. [DPDP Rules, Rule 4 and First Schedule, Part B](https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf)
+
 ## Evidence and test plan
 
 Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).

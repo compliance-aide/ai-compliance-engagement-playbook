@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 800-172A Rev. 3](https://csr
 
 **Enhanced CUI assessment workpapers.** Identify the exact enhanced requirements selected for the system. Map each objective to assessment objects, method and accountable assessor, then test claimed implementation against independent records.
 
+Pair each selected enhanced determination with the agency-defined scope, assessment objects and authorized methods. Record insufficient evidence and retain the rationale when reusing an earlier assessment. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-172Ar3.pdf)
+
 ## Engagement focus
 
 Confirm contract/agency invocation and protected boundary; maintain assessment population, implemented safeguards, operating evidence, risks, findings, and remediation records.
@@ -36,7 +38,7 @@ If the source records disagree with the enhanced CUI assessment workpapers, reta
 
 ## Cadence and renewal
 
-Review after material changes and annually. Confirm which dates the governing source or agreement makes binding.
+Review after material changes and on the agreed schedule.
 
 ## Completion and handoff
 

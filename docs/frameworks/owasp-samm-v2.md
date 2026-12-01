@@ -8,6 +8,10 @@
 
 **Secure-development maturity assessment.** Choose the organizational unit and practices in scope. Interview the delivery teams, corroborate claimed maturity with project records and have the sponsor commit owners and targets for the next assessment.
 
+### Derive the roadmap from the two activity streams
+
+Agree which teams and software delivery practices are assessed. For each selected practice, evaluate both streams against the activity and quality criteria. Record evidence and divergent team results before setting a target maturity. Turn each shortfall into an owned improvement with a follow-up assessment. [Source for this decision](https://owaspsamm.org/assessment/)
+
 ## Engagement focus
 
 Set executive sponsorship and measurable secure-development outcomes. Baseline only processes actually operating, build a risk-led improvement roadmap with owners and dates, corroborate progress through lifecycle evidence, and re-baseline after material organizational or product change.
@@ -34,9 +38,9 @@ Read and map the admitted evidence using the [two-pass evidence review](../two-p
 - **Request and owner:** Security-requirement, design/review, build/release, vulnerability/incident, training, metric, and roadmap records appropriate to the selected SDLC scope, from engineering and program owners.
 - **Validate and limit:** Trace a human-approved sample through lifecycle stages to operating evidence, measure, finding, and roadmap action. This can support progress evidence; it cannot turn a roadmap item into implemented practice or establish an official maturity level.
 
-### Quarterly governance and annual re-baseline record
+### Governance and maturity reassessment record
 
-- **Request and owner:** Quarterly metric/review records, exception and remediation register, leadership decisions, evidence of completed roadmap work, retest/validation results, and annual re-baseline from program leadership.
+- **Request and owner:** Metric and review records, exception and remediation register, leadership decisions, evidence of completed roadmap work, retest/validation results, and the maturity baseline approved by program leadership.
 - **Validate and limit:** Trace a selected claimed improvement to baseline, owner, delivery evidence, and independent challenge. This can support accountable change; it cannot ratify maturity or certify a secure-development program.
 
 ## Failure branches and decisions
@@ -45,11 +49,11 @@ If the **Lifecycle evidence and improvement-roadmap package** workpaper lacks th
 
 ## Cadence and renewal
 
-Review quarterly and re-baseline annually. Confirm which dates the governing source or agreement makes binding.
+Set the next maturity review with programme leadership, then agree the conditions that require re-baselining.
 
 ## Completion and handoff
 
-Return the indexed workpapers for **Product/SDLC boundary and baseline record**, **Lifecycle evidence and improvement-roadmap package**, **Quarterly governance and annual re-baseline record**. Include each outstanding decision, its owner and the evidence required to close it.
+Return the indexed workpapers for **Product/SDLC boundary and baseline record**, **Lifecycle evidence and improvement-roadmap package**, **Governance and maturity reassessment record**. Include each outstanding decision, its owner and the evidence required to close it.
 
 ## Universal engagement contract
 

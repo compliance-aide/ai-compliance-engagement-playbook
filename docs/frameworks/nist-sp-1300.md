@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 1300](https://csrc.nist.gov/
 
 **Owner-approved small-business action plan.** Interview the small business owner about critical services and outsourced IT. Validate one prioritized action against a dated service-provider or backup record and document the remaining affordable next step.
 
+Cover all six CSF functions during the initial conversation. Ask the owner who can receive an incident report and authorize recovery when the managed service provider or the usual decision-maker is unavailable. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1300.pdf)
+
 ## Engagement focus
 
 Manage a practical year-round cybersecurity engagement for a small or medium-sized organization that is establishing or improving its risk-management practices. Start with the services, devices, accounts, information, people, suppliers, business priorities, likely disruption scenarios, and existing safeguards that matter most. Translate that understanding into a small, owned backlog of improvements, with simple evidence that shows what was decided, implemented, checked, deferred, or changed.
@@ -40,7 +42,7 @@ If the source records disagree with the owner-approved small-business action pla
 
 ## Cadence and renewal
 
-Review high-priority actions and material changes at least quarterly, test a small number of realistic recovery or incident scenarios during the year, review access and critical backups on a defined cadence, and perform an annual leadership review of priorities, evidence limitations, remaining risk, investment needs, and next-year work. Reassess promptly after a material incident, new service, supplier change, significant personnel change, acquisition, or business-model change. Confirm which dates the governing source or agreement makes binding.
+Review high-priority actions and material changes on the agreed schedule, test a small number of realistic recovery or incident scenarios under the approved exercise plan, review access and critical backups on a defined cadence, and perform a leadership review of priorities, evidence limitations, remaining risk, investment needs, and the next work period. Reassess promptly after a material incident, new service, supplier change, significant personnel change, acquisition, or business-model change.
 
 ## Completion and handoff
 

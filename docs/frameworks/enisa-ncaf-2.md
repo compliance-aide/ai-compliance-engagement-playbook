@@ -35,6 +35,10 @@ Follow the [agent runbook](../agent-runbook.md). Assign national sponsor, coordi
 | 7. Verify progress | Reviewers trace completed actions to implementation and outcome evidence. | Retest/follow-up records; funding approval or policy issuance alone does not prove delivered capability. |
 | 8. Approve reporting | National authority reviews confidentiality, limitations and representations. | Approved report or restricted handoff, with publication decision and next assessment triggers. |
 
+### Return a national capability finding to the right owner
+
+Pin the strategy objectives, responsible authorities, assessment scope and participating institutions. Require evidence of implementation and outcomes across the relevant authorities. Reconcile conflicting self-assessment responses and transfer each gap to the institution responsible for the strategy action and next review. [Source for this decision](https://www.enisa.europa.eu/topics/national-cyber-security-strategies/ncaf)
+
 ## Failure branches and decisions
 
 - **Single-agency evidence presented as national coverage:** identify the missing agencies/sectors and collect support or narrow the assertion explicitly.

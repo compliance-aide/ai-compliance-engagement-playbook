@@ -35,6 +35,10 @@ Follow the [agent runbook](../agent-runbook.md). Create a bounded work item with
 | 7. Prepare representation | Coordinator reconciles the exact draft statement with all reviewed outcomes, open gaps and contract scope. Signatory reviews the versioned packet. | Decision-ready draft, with unsupported claims removed and outstanding questions visible. No submission without explicit authorization. |
 | 8. Verify and maintain | Following authorized action, retain and independently read back any actual destination record. Monitor changes in contracts, information paths, suppliers and requirements. | Separate prepared/submitted/acknowledged statuses and an owned reassessment queue. |
 
+### Resolve information and subcontractor boundaries
+
+Ask the contracting department what information it designates as specified and why. Trace a copy to a non-GC environment and any downstream recipient. Record which contract and security requirements reach that recipient and corroborate actual safeguards and gaps. Document separate obligations for integrity or availability where the contract requires them. [Source for this decision](https://www.cyber.gc.ca/en/guidance/protecting-specified-information-non-government-canada-systems-and-organizations-itsp10171)
+
 ## Evidence and test plan
 
 Read and map the admitted evidence using the [two-pass evidence review](../two-pass-evidence-review.md).

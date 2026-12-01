@@ -43,6 +43,12 @@ A text-only agent prepares the request and expected observation. An agent with t
 | 7. Prepare decisions | Accountable owner assembles required release, conformity or filing package for the applicable route. | Reviewable package with prerequisites and limitations; preparation is not approval or submission. |
 | 8. Monitor and renew | Operations tracks changes, feedback and incidents against the approved use. | Dated monitoring record, escalation decisions, next review and reopened obligations. |
 
+### Separate literacy, model supply and legacy-model decisions
+
+For a provider or deployer, identify staff and other people operating or using AI on its behalf. Match literacy measures to their experience, context and affected people. Preserve what was delivered, to whom, and why the measures fit that use. The amended Article 4 sets no guaranteed individual literacy level. [Amended Article 4](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-4)
+
+For a GPAI model provider, verify the first EU market date. A pre-2 August 2025 model follows the Article 111(3) deadline of 2 August 2027. For the applicable period, assign the technical file, information for integrating providers, Union copyright policy and public training-content summary to named owners. A qualifying open-source model may benefit from a limited exception for the first two items. Check the licence, availability conditions and systemic-risk exclusion. If systemic risk applies, route Article 55 evaluations, systemic-risk management, serious incident reporting and cybersecurity obligations to their owners. [Arts. 53](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-53), [55](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-55) and [111](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-111)
+
 ## Obligation routing workpaper
 
 These are planning prompts, not a replacement for the complete legal requirements. The legal owner supplies the applicable source and final disposition for every branch.
@@ -94,7 +100,7 @@ Read and map the admitted evidence using the [two-pass evidence review](../two-p
 
 - **Request and owner:** Operations, product, legal, compliance, security, and support owners provide communication/version records, monitoring and feedback records, incident/escalation playbooks, event and corrective-action logs, retention/access controls, and external-reporting decision records where applicable.
 - **Validate and limit:** Trace a selected monitoring alert, complaint, or exercise to the source record, owner, escalation path, decision, corrective action, and closure evidence while protecting affected-person data. This cannot determine seriousness, reporting duty, notice content, or a regulator-facing conclusion.
-- **AI and trigger:** AI may organize redacted records, identify overdue follow-up, and draft review questions. Humans decide escalation, notification, corrective action, and any external statement or filing. Refresh after an incident, serious complaint trend, monitoring change, regulatory update, and at quarterly review.
+- **AI and trigger:** AI may organize redacted records, identify overdue follow-up, and draft review questions. Humans decide escalation, notification, corrective action, and any external statement or filing. Refresh after an incident, serious complaint trend, monitoring change, regulatory update, and at scheduled review.
 
 
 ## Cadence and renewal

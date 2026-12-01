@@ -10,6 +10,8 @@
 
 The program route below comes from [32 CFR part 170, §§ 170.14–170.24](https://www.govinfo.gov/content/pkg/CFR-2025-title32-vol1/pdf/CFR-2025-title32-vol1-part170.pdf). The Department suspended the planned November 10, 2026 Phase II rollout and subsequent implementation milestones while maintaining Phase I self-assessments. Check the solicitation, modifications, and any newer implementation notice before scheduling formal work in 2027. [the Department’s July 13, 2026 implementation notice](https://business.defense.gov/Engage/News/Article/4542563/forging-the-arsenal-of-freedom-department-of-war-suspends-cmmc-phase-ii-require/).
 
+**Translate the FAR clauses to assessment objectives.** Use the June 2018 SP 800-171A objectives referenced in § 170.15(c) Table 2. Use FCI wherever the mapped objective refers to CUI. For FAR (b)(1)(ix), record the visitor escort, physical access log and device-management results separately before rolling up the safeguard. For the SPRS entry, reconcile the level, Status Date, assessment scope, every associated CAGE code and compliance result before the affirming official acts. [Governing source](https://www.govinfo.gov/content/pkg/CFR-2025-title32-vol1/pdf/CFR-2025-title32-vol1-sec170-15.pdf)
+
 ## Engagement focus
 
 Maintain a contract-aware record of in-scope services, responsible personnel, operational evidence, supplier dependencies, material changes, findings, remediation, and customer or assessor communications.
@@ -28,6 +30,8 @@ Level 1 addresses FCI through the 15 FAR 52.204-21 safeguarding requirements, an
 Use the [Level 1 Assessment Guide v2.13](https://dodcio.defense.gov/Portals/0/Documents/CMMC/AssessmentGuideL1v2.pdf), the [Level 1 Scoping Guide](https://dodcio.defense.gov/Portals/0/Documents/CMMC/ScopingGuideL1v2.pdf), current 32 CFR Part 170 and contract direction together. The assessment guide identifies in-scope assets by processing, storing or transmitting FCI and confirms that third-party assistance remains a self-assessment, not certification. Version the requirement and objective register; do not substitute a legacy practice count or a vendor checklist.
 
 ## Before starting
+
+**Check the asset classification before collecting evidence.** Under paragraph (b), trace FCI through people, facilities, technology and service providers. Apply the Level 1 specialized-asset exclusion as defined in the rule. For a VDI endpoint, verify the configuration confines interaction to keyboard, video and mouse before accepting the endpoint exclusion. [32 CFR § 170.19](https://www.govinfo.gov/content/pkg/CFR-2025-title32-vol1/pdf/CFR-2025-title32-vol1-sec170-19.pdf)
 
 Follow the [agent runbook](../agent-runbook.md). Name the contracts owner, system owners, human assessment lead and affirming official. Record permitted evidence locations and tools before collecting contract information. Use approved pointers and metadata in workpapers; do not expose FCI, CUI or credentials to unapproved tools. Keep customer-facing output labeled draft preparation until the relevant reviewed result and submission receipt exist.
 
@@ -84,7 +88,7 @@ Read and map the admitted evidence using the [two-pass evidence review](../two-p
 
 - **Request and owner:** Program leadership, contracts, and security owners provide supplier due-diligence records, exceptions, remediation plans, risk decisions, periodic review notes, and assessment-communication drafts.
 - **Validate and limit:** Trace a selected exception or supplier record to its authority, expiry, limitation, action owner, and closure or reapproval record. This does not accept risk, approve a supplier, make an affirmation, or represent a certification outcome.
-- **AI and trigger:** AI may flag expired exceptions and overdue actions. Authorized humans approve risk, supplier decisions, and all external representations. Review quarterly and immediately after a significant supplier, incident, or scope change.
+- **AI and trigger:** AI may flag expired exceptions and overdue actions. Authorized humans approve risk, supplier decisions, and all external representations. Review on the agreed schedule and immediately after a significant supplier, incident, or scope change.
 
 ## Cadence and renewal
 

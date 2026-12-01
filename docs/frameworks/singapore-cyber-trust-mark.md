@@ -10,6 +10,10 @@ Cyber Trust (2025) uses SS 712. The CSA states that certification runs for three
 
 **Organizational certification preparation.** Confirm the certification scheme version, requested tier and organization scope. Map risk treatment to operating evidence and route the assessment package to the recognized certification body.
 
+### Verify the edition, assessor and certified boundary
+
+Identify the requested tier and applicable Cyber Trust mark scheme. Match the independent assessment to the organization, sites, services and certification body. Track corrective actions, actual award, validity and surveillance due under the scheme. Refer material changes to the certification body before extending the claim. [Source for this decision](https://www.csa.gov.sg/our-programmes/support-for-enterprises/sg-cyber-safe-programme/cybersecurity-certification-for-organisations/cyber-trust/certification-for-the-cyber-trust-mark/)
+
 ## Engagement focus
 
 Maintain a risk-based cybersecurity assurance record that connects organizational context, accountable owners, technical and operational evidence, cloud, operational technology, and AI scope where applicable, supplier dependencies, incidents, remediation, and independent review. Keep certification preparation distinct from a claim of certification or an automated conclusion about organizational readiness.
@@ -47,7 +51,7 @@ If the **Technical operation, incident, and remediation package** workpaper lack
 
 ## Cadence and renewal
 
-Review annually and before material organization, cloud, OT, AI, supplier, system, incident, or certification-scope changes. Confirm which dates the governing source or agreement makes binding.
+Review on the agreed schedule and before material organization, cloud, OT, AI, supplier, system, incident, or certification-scope changes.
 
 ## Completion and handoff
 

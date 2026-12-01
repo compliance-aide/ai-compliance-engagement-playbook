@@ -8,6 +8,12 @@
 
 **Designated CII assurance.** Obtain the designation, system boundaries, applicable code and Commissioner directions. Trace a CII dependency through assessment, exercise, incident and closure records.
 
+### Reconcile the designated system with its risk register
+
+Use the designation and any written direction to establish the owner, systems, dependencies and sector overlays. Trace each significant change to reassessed risks and updated mitigations. Compare risk-assessment and independent-audit delivery dates with applicable Act and code requirements, and retain evidence of submission or accepted extension. [Source for this decision](https://www.csa.gov.sg/legislation/codes-of-practice/)
+
+Pin the 2026 Code, effective 29 July 2026. For an existing CII owner, build the register from the page 3 transition table. It assigns listed new clauses to 29 July 2027 and Cyber Trust Mark clauses 3.3.1–3.3.3 to 31 December 2027. Other provisions apply from the effective date. For a newly designated owner, use its designation date and clause-specific requirements. Clause 3.3.1 requires Cyber Trust Mark Advocate (Tier 5) or equivalent within 24 months of designation, with continuing validity. Keep evidence for present requirements distinct from readiness for the later clauses. [CCoP 2026, compliance timeline and §3.3](https://isomer-user-content.by.gov.sg/36/8b555ddb-16ab-486c-9fda-e12197a4e320/Cybersecurity%20Code%20of%20Practice%20%282026%29.pdf)
+
 ## Engagement focus
 
 Maintain critical-infrastructure scope, owner and authority records, risk assessments, security operations evidence, incident decision records, audit materials, suppliers, exercises, corrective actions, and regulator-interaction history.
@@ -45,7 +51,7 @@ If the **Operations, incident-escalation, and exercise package** workpaper lacks
 
 ## Cadence and renewal
 
-Exercise and review annually. Confirm which dates the governing source or agreement makes binding.
+Record the exercise and review schedule prescribed for this entity and assign the exercise director and reviewer.
 
 ## Completion and handoff
 

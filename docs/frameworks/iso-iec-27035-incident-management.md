@@ -24,6 +24,8 @@ Incident leaders make classifications, notification, and recovery decisions; ind
 
 ## Before starting
 
+**Check the scope of the work.** For an outsourced incident response service, trace a real event from notification to qualification, response and post-incident improvements on both sides of the service boundary. Assign the customer its own escalation and communications obligations. [ISO published scope](https://www.iso.org/standard/78973.html)
+
 Agree the population, review period and custodians for **Intake, triage, and authority package**. Record access restrictions and outstanding requests in the [agent runbook](../agent-runbook.md).
 
 ## Evidence and test plan
@@ -51,7 +53,7 @@ If the **Investigation, containment, and recovery record package** workpaper lac
 
 ## Cadence and renewal
 
-Exercise quarterly and review annually. Confirm which dates the governing source or agreement makes binding.
+Set incident exercises and post-incident reviews from coverage, risk and response dependencies. Confirm which dates the governing source or agreement makes binding.
 
 ## Completion and handoff
 

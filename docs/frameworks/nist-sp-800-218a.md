@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 800-218A](https://csrc.nist.
 
 **AI-specific SSDF profile evidence package.** Scope the generative-AI model or foundation-model release and its development chain. Trace model/data provenance, release approval and a securely handled defect through the supplier and deployer responsibilities.
 
+Use the AI profile with the underlying SSDF. Identify which producer and acquirer own model, data and software artifacts, then verify how lineage, release integrity and remediation are maintained when components change. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-218A.pdf)
+
 ## Engagement focus
 
 Apply the AI community profile to model producers, AI system producers and system acquirers. Scope training and evaluation data, model and software artifacts, release pipelines and third-party components. Record provenance, access to development environments, versioned evaluations, known limitations and post-release vulnerability or incident response. A federal procurement attestation has a separate contractual basis.
@@ -36,7 +38,7 @@ If the source records disagree with the AI-specific SSDF profile evidence packag
 
 ## Cadence and renewal
 
-Review releases continuously, conduct a formal annual review, and reassess before material product, supplier, vulnerability, contract, or regulatory changes. Confirm which dates the governing source or agreement makes binding.
+Review releases continuously, conduct a formal scheduled review, and reassess before material product, supplier, vulnerability, contract, or regulatory changes.
 
 ## Completion and handoff
 

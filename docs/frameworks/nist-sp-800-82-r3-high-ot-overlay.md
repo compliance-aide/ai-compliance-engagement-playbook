@@ -12,6 +12,8 @@
 
 Use the high-impact material in Appendix F of [SP 800-82 Rev. 3](https://csrc.nist.gov/pubs/sp/800/82/r3/final). NIST lists it in the [current overlay repository](https://csrc.nist.gov/projects/risk-management/sp800-53-controls/scor-overview/current-overlays). The Rev. 4 initial public draft is a change-watch item.
 
+Compare each proposed change to the high-impact OT overlay with actual safety and availability needs. Validate fallback and compensating measures with the operator and carry unresolved exposure to the authorizing official. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-82r3.pdf)
+
 ## Engagement focus
 
 Use this engagement only after accountable owners document the OT system boundary, the high-impact determination, critical process and service dependencies, safety constraints, and the authority context for applying the overlay. Maintain a controlled record of physical processes, assets, interconnections, suppliers, shared services, access paths, maintenance windows, emergency operations, inherited capabilities, tailoring rationale, exceptions, and material changes. The overlay is partial tailoring support; it does not settle authorization, safety tolerances, operational priorities, or risk acceptance.
@@ -42,7 +44,7 @@ Read and map the admitted evidence using the [two-pass evidence review](../two-p
 
 ### Safety-gated assurance, response, and independent-review package
 
-- **Request and owner:** OT operations, safety, security, incident-command, supplier, risk, and independent-review owners provide safety-gated verification approvals, non-disruptive check outputs, incident and safety-escalation handoffs, containment/recovery decision records, remediation and retest evidence, and quarterly review minutes.
+- **Request and owner:** OT operations, safety, security, incident-command, supplier, risk, and independent-review owners provide safety-gated verification approvals, non-disruptive check outputs, incident and safety-escalation handoffs, containment/recovery decision records, remediation and retest evidence, and scheduled review minutes.
 - **Validate and limit:** Trace a selected approved assurance activity, incident, or finding from safety gate through result or handoff, human decision authority, assigned corrective action, retest or rationale, and independent review. This can support evidence of governed follow-through; it cannot direct response, establish resilience, or accept residual risk.
 
 ## Failure branches and decisions
@@ -51,7 +53,7 @@ If the **Overlay-tailoring and privileged-path package** workpaper lacks the req
 
 ## Cadence and renewal
 
-Review scope, impact, overlay rationale, safety constraints, dependencies, exceptions, and open findings quarterly and before material operational changes. Before annual renewal, an independent reviewer samples the overlay record and critical operating evidence; auditors test decision support without classifying the system, tailoring the overlay, directing operations, accepting risk, or making safety decisions. Confirm which dates the governing source or agreement makes binding.
+Review scope, impact, overlay rationale, safety constraints, dependencies, exceptions, and open findings on the agreed schedule and before material operational changes. At the scheduled review, an independent reviewer samples the overlay record and critical operating evidence; auditors test decision support without classifying the system, tailoring the overlay, directing operations, accepting risk, or making safety decisions.
 
 ## Completion and handoff
 

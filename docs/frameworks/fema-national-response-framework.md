@@ -8,7 +8,7 @@ Publication of the fourth edition corroborated. Verify the operational annex, ju
 
 Start with the [FEMA National Response Framework collection](https://www.fema.gov/emergency-managers/national-preparedness/frameworks/response) and its linked current edition, then obtain the jurisdiction's approved authorities, response plans, agreements and organizational responsibilities. The NRF describes national response coordination; a preparation review does not confer command authority, grant eligibility or a certification.
 
-Source checkpoint, 2026-09-04: the collection returned HTTP 403. Official indexed [NRF fourth-edition text](https://www.fema.gov/sites/default/files/documents/NRF_FINALApproved_2011028.pdf) describes adaptable coordination and community lifelines. Full edition, current annexes, NIMS interfaces and jurisdiction-specific authorities remain to be verified before substantive conformity conclusions. A search crawl date is not an edition date. The procedures below are original preparation checks, not newly inferred federal mandates.
+The [FEMA fourth edition](https://emilms.fema.gov/is_0802a/assets/93525AB3-BEB0-B276-8DD3-4F1BDD0E4C02.pdf) is dated October 28, 2019. Use its response coordination and community lifeline concepts alongside the incident’s current jurisdictional authorities, annexes and NIMS interfaces. Record the actual local plan and version before judging whether a proposed role or handoff applies.
 
 ## Engagement focus
 
@@ -36,6 +36,10 @@ Create a work item using the [agent runbook](../agent-runbook.md). Define each c
 6. **Reconcile outstanding work.** Link each request to its unique identifier and current owner. Distinguish requested, acknowledged, allocated, dispatched, received and usable where applicable. Output: reconciled queue with unmet needs; an acknowledgement alone cannot support a delivery claim.
 7. **Resolve and retest improvements.** Assign each gap an owner, action, due date and observable closure criterion. Retest the failed handoff or assumption after correction. Output: before/after evidence; editing a procedure does not establish effective operation.
 8. **Hand over the record.** Give the next authorized owner the current situation, outstanding decisions, resource commitments, uncertain observations and next update point. Output: received handoff and open-action register. Keep recovery responsibilities explicit when response activity ends; closing an exercise does not close real operational commitments.
+
+### Test coordination when a community lifeline is disrupted
+
+In the exercise, establish incident command, the affected lifeline and the actual requesting jurisdiction. Trace an unmet resource need from local incident management through supporting emergency operations and the applicable coordinating functions. Preserve accepted and declined requests, owners and after-action decisions. Confirm the framework’s coordinating role in the local plan. [Source for this decision](https://emilms.fema.gov/is_0802a/assets/93525AB3-BEB0-B276-8DD3-4F1BDD0E4C02.pdf#page=27)
 
 ## Evidence and test plan
 

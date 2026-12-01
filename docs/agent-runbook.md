@@ -8,6 +8,16 @@ may explain uncertainty better; it receives no additional authority.
 
 For a corpus that an LLM reads in chunks, follow the [two-pass evidence review](two-pass-evidence-review.md) before handing off its finding.
 
+## Build the worklist from the governing requirements
+
+Start with the decision the customer needs. For example, an acquirer accepting an SAQ, a CPA issuing a report, and a board approving a risk plan require different evidence and different signers. Use the packet to plan interviews and evidence requests. Use the governing instrument to establish the population of requirements.
+
+1. **Obtain the actual criteria.** Record the effective edition, amendments, local enactment or contract language, scheme instructions and applicable forms. Identify which source controls if dates or documents disagree. If a licensed standard, designation letter or customer contract is unavailable, identify the missing document and who can provide authorized access. Continue preliminary scoping and record the resulting limit on findings.
+2. **Read from source to worklist.** Inventory each in-scope requirement and its subordinate conditions using permitted locators in the engagement system. Split provisions that have different actors, triggers, destinations or deadlines. Include prescribed policy contents, approvals, notices, evidence retention, ongoing duties and preconditions to renewal. Attach local operating recommendations to their sponsor so an auditor can distinguish those from a binding requirement.
+3. **Route conditional work.** Record the facts and evidence that activate each branch, the source for any exception and what duties survive. For a service provider, identify which obligations the provider performs and which still belong to the customer. For deadlines, record the observed trigger, clock unit, recipient and any follow-up clock. An unknown fact stays open with an owner.
+4. **Walk a case and a failure.** Use an approved current case and a case that takes a different path, such as a failed test, denied request, late notification, lost exemption or missed assessment window. Compare who actually acted, when, and with what evidence to the requirement. Use labeled scenarios when no event occurred during the period. They establish how the process is designed. Keep actual operating evidence and any untested branch visible.
+5. **Reconcile in both directions.** Every source locator must lead to owned work or a reasoned applicability decision. Every claimed result must lead back to the source and to admissible evidence for the correct period and population. Reconcile counts for tested, untested, unresolved and excluded items. Give the decision-maker the outstanding list and state the effect of each gap on the requested conclusion. A worked example in a packet covers only the branch it demonstrates.
+
 ## From an obligation to an operating policy
 
 Locate the exact obligation, its source and version, who it applies to, and the outcome being assessed. Ask the process owner to walk through one ordinary case and one exception. Compare existing policy, procedure, employee instructions and system behavior before drafting. A missing document is a different finding from a control that failed in operation.

@@ -8,6 +8,8 @@
 
 Publisher record checked December 1, 2026. [FIPS 202](https://csrc.nist.gov/pubs/fips/202/final), published August 2015.
 
+For SHAKE, record the chosen output length with the named function and consuming protocol. Require separate support for any claim of authentication or fixed-length hash compatibility. [Source for this check](https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.202.pdf)
+
 ## Engagement focus
 
 Operate a governed lifecycle for in-scope SHA-3 and extendable-output-function uses. Connect each use case to an approved purpose and scope, protected data and system context, implementation and configuration decisions, protocol, signature, derivation, or randomness dependencies where relevant, interfaces, access, logging, validation, supplier dependencies, changes, incidents, transition planning, and retirement. A configuration extract, implementation record, supplier statement, test result, or audit log is evidence to assess; none alone proves suitable function use, correct implementation, protected data, approved use, secure operation, or compliance.

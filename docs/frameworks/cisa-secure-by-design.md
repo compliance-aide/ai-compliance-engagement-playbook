@@ -8,13 +8,15 @@
 
 Use the [CISA and partner principles](https://content.govdelivery.com/accounts/USDHSCISA/bulletins/3761d70) and confirm the instrument adopted by the customer.
 
+For an identified customer burden, trace what the product now configures by default, what evidence the manufacturer publishes and how leadership evaluates the result. Record residual customer configuration separately from the manufacturer's claim. [Source for this check](https://content.govdelivery.com/accounts/USDHSCISA/bulletins/3761d70)
+
 ## Engagement focus
 
 Maintain a product-security evidence program connecting product portfolio and supported versions, secure-design decisions, development and release practice, vulnerability intake and treatment, customer-impact decisions, and substantiation for public claims. Treat a Secure by Design reference as a product-security improvement lens, not an endorsement, certification, proof that vulnerabilities are absent, or authority to ship.
 
 ## Roles
 
-Assign accountable product, engineering, security, privacy, legal, support, vulnerability-response, release, and communications roles. Operators maintain portfolio/version records, design and development artifacts, release approvals, vulnerability/case records, customer-impact decisions, remediation evidence, and claim-support records. Review material products, support commitments, open vulnerabilities, and public claims quarterly; reassess after a material architecture, release, incident, vulnerability, supplier, or customer-impact change. Product owners make release decisions; independent reviewers sample release-to-impact evidence. AI may correlate authorized artifacts and flag unsupported claims, but cannot make product assertions, determine customer notification obligations, approve releases, accept risk, or certify.
+Assign accountable product, engineering, security, privacy, legal, support, vulnerability-response, release, and communications roles. Operators maintain portfolio/version records, design and development artifacts, release approvals, vulnerability/case records, customer-impact decisions, remediation evidence, and claim-support records. Review material products, support commitments, open vulnerabilities, and public claims on the agreed schedule; reassess after a material architecture, release, incident, vulnerability, supplier, or customer-impact change. Product owners make release decisions; independent reviewers sample release-to-impact evidence. AI may correlate authorized artifacts and flag unsupported claims, but cannot make product assertions, determine customer notification obligations, approve releases, accept risk, or certify.
 
 ## Source and applicability
 
@@ -59,7 +61,7 @@ Read and map the admitted evidence using the [two-pass evidence review](../two-p
 
 - **Request and owner:** Product, support, legal, privacy, communications, security, and independent-review owners provide customer-impact assessments, communication/notification decisions, public claim inventories, evidence citations, review approvals, limitations, corrective actions, and reviewer workpapers.
 - **Validate and limit:** Trace a selected public security claim or customer-impact decision to product/version evidence, authorized review, documented limitation, communication decision, and follow-up. This cannot determine notification obligations, make a binding customer representation, or attest for management.
-- **AI and trigger:** AI may compare supplied claims to approved evidence and flag unsupported or stale references. Authorized humans approve claims, communications, legal positions, and external statements. Refresh before publication, after material product/security change, and during annual independent review.
+- **AI and trigger:** AI may compare supplied claims to approved evidence and flag unsupported or stale references. Authorized humans approve claims, communications, legal positions, and external statements. Refresh before publication, after material product/security change, and during independent review.
 
 
 ## Failure branches and decisions

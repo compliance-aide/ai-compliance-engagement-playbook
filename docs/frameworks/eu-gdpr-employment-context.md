@@ -8,7 +8,7 @@ Maintain jurisdiction, collective-agreement, worker/applicant/contractor, monito
 
 ## Roles
 
-Counsel and employment owners decide legal basis and monitoring; independent reviewers test records. AI inventories issues, but cannot authorize monitoring or make legal decisions. Review quarterly and annually.
+Counsel and employment owners decide legal basis and monitoring; independent reviewers test records. AI inventories issues, but cannot authorize monitoring or make legal decisions. The engagement owner sets review dates from the risks, changes and commitments in scope.
 
 
 ## Source and applicability
@@ -37,6 +37,10 @@ Follow the [agent runbook](../agent-runbook.md). Obtain the worker/applicant/con
 | 6. Resolve gaps | HR/IT implement approved corrections; legal decides exceptions and affected-person actions. | Retest evidence and outstanding decisions; no inferred legal clearance. |
 | 7. Review and hand off | Accountable owners review the evidence and open risks. | Bounded internal report and separately approved communications. |
 | 8. Reopen on change | Owners track jurisdiction, vendor, purpose, model and employment-status changes. | Updated decisions and exact next checks. |
+
+### Challenge consent in a reporting relationship
+
+For an optional staff image or communications activity, ask a worker or representative what happens on refusal. Trace the alternative and check whether work allocation, evaluation or pay is affected. Record the Art. 6 lawful basis and any Art. 9 condition separately for each purpose. Where dependence makes consent invalid, return the use to the controller before further processing and check applicable national employment provisions. [EDPB Guidelines 05/2020 on consent, section 3.1.1](https://www.edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-052020-consent-under-regulation-2016679_en)
 
 ## Evidence and test plan
 

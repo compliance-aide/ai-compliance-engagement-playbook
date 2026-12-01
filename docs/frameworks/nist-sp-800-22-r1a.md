@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 800-22 Rev. 1](https://csrc.
 
 **Statistical-test interpretation record.** Identify generator, sequence provenance, test assumptions and data volume. Verify the scope of the statistical results and route cryptographic suitability to separate design and entropy evaluation.
 
+Record the statistical hypothesis, sequence population and interpretation limits for the specific generator. Route a claim of cryptographic suitability to source, design and validation evidence outside the statistical suite. [Source for this check](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-22r1a.pdf)
+
 ## Engagement focus
 
 Operate a controlled engagement for in-scope statistical testing of random or pseudorandom outputs used in cryptographic contexts. Connect the test purpose and scope to generator and application inventory, approved methodology decisions, input and sampling provenance, execution environment, result handling, interpretation and limitations, remediation tracking, supplier dependencies, changes, incidents, and retained evidence. Statistical results are evidence to assess; they do not by themselves establish unpredictability, cryptographic soundness, a suitable generator, secure operation, or compliance.
@@ -38,7 +40,7 @@ If the source records disagree with the statistical-test interpretation record, 
 
 ## Cadence and renewal
 
-Reconcile tested generators, owners, applications, dependencies, and suppliers quarterly; review significant results, methodology or implementation changes, exceptions, incidents, and unresolved risks at least quarterly; and complete an annual management review after material generator, cryptographic, product, provider, threat, or publication changes. Before annual renewal, an independent reviewer samples scope-to-test-to-interpretation-to-remediation traceability; auditors test supplied evidence without generating or accessing protected material, changing generator configuration, approving exceptions, accepting risk, or attesting for management. Confirm which dates the governing source or agreement makes binding.
+Reconcile tested generators, owners, applications, dependencies, and suppliers under the operating plan; review significant results, methodology or implementation changes, exceptions, incidents, and unresolved risks on the agreed schedule; and complete a management review after material generator, cryptographic, product, provider, threat, or publication changes. At the scheduled review, an independent reviewer samples scope-to-test-to-interpretation-to-remediation traceability; auditors test supplied evidence without generating or accessing protected material, changing generator configuration, approving exceptions, accepting risk, or attesting for management.
 
 ## Completion and handoff
 

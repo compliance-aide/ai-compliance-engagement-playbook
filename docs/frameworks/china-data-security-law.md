@@ -8,7 +8,7 @@ Maintain a jurisdiction-aware data-security record for in-scope activities: data
 
 ## Source and applicability
 
-Publisher’s English text checked. Use current Chinese text and implementing measures for a local decision. [National People’s Congress, Data Security Law](https://en.npc.gov.cn.cdurl.cn/2021-06/10/c_689311.htm)
+Publisher’s English text checked. Use current Chinese text and implementing measures for a local decision. [National People’s Congress, Data Security Law](https://en.spp.gov.cn/2021-06/10/c_948426_2.htm)
 
 Source check: 2026-09-04. Use the NPC English reference above alongside the [authoritative Chinese publication](https://www.npc.gov.cn/npc/c2/c30834/202106/t20210610_311888.html) and current implementing measures. The law addresses data processing, not only personal information. Its classification, important-data, outbound-data and foreign-authority request provisions require distinct applicability decisions. Do not equate internal business sensitivity with a legally determined data category, or a commercial sharing approval with authority to answer a foreign judicial request. Current sector catalogues and implementing rules require qualified local review; the statute alone does not settle every route.
 
@@ -34,6 +34,12 @@ Follow the [agent runbook](../agent-runbook.md). Record the entity, data activit
 | 6. Test response and disposal | Owners supply approved exercise or retained event evidence. Reviewers trace incident escalation, retention decisions and disposal outcomes. | Expected/actual records, legal questions and unresolved copies; simulation stays labelled. |
 | 7. Correct and retest | Owners obtain required change approval, implement assigned treatment and submit evidence for review. | Finding/action/retest chain with adverse results retained. |
 | 8. Record and monitor | Coordinator reads back authorized decisions and assigns monitoring of classification, processing, recipients and source changes. | Owned review queue with scope and conditions; an old decision cannot automatically authorize a changed route. |
+
+### Run the important-data reporting branch
+
+Ask the designated owner how the data was classified and which authority’s catalogue or decision applies. For an important-data processor, trace the periodic risk assessment to its report and submission to the competent authority under Article 30. Preserve assumptions where classification is uncertain and assess outbound transfer separately. [Data Security Law](https://en.spp.gov.cn/2021-06/10/c_948426_2.htm)
+
+Record the completion date of the annual network-data risk assessment. For an important-data processor under the measures effective August 20, 2026, route the report to the competent authority within 20 working days of completion and retain the delivery receipt. The end-of-January inspection-plan deadline belongs to authorities. [CAC implementation guidance, Article 16](https://www.cac.gov.cn/2026-08/20/c_1788889498173657.htm)
 
 ## Evidence and test plan
 

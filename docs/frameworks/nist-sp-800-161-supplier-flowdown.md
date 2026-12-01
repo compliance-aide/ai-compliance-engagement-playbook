@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 800-161 Rev. 1](https://csrc
 
 **Obligation-to-supplier flowdown ledger.** Trace an upstream obligation through the purchase order and subcontract to actual supplier evidence. Record which tier retained responsibility and any missing monitoring or incident-reporting flowdown.
 
+For a lower-tier dependency, inspect the specific requirement that must flow down and the evidence the prime can obtain. If a requirement cannot be verified downstream, assign residual risk to the acquiring authority. [Source for this check](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-161r1-upd1.pdf)
+
 ## Engagement focus
 
 Maintain a lifecycle record for supplier and product-service supply-chain risk: supplier scope, risk assumptions, contractual obligations, evidence requests, dependency changes, due diligence, exceptions, findings, remediation, and accountable decisions.

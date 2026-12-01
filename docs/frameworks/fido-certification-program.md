@@ -1,6 +1,6 @@
 # FIDO certification program — engagement guide
 
-> Original operational guidance, not FIDO criteria or certification claim. Consult [FIDO certification](https://fidoalliance.org/fido-certification-/).
+> Original operational guidance, not FIDO criteria or certification claim. Consult [FIDO certification](https://fidoalliance.org/fido-certification/).
 
 ## Engagement focus
 
@@ -15,6 +15,8 @@ Start at the [current certification collection](https://fidoalliance.org/fido-ce
 Product and engineering owners identify the implementation and test baseline. Certification owners coordinate with FIDO and any applicable laboratory. Procurement owners verify acquired products; identity owners validate deployment behavior. Legal and marketing approve claims and marks. Independent reviewers challenge source applicability, evidence completeness and unsupported claims. AI organizes evidence and flags mismatches; it cannot sign agreements, spend money, submit certification requests, grant account access or assert certification.
 
 ## Before starting
+
+**Prepare the vendor’s functional certification path.** Record the implementer agreement, official conformance tool results and interoperability route. For a proctored event, arrange for the Secretariat to confirm conformance results at least 14 days beforehand. Authenticators also need an appropriate security certification level of at least L1. Confirm acceptance of the exact implementation before making a certification claim and verify the trademark licence before using the mark. [FIDO conformance timing](https://fidoalliance.org/certification/functional-certification/conformance/) · [functional certification stages](https://fidoalliance.org/certification/functional-certification/)
 
 Record whether this is vendor certification preparation or buyer/deployer verification. Identify legal manufacturer, product/model, firmware/software build, program, intended claim, supported configuration and owner. Obtain current policy and source identifiers. Use the [agent runbook](../agent-runbook.md) with approved QA accounts and synthetic identities; keep credentials, private keys and identifiable recovery records out of this repository.
 

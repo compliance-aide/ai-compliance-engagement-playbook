@@ -8,9 +8,13 @@
 
 **Registration and data-handling review.** Determine local registration, controller/processor roles and storage or transfer conditions. Trace an offshore processing arrangement to its approvals, technical boundary and rights-handling route.
 
+### Assign the initial and follow-up breach records
+
+Record when each party became aware. A processor alerts its controller within 48 hours of awareness. A controller notifies the supervisory authority within 48 hours of awareness and submits the separate report due within 72 hours with the available facts. Assign an owner to supplement missing facts and decide the high-risk individual communication branch. Retain both authority receipts and the individual-notice decision. [Rwanda Data Protection and Privacy Office, Arts. 43–45 breach procedure](https://dpo.gov.rw/faqs)
+
 ## Engagement focus
 
-Maintain data inventory, accountable processing and rights records, processor and transfer evidence, incident readiness, and a corrective-action log; obtain quarterly owner attestations and annual sampling.
+Maintain data inventory, accountable processing and rights records, processor and transfer evidence, incident readiness, and a corrective-action log; obtain scheduled owner attestations and annual sampling.
 
 ## Roles
 

@@ -8,6 +8,10 @@
 
 **Cloud listing and procurement.** Check the exact registered service, boundaries and current listing against the service being bought. Reconcile provider audit coverage with the agency’s own configuration and acceptance tasks.
 
+### Select ISMAP or ISMAP-LIU for the procurement
+
+Identify the actual work, information and risk classification. For low-risk SaaS, test LIU eligibility and the listed scope against the intended processing. Otherwise use the applicable ISMAP route. Verify the service, registration period, registered provider and unresolved conditions before the purchasing agency relies on the listing. [Source for this decision](https://www.ismap.go.jp/csm/sys_attachment.do?sys_id=a10ab9a99375c610a734bb497bba1053#page=6)
+
 ## Engagement focus
 
 Maintain cloud-service scope, service architecture, security evidence, assessment and assurance records, change history, customer and government-facing claims, exceptions, remediation, and registration-application approvals.
@@ -45,7 +49,7 @@ If the **Security operation, assurance, and change-evidence package** workpaper 
 
 ## Cadence and renewal
 
-Review releases continuously and annually. Confirm which dates the governing source or agreement makes binding.
+Track releases as they occur and reassess scope when the approved product or service changes.
 
 ## Completion and handoff
 

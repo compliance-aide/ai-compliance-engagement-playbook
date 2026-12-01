@@ -8,6 +8,8 @@
 
 Publisher record checked December 1, 2026. [FIPS 205](https://csrc.nist.gov/pubs/fips/205/final), published August 13, 2024.
 
+Check which approved hash family and parameter set the signer and verifier negotiated. Record how signatures produced before key rotation will be validated and which service owns the old public keys. [Source for this check](https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.205.pdf#page=53)
+
 ## Source and applicability
 
 Start with the [NIST publication record](https://csrc.nist.gov/pubs/fips/205/final) and [FIPS 205](https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.205.pdf), published August 13, 2024. Read current updates and the applicable contract before concluding this algorithm is required for a particular system.

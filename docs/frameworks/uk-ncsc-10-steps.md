@@ -8,6 +8,10 @@
 
 **Organizational cyber improvement review.** Choose a business service and assign the relevant practice owners. Trace an improvement from risk decision through implementation and operating evidence; record dependencies across the ten-step program.
 
+### Check that staff can use the reporting process
+
+Translate the chosen steps into outcomes for a specific service and a named team. Trace a staff-reported concern through triage and feedback, or document a labeled exercise where there was no case. Use implementation evidence to prioritize gaps and assign new training or process changes to an operator. [Source for this decision](https://www.ncsc.gov.uk/collection/10-steps/engagement-and-training)
+
 ## Engagement focus
 
 Maintain a coherent cyber-security program that connects risk management, people engagement, asset knowledge, secure architecture, vulnerability management, identity, data security, monitoring, incident management, and supply-chain security to owned services and evidence. Use the 10 Steps as a management framework rather than as a checklist that proves protection. Preserve management’s responsibility for prioritization, technical design, risk acceptance, and incident decisions.
@@ -47,7 +51,7 @@ If the **Preventive-control and operational-assurance package** workpaper lacks 
 
 ## Cadence and renewal
 
-Review material risk, asset, access, data, monitoring, incident, and supplier assumptions quarterly; exercise representative scenarios at least annually and after material service, architecture, supplier, data, or threat changes. Before annual renewal, an independent reviewer samples evidence across the program; auditors test the evidence trail without designing safeguards, accepting risk, directing incidents, or attesting for management. Confirm which dates the governing source or agreement makes binding.
+Review material risk, asset, access, data, monitoring, incident, and supplier assumptions under the operating plan; exercise representative scenarios on the agreed schedule and after material service, architecture, supplier, data, or threat changes. At the scheduled review, an independent reviewer samples evidence across the program; auditors test the evidence trail without designing safeguards, accepting risk, directing incidents, or attesting for management.
 
 ## Completion and handoff
 

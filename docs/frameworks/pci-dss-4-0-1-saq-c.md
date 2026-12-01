@@ -26,6 +26,8 @@ AI may organize supplied evidence, reconcile asset and change records, identify 
 
 ## Before starting
 
+**Prove single-store isolation.** Ask networking for routes from the point-of-sale LAN to head office and other stores. A shared cross-store environment can disqualify the route even if the payment application stores no card data. Verify the application and internet connection share the permitted local environment and preserve the recipient’s direction for any alternative. [PCI SSC instructions, printed page 20](https://dyaid2ib0e53p.cloudfront.net/wp-content/uploads/SAQ-Instructions-Guidelines-PCI-DSS-v4-0-1-r1.pdf#page=24)
+
 Confirm who owns the SAQ C eligibility workpaper and channel evidence, the population it covers and where the reviewer can inspect the underlying records. Use the [agent runbook](../agent-runbook.md) to record the agreed scope.
 
 ## Evidence and test plan
@@ -40,7 +42,7 @@ If the source records disagree with the SAQ C eligibility workpaper and channel 
 
 ## Cadence and renewal
 
-Review the scope record and evidence register quarterly, and after any material payment-environment change. Before annual validation, management obtains confirmation from the submission recipient; an independent reviewer samples systems, payment paths, and evidence to assess whether the documented profile boundary operated. Confirm which dates the governing source or agreement makes binding.
+Review the scope record and evidence register on the payment owner’s review schedule and after any material payment-environment change. Before annual validation, management obtains confirmation from the submission recipient; an independent reviewer samples systems, payment paths, and evidence to assess whether the documented profile boundary operated. Confirm which dates the governing source or agreement makes binding.
 
 ## Completion and handoff
 

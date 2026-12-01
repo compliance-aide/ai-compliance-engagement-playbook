@@ -12,6 +12,8 @@ Publisher record checked December 1, 2026. [NIST SP 800-34 Rev. 1](https://csrc.
 
 **Contingency plan and recovery validation.** Use the business impact analysis to establish priorities and recovery dependencies. Observe a scoped recovery test against RTO/RPO, and verify that the plan reflects the observed bottleneck.
 
+Exercise activation and notification, recovery and reconstitution as distinct phases. Measure business acceptance, data reconciliation and the authorized return to normal operation, then update contacts and procedures. [Source for this check](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-34r1.pdf)
+
 ## Engagement focus
 
 Maintain system/service inventory, impact, dependency, recovery objectives, backups, alternate procedures, restoration, exception, and test evidence.
@@ -36,7 +38,7 @@ If the source records disagree with the contingency plan and recovery validation
 
 ## Cadence and renewal
 
-Review quarterly and annually. Confirm which dates the governing source or agreement makes binding.
+The contingency plan owner schedules training for newly assigned personnel and follows SP 800-34’s recommendation to train at least annually. Record the exercise, maintenance and plan-update schedule for the actual system. [SP 800-34 Rev. 1, training guidance](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-34r1.pdf#page=42)
 
 ## Completion and handoff
 
