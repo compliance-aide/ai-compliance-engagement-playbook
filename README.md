@@ -23,7 +23,13 @@ production systems without the approval specified in the engagement charter.
 
 ## Start here
 
-1. Read [the operating model](docs/operating-model.md).
+The [requirements and engagement walkthroughs](docs/refresh-reviews/2026-12-01-workflow-walkthroughs.md) cover 537 packets and show how the revised guides handle realistic decisions. The [catalog](docs/refresh-reviews/catalog.json) records the decision and source checked for each packet.
+
+Choose the customer’s requested outcome in the [engagement router](docs/choosing-a-packet.md). For a large evidence set, use the [two-pass evidence review](docs/two-pass-evidence-review.md) to check both model responses against the original pages.
+
+1. Read [the operating model](docs/operating-model.md), then execute one item at
+   a time with [the agent runbook](docs/agent-runbook.md) and
+   [work-item record](templates/work-item.md).
 2. Follow [the AI-agent execution protocol](docs/ai-agent-execution-protocol.md)
    to keep computer use, evidence, operator support, and auditor support separate.
 3. Use the [universal engagement contract](docs/universal-engagement-contract.md)

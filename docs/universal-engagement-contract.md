@@ -53,6 +53,8 @@ Preserve raw originals or permitted references. AI may normalize metadata and
 identify missing fields, but cannot alter evidence, infer unobserved facts, or
 decide sufficiency.
 
+For a model-assisted extraction and assessment, apply the [two-pass evidence review](two-pass-evidence-review.md) and retain the actual input and output references for each pass.
+
 ## 4. Technical-evidence adapter
 
 Use an optional adapter when a technical check is useful. Define the desired

@@ -1,8 +1,12 @@
 # Framework guide index
 
-Framework guides are added one at a time after the publisher's official source,
-license, and version have been independently verified. This prevents the
-repository from republishing restricted standards or proprietary crosswalks.
+This index is the complete guide inventory, not proof that every guide has a
+current source check or completed publication review. Consult the
+[full-catalog refresh records](../refresh-reviews/README.md) for recorded status.
+Each guide must have its publisher source, rights and version reviewed before
+publication; source-derived restricted material is not permitted.
+
+Start with the [engagement router](../choosing-a-packet.md) for common customer requests. It links directly to the first packet and its decision owner.
 
 Use [the framework template](../framework-template.md) to propose a guide.
 
@@ -78,12 +82,12 @@ Use [the framework template](../framework-template.md) to propose a guide.
 - [ISO 37301:2021](iso-37301-2021.md)
 - [ISO/TS 37008:2023 internal investigations](iso-ts-37008-2023.md)
 - [ISO 31030:2021 travel-risk management](iso-31030-2021.md)
-- [ISO/IEC 27009:2020 sector-specific ISMS application](iso-iec-27009-2020.md)
+- [ISO/IEC 27009:2020 · withdrawn sector-specific ISMS guidance](iso-iec-27009-2020.md)
 - [ISO/IEC 27010:2015 information sharing](iso-iec-27010-2015.md)
 - [ISO/IEC 27011:2024 telecommunications security](iso-iec-27011-2024.md)
 - [ISO/IEC 27013:2021 integrated management](iso-iec-27013-2021.md)
 - [ISO/IEC TR 27016:2014 security economics](iso-iec-tr-27016-2014.md)
-- [ISO 9001:2015](iso-9001-2015.md)
+- [ISO 9001 quality management · 2015 to 2026 transition](iso-9001-2015.md)
 - [ISO 10002:2018 complaints handling](iso-10002-2018.md)
 - [ISO 10004:2018 customer-satisfaction measurement](iso-10004-2018.md)
 - [ISO 10013:2021 documented information](iso-10013-2021.md)
@@ -93,7 +97,7 @@ Use [the framework template](../framework-template.md) to propose a guide.
 - [ISO 50001:2018](iso-50001-2018.md)
 - [GHG Protocol Corporate Standard](ghg-protocol-corporate-standard.md)
 - [ISO/IEC 20000-1:2018](iso-iec-20000-1-2018.md)
-- [ISO/IEC 27017:2015](iso-iec-27017-2015.md)
+- [ISO/IEC 27017 cloud security · 2015 to 2026 transition](iso-iec-27017-2015.md)
 - [ISO/IEC 27018:2025](iso-iec-27018-2025.md)
 - [ISO/IEC 27031:2025 ICT readiness](iso-iec-27031-2025.md)
 - [ISO/IEC 27032:2023 Internet security](iso-iec-27032-2023.md)
@@ -232,7 +236,7 @@ Use [the framework template](../framework-template.md) to propose a guide.
 - [CISA BOD 23-02 internet-exposed management interfaces](cisa-bod-23-02-management-interfaces.md)
 - [CISA BOD 25-01 secure cloud services](cisa-bod-25-01-cloud-services.md)
 - [CISA BOD 18-02 high-value assets](cisa-bod-18-02-high-value-assets.md)
-- [CISA BOD 19-02 internet-accessible vulnerability remediation](cisa-bod-19-02-internet-accessible-remediation.md)
+- [CISA BOD 19-02 historical remediation and BOD 26-04 transition](cisa-bod-19-02-internet-accessible-remediation.md)
 - [CISA BOD 18-01 email and web security](cisa-bod-18-01-email-web-security.md)
 - [CISA Continuous Diagnostics and Mitigation](cisa-continuous-diagnostics-mitigation.md)
 - [CISA Insider Risk Mitigation Program Evaluation](cisa-insider-risk-mitigation-evaluation.md)
@@ -298,7 +302,7 @@ Use [the framework template](../framework-template.md) to propose a guide.
 - [NIST SP 800-190 application-container security](nist-sp-800-190.md)
 - [NISTIR 8176 Linux-container deployment assurance](nist-ir-8176.md)
 - [NIST SP 800-218](nist-sp-800-218.md)
-- [NIST SP 800-218A](nist-sp-800-218a.md)
+- [NIST SP 800-218A · generative AI secure development (SSDF community profile)](nist-sp-800-218a.md)
 - [NIST SP 800-82 Revision 3](nist-sp-800-82-r3.md)
 - [NIST SP 800-82 Revision 3 low-impact OT overlay](nist-sp-800-82-r3-low-ot-overlay.md)
 - [NIST SP 800-82 Revision 3 moderate-impact OT overlay](nist-sp-800-82-r3-moderate-ot-overlay.md)
@@ -384,7 +388,7 @@ Use [the framework template](../framework-template.md) to propose a guide.
 - [China Personal Information Protection Law](china-pipl.md)
 - [Peru personal-data protection](peru-personal-data-protection.md)
 - [Canada PIPEDA](pipeda.md)
-- [Australia Essential Eight](australia-essential-eight.md)
+- [ASD Essentials for enterprise IT / Essential Eight transition](australia-essential-eight.md)
 - [Australia IoT Code of Practice historical engagement](australia-iot-code-of-practice-historical.md)
 - [Australia Smart Devices Rules 2025](australia-smart-devices-rules-2025.md)
 - [Australia Ransomware Payment Reporting Rules 2025](australia-ransomware-payment-reporting-rules-2025.md)
@@ -459,7 +463,7 @@ Use [the framework template](../framework-template.md) to propose a guide.
 - [NIST SP 800-66 Revision 2](nist-sp-800-66-r2.md)
 - [HHS HICP 2023](hhs-hicp-2023.md)
 - [CISA secure-software attestation readiness](cisa-secure-software-attestation.md)
-- [U.S. federal software-security memorandum readiness](us-federal-software-security-memoranda.md)
+- [U.S. federal software and hardware assurance · OMB M-26-05](us-federal-software-security-memoranda.md)
 - [UK NCSC Cyber Assessment Framework 4.0](uk-ncsc-caf-4.md)
 - [EU cybersecurity certification / EUCC readiness](eu-cybersecurity-certification-eucc.md)
 - [COPPA](coppa.md)
@@ -479,10 +483,10 @@ Use [the framework template](../framework-template.md) to propose a guide.
 - [Canada OSFI Guideline B-10](canada-osfi-b10.md)
 - [New Zealand Information Security Manual](new-zealand-nzism.md)
 - [Singapore CII cybersecurity code](singapore-cii-cybersecurity-code.md)
-- [BSI C5:2020 cloud-service engagement](bsi-c5-2020.md)
+- [BSI C5 cloud assurance / 2020 to 2026 transition](bsi-c5-2020.md)
 - [BSI Standard 200-1 information-security management](bsi-standard-200-1.md)
 - [EBA ICT and security risk management](eba-gl-2019-04.md)
-- [Canada ITSG-33 security-risk management](canada-itsg-33.md)
+- [Canada cyber security and privacy risk management / ITSG-33 transition](canada-itsg-33.md)
 - [Canada GC cloud-security profile](canada-gc-cloud-security-profile.md)
 - [Canada DND IT security-risk management](canada-dnd-it-security-risk-management.md)
 - [BSI Standard 200-2 IT-Grundschutz methodology](bsi-standard-200-2.md)
@@ -494,7 +498,7 @@ Use [the framework template](../framework-template.md) to propose a guide.
 - [ENISA National Capabilities Assessment Framework 2.0](enisa-ncaf-2.md)
 - [CMMC Level 1 program](cmmc-level-1-program.md)
 - [CMMC Level 3 program](cmmc-level-3-program.md)
-- [CMS MARS-E](cms-mars-e.md)
+- [CMS MARS-E legacy evidence and ARC-AMPE transition](cms-mars-e.md)
 - [FACTA Red Flags Rule](facta-red-flags-rule.md)
 - [California SB 327 connected devices](california-sb-327-connected-devices.md)
 - [California data breach notification](california-data-breach-notification.md)
@@ -537,7 +541,7 @@ Use [the framework template](../framework-template.md) to propose a guide.
 - [Texas Business & Commerce Code Chapter 521 data security](texas-business-commerce-code-521.md)
 - [UK CAA CAP 1850 Cyber Assessment Framework for Aviation](uk-caa-cap-1850.md)
 - [Saudi NCA Data Cybersecurity Controls DCC-1:2022](saudi-nca-dcc-1-2022.md)
-- [New Zealand HISO 10029.4:2023 health information security for suppliers](new-zealand-hiso-10029-4-2023.md)
+- [New Zealand HISO 10029.4 supplier security · 2023 to 2025 transition](new-zealand-hiso-10029-4-2023.md)
 - [Saudi NCA cybersecurity guidelines for Internet of Things](saudi-nca-cgiot-1-2024.md)
 - [New Zealand HISO 10029.2:2023 health information security for micro to small organizations](new-zealand-hiso-10029-2-2023.md)
 - [CISA Zero Trust Maturity Model Version 2](cisa-zero-trust-maturity-model-v2.md)
