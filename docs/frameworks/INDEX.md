@@ -6,6 +6,7 @@ repository from republishing restricted standards or proprietary crosswalks.
 
 Use [the framework template](../framework-template.md) to propose a guide.
 
+- [AI Readiness](ai-readiness.md)
 - [CMMC](cmmc.md)
 - [CMMC Level 2 program](cmmc-level-2-program.md)
 - [CSA STAR](csa-star.md)
